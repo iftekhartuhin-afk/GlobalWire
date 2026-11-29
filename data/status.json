@@ -1,13 +1,13 @@
 {
- "last_run": "2026-11-29T01:44:49.538460+00:00",
+ "last_run": "2026-11-29T09:37:08.391737+00:00",
  "sources": {
   "UN News": {
-   "ok": false,
-   "error": "not well-formed (invalid token): line 1, column 0"
+   "ok": true,
+   "items": 30
   },
   "DW": {
    "ok": true,
-   "items": 145
+   "items": 144
   },
   "France 24": {
    "ok": true,
@@ -23,11 +23,11 @@
   },
   "Prothom Alo": {
    "ok": true,
-   "items": 12
+   "items": 66
   }
  },
  "added": 8,
  "paused": false,
- "images": 0,
- "facebook": "error 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 03-Nov-26 07:00:00 PST. The current time is Saturday, 28-Nov-26 17"
+ "images": 1,
+ "facebook": "error 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 03-Nov-26 07:00:00 PST. The current time is Sunday, 29-Nov-26 01:3"
 }

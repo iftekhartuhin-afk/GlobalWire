@@ -1,5 +1,256 @@
 [
  {
+  "id": "3764bc53c740",
+  "headline": "Switzerland holds referendum on loosening weapons export rules",
+  "summary": "The vote, described by DW as a test of Swiss neutrality, faces criticism over the risk of arms reaching conflict zones.",
+  "body": [
+   "Switzerland is holding a national referendum on easing the rules that govern the export of weapons, as reported by DW.",
+   "The vote is being viewed as a test of the country's long‑standing neutrality, with the outcome expected to show public sentiment on the issue.",
+   "Critics warn that loosening the export restrictions could result in Swiss‑made arms reaching conflict zones, raising concerns about the impact on Switzerland’s neutral stance.",
+   "The referendum outcome will determine whether Switzerland maintains its current export policy or adopts a more permissive approach."
+  ],
+  "headline_bn": "সুইজারল্যান্ডে অস্ত্র রপ্তানি নিয়ম শিথিলের জন্য গণভোট",
+  "summary_bn": "DW অনুযায়ী, ভোটটি সুইস নিরপেক্ষতার পরীক্ষা হিসেবে দেখা হচ্ছে, তবে সমালোচকরা অস্ত্রের সংঘর্ষে প্রবেশের ঝুঁকি নিয়ে উদ্বেগ প্রকাশ করছেন।",
+  "body_bn": [
+   "DW রিপোর্ট করেছে যে সুইজারল্যান্ড অস্ত্র রপ্তানি নিয়ম শিথিলের জন্য একটি জাতীয় গণভোটের আয়োজন করছে।",
+   "এই ভোটটি দেশের দীর্ঘস্থায়ী নিরপেক্ষতার পরীক্ষা হিসেবে বিবেচিত হচ্ছে, এবং ফলাফল জনমতের দিক নির্দেশ করবে।",
+   "সমালোচকরা সতর্ক করছেন যে রপ্তানি নিয়ম শিথিল হলে সুইস‑নির্মিত অস্ত্র সংঘর্ষপূর্ণ অঞ্চলে পৌঁছাতে পারে, যা নিরপেক্ষতা নীতির ওপর প্রশ্ন তুলবে।",
+   "গণভোটের ফলাফল নির্ধারণ করবে সুইজারল্যান্ড বর্তমান রপ্তানি নীতি বজায় রাখবে নাকি আরও উদার পদ্ধতি গ্রহণ করবে।"
+  ],
+  "image_prompt": "illustration of a ballot box beside crates of weapons with a map outline of Switzerland",
+  "category": "Politics",
+  "source": "DW",
+  "source_url": "https://www.dw.com/en/switzerland-votes-on-easing-weapons-export-rules/a-80089598?maca=en-rss-en-all-1573-rdf",
+  "source_title": "Switzerland votes on easing weapons export rules",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/switzerland-votes-on-easing-weapons-export-rules/a-80089598?maca=en-rss-en-all-1573-rdf",
+    "title": "Switzerland votes on easing weapons export rules"
+   }
+  ],
+  "published": "2026-11-29T09:32:00+00:00",
+  "added": "2026-11-29T09:37:32.600869+00:00",
+  "hidden": false,
+  "image": "data/img/3764bc53c740.jpg"
+ },
+ {
+  "id": "77d74371fd7a",
+  "headline": "Modern mixed-use development underway beside 55‑foot road",
+  "summary": "A new project featuring modern architecture and versatile commercial space is being constructed alongside a 55‑foot wide road, according to Prothom Alo.",
+  "body": [
+   "A development project is currently being built next to a 55‑foot wide road. The construction emphasizes modern architectural design and includes multi‑purpose commercial areas, as reported by Prothom Alo.",
+   "The initiative reflects contemporary design trends and aims to provide varied commercial facilities within the new complex, according to the outlet."
+  ],
+  "headline_bn": "আধুনিক বহুমুখী প্রকল্প ৫৫ ফুট সড়কের পাশে নির্মাণে",
+  "summary_bn": "প্রথা অলোর মতে, আধুনিক স্থাপত্য ও বহুমুখী বাণিজ্যিক স্থানসহ একটি নতুন প্রকল্প ৫৫ ফুট প্রশস্ত সড়কের পাশে নির্মাণাধীন।",
+  "body_bn": [
+   "একটি নতুন প্রকল্প ৫৫ ফুট প্রশস্ত সড়কের পাশে নির্মাণাধীন। এতে আধুনিক স্থাপত্যের নকশা এবং বহুমুখী বাণিজ্যিক স্থান অন্তর্ভুক্ত, প্রথা অলোর রিপোর্টে উল্লেখ আছে।",
+   "এই উদ্যোগটি সমসাময়িক নকশা প্রবণতা অনুসরণ করে এবং নতুন কমপ্লেক্সের মধ্যে বৈচিত্র্যময় বাণিজ্যিক সুবিধা প্রদান করার লক্ষ্য রাখে, সূত্রটি জানায়।"
+  ],
+  "image_prompt": "illustration of a modern mixed-use building under construction beside a wide road, no people, flags, logos, or text",
+  "category": "Business",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/business/xpuljb2kdp",
+  "source_title": "নাভানা রিয়েল এস্টেট",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/business/xpuljb2kdp",
+    "title": "নাভানা রিয়েল এস্টেট"
+   }
+  ],
+  "published": "2026-11-29T09:30:00+00:00",
+  "added": "2026-11-29T09:37:39.631309+00:00",
+  "hidden": false
+ },
+ {
+  "id": "ce28959043d7",
+  "headline": "Bus traffic on Padma Bridge nearly halted amid conflict, transport owners seek security",
+  "summary": "Prothom Alo says bus services on the Padma Bridge are almost stopped after clashes and blockades, prompting transport owners to request security at six Gopalganj sites.",
+  "body": [
+   "Prothom Alo reported that conflict, blockades and bus vandalism have brought bus traffic on the Padma Bridge to the brink of a halt, affecting services to the south‑west region of the country.",
+   "The transport owners association has asked for security at six locations in Gopalganj, citing that violence linked to the Awami League has made those sites particularly vulnerable."
+  ],
+  "headline_bn": "পদ্মা সেতুতে বাস চলাচল প্রায় বন্ধ, গোপালগঞ্জে নিরাপত্তা দাবি",
+  "summary_bn": "প্রথম আলো অনুযায়ী, সংঘাত ও অবরোধের ফলে পদ্মা সেতুতে বাস চলাচল প্রায় থেমে গেছে; পরিবহন মালিক সমিতি গোপালগঞ্জের ছয়টি স্থানে নিরাপত্তা চেয়েছে।",
+  "body_bn": [
+   "প্রথম আলো জানিয়েছে, সংঘাত, অবরোধ ও বাস ভাঙচুরের কারণে পদ্মা সেতু হয়ে দক্ষিণ‑পশ্চিমাঞ্চলের বাস চলাচল প্রায় বন্ধ হয়ে গেছে।",
+   "পরিবহন মালিক সমিতি গোপালগঞ্জের ছয়টি স্থানে নিরাপত্তা চেয়েছে, কারণ আ.লীগের সহিংসতা এই স্থানগুলোকে ঝুঁকিপূর্ণ করে তুলেছে।"
+  ],
+  "image_prompt": "illustration of a large bridge with stopped buses and security barriers, no people, flags, logos, or text",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/i1bew0zygn",
+  "source_title": "পদ্মা সেতু হয়ে বাস চলাচল প্রায় বন্ধ, কার্যক্রম নিষিদ্ধ আ.লীগের সহিংসতায় ছয় স্থান ঝুঁকিপূর্ণ",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/i1bew0zygn",
+    "title": "পদ্মা সেতু হয়ে বাস চলাচল প্রায় বন্ধ, কার্যক্রম নিষিদ্ধ আ.লীগের সহিংসতায় ছয় স্থান ঝুঁকিপূর্ণ"
+   }
+  ],
+  "published": "2026-11-29T09:18:30+00:00",
+  "added": "2026-11-29T09:37:47.489391+00:00",
+  "hidden": false
+ },
+ {
+  "id": "bec6f8e9c293",
+  "headline": "Saudi-led coalition strikes Houthi missile production sites in Yemen",
+  "summary": "The coalition released footage of attacks on facilities it says are key to Houthi missile manufacturing.",
+  "body": [
+   "The Saudi-led coalition has issued a video showing air strikes in Yemen aimed at what it describes as vital resources for Houthi missile production. The footage was released to illustrate the targets of the operation, which the coalition says are essential to the rebel group's ability to launch missiles.",
+   "According to Al Jazeera English, the strikes are part of the coalition's ongoing campaign against Houthi forces, focusing on dismantling the missile-making infrastructure."
+  ],
+  "headline_bn": "সৌদি-নেতৃত্বাধীন জোট ইয়েমেনে হৌতি ক্ষেপণাস্ত্র উৎপাদন কেন্দ্র আক্রমণ করেছে",
+  "summary_bn": "কোয়ালিটি ভিডিওতে জোটের লক্ষ্যবস্তু হিসেবে হৌতি ক্ষেপণাস্ত্রের গুরুত্বপূর্ণ সম্পদ দেখানো হয়েছে।",
+  "body_bn": [
+   "সৌদি-নেতৃত্বাধীন জোট ইয়েমেনে এমন একটি ভিডিও প্রকাশ করেছে, যেখানে হৌতি গোষ্ঠীর ক্ষেপণাস্ত্র উৎপাদনের জন্য গুরুত্বপূর্ণ সম্পদগুলোকে লক্ষ্য করে বোমাবর্ষণ দেখানো হয়েছে। ভিডিওটি আক্রমণের লক্ষ্যগুলোকে তুলে ধরতে প্রকাশ করা হয়েছে, যা জোটের মতে ক্ষেপণাস্ত্র চালু করার সক্ষমতা কমাতে অপরিহার্য।",
+   "আল জাজিরা ইংরেজি সূত্র অনুযায়ী, এই আক্রমণগুলো হৌতি বাহিনীর বিরুদ্ধে চলমান অভিযানের অংশ, যা ক্ষেপণাস্ত্র উৎপাদন অবকাঠামো ধ্বংসের উপর কেন্দ্রীভূত।"
+  ],
+  "image_prompt": "illustration of military aircraft over desert landscape targeting missile production facilities",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
+  "source_title": "Saudi-led coalition strikes Houthi targets in Yemen",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
+    "title": "Saudi-led coalition strikes Houthi targets in Yemen"
+   }
+  ],
+  "published": "2026-11-29T09:05:49+00:00",
+  "added": "2026-11-29T09:37:54.360479+00:00",
+  "hidden": false
+ },
+ {
+  "id": "8a77a54d3d2f",
+  "headline": "Khulna Court Registers Case Over 1 Crore Extortion and Assault Claims",
+  "summary": "Prothom Alo reports a lawsuit in Khulna alleging a 1‑crore extortion demand and assault after construction on Shahjahan’s wife’s land was blocked.",
+  "body": [
+   "A lawsuit has been filed in Khulna alleging a demand for 1 crore taka as extortion and an assault claim. According to Prothom Alo, the case was lodged with the local court.",
+   "The filing states that when preparation began to build on land purchased by Shahjahan’s wife, the accused obstructed the work and threatened the parties involved."
+  ],
+  "headline_bn": "খুলশীতে এক কোটি টাকা চাঁদা ও মারধরের মামলা দায়ের",
+  "summary_bn": "প্রথম আলো অনুসারে, শাহজাহানের স্ত্রীর জমিতে নির্মাণে বাধা দিয়ে এক কোটি টাকা চাঁদা ও মারধরের অভিযোগে মামলা দায়ের হয়েছে।",
+  "body_bn": [
+   "খুলশায় একটি মামলায় এক কোটি টাকা চাঁদা দাবি এবং মারধরের অভিযোগ উত্থাপিত হয়েছে। প্রথম আলো সূত্রে, মামলাটি স্থানীয় আদালতে দায়ের করা হয়েছে।",
+   "মামলায় বলা হয়েছে, শাহজাহানের স্ত্রীর ক্রয়কৃত জমিতে ভবন নির্মাণের প্রস্তুতি নেওয়া হলে, অভিযুক্তরা কাজটি বাধা দেয় এবং হুমকি দেয়।"
+  ],
+  "image_prompt": "A courtroom scene with legal papers and a halted construction site, showing barriers and tools, no faces or logos",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/district/czvlncxdtr",
+  "source_title": "খুলশীতে এক কোটি টাকা চাঁদা দাবি ও মারধরের অভিযোগে মামলা",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/district/czvlncxdtr",
+    "title": "খুলশীতে এক কোটি টাকা চাঁদা দাবি ও মারধরের অভিযোগে মামলা"
+   }
+  ],
+  "published": "2026-11-29T09:05:49+00:00",
+  "added": "2026-11-29T09:38:02.315890+00:00",
+  "hidden": false
+ },
+ {
+  "id": "f4c23c98a6f8",
+  "headline": "Bangladesh and Pakistan sign five-year MoU for food and oil imports",
+  "summary": "Trading Corporation of Bangladesh and Pakistan ink a five-year agreement to import rice, lentils, potatoes, onions and oil, Prothom Alo reports.",
+  "body": [
+   "On Sunday, the Trading Corporation of Bangladesh (TCB) and the Trading Corporation of Pakistan (TCP) signed a memorandum of understanding lasting five years, according to Prothom Alo. The agreement aims to secure regular shipments of staple food items and cooking oil from Pakistan to Bangladesh.",
+   "The MoU covers the import of rice, lentils, potatoes, onions and oil, establishing a framework for trade cooperation between the two state-owned trading bodies."
+  ],
+  "headline_bn": "বাংলাদেশ ও পাকিস্তান পাঁচ বছরের চুক্তি স্বাক্ষর করে চাল‑ডাল‑আলু‑পেঁয়াজ‑তেল আমদানি",
+  "summary_bn": "প্রথম আলো জানায়, ট্রেডিং কর্পোরেশন অব বাংলাদেশ ও পাকিস্তান পাঁচ বছরের সমঝোতা স্মারক স্বাক্ষর করে খাদ্য ও তেল আমদানি নিশ্চিত করেছে।",
+  "body_bn": [
+   "রবিবার ট্রেডিং কর্পোরেশন অব বাংলাদেশ (টিসিবি) ও ট্রেডিং কর্পোরেশন অব পাকিস্তান (টিসিপি) পাঁচ বছরের সমঝোতা স্মারক (এমওইউ) স্বাক্ষর করেছে, প্রথম আলো রিপোর্ট করেছে। এই চুক্তি পাকিস্তান থেকে বাংলাদেশে চাল, ডাল, আলু, পেঁয়াজ এবং তেল নিয়মিত আমদানি নিশ্চিত করার লক্ষ্য রাখে।",
+   "সমঝোতা স্মারকে উল্লিখিত পণ্যগুলির সরবরাহের জন্য কাঠামো নির্ধারণ করা হয়েছে, যা দুই দেশের রাষ্ট্রায়ত্ত বাণিজ্য সংস্থার মধ্যে সহযোগিতা শক্তিশালী করবে।"
+  ],
+  "image_prompt": "Illustration of cargo ships at a port loading bags of rice, lentils, potatoes, onions and oil drums",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/business/economics/vak49ihr6s",
+  "source_title": "পাকিস্তান থেকে চাল, ডাল, আলু, পেঁয়াজ, তেল আনতে নতুন সমঝোতা বাংলাদেশের",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/business/economics/vak49ihr6s",
+    "title": "পাকিস্তান থেকে চাল, ডাল, আলু, পেঁয়াজ, তেল আনতে নতুন সমঝোতা বাংলাদেশের"
+   }
+  ],
+  "published": "2026-11-29T09:02:35+00:00",
+  "added": "2026-11-29T09:38:11.188430+00:00",
+  "hidden": false
+ },
+ {
+  "id": "2cb5fbbcc61f",
+  "headline": "Integrity and Trust Outweigh Money as Business Capital",
+  "summary": "Prothom Alo notes that while cash is necessary for business, honesty, commitment and reliability constitute a greater capital than money.",
+  "body": [
+   "According to Prothom Alo, financial resources are essential for starting a business, but they are not the sole ingredient for success.",
+   "The outlet emphasizes that integrity, commitment and trustworthiness represent a form of capital that surpasses monetary assets, shaping sustainable growth.",
+   "The statement suggests that businesses should prioritize ethical practices and reliable relationships, viewing them as vital assets that drive long-term profitability.",
+   "Such confidence among partners and customers, the article implies, can generate opportunities that exceed the value of cash alone."
+  ],
+  "headline_bn": "আস্থা ও সততা অর্থের চেয়ে বড় ব্যবসায়িক মূলধন",
+  "summary_bn": "প্রথম আলো উল্লেখ করেছে, ব্যবসার জন্য টাকা প্রয়োজন, তবে সততা, অঙ্গীকার ও বিশ্বাসযোগ্যতা অর্থের চেয়ে বেশি মূলধন।",
+  "body_bn": [
+   "প্রথম আলো অনুযায়ী, ব্যবসা শুরু করতে আর্থিক সম্পদ প্রয়োজন, তবে সেগুলি একমাত্র সাফল্যের উপাদান নয়।",
+   "মাধ্যমটি জোর দিয়ে বলেছে যে সততা, অঙ্গীকার এবং বিশ্বাসযোগ্যতা এমন একটি মূলধন যা আর্থিক সম্পদের চেয়ে বেশি মূল্যবান, এবং টেকসই বৃদ্ধিকে গড়ে তোলে।",
+   "বিবৃতিটি ইঙ্গিত করে যে ব্যবসাগুলোকে নৈতিক চর্চা এবং নির্ভরযোগ্য সম্পর্ককে অগ্রাধিকার দিতে হবে, যা দীর্ঘমেয়াদী লাভজনকতার জন্য গুরুত্বপূর্ণ সম্পদ হিসেবে বিবেচিত।",
+   "এমন বিশ্বাস ও আস্থা অংশীদার ও গ্রাহকদের মধ্যে সুযোগ সৃষ্টি করে, যা নগদের চেয়ে বেশি মূল্যবান হতে পারে।"
+  ],
+  "image_prompt": "illustration of a balance scale with money on one side and symbols of trust and integrity on the other",
+  "category": "Business",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/business/analysis/6zks6qdasd",
+  "source_title": "আস্থা ও বিশ্বাস আমাদের সবচেয়ে বড় মূলধন",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/business/analysis/6zks6qdasd",
+    "title": "আস্থা ও বিশ্বাস আমাদের সবচেয়ে বড় মূলধন"
+   }
+  ],
+  "published": "2026-11-29T09:00:00+00:00",
+  "added": "2026-11-29T09:38:20.076740+00:00",
+  "hidden": false
+ },
+ {
+  "id": "def98c2813cb",
+  "headline": "Foraging resurfaces as popular hobby among Europe's youth",
+  "summary": "Young Europeans are turning to edible wild plant foraging, sharing their experiences online, with ENTR documenting a young Italian biologist's dedication.",
+  "body": [
+   "Foraging is experiencing a resurgence among young people across Europe, who are seeking edible wild plants and posting their finds on social media, according to France 24.",
+   "ENTR traveled to Italy and met a young biologist who has placed foraging at the core of her life, illustrating the growing interest in reconnecting youth with nature.",
+   "The trend is seen as a way to bring young people back into nature, fostering environmental awareness."
+  ],
+  "headline_bn": "ইউরোপের তরুণদের মধ্যে ফরেজিং হবি পুনরায় জনপ্রিয়",
+  "summary_bn": "ইউরোপের তরুণরা বন্য খাওয়ারযোগ্য গাছ সংগ্রহে মনোযোগ দিচ্ছেন, তাদের অভিজ্ঞতা অনলাইনে শেয়ার করছেন, ENTR ইতালির এক তরুণ জীববিজ্ঞানীর গল্প তুলে ধরেছে।",
+  "body_bn": [
+   "ফরেজিং ইউরোপের তরুণদের মধ্যে পুনরায় জনপ্রিয় হয়ে উঠছে, যারা বন্যে খাওয়ারযোগ্য গাছ খুঁজে সামাজিক মাধ্যমে তাদের যাত্রা শেয়ার করছেন, ফ্রান্স ২৪ রিপোর্ট করেছে।",
+   "ENTR ইতালিতে গিয়ে এক তরুণ জীববিজ্ঞানীর সঙ্গে সাক্ষাৎ করেছে, যিনি ফরেজিংকে তার জীবনের কেন্দ্রে রেখেছেন, যা তরুণদের প্রকৃতির সঙ্গে পুনঃসংযোগের ইঙ্গিত দেয়।",
+   "এই প্রবণতা তরুণদেরকে প্রকৃতির সঙ্গে যুক্ত করে পরিবেশ সচেতনতা বাড়াতে সহায়তা করে, যা আজকের সময়ে গুরুত্বপূর্ণ বলে বিবেচিত।"
+  ],
+  "image_prompt": "Young people gathering edible wild plants in a European forest, holding smartphones, generic nature illustration",
+  "category": "Culture",
+  "source": "France 24",
+  "source_url": "https://www.france24.com/en/europe/20261129-the-unlikely-hobby-bringing-young-people-back-into-nature",
+  "source_title": "The unlikely hobby bringing young people back into nature",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/europe/20261129-the-unlikely-hobby-bringing-young-people-back-into-nature",
+    "title": "The unlikely hobby bringing young people back into nature"
+   }
+  ],
+  "published": "2026-11-29T08:50:13+00:00",
+  "added": "2026-11-29T09:38:28.730162+00:00",
+  "hidden": false
+ },
+ {
   "id": "86e1fc67f836",
   "headline": "Electric scooter rider disrupts third‑tier football match in Stalowa Wola",
   "summary": "A pitch invader on an electric scooter halted play during a lower‑division game in Stalowa Wola, Poland, reports Al Jazeera English.",
@@ -18309,246 +18560,6 @@
   ],
   "published": "2026-11-07T17:14:36+00:00",
   "added": "2026-11-07T19:31:43.528608+00:00",
-  "hidden": false
- },
- {
-  "id": "d4298f9a1819",
-  "headline": "Five Dead After Shooting in Krakow’s Main Market Square",
-  "summary": "Police report at least five fatalities in a Saturday shooting at Krakow’s central square.",
-  "body": [
-   "A shooting occurred on Saturday in the main market square of Krakow, Poland, resulting in at least five deaths, local police said.",
-   "Authorities confirmed the incident and indicated that an investigation is underway."
-  ],
-  "headline_bn": "ক্রাকোয়ের প্রধান বাজারে গুলিবিদ্ধে পাঁচজনের মৃত্যু",
-  "summary_bn": "স্থানীয় পুলিশ জানায় শনিবারের গুলিবিদ্ধে কমপক্ষে পাঁচজন নিহত হয়েছে।",
-  "body_bn": [
-   "পোল্যান্ডের ক্রাকোয়ের প্রধান বাজারে শনিবার গুলিবিদ্ধ ঘটেছে, যেখানে কমপক্ষে পাঁচজনের মৃত্যু হয়েছে।",
-   "স্থানীয় পুলিশ ঘটনাটি নিশ্চিত করেছে এবং পরিস্থিতি নিয়ে তদন্ত চালিয়ে যাচ্ছে।"
-  ],
-  "image_prompt": "Illustration of a public square with smoke and police tape, indicating a recent shooting, no people faces",
-  "category": "World",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/europe/20261107-at-least-three-people-killed-shooting-in-polish-city-of-krakow-police-say",
-  "source_title": "At least five people killed in shooting in Polish city of Krakow, police say",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/europe/20261107-at-least-three-people-killed-shooting-in-polish-city-of-krakow-police-say",
-    "title": "At least five people killed in shooting in Polish city of Krakow, police say"
-   }
-  ],
-  "published": "2026-11-07T15:23:48+00:00",
-  "added": "2026-11-07T15:28:26.742279+00:00",
-  "hidden": false
- },
- {
-  "id": "4fcd861032a5",
-  "headline": "Publishers Question AI Chatbots' Use of Their Content Without Compensation",
-  "summary": "Publishers say AI chatbots reuse their reporting, reducing traffic and revenue, and ask whether developers should pay for the content.",
-  "body": [
-   "Publishers are raising concerns that artificial‑intelligence chatbots are drawing on their news articles to answer user queries. According to DW, the publishers argue that this practice diverts traffic away from their sites and cuts into advertising and subscription income.",
-   "The media companies are questioning whether the firms that develop and operate these AI tools should compensate them for the use of their reporting. They contend that the content is being repurposed without payment, prompting a debate over the financial responsibilities of AI providers toward the journalism industry."
-  ],
-  "headline_bn": "প্রকাশকরা প্রশ্ন তুলছে AI চ্যাটবটের বিষয়বস্তু ব্যবহার ও ক্ষতিপূরণ",
-  "summary_bn": "প্রকাশকরা বলছেন AI চ্যাটবট তাদের প্রতিবেদনের ব্যবহার ট্র্যাফিক ও আয় কমাচ্ছে, এবং জিজ্ঞাসা করছে ডেভেলপারদের কি অর্থ প্রদান করা উচিত।",
-  "body_bn": [
-   "প্রকাশকরা উদ্বেগ প্রকাশ করছেন যে কৃত্রিম বুদ্ধিমত্তা চ্যাটবটগুলো তাদের সংবাদ প্রবন্ধ ব্যবহার করে পাঠকদের প্রশ্নের উত্তর দিচ্ছে। DW অনুসারে, প্রকাশকরা দাবি করছেন এই প্রক্রিয়া তাদের সাইটে ট্র্যাফিক কমিয়ে দিচ্ছে এবং বিজ্ঞাপন ও সাবস্ক্রিপশন আয় হ্রাস করছে।",
-   "মিডিয়া সংস্থাগুলো প্রশ্ন তুলছে যে এই AI টুলের নির্মাতা ও পরিচালনাকারীরা কি তাদের রিপোর্টিং ব্যবহারের জন্য ক্ষতিপূরণ প্রদান করা উচিত। তারা বলছে বিষয়বস্তু কোনো অর্থ ছাড়াই পুনঃব্যবহার করা হচ্ছে, যা AI প্রদানকারীদের জার্নালিজম শিল্পের প্রতি আর্থিক দায়িত্ব নিয়ে আলোচনা উত্থাপন করছে।"
-  ],
-  "image_prompt": "AI chatbot icons pulling text from newspaper articles, arrows indicating content flow, abstract digital background, no faces, flags, logos, or text",
-  "category": "Technology",
-  "source": "DW",
-  "source_url": "https://www.dw.com/en/journalism-and-ai-who-owns-the-news/a-79884854?maca=en-rss-en-all-1573-rdf",
-  "source_title": "Journalism and AI: Who owns the news?",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/journalism-and-ai-who-owns-the-news/a-79884854?maca=en-rss-en-all-1573-rdf",
-    "title": "Journalism and AI: Who owns the news?"
-   }
-  ],
-  "published": "2026-11-07T15:14:00+00:00",
-  "added": "2026-11-07T15:28:35.694771+00:00",
-  "hidden": false
- },
- {
-  "id": "343da3391bd4",
-  "headline": "Cultural program in Shariatpur marks 28-year journey",
-  "summary": "The event opened with the national anthem, featured performances by Rupak’s Rangkabhuban band and a dance rendition of “Eso Bhalobashi Deshke” by Sohel Mir Malat’s troupe, Prothom Alo reported.",
-  "body": [
-   "Shariatpur hosted a cultural program to commemorate a 28-year journey, Protham Alo reported. The event was organized as part of the anniversary celebrations.",
-   "The ceremony began with the national anthem, followed by a musical set from Rupak and his Rangkabhuban band. Later, Sohel Mir Malat’s troupe performed the song “Eso Bhalobashi Deshke,” accompanied by a group of small dance artists."
-  ],
-  "headline_bn": "শরীয়তপুরে ২৮ বছরের পথচলা উদযাপনে সাংস্কৃতিক অনুষ্ঠান",
-  "summary_bn": "জাতীয় সঙ্গীত দিয়ে শুরু, রঙভুবন ব্যান্ডের রূপক ও দল, এবং সোহেল মীর মালতার দল ‘এসো ভালোবাসি দেশকে’ গানে নৃত্য প্রদর্শন করেছে, প্রথম আলো জানায়।",
-  "body_bn": [
-   "প্রথম আলো অনুসারে, শরীয়তপুরে ২৮ বছরের পথচলা উদযাপনের জন্য একটি সাংস্কৃতিক অনুষ্ঠান অনুষ্ঠিত হয়।",
-   "অনুষ্ঠানটি জাতীয় সঙ্গীত দিয়ে শুরু হয়, এরপর রঙভুবন ব্যান্ডের শিল্পী রূপক ও তার দল সঙ্গীত পরিবেশন করে। পরবর্তীতে শরীয়তপুর শিল্পকলার শিল্পী সোহেল মীর মালতের দল ‘এসো ভালোবাসি দেশকে’ গানে ছোট নৃত্যশিল্পীদের নৃত্য পরিবেশন করে।"
-  ],
-  "image_prompt": "Illustration of a stage with musicians and dancers performing, cultural instruments, national flag backdrop, no real people faces",
-  "category": "Culture",
-  "source": "Prothom Alo",
-  "source_url": "https://www.bondhushava.com/activities/oa1nryo2yl",
-  "source_title": "২৮ বছরের পথচলা উদ্‌যাপনে শরীয়তপুরে সাংস্কৃতিক আয়োজন",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.bondhushava.com/activities/oa1nryo2yl",
-    "title": "২৮ বছরের পথচলা উদ্‌যাপনে শরীয়তপুরে সাংস্কৃতিক আয়োজন"
-   }
-  ],
-  "published": "2026-11-07T15:00:00+00:00",
-  "added": "2026-11-07T15:28:43.569747+00:00",
-  "hidden": false
- },
- {
-  "id": "ee46e0e3e970",
-  "headline": "Pope Leo XIV urges Uruguayan Catholics to become bridge builders during tour",
-  "summary": "On the second day of his 12‑day South American tour, Pope Leo XIV called on Uruguay’s Catholics to foster faith and fraternity, weeks after lung cancer surgery.",
-  "body": [
-   "Pope Leo XIV, on the second day of his 12‑day visit to Uruguay, addressed a gathering of Catholics, urging them to act as “bridge builders” of faith and fraternity. The appeal was part of a broader itinerary that also includes Argentina and Peru.",
-   "The trip marks the pontiff’s first overseas journey since undergoing lung‑cancer surgery three weeks earlier, highlighting his recovery and the significance of the pastoral outreach across the three nations. The tour aims to strengthen ties among local churches and promote unity across the region."
-  ],
-  "headline_bn": "পোপ লিও১৪ উরুগুয়ের ক্যাথলিকদেরকে সেতু নির্মাতা হতে আহ্বান",
-  "summary_bn": "১২ দিনের দক্ষিণ আমেরিকান সফরের দ্বিতীয় দিনে পোপ লিও১৪ উরুগুয়ের ক্যাথলিকদেরকে বিশ্বাস ও ঐক্য গড়তে বলছেন, ক্যান্সার সার্জারির তিন সপ্তাহ পর।",
-  "body_bn": [
-   "পোপ লিও১৪ উরুগুয়ে সফরের দ্বিতীয় দিনে ক্যাথলিকদের সমাবেশে 'সেতু নির্মাতা' হিসেবে বিশ্বাস ও ভ্রাতৃত্ব গড়ার আহ্বান জানিয়েছেন। এই আহ্বান তার ১২‑দিনের সফরের অংশ, যা আর্জেন্টিনা ও পেরুকে অন্তর্ভুক্ত।",
-   "এই সফরটি পোপের ক্যান্সারজনিত ফুসফুসের অপারেশন থেকে মাত্র তিন সপ্তাহ পরের প্রথম আন্তর্জাতিক ভ্রমণ, যা তার স্বাস্থ্যের উন্নতি ও আঞ্চলিক গির্জাগুলোর মধ্যে ঐক্যবদ্ধতা জোরদার করার লক্ষ্যে।"
-  ],
-  "image_prompt": "A stylized illustration of a pope addressing a crowd in a park, with symbolic bridges and doves, no identifiable faces or logos",
-  "category": "World",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/pope-leo-calls-on-uruguay-catholics-bridge-builders",
-  "source_title": "Pope Leo calls on Uruguay's Catholics to be 'bridge builders'",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/pope-leo-calls-on-uruguay-catholics-bridge-builders",
-    "title": "Pope Leo calls on Uruguay's Catholics to be 'bridge builders'"
-   }
-  ],
-  "published": "2026-11-07T14:59:30+00:00",
-  "added": "2026-11-07T15:28:51.768009+00:00",
-  "hidden": false
- },
- {
-  "id": "410a5fa1cac6",
-  "headline": "Sonia Gandhi Talks Rajiv, Sanjay's Role in Indira's Emergency as Book Launches",
-  "summary": "Sonia Gandhi's autobiography 'Biling: A Journey of Love' releases on 10 November, with The Hindu featuring her interview on her views about Rajiv and Sanjay during Indira's emergency.",
-  "body": [
-   "Sonia Gandhi's autobiography titled \"Biling: A Journey of Love\" is set to be released on 10 November. On the day of the launch, The Hindu published an interview with Gandhi, discussing the book and her perspectives.",
-   "Prothom Alo reported that Gandhi addressed the role of her children Rajiv and Sanjay during Indira Gandhi's emergency period, offering her comments in the same interview."
-  ],
-  "headline_bn": "সোনিয়া গান্ধী ইন্দিরার জরুরি অবস্থায় রাজীব-সঞ্জয়ের ভূমিকা নিয়ে কথা বলছেন, আত্মকথা প্রকাশে",
-  "summary_bn": "সোনিয়া গান্ধীর আত্মকথা ‘বিলিং: এ জার্নি অব লাভ’ ১০ নভেম্বর প্রকাশিত হচ্ছে, আজ দ্য হিন্দুতে ইন্দিরার জরুরি অবস্থায় রাজীব ও সঞ্জয়ের ভূমিকা নিয়ে তার সাক্ষাৎকার প্রকাশিত হয়েছে।",
-  "body_bn": [
-   "সোনিয়া গান্ধীর আত্মকথা ‘বিলিং: এ জার্নি অব লাভ’ ১০ নভেম্বর প্রকাশিত হবে। প্রকাশের দিন দ্য হিন্দুতে গান্ধীর সঙ্গে একটি সাক্ষাৎকার প্রকাশিত হয়েছে, যেখানে তিনি বই ও তার দৃষ্টিভঙ্গি নিয়ে আলোচনা করেছেন।",
-   "প্রথম আলো জানিয়েছে যে, গান্ধী ইন্দিরা গান্ধীর জরুরি অবস্থার সময় তার সন্তান রাজীব ও সঞ্জয়ের ভূমিকা নিয়ে তার মন্তব্য শেয়ার করেছেন, যা একই সাক্ষাৎকারে প্রকাশিত হয়েছে।"
-  ],
-  "image_prompt": "Illustration of an open autobiography book beside a microphone and newspaper headlines, symbolizing a literary release and media interview",
-  "category": "Politics",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/world/india/fm3u0ty6c8",
-  "source_title": "ইন্দিরার জরুরি অবস্থা জারির সময় সন্তান রাজীব-সঞ্জয়ের কী ভূমিকা ছিল, কী বলছেন সোনিয়া",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/world/india/fm3u0ty6c8",
-    "title": "ইন্দিরার জরুরি অবস্থা জারির সময় সন্তান রাজীব-সঞ্জয়ের কী ভূমিকা ছিল, কী বলছেন সোনিয়া"
-   }
-  ],
-  "published": "2026-11-07T14:59:00+00:00",
-  "added": "2026-11-07T15:29:00.732189+00:00",
-  "hidden": false
- },
- {
-  "id": "66c2e3205fdc",
-  "headline": "Truck collision kills three family members and a motorcyclist in Jamalpur",
-  "summary": "A truck struck a family and a motorcyclist in Melandah, Jamalpur, killing four and injuring two, according to Prothom Alo.",
-  "body": [
-   "According to Prothom Alo, a truck collided with a family and a motorbike rider in Melandah, a locality of Jamalpur. The impact resulted in the deaths of three members of the same family and the motorcyclist who was riding the bike.",
-   "The accident also left two other individuals injured. Local authorities were alerted to the scene, and emergency services responded to attend to the victims."
-  ],
-  "headline_bn": "জামালপুরে ট্রাকের ধাক্কায় তিনজন পরিবার সদস্য ও এক মোটরসাইকেল আরোহী নিহত",
-  "summary_bn": "মেলান্দহে ট্রাকের ধাক্কায় চারজন নিহত ও দুইজন আহত, প্রথাম আলো রিপোর্ট করেছে।",
-  "body_bn": [
-   "প্রথাম আলো অনুসারে, মেলান্দহে একটি ট্রাক একই পরিবারের তিনজন সদস্য এবং একটি মোটরসাইকেল আরোহীর সঙ্গে ধাক্কা খায়। এতে চারজনের মৃত্যু হয়।",
-   "দুর্ঘটনায় আরও দুইজন আহত হয়। স্থানীয় কর্তৃপক্ষকে জানানো হয় এবং জরুরি সেবা দল ঘটনাস্থলে পৌঁছে আহতদের সেবা প্রদান করে।"
-  ],
-  "image_prompt": "A truck overturned on a rural road with a motorbike nearby, emergency lights and wreckage, no identifiable faces",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/video/bangladesh/rvnw8n1wvg",
-  "source_title": "ট্রাকের চাপায় একই পরিবারের তিনজন নিহত, আহত ২",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/video/bangladesh/rvnw8n1wvg",
-    "title": "ট্রাকের চাপায় একই পরিবারের তিনজন নিহত, আহত ২"
-   }
-  ],
-  "published": "2026-11-07T14:47:44+00:00",
-  "added": "2026-11-07T15:29:08.019773+00:00",
-  "hidden": false
- },
- {
-  "id": "1d7a89b3e1b3",
-  "headline": "Mélenchon vows higher minimum wage, food price caps, retirement age 60 in campaign launch",
-  "summary": "leftist Jean‑Luc Mélenchon will unveil his 2027 presidential programme on Saturday, promising wage hikes, food price limits and a return to a retirement age of 60, according to France 24",
-  "body": [
-   "Jean‑Luc Mélenchon, a veteran left‑wing politician, is set to formally announce his 2027 presidential election programme on Saturday, according to France 24. The speech will outline proposals to raise France’s minimum wage, impose price caps on essential food items and restore the statutory retirement age to 60.",
-   "Current polls show Mélenchon as the leading candidate on the left, positioned against far‑right contender Marine Le Pen, according to the same outlet.",
-   "His platform combines social welfare measures such as higher wages and a lower retirement age with economic controls like food price caps, presenting a distinct alternative to the far‑right."
-  ],
-  "headline_bn": "মেলঁশঁ ২০২৭ নির্বাচনী প্রোগ্রামে ন্যূনতম মজুরি, খাবারের দাম সীমা, অবসরবয়স ৬০ নিশ্চিত করবেন",
-  "summary_bn": "বামপন্থী জঁ-লুক মেলঁশঁ শনিবার তার ২০২৭ প্রেসিডেন্টিয়াল প্রোগ্রাম উপস্থাপন করবেন, যেখানে মজুরি বৃদ্ধি, খাবারের দাম সীমা এবং অবসরবয়স ৬০ বছরের প্রতিশ্রুতি রয়েছে, ফ্রান্স ২৪ জানায়।",
-  "body_bn": [
-   "প্রাক্তন বামপন্থী রাজনীতিক জঁ-লুক মেলঁশঁ শনিবার তার ২০২৭ সালের প্রেসিডেন্টিয়াল নির্বাচনের প্রোগ্রাম আনুষ্ঠানিকভাবে উপস্থাপন করবেন, ফ্রান্স ২৪ জানায়। এই ভাষণে ন্যূনতম মজুরি বৃদ্ধি, প্রয়োজনীয় খাবারের দাম সীমা এবং অবসরবয়স ৬০ বছর পুনঃপ্রতিষ্ঠার প্রস্তাব থাকবে।",
-   "বর্তমান মতামত সমীক্ষা অনুযায়ী মেলঁশঁ বামপক্ষের মধ্যে শীর্ষপ্রার্থী, যা দূর‑ডান প্রার্থী মারিন লে পেনের সঙ্গে প্রতিদ্বন্দ্বিতা করবে, ফ্রান্স ২৪ উল্লেখ করেছে।",
-   "তার পরিকল্পনা সামাজিক কল্যাণের পদক্ষেপ যেমন মজুরি বৃদ্ধি ও অবসরবয়স কমানো, এবং অর্থনৈতিক নিয়ন্ত্রণ যেমন খাবারের দাম সীমা, একত্রিত করে দূর‑ডানের থেকে আলাদা বিকল্প উপস্থাপন করে।"
-  ],
-  "image_prompt": "Illustration of a political rally with symbols of wage increase, food price caps and retirement age, representing a French election campaign",
-  "category": "Politics",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/france/20261107-french-presidential-hopeful-m%C3%A9lenchon-launches-campaign-by-vowing-lower-retirement-age",
-  "source_title": "French presidential hopeful Mélenchon set to launch campaign by vowing to lower retirement age",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/france/20261107-french-presidential-hopeful-m%C3%A9lenchon-launches-campaign-by-vowing-lower-retirement-age",
-    "title": "French presidential hopeful Mélenchon set to launch campaign by vowing to lower retirement age"
-   }
-  ],
-  "published": "2026-11-07T14:44:24+00:00",
-  "added": "2026-11-07T15:29:19.194138+00:00",
-  "hidden": false
- },
- {
-  "id": "9991362fdb3b",
-  "headline": "Bangladesh Advances After Remarkable Batting, Reports Prothom Alo",
-  "summary": "Prothom Alo says Bangladesh gained the lead thanks to an extraordinary batting display.",
-  "body": [
-   "Bangladesh moved into the lead in a recent match after delivering an extraordinary batting performance, Prothom Alo reported. The team's batting was described as \"incredible\" and was the decisive factor in gaining the advantage. The report highlighted the skill and composure shown by the Bangladeshi batsmen, noting that their effort shifted the momentum in their favor. No further details about the opponent, venue, or match specifics were provided."
-  ],
-  "headline_bn": "বাংলাদেশের অবিশ্বাস্য ব্যাটিংয়ে এগিয়ে গেল",
-  "summary_bn": "প্রথম আলো অনুযায়ী, অসাধারণ ব্যাটিং পারফরম্যান্সে বাংলাদেশ ম্যাচে অগ্রগতি অর্জন করেছে।",
-  "body_bn": [
-   "প্রথম আলো জানিয়েছে যে, অসাধারণ ব্যাটিং পারফরম্যান্সের ফলে বাংলাদেশ সাম্প্রতিক ম্যাচে অগ্রগতি অর্জন করেছে। দলটির ব্যাটিংকে \"অবিশ্বাস্য\" বলা হয়েছে এবং এটি সুবিধা অর্জনের মূল কারণ হিসেবে উল্লেখ করা হয়েছে। প্রতিবেদনে বাংলাদেশি ব্যাটসম্যানদের দক্ষতা ও সংযমের প্রশংসা করা হয়েছে, যা ম্যাচের গতি তাদের পক্ষে পরিবর্তন করেছে। প্রতিপক্ষ, স্থান বা ম্যাচের অন্যান্য বিশদ তথ্য প্রকাশ করা হয়নি।"
-  ],
-  "image_prompt": "Illustration of a cricket stadium with a scoreboard showing Bangladesh leading, no faces, flags, or text",
-  "category": "Sports",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/sports/cricket/hrdyyer-abishbaasy-byaattinyye-egiyye-gel-baanlaadesh",
-  "source_title": "হৃদয়ের অবিশ্বাস্য ব্যাটিংয়ে এগিয়ে গেল বাংলাদেশ",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/sports/cricket/hrdyyer-abishbaasy-byaattinyye-egiyye-gel-baanlaadesh",
-    "title": "হৃদয়ের অবিশ্বাস্য ব্যাটিংয়ে এগিয়ে গেল বাংলাদেশ"
-   }
-  ],
-  "published": "2026-11-07T14:43:14+00:00",
-  "added": "2026-11-07T15:29:26.922333+00:00",
   "hidden": false
  }
 ]
