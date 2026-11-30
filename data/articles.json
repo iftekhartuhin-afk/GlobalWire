@@ -1,5 +1,258 @@
 [
  {
+  "id": "647cc41034ca",
+  "headline": "European leaders applaud Spanish conservative victory",
+  "summary": "Italian PM Meloni, French far‑right leader Le Pen and German Chancellor Merz praised the right‑wing win in Spain's snap election, per DW.",
+  "body": [
+   "According to DW, Italian Prime Minister Giorgia Meloni and French far‑right politician Marine Le Pen celebrated the victory of Spain's conservative parties in a snap election.",
+   "German Chancellor Friedrich Merz said he looks forward to \"future cooperation\" with the new Spanish government."
+  ],
+  "headline_bn": "ইউরোপীয় নেতারা স্পেনের রক্ষণশীল জয়কে স্বাগত জানালেন",
+  "summary_bn": "ইতালির প্রধানমন্ত্রী মেলোনি, ফরাসি ডানপন্থী লে পেন এবং জার্মান চ্যান্সেলর মের্জ স্পেনের স্ন্যাপ নির্বাচন জয়কে প্রশংসা করেছেন, DW অনুযায়ী।",
+  "body_bn": [
+   "DW অনুযায়ী, ইতালির প্রধানমন্ত্রী গিয়র্জিয়া মেলোনি এবং ফরাসি ডানপন্থী নেতা মারিন লে পেন স্পেনের স্ন্যাপ নির্বাচনে রক্ষণশীল পার্টির জয় উদযাপন করেছেন।",
+   "জার্মান চ্যান্সেলর ফ্রিডরিখ মের্জ নতুন স্প্যানিশ সরকারের সঙ্গে \"ভবিষ্যৎ সহযোগিতা\" প্রত্যাশা প্রকাশ করেছেন।"
+  ],
+  "image_prompt": "Illustration of European symbols and a stylized map of Spain showing a parliament building, representing political cooperation, without faces or text",
+  "category": "Politics",
+  "source": "DW",
+  "source_url": "https://www.dw.com/en/world-leaders-congratulate-spanish-conservatives-on-victory/live-80088854?maca=en-rss-en-all-1573-rdf",
+  "source_title": "World leaders congratulate Spanish conservatives on victory",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/world-leaders-congratulate-spanish-conservatives-on-victory/live-80088854?maca=en-rss-en-all-1573-rdf",
+    "title": "World leaders congratulate Spanish conservatives on victory"
+   }
+  ],
+  "published": "2026-11-30T09:00:00+00:00",
+  "added": "2026-11-30T09:14:44.930746+00:00",
+  "hidden": false
+ },
+ {
+  "id": "135ef180a2e0",
+  "headline": "Brac Bank and Tufts University Hold Workshop on MSME Financing Challenges",
+  "summary": "Brac Bank partnered with Tufts University to host a research‑focused workshop addressing financing hurdles for Bangladesh’s micro, small and medium enterprises.",
+  "body": [
+   "Brac Bank organized a workshop in collaboration with Tufts University of the United States to explore research‑based solutions for the financing challenges faced by micro, small and medium enterprises (MSMEs) in Bangladesh, according to Prothom Alo. The event aimed to generate practical strategies to improve access to capital for the sector. Participants included banking officials, academics and small‑business representatives who discussed potential policy reforms and innovative financing models."
+  ],
+  "headline_bn": "ব্র্যাক ব্যাংক ও টাফটস বিশ্ববিদ্যালয় যৌথভাবে এমএসএমই অর্থায়ন কর্মশালা আয়োজন",
+  "summary_bn": "ব্র্যাক ব্যাংক ও টাফটস বিশ্ববিদ্যালয় মাইক্রো, ক্ষুদ্র ও মাঝারি উদ্যোগের অর্থায়ন সমস্যার সমাধানে গবেষণাভিত্তিক কর্মশালা পরিচালনা করেছে।",
+  "body_bn": [
+   "ব্র্যাক ব্যাংক যুক্তরাষ্ট্রের টাফটস বিশ্ববিদ্যালয়ের সঙ্গে মিলে বাংলাদেশের মাইক্রো, ক্ষুদ্র ও মাঝারি উদ্যোগ (এমএসএমই) এর অর্থায়ন চ্যালেঞ্জ মোকাবিলার জন্য গবেষণাভিত্তিক সমাধান খুঁজে বের করার উদ্দেশ্যে একটি কর্মশালা আয়োজন করেছে, প্রথাম আলো অনুযায়ী। এই ইভেন্টটি সেক্টরের জন্য মূলধন প্রবেশ সহজ করার বাস্তব কৌশল প্রণয়নকে লক্ষ্য করেছে। ব্যাংকিং কর্মকর্তাবৃন্দ, একাডেমিক এবং ছোট ব্যবসার প্রতিনিধিরা সম্ভাব্য নীতি সংস্কার ও নতুন অর্থায়ন মডেল নিয়ে আলোচনা করেন।"
+  ],
+  "image_prompt": "illustration of a conference table with documents, charts and laptops representing a workshop on small business financing",
+  "category": "Business",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/business/corporate/n9l0fhp23t",
+  "source_title": "ব্র্যাক ব্যাংক ও যুক্তরাষ্ট্রের টাফটস বিশ্ববিদ্যালয়ের যৌথ কর্মশালা",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/business/corporate/n9l0fhp23t",
+    "title": "ব্র্যাক ব্যাংক ও যুক্তরাষ্ট্রের টাফটস বিশ্ববিদ্যালয়ের যৌথ কর্মশালা"
+   }
+  ],
+  "published": "2026-11-30T08:58:00+00:00",
+  "added": "2026-11-30T09:14:52.988207+00:00",
+  "hidden": false
+ },
+ {
+  "id": "5877b3e4ccbe",
+  "headline": "Bangladeshi Official Defects to United States After Manila Trip",
+  "summary": "According to Prothom Alo, a government envoy on an official visit to Manila fled to the U.S.",
+  "body": [
+   "Prothom Alo reports that a Bangladeshi government official who was on an official trip to Manila left the Philippines and traveled to the United States without completing the scheduled duties.",
+   "The departure was described as a defection, raising questions about the official’s motives, though no further details were provided in the report.",
+   "The incident occurred during the official visit, and the individual’s sudden exit has prompted authorities to seek clarification, though no official comment has been released. The case underscores concerns about diplomatic accountability."
+  ],
+  "headline_bn": "ম্যানিলা সফর শেষে বাংলাদেশি সরকারি কর্মকর্তা যুক্তরাষ্ট্রে পলায়ন",
+  "summary_bn": "প্রথম আলো অনুযায়ী, ম্যানিলায় সরকারি সফরে থাকা এক কর্মকর্তা যুক্তরাষ্ট্রে পালিয়ে গেছেন।",
+  "body_bn": [
+   "প্রথম আলো জানিয়েছে যে ম্যানিলায় সরকারি সফরে থাকা একটি বাংলাদেশি সরকারি কর্মকর্তা ফিলিপাইনে থেকে যুক্তরাষ্ট্রে গমন করেন, নির্ধারিত কাজ সম্পন্ন না করে।",
+   "এই পদক্ষেপকে পলায়ন হিসেবে বর্ণনা করা হয়েছে, যদিও কর্মকর্তার উদ্দেশ্য সম্পর্কে কোনো স্পষ্ট তথ্য প্রকাশিত হয়নি।",
+   "অধিকারের দায়িত্বশীলরা বিষয়টি নিয়ে ব্যাখ্যা চাইছে, তবে এখনো কোনো সরকারি মন্তব্য পাওয়া যায়নি।",
+   "এই ঘটনা কূটনৈতিক জবাবদিহিতার উদ্বেগ বাড়িয়ে তুলেছে।"
+  ],
+  "image_prompt": "illustration of an airplane flying from Manila to the United States, with a passport and official documents",
+  "category": "Politics",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/myaanilaayy-srkaari-sphre-giyye-paaliyye-yuktraassttre",
+  "source_title": "ম্যানিলায় সরকারি সফরে গিয়ে ‘পালিয়ে’ যুক্তরাষ্ট্রে",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/myaanilaayy-srkaari-sphre-giyye-paaliyye-yuktraassttre",
+    "title": "ম্যানিলায় সরকারি সফরে গিয়ে ‘পালিয়ে’ যুক্তরাষ্ট্রে"
+   }
+  ],
+  "published": "2026-11-30T08:50:48+00:00",
+  "added": "2026-11-30T09:15:01.763064+00:00",
+  "hidden": false
+ },
+ {
+  "id": "8ec2f65c829f",
+  "headline": "Defense Cross‑Examination Starts in Sexual Harassment Case, Parimoni Calls for Fair Justice",
+  "summary": "Parimoni arrived at the court around 10:30 am, attended a rally, and faced the defense at 11:45 am in Kathagora, saying she will be satisfied with proper justice, Prothom Alo reports.",
+  "body": [
+   "According to Prothom Alo, the defense’s cross‑examination in a sexual harassment case began on Tuesday. Parimoni entered the court premises at approximately 10:30 am.",
+   "She later joined a rally before returning to the courtroom, where at 11:45 am she stood in Kathagora and faced the defense, stating she will be satisfied only with a correct judgment."
+  ],
+  "headline_bn": "যৌন হয়রানির মামলায় জেরার সূচনা, পরীমনি দাবি ‘সঠিক বিচারই যথেষ্ট’",
+  "summary_bn": "প্রাতঃ ১০:৩০ টায় আদালতে আসা পরীমনি, পরে এজলাসে অংশগ্রহণের পর ১১:৪৫ টায় কাঠগড়ায় জেরার মুখোমুখি হন, সঠিক বিচারই যথেষ্ট হবে বলে প্রকাশ করেছেন, প্রথম আলো রিপোর্ট।",
+  "body_bn": [
+   "প্রথম আলো অনুসারে, যৌন হয়রানির মামলায় আজ জেরার সূচনা হয়েছে। পরীমনি সকাল প্রায় ১০:৩০ টায় আদালত প্রাঙ্গণে উপস্থিত হন।",
+   "এরপর তিনি এজলাসে অংশ নেন এবং ১১:৪৫ টায় কাঠগড়ায় দাঁড়িয়ে জেরার মুখোমুখি হন, যেখানে তিনি সঠিক বিচারই যথেষ্ট হবে বলে মন্তব্য করেন।"
+  ],
+  "image_prompt": "Illustration of an empty courtroom with a podium, legal documents and a banner reading ‘sexual harassment case’, no faces or logos",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/p7sd8gbpfq",
+  "source_title": "যৌন হয়রানির মামলায় আসামিপক্ষের জেরা শুরু, পরীমনি বললেন ‘সঠিক বিচার নিয়েই ক্ষান্ত হব’",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/p7sd8gbpfq",
+    "title": "যৌন হয়রানির মামলায় আসামিপক্ষের জেরা শুরু, পরীমনি বললেন ‘সঠিক বিচার নিয়েই ক্ষান্ত হব’"
+   }
+  ],
+  "published": "2026-11-30T08:48:10+00:00",
+  "added": "2026-11-30T09:15:10.059668+00:00",
+  "hidden": false
+ },
+ {
+  "id": "aa506e579dd1",
+  "headline": "Former Philippine President Duterte to Face ICC Trial Over Drug War Killings",
+  "summary": "DW reports that families of victims have pushed for an ICC case accusing Duterte of crimes against humanity.",
+  "body": [
+   "The International Criminal Court has opened a trial against former Philippine President Rodrigo Duterte, alleging crimes against humanity linked to the country's anti‑drug campaign that resulted in thousands of deaths, according to DW.",
+   "The prosecution says the campaign constituted a systematic crackdown, while Duterte’s legal team argues the case is flawed and questions his fitness to stand trial. Victims' families have sought accountability through the ICC process."
+  ],
+  "headline_bn": "প্রাক্তন ফিলিপাইন প্রেসিডেন্ট দুতের্তে আইসিসি ট্রায়ালের মুখে, মাদক যুদ্ধের হত্যাকাণ্ড",
+  "summary_bn": "DW জানায়, শিকারের পরিবার আইসিসি-তে দুতের্তের বিরুদ্ধে মানবতার অপরাধের মামলা চালু করেছে।",
+  "body_bn": [
+   "আন্তর্জাতিক অপরাধ আদালত (আইসিসি) ফিলিপাইনের প্রাক্তন প্রেসিডেন্ট রড্রিগো দুতের্তের বিরুদ্ধে ট্রায়াল শুরু করেছে, যেখানে তার মাদক বিরোধী ক্যাম্পেইনের সময় হাজার হাজার মৃত্যুর সঙ্গে মানবতার অপরাধের অভিযোগ আনা হয়েছে, DW রিপোর্ট করেছে।",
+   "প্রসিকিউশন ক্যাম্পেইনকে একটি পরিকল্পিত দমনমূলক কার্যক্রম হিসেবে উপস্থাপন করেছে, আর দুতের্তের আইনজীবীরা মামলাটির বৈধতা ও তার ট্রায়ালযোগ্যতা নিয়ে প্রশ্ন তুলছে। শিকার পরিবারের সদস্যরা আইসিসি প্রক্রিয়ার মাধ্যমে দায়িত্বশীলতা দাবি করছেন।"
+  ],
+  "image_prompt": "Illustration of an international courtroom with legal documents and a silhouette of a former leader, no faces or flags",
+  "category": "World",
+  "source": "DW",
+  "source_url": "https://www.dw.com/en/former-philippine-president-duterte-faces-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-all-1573-rdf",
+  "source_title": "Former Philippine President Duterte faces ICC trial over killings during his war on drugs",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/former-philippine-president-duterte-faces-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-all-1573-rdf",
+    "title": "Former Philippine President Duterte faces ICC trial over killings during his war on drugs"
+   }
+  ],
+  "published": "2026-11-30T08:47:00+00:00",
+  "added": "2026-11-30T09:15:20.275995+00:00",
+  "hidden": false
+ },
+ {
+  "id": "b2135cd5b1f5",
+  "headline": "Modhumoti Bank Holds Annual Risk Conference 2026 in Dhaka",
+  "summary": "The bank's 2026 risk conference took place last Saturday at its Gulshan headquarters, Prothom Alo reports.",
+  "body": [
+   "According to Prothom Alo, Modhumoti Bank conducted its annual risk conference for 2026 on Saturday.",
+   "The event was hosted at the bank's main office in Gulshan, Dhaka."
+  ],
+  "headline_bn": "মধুমতি ব্যাংক আয়োজন করেছে ২০২৬ সালের বার্ষিক ঝুঁকি সম্মেলন",
+  "summary_bn": "প্রথম আলো অনুযায়ী, ব্যাংকের গুলশান প্রধান কার্যালয়ে গত শনিবার সম্মেলন অনুষ্ঠিত হয়েছে।",
+  "body_bn": [
+   "প্রথম আলো জানায়, মধুমতি ব্যাংক গত শনিবার ২০২৬ সালের বার্ষিক ঝুঁকি সম্মেলন পরিচালনা করেছে।",
+   "সম্মেলনটি ব্যাংকের গুলশান প্রধান কার্যালয়ে অনুষ্ঠিত হয়।"
+  ],
+  "image_prompt": "Illustration of a corporate conference room with tables, microphones and charts, no people visible",
+  "category": "Business",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/business/corporate/ctl1efv9i6",
+  "source_title": "মধুমতি ব্যাংকের বার্ষিক ঝুঁকি বিষয়ক সম্মেলন অনুষ্ঠিত",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/business/corporate/ctl1efv9i6",
+    "title": "মধুমতি ব্যাংকের বার্ষিক ঝুঁকি বিষয়ক সম্মেলন অনুষ্ঠিত"
+   }
+  ],
+  "published": "2026-11-30T08:45:52+00:00",
+  "added": "2026-11-30T09:15:27.612370+00:00",
+  "hidden": false
+ },
+ {
+  "id": "cc8b3607852c",
+  "headline": "China's Xi Jinping to Host North Korea's Kim Jong Un on State Visit",
+  "summary": "North Korean leader Kim Jong Un will travel to China at President Xi's invitation, with talks expected to broaden cooperation, reports say.",
+  "body": [
+   "According to NPR World, Chinese President Xi Jinping will host North Korean leader Kim Jong Un on a state visit, the two governments announced Monday. The invitation was extended by Xi, and the trip is set to focus on expanding cooperation between the two nations.",
+   "France 24 added that the visit will be Kim's first official state trip to China and his seventh foreign trip since assuming power in 2011. It follows a visit to China last month, and both sides have not disclosed a specific date for the meeting."
+  ],
+  "headline_bn": "চীন রাষ্ট্রপতি শি জিনপিং উত্তর কোরিয়ার কিম জং উনকে রাষ্ট্রদূত সফরে স্বাগত জানাবেন",
+  "summary_bn": "উত্তর কোরিয়ার নেতা কিম জং উন শি জিনপিংয়ের আমন্ত্রণে চীনে সফর করবেন, সহযোগিতা বাড়ানোর লক্ষ্য বলে জানানো হয়েছে।",
+  "body_bn": [
+   "NPR ওয়ার্ল্ডের মতে, চীনের রাষ্ট্রপতি শি জিনপিং উত্তর কোরিয়ার নেতা কিম জং উনকে রাষ্ট্রদূত সফরে স্বাগত জানাবেন, দুই সরকার সোমবার জানিয়েছে। শি জিনপিংয়ের আমন্ত্রণে এই সফর দুই দেশের সহযোগিতা বাড়ানোর দিকে মনোনিবেশ করবে।",
+   "ফ্রান্স ২৪ জানিয়েছে, এই সফর কিমের চীনে প্রথম সরকারি রাষ্ট্রদূত সফর এবং ২০১১ সালে ক্ষমতায় আসার পর তার সপ্তম বিদেশি সফর হবে। এটি গত মাসে চীনে তার সফরের পরপরই অনুষ্ঠিত হবে, এবং নির্দিষ্ট তারিখ এখনও প্রকাশিত হয়নি।"
+  ],
+  "image_prompt": "Illustration of two silhouetted figures shaking hands over a stylized map of Asia, symbolizing diplomatic talks",
+  "category": "World",
+  "source": "NPR World, France 24",
+  "source_url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+  "source_title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+  "sources": [
+   {
+    "name": "NPR World",
+    "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+    "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit"
+   },
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
+    "title": "North Korea’s Kim to meet with Xi on first official state visit to China"
+   }
+  ],
+  "published": "2026-11-30T08:40:34+00:00",
+  "added": "2026-11-30T09:14:28.516251+00:00",
+  "hidden": false
+ },
+ {
+  "id": "c750eb03e29f",
+  "headline": "Pakistani astronaut Muhammad Zeeshan Ali returns after historic Tiangong mission",
+  "summary": "Muhammad Zeeshan Ali became the first foreign astronaut on China's Tiangong station and returned to Earth on Monday, marking a milestone for Pakistan's space goals.",
+  "body": [
+   "Muhammad Zeeshan Ali, a Pakistani national, completed a brief stay aboard China’s Tiangong space station and returned to Earth on Monday, according to DW.",
+   "Al Jazeera English described the flight as a landmark moment for Pakistan’s space ambitions, noting that Ali was the first foreigner to visit the Chinese orbital laboratory.",
+   "The mission underscores growing international cooperation in space and highlights Pakistan’s emerging role in human spaceflight, as the country celebrates Ali’s achievement as a step forward for its scientific community."
+  ],
+  "headline_bn": "পাকিস্তানি মহাকাশচারী মুহাম্মদ জিশান আলি টিয়াংগং মিশনের পর পৃথিবীতে ফিরে আসেন",
+  "summary_bn": "মুহাম্মদ জিশান আলি চীনের টিয়াংগং স্টেশনে প্রথম বিদেশি মহাকাশচারী হয়ে সোমবার পৃথিবীতে ফিরে আসেন, যা পাকিস্তানের মহাকাশ লক্ষ্যকে চিহ্নিত করে।",
+  "body_bn": [
+   "ডব্লিউ অনুযায়ী, পাকিস্তানি নাগরিক মুহাম্মদ জিশান আলি চীনের টিয়াংগং স্পেস স্টেশনে সংক্ষিপ্ত সময় কাটিয়ে সোমবার পৃথিবীতে ফিরে আসেন।",
+   "আল জাজিরা ইংলিশ এই ভ্রমণকে পাকিস্তানের মহাকাশ উচ্চাকাঙ্ক্ষার জন্য একটি গুরুত্বপূর্ণ মুহূর্ত হিসেবে উল্লেখ করেছে, এবং আলি প্রথম বিদেশি হিসেবে চীনের কক্ষীয় গবেষণা কেন্দ্রের দর্শক হয়েছেন।",
+   "এই মিশন আন্তর্জাতিক মহাকাশ সহযোগিতার বাড়তি গুরুত্ব এবং পাকিস্তানের বৈজ্ঞানিক সম্প্রদায়ের জন্য একটি গুরুত্বপূর্ণ অগ্রগতি নির্দেশ করে।"
+  ],
+  "image_prompt": "Illustration of a spacecraft docking with a space station orbiting Earth, with a subtle Pakistani flag, no faces, logos, or text",
+  "category": "Science",
+  "source": "Al Jazeera English, DW",
+  "source_url": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission?traffic_source=rss",
+  "source_title": "Pakistan’s first astronaut returns to Earth after historic space mission",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission?traffic_source=rss",
+    "title": "Pakistan’s first astronaut returns to Earth after historic space mission"
+   },
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/pakistani-astronaut-returns-from-china-s-space-station/a-80093840?maca=en-rss-en-all-1573-rdf",
+    "title": "Pakistani astronaut returns from China's space station"
+   }
+  ],
+  "published": "2026-11-30T07:51:28+00:00",
+  "added": "2026-11-30T09:14:37.281054+00:00",
+  "hidden": false
+ },
+ {
   "id": "a0583df35399",
   "headline": "Gambian women repurpose plastic waste into income",
   "summary": "Al Jazeera English reports women in Gambia are turning discarded bags into handmade products for livelihoods.",
@@ -18314,257 +18567,5 @@
   "published": "2026-11-08T09:05:50+00:00",
   "added": "2026-11-08T09:42:39.449216+00:00",
   "hidden": false
- },
- {
-  "id": "dab2e1cd7a1e",
-  "headline": "Consumers pay 300-440 taka extra for cooking gas despite government action",
-  "summary": "Prothom Alo reports that despite a government crackdown and higher BERC commissions, cooking gas prices remain above the regulated level by 300-440 taka.",
-  "body": [
-   "According to Prothom Alo, consumers are paying an additional 300 to 440 taka for cooking gas. The government’s attempts to stop sales at inflated prices have not succeeded. The higher price range is reported across the country. The issue has drawn attention to the effectiveness of regulatory actions.",
-   "The Bangladesh Energy Regulatory Commission (BERC) has raised commissions for gas traders, yet the regulated price ceiling is still being ignored. The set price for cooking gas remains unchanged, but sellers continue to charge above that level."
-  ],
-  "headline_bn": "রান্নার গ্যাসে ৩০০-৪৪০ টাকা অতিরিক্ত মূল্য, সরকারী পদক্ষেপ ব্যর্থ",
-  "summary_bn": "প্রথম আলো জানাচ্ছে, সরকারি দমন ও বি.ই.আর.সি. কমিশন বৃদ্ধির পরও গ্যাসের দাম নির্ধারিত মূল্যের চেয়ে ৩০০-৪৪০ টাকা বেশি",
-  "body_bn": [
-   "প্রথম আলো অনুসারে, ভোক্তারা রান্নার গ্যাসের জন্য অতিরিক্ত ৩০০ থেকে ৪৪০ টাকা দিচ্ছেন। বাড়তি দামে বিক্রি থামাতে সরকারের প্রচেষ্টা ব্যর্থ হয়েছে। দেশের বিভিন্ন স্থানে এই উচ্চমূল্য দেখা যাচ্ছে। এই সমস্যাটি নিয়ন্ত্রক পদক্ষেপের কার্যকারিতা নিয়ে প্রশ্ন তুলছে।",
-   "বিইআরসি ব্যবসায়ীদের কমিশন বাড়িয়েছে, তবু নির্ধারিত দাম মানা হচ্ছে না। গ্যাসের নির্ধারিত মূল্য অপরিবর্তিত থাকলেও বিক্রেতারা তা অমান্য করে বেশি মূল্য ধারন করছেন। এই সমস্যাটি নিয়ন্ত্রক পদক্ষেপের কার্যকারিতা নিয়ে প্রশ্ন তুলছে।"
-  ],
-  "image_prompt": "A market stall with cooking gas cylinders and price tags showing higher prices, with a government official's clipboard in the background",
-  "category": "Business",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/ih7ee2rzgi",
-  "source_title": "রান্নার গ্যাস ৩০০-৪৪০ টাকা বেশি দিয়েই কিনতে হচ্ছে",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/ih7ee2rzgi",
-    "title": "রান্নার গ্যাস ৩০০-৪৪০ টাকা বেশি দিয়েই কিনতে হচ্ছে"
-   }
-  ],
-  "published": "2026-11-08T02:09:20+00:00",
-  "added": "2026-11-08T02:35:51.132592+00:00",
-  "hidden": false
- },
- {
-  "id": "0e9476af70f4",
-  "headline": "Three teenagers catch shrimp, crabs and fish in Sundarbans river, women also fish there",
-  "summary": "According to Prothom Alo, three teenagers harvested shrimp, crabs and fish in a Sundarbans river, and women also participate in local fishing.",
-  "body": [
-   "Prothom Alo reports that three teenagers were seen catching shrimp, crabs and fish in a river within the Sundarbans mangrove region.",
-   "The outlet notes that fishing in the Sundarbans is not limited to young men; women also go to the area to fish.",
-   "Consequently, participants across different ages and genders engage in the river’s harvest.",
-   "Prothom Alo notes the regular presence of women on these fishing outings.",
-   "The river’s bounty includes shrimp, crabs and various fish species."
-  ],
-  "headline_bn": "সুন্দরবনের নদীতে তিন কিশোর চিংড়ি, কাঁকড়া ও মাছ ধরেছে, নারীরাও মাছ ধরতে যান",
-  "summary_bn": "প্রথম আলো অনুযায়ী, তিন কিশোর সুন্দরবনের নদীতে চিংড়ি, কাঁকড়া ও মাছ ধরেছে এবং নারীরাও সেখানে মাছ ধরতে অংশ নেয়।",
-  "body_bn": [
-   "প্রথম আলো জানায় যে তিন কিশোর সুন্দরবনের নদীতে চিংড়ি, কাঁকড়া ও মাছ ধরতে দেখা গিয়েছে।",
-   "মাধ্যমটি উল্লেখ করেছে যে সুন্দরবনে মাছ ধরা শুধুমাত্র তরুণ পুরুষদের জন্য নয়; নারীরাও সেখানে মাছ ধরতে যান।",
-   "এর ফলে বিভিন্ন বয়স ও লিঙ্গের মানুষ নদীর শিকার কাজে অংশ নেয়।",
-   "প্রথম আলো নারীদের নিয়মিত উপস্থিতি উল্লেখ করেছে এই মাছ ধরা কার্যক্রমে।",
-   "নদীর সম্পদে চিংড়ি, কাঁকড়া ও বিভিন্ন প্রকারের মাছ অন্তর্ভুক্ত।"
-  ],
-  "image_prompt": "Illustration of teenagers and women fishing in a mangrove river, catching shrimp, crabs and fish, without faces or logos",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/district/en6lkyypdc",
-  "source_title": "‘টাহার চোখ দ্যাখলে আর ল্যাহাপড়া হয় ন’",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/district/en6lkyypdc",
-    "title": "‘টাহার চোখ দ্যাখলে আর ল্যাহাপড়া হয় ন’"
-   }
-  ],
-  "published": "2026-11-08T02:00:00+00:00",
-  "added": "2026-11-08T02:36:01.272763+00:00",
-  "hidden": false
- },
- {
-  "id": "c4284088a270",
-  "headline": "Rare 500-Year-Old Manuscript and Historic Items Found in Kishoreganj Collection",
-  "summary": "Shariful Islam's library in Kishoreganj holds a 500-year-old manuscript, Vidyasagar's 'Bodhodoy', old newspapers and British colonial artifacts.",
-  "body": [
-   "A private collection in Kishoreganj, assembled by Shariful Islam, includes a manuscript dated back five centuries, according to Prothom Alo. The library also contains Vidyasagar's work titled 'Bodhodoy', alongside a range of historic newspapers and assorted items from the British administration period.",
-   "The assemblage offers a glimpse into the region's literary and colonial past, preserving documents that span several centuries and reflect the cultural heritage of Bangladesh."
-  ],
-  "headline_bn": "কিশোরগঞ্জের সংগ্রহে ৫০০ বছরের পুরোনো পুঁথি ও ঐতিহাসিক সামগ্রী",
-  "summary_bn": "শরীফুল ইসলামের লাইব্রেরিতে রয়েছে ৫০০ বছরের পুঁথি, বিদ্যাসাগরের 'বোধোদয়', পুরোনো সংবাদপত্র এবং ব্রিটিশ আমলের নিদর্শন।",
-  "body_bn": [
-   "প্রথম আলোর রিপোর্ট অনুযায়ী, কিশোরগঞ্জে শরীফুল ইসলামের ব্যক্তিগত সংগ্রহশালায় পাঁচশ বছর পুরোনো একটি পুঁথি সংরক্ষিত আছে। এতে বিদ্যাসাগরের 'বোধোদয়' গ্রন্থ, পুরোনো সংবাদপত্র এবং ব্রিটিশ শাসনের বিভিন্ন নিদর্শন অন্তর্ভুক্ত।",
-   "এই সংগ্রহটি বাংলাদেশের সাহিত্যিক ও ঔপনিবেশিক ইতিহাসের এক গুরুত্বপূর্ণ দৃষ্টান্ত সরবরাহ করে, যা বহু শতাব্দীর নথি ও বস্তু সংরক্ষণে সহায়তা করে।"
-  ],
-  "image_prompt": "illustration of ancient manuscripts, old newspapers, and colonial-era documents on wooden tables, soft lighting, no people",
-  "category": "Culture",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/video/bangladesh/8n3bldgc88",
-  "source_title": "৫০০ বছরের পুরোনো পুঁথিসহ দুর্লভ বইয়ের সংগ্রহ শরীফের",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/video/bangladesh/8n3bldgc88",
-    "title": "৫০০ বছরের পুরোনো পুঁথিসহ দুর্লভ বইয়ের সংগ্রহ শরীফের"
-   }
-  ],
-  "published": "2026-11-08T02:00:00+00:00",
-  "added": "2026-11-08T02:36:07.911457+00:00",
-  "hidden": false
- },
- {
-  "id": "051c466c2a68",
-  "headline": "EU launches preliminary complaint against TikTok over harmful ‘rabbit‑hole’ effect",
-  "summary": "The European Commission alleges TikTok failed to curb mental‑health risks from its algorithm, filing a Digital Services Act complaint on Friday.",
-  "body": [
-   "On Friday, the European Commission issued a preliminary complaint against TikTok, accusing the short‑video platform of breaching the Digital Services Act. According to Prothom Alo, the commission says TikTok has not taken effective steps to mitigate the risk that its recommendation system can lead users into a “rabbit‑hole” of content that may harm mental health.",
-   "The complaint seeks to compel TikTok to implement stronger safeguards and transparency measures to protect users, particularly younger audiences, from potentially damaging algorithmic exposure. The move reflects growing regulatory scrutiny of social‑media services across the EU."
-  ],
-  "headline_bn": "ইইউ টিকটকের বিরুদ্ধে ‘র‍্যাবিট হোল’ প্রভাবের অভিযোগে প্রাথমিক অভিযোগ দায়ের",
-  "summary_bn": "ইউরোপীয় কমিশন টিকটককে মানসিক স্বাস্থ্যের ঝুঁকি কমাতে পদক্ষেপ না নেওয়ার জন্য ডিজিটাল সার্ভিসেস অ্যাক্টের অধীনে অভিযোগ করেছে।",
-  "body_bn": [
-   "গত শুক্রবার ইউরোপীয় কমিশন টিকটকের বিরুদ্ধে প্রাথমিক অভিযোগ দায়ের করে, যা ডিজিটাল সার্ভিসেস অ্যাক্টের লঙ্ঘন বলে দাবি করে। প্রোথম আলো অনুযায়ী, কমিশন বলছে টিকটক ব্যবহারকারীদের মানসিক স্বাস্থ্যের ওপর নেতিবাচক “র‍্যাবিট হোল” প্রভাব কমাতে কার্যকর পদক্ষেপ গ্রহণ করেনি।",
-   "এই অভিযোগের মাধ্যমে টিকটককে ব্যবহারকারীদের, বিশেষ করে তরুণদের, ক্ষতিকর অ্যালগরিদমিক কন্টেন্ট থেকে রক্ষা করার জন্য শক্তিশালী সুরক্ষা ও স্বচ্ছতা ব্যবস্থা গ্রহণে বাধ্য করা হবে। এটি ইউরোপে সামাজিক মিডিয়া সেবার ওপর বাড়তি নিয়ন্ত্রক নজরদারির অংশ।"
-  ],
-  "image_prompt": "illustration of a digital platform with warning symbols and algorithmic flow, representing a social media app under EU regulatory scrutiny",
-  "category": "Technology",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/technology/cyberworld/3xmuk1ebgh",
-  "source_title": "ক্ষতিকর ‘র‍্যাবিট হোল’ প্রভাব নিয়ে টিকটকের বিরুদ্ধে ইইউর অভিযোগ",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/technology/cyberworld/3xmuk1ebgh",
-    "title": "ক্ষতিকর ‘র‍্যাবিট হোল’ প্রভাব নিয়ে টিকটকের বিরুদ্ধে ইইউর অভিযোগ"
-   }
-  ],
-  "published": "2026-11-08T02:00:00+00:00",
-  "added": "2026-11-08T02:36:16.612967+00:00",
-  "hidden": false
- },
- {
-  "id": "243decc116f1",
-  "headline": "30-Year-Old Artist Sparks Debate with Bold Photoshoot for New Song 'Trump Stamp'",
-  "summary": "The singer’s daring promotional images accompany the release of the track 'Trump Stamp', drawing public discussion.",
-  "body": [
-   "A 30‑year‑old musician has released a new track titled “Trump Stamp”, according to Prothom Alo. The song’s launch has been accompanied by a promotional photoshoot that features daring imagery.",
-   "The bold visual approach has sparked discussion among audiences, with observers noting the contrast between the song’s title and the striking photographs. The artist’s choice to pair the release with such a shoot highlights a trend of using provocative visuals to draw attention to new music. Social media users have expressed varied opinions, reflecting the polarising effect of the imagery."
-  ],
-  "headline_bn": "৩০ বছর বয়সী শিল্পী 'ট্র্যাম্প স্ট্যাম্প' গানের প্রচারে খোলামেলা ফটোশুটে আলোচনার কেন্দ্র",
-  "summary_bn": "নতুন গানের সাথে প্রকাশিত সাহসী ছবি জনমতকে উস্কে দিয়েছে।",
-  "body_bn": [
-   "৩০ বছর বয়সী একজন গায়ক ‘ট্র্যাম্প স্ট্যাম্প’ শিরোনামের নতুন গান প্রকাশ করেছেন, প্রথম আলো অনুযায়ী। গানের প্রচারের অংশ হিসেবে সাহসী ফটোশুটে অপ্রচলিত ছবি তোলা হয়েছে।",
-   "এই ঝকঝকে ভিজ্যুয়াল উপস্থাপনায় জনমত বিভক্ত হয়েছে; পর্যবেক্ষকরা গানের শিরোনাম ও ছবির তীব্রতার বৈপরীত্য উল্লেখ করেছেন। শিল্পী এই প্রচার পদ্ধতি ব্যবহার করে নতুন সঙ্গীতের দিকে দৃষ্টি আকর্ষণ করার প্রবণতা প্রকাশ করেছেন। সামাজিক মাধ্যমে ব্যবহারকারীরা বিভিন্ন মতামত প্রকাশ করেছেন, যা ছবির বিতর্কিত প্রভাবকে প্রতিফলিত করে।"
-  ],
-  "image_prompt": "illustration of a music artist's bold promotional photoshoot with abstract backdrop, no faces, no logos",
-  "category": "Culture",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/entertainment/song/nvn676hqjj",
-  "source_title": "প্রচারে খোলামেলা ফটোশুট, আলোচনায় ম্যাডোনা–কন্যা",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/entertainment/song/nvn676hqjj",
-    "title": "প্রচারে খোলামেলা ফটোশুট, আলোচনায় ম্যাডোনা–কন্যা"
-   }
-  ],
-  "published": "2026-11-08T02:00:00+00:00",
-  "added": "2026-11-08T02:36:25.304285+00:00",
-  "hidden": false
- },
- {
-  "id": "fe26c8370ffd",
-  "headline": "Government criticised for cost overruns and alleged embezzlement in infrastructure projects",
-  "summary": "Prothom Alo reports over 10,000 crore spent on the Karnaphuli tunnel, more than 3,000 crore allegedly embezzled, and the Dhaka‑Gazipur BRT project cancelled after losing over 2,800 crore.",
-  "body": [
-   "According to Prothom Alo, the Karnaphuli tunnel project has consumed more than 10,000 crore rupees, with claims that over 3,000 crore were misappropriated. The same report adds that a portion of the scheme involved constructing an unnecessary five‑star resort, resulting in the waste of several hundred crore.",
-   "The Dhaka‑Gazipur Bus Rapid Transit (BRT) initiative is also highlighted as a major loss, with expenditures exceeding 2,800 crore rupees before the government announced its cancellation. Both cases illustrate concerns over large‑scale spending and alleged financial irregularities in government‑led infrastructure efforts."
-  ],
-  "headline_bn": "সরকারের বিশাল অবকাঠামো প্রকল্পে ব্যয় ও আত্মসাৎ নিয়ে সমালোচনা",
-  "summary_bn": "প্রথম আলো অনুযায়ী কর্ণফুলী টানেলে ১০,০০০ কোটি টাকার বেশি ব্যয়, ৩,০০০ কোটির বেশি আত্মসাৎ, ঢাকা‑গাজীপুর BRT প্রকল্পে ২,৮০০ কোটি ক্ষতি হয়ে বাতিল হয়েছে।",
-  "body_bn": [
-   "প্রথম আলো অনুসারে, কর্ণফুলী টানেল প্রকল্পে ১০,০০০ কোটার বেশি ব্যয় হয়েছে, যার মধ্যে ৩,০০০ কোটির বেশি আত্মসাৎ করা হয়েছে বলে দাবি করা হচ্ছে। একই প্রতিবেদনে উল্লেখ করা হয়েছে যে, প্রকল্পের একটি অংশে অপ্রয়োজনীয় পাঁচ তারকা রিসোর্ট নির্মাণের মাধ্যমে কয়েক শ কোটি টাকার অপচয় হয়েছে।",
-   "ঢাকা‑গাজীপুর বাস রapid ট্রানজিট (BRT) প্রকল্পেও বিশাল ক্ষতি হয়েছে, যেখানে ২,৮০০ কোটার বেশি ব্যয় করা হয়েছে এবং সরকার সম্প্রতি এটিকে বাতিল করার সিদ্ধান্ত নিয়েছে। উভয় ক্ষেত্রেই সরকারি অবকাঠামো ব্যয় এবং আর্থিক অনিয়মের উদ্বেগ প্রকাশ পেয়েছে।"
-  ],
-  "image_prompt": "illustration of a large construction site with idle cranes, abandoned tunnels and empty roads, symbolizing costly stalled infrastructure projects",
-  "category": "Politics",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/opinion/column/vytgr3xp8b",
-  "source_title": "ঋণের এই মহাসাগর থেকে কীভাবে উদ্ধার পাবে সরকার",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/opinion/column/vytgr3xp8b",
-    "title": "ঋণের এই মহাসাগর থেকে কীভাবে উদ্ধার পাবে সরকার"
-   }
-  ],
-  "published": "2026-11-08T02:00:00+00:00",
-  "added": "2026-11-08T02:36:35.011786+00:00",
-  "hidden": false
- },
- {
-  "id": "7373ea97c991",
-  "headline": "US Media and Tech Leaders View Trumpism Beyond Politics",
-  "summary": "Owners in Silicon Valley, Wall Street and East Coast media say Trumpism is more than a political tactic, according to Prothom Alo.",
-  "body": [
-   "According to Prothom Alo, owners in Silicon Valley, Wall Street and on the US East Coast do not view Trumpism merely as a political strategy. They argue that the phenomenon extends beyond conventional politics.",
-   "The observation reflects a concern that Trumpism influences business and media environments beyond electoral calculations, suggesting it shapes public discourse and market dynamics."
-  ],
-  "headline_bn": "যুক্তরাষ্ট্রের মিডিয়া ও টেক লিডাররা ট্রাম্পবাদের অতিরিক্ত দিক দেখছেন",
-  "summary_bn": "সিলিকন ভ্যালি, ওয়াল স্ট্রিট ও পূর্ব উপকূলের মিডিয়া মালিকরা ট্রাম্পবাদের রাজনৈতিক কৌশল ছাড়াও বিস্তৃত প্রভাব দেখছেন, প্রথাম আলো অনুযায়ী।",
-  "body_bn": [
-   "প্রথাম আলো অনুযায়ী, সিলিকন ভ্যালি, ওয়াল স্ট্রিট এবং যুক্তরাষ্ট্রের পূর্ব উপকূলের মিডিয়া মালিকরা ট্রাম্পবাদের কেবল রাজনৈতিক কৌশল নয়, তা বিস্তৃত প্রভাব রাখে বলে বিবেচনা করছেন।",
-   "এই দৃষ্টিভঙ্গি ইঙ্গিত করে যে ট্রাম্পবাদ ব্যবসা ও মিডিয়া পরিবেশকে নির্বাচনী গণনার বাইরে প্রভাবিত করে, ফলে জনমত ও বাজারের গতিবিধিতে পরিবর্তন আনে।"
-  ],
-  "image_prompt": "Illustration of corporate office towers and media icons with abstract political symbols, no faces or logos",
-  "category": "Politics",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/opinion/column/ebcngic1gg",
-  "source_title": "শ্রেণি–রাজনীতির হাতুড়িতে যেভাবে চুরমার হচ্ছে ট্রাম্পবাদ",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/opinion/column/ebcngic1gg",
-    "title": "শ্রেণি–রাজনীতির হাতুড়িতে যেভাবে চুরমার হচ্ছে ট্রাম্পবাদ"
-   }
-  ],
-  "published": "2026-11-08T02:00:00+00:00",
-  "added": "2026-11-08T02:37:25.072532+00:00",
-  "hidden": false
- },
- {
-  "id": "c9a2b72565b6",
-  "headline": "Israel's President Appoints Opposition Leader Gadi Eisenkot to Form New Government",
-  "summary": "President of Israel has asked opposition leader Gadi Eisenkot, recommended by main parties, to build a coalition after neither he nor Netanyahu secured a majority.",
-  "body": [
-   "Al Jazeera English reported that Israel's president asked opposition leader Gadi Eisenkot to form the next government, bypassing Prime Minister Benjamin Netanyahu. The decision comes as the country seeks a new coalition after the recent election.",
-   "NPR World noted that Eisenkot, the main rival to Netanyahu, and the prime minister both failed to win enough support for a majority. Israel's main parties have recommended Eisenkot to lead the formation of a new government."
-  ],
-  "headline_bn": "ইসরায়েলের প্রেসিডেন্ট গাদি আইসেনকটকে নতুন সরকার গঠনের দায়িত্ব দিলেন",
-  "summary_bn": "প্রেসিডেন্ট প্রধান দলগুলোর সুপারিশে গাদি আইসেনকটকে কোয়ালিশন গঠন করতে বললেন, যদিও তিনি ও নেটানিয়াহু উভয়ই সংখ্যাগরিষ্ঠতা অর্জন করতে ব্যর্থ হয়েছেন।",
-  "body_bn": [
-   "Al Jazeera English জানিয়েছে যে ইসরায়েলের প্রেসিডেন্ট গাদি আইসেনকটকে নতুন সরকার গঠনের জন্য নিয়োগ করেছেন, প্রধানমন্ত্রী বেনজামিন নেটানিয়াহুকে বাদ দিয়ে। এই সিদ্ধান্তটি সাম্প্রতিক নির্বাচনের পর একটি নতুন কোয়ালিশন গঠনের প্রয়োজনীয়তা থেকে এসেছে।",
-   "NPR World জানিয়েছে যে আইসেনকট, নেটানিয়াহুর প্রধান প্রতিদ্বন্দ্বী, উভয়ই সংখ্যাগরিষ্ঠতা অর্জনে ব্যর্থ হয়েছেন। ইসরায়েলের প্রধান দলগুলো আইসেনকটকে নতুন সরকার গঠনের দায়িত্ব দেওয়ার সুপারিশ করেছে।"
-  ],
-  "image_prompt": "Illustration of a political meeting table with documents and empty chairs, symbolizing coalition talks in Israel",
-  "category": "Politics",
-  "source": "Al Jazeera English, NPR World",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/7/eisenkot-chosen-over-netanyahu-to-form-israels-next-government?traffic_source=rss",
-  "source_title": "Eisenkot chosen over Netanyahu to form Israel’s next government",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/7/eisenkot-chosen-over-netanyahu-to-form-israels-next-government?traffic_source=rss",
-    "title": "Eisenkot chosen over Netanyahu to form Israel’s next government"
-   },
-   {
-    "name": "NPR World",
-    "url": "https://www.npr.org/2026/11/07/g-s1-152536/netanyahu-israel-government-eisenkot-herzog",
-    "title": "Israel's president taps opposition candidate, not Netanyahu, to form a government"
-   }
-  ],
-  "published": "2026-11-07T23:45:45+00:00",
-  "added": "2026-11-08T02:35:40.861076+00:00",
-  "hidden": false,
-  "image": "data/img/c9a2b72565b6.jpg"
  }
 ]
