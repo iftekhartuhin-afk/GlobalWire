@@ -1,5 +1,252 @@
 [
  {
+  "id": "a3d79ed29b8f",
+  "headline": "Spain's Election Upset: Sanchez Defeated, PP and Vox Secure Majority",
+  "summary": "According to Al Jazeera English, Spain's Sunday election saw incumbent Pedro Sanchez lose as the People's Party and far‑right Vox together secured a parliamentary majority.",
+  "body": [
+   "Spain's Sunday election resulted in the defeat of incumbent Prime Minister Pedro Sanchez, according to Al Jazeera English. The centre‑right People's Party and the far‑right Vox combined their seats to form a parliamentary majority, ending Sanchez's tenure."
+  ],
+  "headline_bn": "স্পেনের নির্বাচনে সাঞ্চেজ পরাজিত, পিপি ও ভক্স পার্টি জয়লাভ",
+  "summary_bn": "আল জাজিরা ইংরেজি অনুযায়ী, রবিবারের স্পেনীয় নির্বাচনে বর্তমান প্রধানমন্ত্রী পেড্রো সাঞ্চেজ হেরে, পিপি ও ভক্স একসাথে পার্লামেন্টের সংখ্যাগরিষ্ঠতা অর্জন করেছে।",
+  "body_bn": [
+   "আল জাজিরা ইংরেজি রিপোর্ট করেছে যে, স্পেনের রবিবারের নির্বাচনে বর্তমান প্রধানমন্ত্রী পেড্রো সাঞ্চেজ হেরেছেন। কেন্দ্র‑ডান পিপি এবং দূর‑ডান ভক্স একত্রে পার্লামেন্টের সংখ্যাগরিষ্ঠতা অর্জন করে সাঞ্চেজের শাসন শেষ করেছে।"
+  ],
+  "image_prompt": "illustration of ballot boxes and voting booths with party colors, no faces, flags, or text",
+  "category": "Politics",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe?traffic_source=rss",
+  "source_title": "Did Palestine just lose its staunchest supporter in Europe?",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe?traffic_source=rss",
+    "title": "Did Palestine just lose its staunchest supporter in Europe?"
+   }
+  ],
+  "published": "2026-11-30T22:22:05+00:00",
+  "added": "2026-11-30T22:46:16.328728+00:00",
+  "hidden": false
+ },
+ {
+  "id": "49c9a727250c",
+  "headline": "Doha's Al Janoub Stadium to be Repurposed for New Sporting Events",
+  "summary": "Al Jazeera English reports the World Cup venue is being transformed into a fresh competition site.",
+  "body": [
+   "Al Janoub Stadium in Doha, previously a World Cup venue, is undergoing a conversion into a new sporting facility, according to Al Jazeera English. The transformation is positioned as a historic step for the stadium, aiming to host future competitions after the renovation."
+  ],
+  "headline_bn": "দোহার আল জানৌব স্টেডিয়াম নতুন ক্রীড়া ইভেন্টের জন্য রূপান্তরিত",
+  "summary_bn": "আল জাজিরা ইংলিশ জানায়, বিশ্বকাপের স্টেডিয়ামটি নতুন ক্রীড়া ভেন্যুতে রূপান্তরিত হচ্ছে।",
+  "body_bn": [
+   "দোহার আল জানৌব স্টেডিয়াম, যা পূর্বে বিশ্বকাপের ম্যাচের আয়োজক ছিল, এখন নতুন ক্রীড়া সুবিধায় রূপান্তরের প্রক্রিয়ায় রয়েছে, আল জাজিরা ইংলিশের রিপোর্ট অনুযায়ী। এই রূপান্তরকে স্টেডিয়ামের জন্য ঐতিহাসিক পদক্ষেপ হিসেবে বিবেচনা করা হচ্ছে, যা সংস্কারের পর ভবিষ্যৎ প্রতিযোগিতা আয়োজনের লক্ষ্য রাখে।"
+  ],
+  "image_prompt": "illustration of a stadium under renovation with scaffolding and sports equipment, no people, flags, logos or text",
+  "category": "Sports",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/see-how-world-cup-stadium-was-transformed-into-a-new-venue?traffic_source=rss",
+  "source_title": "See how World Cup stadium was transformed into a new venue",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/see-how-world-cup-stadium-was-transformed-into-a-new-venue?traffic_source=rss",
+    "title": "See how World Cup stadium was transformed into a new venue"
+   }
+  ],
+  "published": "2026-11-30T22:21:39+00:00",
+  "added": "2026-11-30T22:46:23.493687+00:00",
+  "hidden": false
+ },
+ {
+  "id": "07affb468356",
+  "headline": "US Advisory Flags Sharp Decline in China’s Investment Climate",
+  "summary": "A US government advisory warns businesses of heightened risks in China after recent Beijing decrees.",
+  "body": [
+   "The US government has issued an advisory indicating a significant deterioration in the investment climate in China, according to Al Jazeera English. The warning highlights growing risks for companies operating in the country.",
+   "The advisory points to recent decrees issued by Beijing as the basis for the heightened concerns, suggesting that regulatory changes may affect foreign business operations.",
+   "The notice underscores the importance for investors to reassess exposure to Chinese markets amid the evolving policy environment."
+  ],
+  "headline_bn": "যুক্তরাষ্ট্রের পরামর্শে চীনের বিনিয়োগ পরিবেশে তীব্র অবনতি",
+  "summary_bn": "সাম্প্রতিক বেইজিং নির্দেশের পরিপ্রেক্ষিতে যুক্তরাষ্ট্রের পরামর্শ ব্যবসায়িক ঝুঁকি বাড়ার সতর্কতা দেয়।",
+  "body_bn": [
+   "যুক্তরাষ্ট্রের সরকার চীনের বিনিয়োগ পরিবেশে উল্লেখযোগ্য অবনতি ঘটছে বলে একটি পরামর্শ জারি করেছে, আল জাজিরা ইংরেজি রিপোর্ট করেছে। এই সতর্কতা দেশীয় ব্যবসায়িক কার্যক্রমে বাড়তি ঝুঁকি নির্দেশ করে।",
+   "পরামর্শটি বেইজিং কর্তৃক সম্প্রতি জারিকৃত নির্দেশগুলোর দিকে ইঙ্গিত করে, যা নিয়ন্ত্রক পরিবর্তনের ফলে বিদেশি কোম্পানিগুলোর কার্যক্রমে প্রভাব ফেলতে পারে।",
+   "এই নোটিশটি বিনিয়োগকারীদের চীনা বাজারে এক্সপোজার পুনর্মূল্যায়ন করার গুরুত্ব তুলে ধরে, নীতি পরিবেশের পরিবর্তন বিবেচনা করে।"
+  ],
+  "image_prompt": "illustration of a business chart with a red downward arrow over a stylized map of China, no faces, flags, or logos",
+  "category": "Business",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss",
+  "source_title": "US warns of ‘significant deterioration in China’s investment climate’",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss",
+    "title": "US warns of ‘significant deterioration in China’s investment climate’"
+   }
+  ],
+  "published": "2026-11-30T22:10:16+00:00",
+  "added": "2026-11-30T22:46:31.154190+00:00",
+  "hidden": false
+ },
+ {
+  "id": "31fb8d81d10f",
+  "headline": "German Chancellor Urges Ukraine Not to Expand War After Baltic and Libya Strikes",
+  "summary": "German Chancellor Friedrich Merz warned Kyiv against widening the conflict after recent strikes on Russian vessels in the Baltic Sea and off Libya, while reaffirming German military aid.",
+  "body": [
+   "German Chancellor Friedrich Merz on Monday urged Kyiv not to widen the conflict geographically following recent Ukrainian strikes on Russian vessels in the Baltic Sea and off the coast of Libya. He reaffirmed Germany’s military support for Ukraine and stressed the need to prevent further escalation and bring the war to an end as soon as possible, according to France 24."
+  ],
+  "headline_bn": "জার্মান চ্যান্সেলর ইউক্রেনকে যুদ্ধ বিস্তারে সতর্ক করেছেন",
+  "summary_bn": "ফ্রেডরিখ মের্জ ইউক্রেনকে বললেন, বাল্টিক সাগর ও লিবিয়ার উপকূলে রাশিয়ান জাহাজে সাম্প্রতিক আক্রমণের পর সংঘাত বিস্তৃত না করতে, যদিও জার্মানি সামরিক সহায়তা চালিয়ে যাবে।",
+  "body_bn": [
+   "সোমবার ফ্রেডরিখ মের্জ জার্মান চ্যান্সেলর ইউক্রেনকে আহ্বান জানিয়েছেন, বাল্টিক সাগর ও লিবিয়ার উপকূলে রাশিয়ান জাহাজে সাম্প্রতিক ইউক্রেনীয় আক্রমণের পর যুদ্ধকে ভৌগোলিকভাবে বিস্তৃত না করতে।",
+   "মের্জ জার্মানির ইউক্রেনের সামরিক সহায়তা অব্যাহত রাখার কথা পুনর্ব্যক্ত করেন, তবে তিনি জোর দিয়ে বলেন যে অতিরিক্ত উত্তেজনা রোধ করে যত দ্রুত সম্ভব যুদ্ধ শেষ করা দরকার।"
+  ],
+  "image_prompt": "generic illustration showing a map of the Baltic Sea and Libya with warning symbols and diplomatic icons, no people or logos",
+  "category": "Politics",
+  "source": "France 24",
+  "source_url": "https://www.france24.com/en/europe/20261130-german-chancellor-merz-warns-ukraine-against-expanding-the-war-with-russia",
+  "source_title": "German Chancellor Merz warns Ukraine against expanding the war with Russia",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/europe/20261130-german-chancellor-merz-warns-ukraine-against-expanding-the-war-with-russia",
+    "title": "German Chancellor Merz warns Ukraine against expanding the war with Russia"
+   }
+  ],
+  "published": "2026-11-30T21:39:44+00:00",
+  "added": "2026-11-30T22:46:39.815309+00:00",
+  "hidden": false
+ },
+ {
+  "id": "a3584a3b763b",
+  "headline": "Ebola Toll Surpasses 6,000 in DRC as Niger Soldiers Fall and Gambia Prepares Election",
+  "summary": "France 24 reports over 6,000 Ebola deaths in the DRC, dozens of Niger soldiers killed in extremist attacks, and an upcoming presidential vote in Gambia.",
+  "body": [
+   "According to France 24, the Ebola outbreak declared just over six months ago in the Democratic Republic of Congo has now caused more than 6,000 deaths.",
+   "The same report notes a deadly week for Niger’s armed forces, with dozens of soldiers killed in attacks attributed to extremist groups across the country.",
+   "In West Africa, Gambia is set to hold a presidential election this weekend, as voters prepare to choose the nation’s next leader."
+  ],
+  "headline_bn": "ডিআরসি-তে ইবোলা মৃত্যুর সংখ্যা ছয় হাজার অতিক্রম, নাইজারে সৈন্যদের ক্ষতি, গ্যাম্বিয়ার নির্বাচনের প্রস্তুতি",
+  "summary_bn": "France 24 জানিয়েছে ডিআরসিতে ৬,০০০ের বেশি ইবোলা মৃত্যু, নাইজারে সশস্ত্র বাহিনীর শত শত নিহত, গ্যাম্বিয়ায় শীঘ্রই প্রেসিডেন্ট নির্বাচন",
+  "body_bn": [
+   "France 24 অনুযায়ী, ডেমোক্র্যাটিক রিপাবলিক অফ কংগোতে ছয় মাসেরও বেশি আগে সর্বোচ্চ মাত্রার ইবোলা প্রাদুর্ভাব ঘোষণা হওয়ার পর থেকে মৃত্যুর সংখ্যা এখন ছয় হাজারের বেশি।",
+   "একই প্রতিবেদনে উল্লেখ করা হয়েছে যে, নাইজারে সাম্প্রতিক এক সপ্তাহে সশস্ত্র বাহিনীর উপর চরমপন্থী গোষ্ঠীর আক্রমণে শত শত সৈন্য নিহত হয়েছে।",
+   "গ্যাম্বিয়ায় এই সপ্তাহান্তে প্রেসিডেন্ট নির্বাচন অনুষ্ঠিত হবে, যেখানে ভোটাররা দেশের পরবর্তী নেতা নির্বাচন করবে।"
+  ],
+  "image_prompt": "illustration showing Ebola virus symbols, military silhouettes, and a ballot box, without faces or logos",
+  "category": "World",
+  "source": "France 24",
+  "source_url": "https://www.france24.com/en/ebola-deaths-in-dr-congo-top-6-000",
+  "source_title": "Ebola deaths in DR Congo top 6,000",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/ebola-deaths-in-dr-congo-top-6-000",
+    "title": "Ebola deaths in DR Congo top 6,000"
+   }
+  ],
+  "published": "2026-11-30T21:25:48+00:00",
+  "added": "2026-11-30T22:46:48.585000+00:00",
+  "hidden": false
+ },
+ {
+  "id": "dc1de78b0318",
+  "headline": "Nine nations sign charter for world's first global defence bank",
+  "summary": "কানাডার উদ্যোগে বিশ্বের প্রথম বৈশ্বিক প্রতিরক্ষা ব্যাংক প্রতিষ্ঠার জন্য নয়টি দেশ একটি সনদে স্বাক্ষর করেছে।",
+  "body": [
+   "আল জাজিরা ইংলিশের তথ্য অনুযায়ী, বিশ্বের প্রথম বৈশ্বিক প্রতিরক্ষা ব্যাংক গঠনের লক্ষ্যে নয়টি দেশ একটি সনদে স্বাক্ষর করেছে।",
+   "কানাডা এই ডিএসআরবি ব্যাংকটি প্রতিষ্ঠার উদ্যোগ নিয়েছিল এবং সদস্য রাষ্ট্রগুলোর মধ্যে প্রতিরক্ষা প্রকল্পে অর্থায়নের জন্য প্রায় ৪০০ কোটি ডলার সংগ্রহ করেছে।"
+  ],
+  "headline_bn": "বিশ্বের প্রথম বৈশ্বিক প্রতিরক্ষা ব্যাংকের জন্য নয়টি দেশের সনদ স্বাক্ষর",
+  "summary_bn": "",
+  "body_bn": [],
+  "image_prompt": "A modern corporate boardroom with nine empty chairs and a charter document on a table, generic financial setting.",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss",
+  "source_title": "Nine nations sign charter for world’s first global defence bank",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss",
+    "title": "Nine nations sign charter for world’s first global defence bank"
+   }
+  ],
+  "published": "2026-11-30T21:07:11+00:00",
+  "added": "2026-11-30T22:47:28.543340+00:00",
+  "hidden": false
+ },
+ {
+  "id": "38d35c840fcc",
+  "headline": "Board of Peace briefs Trump on Israel's approval of Gaza peacekeeper deployment",
+  "summary": "Senior Board of Peace officials met President Trump in Washington to discuss Israel's green light for an international stabilisation force in Gaza, a step in the stalled US ceasefire plan",
+  "body": [
+   "Senior Board of Peace officials briefed President Donald Trump in Washington on Monday about the latest developments in Gaza, after Israel approved the first deployment of an international stabilisation force in the Palestinian territory.",
+   "The move is described as a step forward in the US‑backed ceasefire plan, which remains stalled over Hamas disarmament, the creation of a transitional administration and Gaza’s reconstruction. Board of Peace envoy Mladenov said Israel has approved an initial deployment of the International Stabilization Force."
+  ],
+  "headline_bn": "বোর্ড অফ পিসের কর্মকর্তারা ট্রাম্পকে গাজা শান্তি রক্ষী মোতায়েনের ইসরায়েল অনুমোদন সম্পর্কে অবহিত করেছেন",
+  "summary_bn": "সিনিয়র বোর্ড অফ পিসের কর্মকর্তারা ওয়াশিংটনে প্রেসিডেন্ট ট্রাম্পের সঙ্গে ইসরায়েল গাজায় আন্তর্জাতিক স্থিতিশীলতা বাহিনীর অনুমোদন নিয়ে আলোচনা করেন, যা যুক্তরাষ্ট্রের স্থগিত সশস্ত্র বিরতির পরিকল্পনার একটি পদক্ষেপ।",
+  "body_bn": [
+   "বোর্ড অফ পিসের উচ্চপদস্থ কর্মকর্তারা সোমবার ওয়াশিংটনে যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পকে গাজা সংক্রান্ত সাম্প্রতিক উন্নয়ন সম্পর্কে অবহিত করেন, যেখানে ইসরায়েল প্রথম আন্তর্জাতিক স্থিতিশীলতা বাহিনীর গাজা ভূখণ্ডে মোতায়েনের অনুমোদন দিয়েছে।",
+   "এই পদক্ষেপটি যুক্তরাষ্ট্রের সমর্থিত সশস্ত্র বিরতির পরিকল্পনার একটি অগ্রগতি হিসেবে বিবেচিত, যদিও হামাসের অস্ত্রনিরস্ত্র, অস্থায়ী প্রশাসন গঠন এবং গাজা পুনর্নির্মাণ সংক্রান্ত বিষয়গুলোতে পরিকল্পনা এখনও স্থবির। বোরড অফ পিসের প্রতিনিধি ম্লাদেনভের মতে, ইসরায়েল আন্তর্জাতিক স্থিতিশীলতা বাহিনীর প্রাথমিক মোতায়েন অনুমোদন করেছে।"
+  ],
+  "image_prompt": "Illustration of diplomatic briefing with maps of Gaza and peacekeeper symbols, showing officials and a president in a conference room",
+  "category": "World",
+  "source": "France 24, Al Jazeera English",
+  "source_url": "https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza",
+  "source_title": "Board of Peace officials brief Trump as Israel approves deployment of foreign peacekeepers to Gaza",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza",
+    "title": "Board of Peace officials brief Trump as Israel approves deployment of foreign peacekeepers to Gaza"
+   },
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
+    "title": "Board of Peace officials due to brief Trump on Gaza stabilization force"
+   }
+  ],
+  "published": "2026-11-30T20:59:57+00:00",
+  "added": "2026-11-30T22:45:59.570951+00:00",
+  "hidden": false,
+  "image": "data/img/38d35c840fcc.jpg"
+ },
+ {
+  "id": "14e49c63ea27",
+  "headline": "French Court Confirms Sarkozy's Five-Year Jail Term for Libya Funding Scheme",
+  "summary": "A French appeals court upheld the former president’s conviction and five-year sentence for seeking illegal Libyan money for his 2007 campaign, while his lawyer plans another appeal.",
+  "body": [
+   "A French appeals court upheld former President Nicolas Sarkozy's conviction and five-year prison sentence for criminal conspiracy linked to illegal Libyan financing of his 2007 election campaign, France 24 reported.",
+   "DW noted that the appeal against the 2025 conviction was rejected, confirming that part of the campaign funding had been sought from Libya under Muammar Gaddafi. Sarkozy’s lawyer said an additional appeal will be filed, so the sentence will not be enforced until that process concludes."
+  ],
+  "headline_bn": "ফরাসি আদালত সাক্রোয়ের পাঁচ বছরের কারাদণ্ড নিশ্চিত করেছে",
+  "summary_bn": "একটি আপিল আদালত সাক্রোয়ের ২০০৭ নির্বাচনের জন্য লিবিয়ান তহবিল চাওয়ার অপরাধে দোষী সাব্যস্ত করা এবং পাঁচ বছরের সাজা বজায় রেখেছে; তার আইনজীবী নতুন আপিলের পরিকল্পনা জানিয়েছেন।",
+  "body_bn": [
+   "ফরাসি আপিল আদালত সোমবার সাক্রোয়ের অপরাধমূলক ষড়যন্ত্রের দোষী সাব্যস্ত করা এবং তার পাঁচ বছরের কারাদণ্ড নিশ্চিত করেছে, যা ২০০৭ নির্বাচনী ক্যাম্পেইনের জন্য লিবিয়ান তহবিল অবৈধভাবে সংগ্রহের সঙ্গে যুক্ত, ফ্রান্স ২৪ রিপোর্ট করেছে।",
+   "ডি ডব্লিউ জানিয়েছে যে ২০২৫ সালের দোষী সাব্যস্তের বিরুদ্ধে আপিল প্রত্যাখ্যান করা হয়েছে, এবং গাদাফির শাসনামলে লিবিয়া থেকে তহবিল চাওয়া অংশটি অপরাধের মূল বিষয়। সাক্রোয়ের আইনজীবী জানান অতিরিক্ত আপিল দায়ের করা হবে, ফলে সম্পূর্ণ প্রক্রিয়া শেষ না হওয়া পর্যন্ত শাস্তি কার্যকর হবে না।"
+  ],
+  "image_prompt": "Illustration of a French courtroom with judges' bench and legal documents, no people visible",
+  "category": "Politics",
+  "source": "France 24, DW",
+  "source_url": "https://www.france24.com/en/video/20261130-paris-court-upholds-sarkozy-s-5-year-prison-sentence-in-libya-funding-case",
+  "source_title": "Paris court upholds Sarkozy’s 5-year prison sentence in Libya funding case",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/video/20261130-paris-court-upholds-sarkozy-s-5-year-prison-sentence-in-libya-funding-case",
+    "title": "Paris court upholds Sarkozy’s 5-year prison sentence in Libya funding case"
+   },
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-all-1573-rdf",
+    "title": "France: Appeals court upholds Sarkozy's 5-year conspiracy jail term"
+   }
+  ],
+  "published": "2026-11-30T15:46:18+00:00",
+  "added": "2026-11-30T22:46:08.540300+00:00",
+  "hidden": false
+ },
+ {
   "id": "647cc41034ca",
   "headline": "European leaders applaud Spanish conservative victory",
   "summary": "Italian PM Meloni, French far‑right leader Le Pen and German Chancellor Merz praised the right‑wing win in Spain's snap election, per DW.",
@@ -18318,254 +18565,6 @@
   ],
   "published": "2026-11-08T15:17:04+00:00",
   "added": "2026-11-08T16:29:01.363725+00:00",
-  "hidden": false
- },
- {
-  "id": "c0c77e696e9a",
-  "headline": "Mobile banking agent thwarts armed kidnapping attempt in Natore's Baraigram",
-  "summary": "A 45-year-old mobile banking agent in Natore’s Baraigram upazila repelled a pistol-wielding assailant, preventing a kidnapping, Prothom Alo reports.",
-  "body": [
-   "According to Prothom Alo, a mobile banking agent named Parimal Kabiraj, aged 45, was targeted in an attempted kidnapping in Baraigram upazila of Natore district. The assailant approached with a pistol, but Kabiraj managed to block the weapon, averting the abduction.",
-   "The incident highlights the risks faced by financial service agents operating in rural areas. Local authorities have been alerted to the attack, though further details on the investigation have not been released."
-  ],
-  "headline_bn": "মোবাইল ব্যাংকিং এজেন্ট পিস্তল থামিয়ে অপহরণ থামালেন নাটোরের বড়াইগ্রামে",
-  "summary_bn": "প্রথম আলো জানায়, ৪৫‑বছর বয়সীর মোবাইল ব্যাংকিং এজেন্ট পারিমল কবিরাজ পিস্তলধারী আক্রমণকারীকে থামিয়ে অপহরণ রোধ করেছেন।",
-  "body_bn": [
-   "প্রথম আলো অনুসারে, নাটোরের বড়াইগ্রাম উপজেলায় মোবাইল ব্যাংকিং এজেন্ট পারিমল কবিরাজ, ৪৫ বছর বয়সী,কে পিস্তলধারী অপরাধীর দ্বারা অপহরণের চেষ্টা করা হয়। কবিরাজ পিস্তলটি থামিয়ে অপহরণ রোধ করতে সক্ষম হন।",
-   "এই ঘটনা গ্রামীণ এলাকায় আর্থিক সেবা প্রদানকারীদের সম্মুখীন ঝুঁকির দিকে ইঙ্গিত করে। স্থানীয় কর্তৃপক্ষকে এই আক্রমণ সম্পর্কে জানানো হয়েছে, তবে তদন্তের অতিরিক্ত তথ্য এখনও প্রকাশিত হয়নি।"
-  ],
-  "image_prompt": "Illustration of a mobile banking agent with a money bag confronting an armed assailant in a rural setting, no faces, no logos",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/district/yiy02uimpj",
-  "source_title": "টাকার ব্যাগ নিয়ে ফিরছিলেন মোবাইল ব্যাংকিং এজেন্ট, পিস্তল ঠেকিয়ে অপহরণের চেষ্টা",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/district/yiy02uimpj",
-    "title": "টাকার ব্যাগ নিয়ে ফিরছিলেন মোবাইল ব্যাংকিং এজেন্ট, পিস্তল ঠেকিয়ে অপহরণের চেষ্টা"
-   }
-  ],
-  "published": "2026-11-08T09:29:29+00:00",
-  "added": "2026-11-08T09:40:55.243977+00:00",
-  "hidden": false,
-  "image": "data/img/c0c77e696e9a.jpg"
- },
- {
-  "id": "34dbb797e783",
-  "headline": "First 'Alor Janmadin' in Sunamganj features Hasan Raja, Shah Abdul Karim songs",
-  "summary": "Prothom Alo reports that musicians Sohel Rana and Rita Achary performed songs of Hasan Raja and Shah Abdul Karim, accompanied by dance and poetry recitals, at Sunamganj's first Alor Janmadin.",
-  "body": [
-   "Sunamganj hosted its inaugural 'Alor Janmadin' celebration, featuring songs by legendary Bengali composers Hasan Raja and Shah Abdul Karim. The event was reported by Prothom Alo.",
-   "Renowned musicians Sohel Rana and Rita Achary performed the selected repertoire, while Nurfiza Haq and Debolina Talukdar presented dance numbers. Poetry was recited by Safwan Hasan, Jubin Talukdar and a group of children from the Bati Ghar cultural centre. The program combined music, dance and poetry to honor the composers' legacy."
-  ],
-  "headline_bn": "সুনামগঞ্জে প্রথম 'আলোর জন্মদিন' উদযাপন, হাসন রাজা ও শাহ আবদুল করিমের গান",
-  "summary_bn": "প্রথম আলো রিপোর্ট করেছে, বিশিষ্ট শিল্পী সোহেল রানা ও রিতা আচার্য হাসন রাজা ও শাহ আবদুল করিমের গান গেয়েছেন, নূরফিজা হক ও দেবলীনা তালুকদার নৃত্য, এবং কবিতা পাঠে অংশ নিয়েছেন সাফওয়ান হাসান, জুবিন তালুকদার ও বাতিঘর কেন্দ্রের ছোট্ট বন্ধুরা।",
-  "body_bn": [
-   "সুনামগঞ্জে প্রথম ‘আলোর জন্মদিন’ উদযাপন করা হয়েছে, যেখানে হাসন রাজা ও শাহ আবদুল করিমের গানের প্রতি শ্রদ্ধা জানানো হয়েছে। প্রথম আলো এই অনুষ্ঠানটি রিপোর্ট করেছে।",
-   "বিশিষ্ট সংগীতশিল্পী সোহেল রানা ও রিতা আচার্য নির্বাচিত গানের পরিবেশন করেন, নূরফিজা হক ও দেবলীনা তালুকদার নৃত্য উপস্থাপন করেন। কবিতা আবৃত্তি করেন সাফওয়ান হাসান, জুবিন তালুকদার এবং বাতিঘর সাংস্কৃতিক কেন্দ্রের ছোট্ট বন্ধুরা। অনুষ্ঠানটি সঙ্গীত, নৃত্য ও কবিতার সমন্বয়ে গঠিত, যা দুইজন সঙ্গীতকারের উত্তরাধিকারকে সম্মানিত করে।"
-  ],
-  "image_prompt": "A stage with musical instruments, microphones, dancers in traditional attire, and a small audience listening to poetry recitation, illuminated by festive lighting",
-  "category": "Culture",
-  "source": "Prothom Alo",
-  "source_url": "https://www.bondhushava.com/activities/hl0o05lh3m",
-  "source_title": "হাসন রাজা-শাহ আবদুল করিমের গানে সুনামগঞ্জে প্রথম আলোর জন্মদিন",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.bondhushava.com/activities/hl0o05lh3m",
-    "title": "হাসন রাজা-শাহ আবদুল করিমের গানে সুনামগঞ্জে প্রথম আলোর জন্মদিন"
-   }
-  ],
-  "published": "2026-11-08T09:15:36+00:00",
-  "added": "2026-11-08T09:41:10.943087+00:00",
-  "hidden": false
- },
- {
-  "id": "e91d536632cb",
-  "headline": "Veteran Singer Overcomes Early Nightclub Criticism to Gain Spotlight",
-  "summary": "After more than five decades on stage, the singer who once endured harsh remarks in a night club remains vibrant and now enjoys widespread acclaim, reports Prothom Alo.",
-  "body": [
-   "A veteran singer, whose career spans more than five decades, once heard disparaging remarks while performing in a night club. The journey to her current fame was not smooth, reflecting challenges she faced over the years.",
-   "Despite a rocky path, she continues to appear on stage with the same vigor as in her early years, and today she is widely recognized, according to Prothom Alo. Her energetic performances continue to captivate audiences, echoing the passion that marked her early days. This enduring appeal underscores her status as a celebrated figure in the music scene."
-  ],
-  "headline_bn": "নাইট ক্লাবে বাজে কথার শিকার ভিন্টেজ গায়িকা এখন আলোচনায়",
-  "summary_bn": "পঞ্চাশের বেশি বছর সঙ্গীত জীবনে, গায়িকা এখন উজ্জ্বল উপস্থিতি ও ব্যাপক স্বীকৃতি পায়, প্রথম আলো রিপোর্ট করেছে।",
-  "body_bn": [
-   "একজন ভিন্টেজ গায়িকা, যার সঙ্গীত ক্যারিয়ার পঞ্চাশের বেশি বছর, একসময় রাতের ক্লাবে বাজে মন্তব্য শোনেন।",
-   "সফলতার পথে বাধা থাকলেও, তিনি আজও মঞ্চে আগের মতোই প্রাণবন্ত উপস্থিতি বজায় রাখেন এবং ব্যাপক স্বীকৃতি অর্জন করেছেন, প্রথম আলো অনুযায়ী। তার পারফরম্যান্স দর্শকদের মুগ্ধ করে, প্রারম্ভিক দিনের উত্সাহের প্রতিফলন ঘটায়। এই স্থায়ী আকর্ষণ তার সঙ্গীত জগতে সম্মানজনক অবস্থানকে জোরদার করে।"
-  ],
-  "image_prompt": "Stage with microphone, musical notes and audience silhouettes, illustrating a veteran singer performing.",
-  "category": "Culture",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/entertainment/song/7a67cv3spo",
-  "source_title": "নাইট ক্লাবে শুনতে হয়েছিল বাজে কথা, তিনিই এখন আলোচিত গায়িকা",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/entertainment/song/7a67cv3spo",
-    "title": "নাইট ক্লাবে শুনতে হয়েছিল বাজে কথা, তিনিই এখন আলোচিত গায়িকা"
-   }
-  ],
-  "published": "2026-11-08T09:15:00+00:00",
-  "added": "2026-11-08T09:41:20.419980+00:00",
-  "hidden": false
- },
- {
-  "id": "3917152b642d",
-  "headline": "Prothom Alo Highlights Five Common Misconceptions About AI",
-  "summary": "The outlet notes that misunderstanding AI is natural as the technology remains new and learning is ongoing.",
-  "body": [
-   "Prothom Alo published an article titled “Five Misconceptions About AI”. It points out that readers may have found some of the listed ideas surprising.",
-   "The outlet emphasizes that feeling uncertain is not a cause for embarrassment because artificial intelligence is a relatively recent field and the learning curve continues.",
-   "The piece suggests that ongoing education is essential, urging the audience to explore AI without shame, as the technology evolves and new knowledge emerges continuously.",
-   "According to Prothom Alo, acknowledging gaps in understanding can foster a healthier approach to AI adoption across society."
-  ],
-  "headline_bn": "প্রথম আলোতে এআই নিয়ে পাঁচটি ভুল ধারণা",
-  "summary_bn": "প্রযুক্তি নতুন হওয়ায় এআই সম্পর্কে ভুল ধারণা থাকা স্বাভাবিক, শিখতে হবে অব্যাহতভাবে।",
-  "body_bn": [
-   "প্রথম আলো 'এআই নিয়ে ৫টি ভুল ধারণা' শিরোনামের একটি প্রবন্ধ প্রকাশ করেছে, যেখানে পাঠকদের কিছু ধারণা অস্বাভাবিক লাগতে পারে বলে উল্লেখ করা হয়েছে।",
-   "প্রকাশনা জোর দেয় যে এআই একটি নতুন ক্ষেত্র, তাই ভুল ধারণা নিয়ে লজ্জা পাওয়া উচিত নয় এবং শেখার প্রক্রিয়া অব্যাহত রয়েছে।",
-   "প্রবন্ধটি ধারাবাহিক শিক্ষা প্রয়োজনীয়তা তুলে ধরে, পাঠকদেরকে শিখতে এবং অনুসন্ধান করতে উৎসাহিত করে, কারণ প্রযুক্তি বিকশিত হওয়ায় নতুন জ্ঞান ক্রমাগত উদ্ভব হয়।"
-  ],
-  "image_prompt": "abstract illustration of artificial intelligence concept with digital brain, circuitry and evolving data patterns",
-  "category": "Technology",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/technology/artificial-intelligence/le3a8keqo8",
-  "source_title": "এআই নিয়ে ৫টি ভুল ধারণা",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/technology/artificial-intelligence/le3a8keqo8",
-    "title": "এআই নিয়ে ৫টি ভুল ধারণা"
-   }
-  ],
-  "published": "2026-11-08T09:11:54+00:00",
-  "added": "2026-11-08T09:41:30.071142+00:00",
-  "hidden": false
- },
- {
-  "id": "e954ffe98a9d",
-  "headline": "20 garment factories in Savar announce holiday, workers idle in four more",
-  "summary": "Following the opening of a garment plant in Savar, 20 factories have declared a holiday while workers at four additional factories have stopped work.",
-  "body": [
-   "According to Prothom Alo, after a new garment factory opened in Savar, twenty factories have announced a holiday for their employees.",
-   "In addition, workers at four other factories in the area have ceased work and remain idle."
-  ],
-  "headline_bn": "সাভারে পোশাক কারখানা খোলার পর ২০টি কারখানা ছুটি ঘোষণা, আরও চারটি কারখানার শ্রমিক কাজ বন্ধ",
-  "summary_bn": "সাভারে নতুন পোশাক কারখানা খোলার পর ২০টি কারখানা ছুটি নিল, আর চারটি কারখানার শ্রমিক কাজ বন্ধ করেছে।",
-  "body_bn": [
-   "প্রথম আলোর প্রতিবেদনে বলা হয়েছে, সাভারে একটি নতুন পোশাক কারখানা খোলার পর মোট বিশটি কারখানা তাদের কর্মচারীদের জন্য ছুটি ঘোষণা করেছে।",
-   "এর পাশাপাশি, এলাকার আর চারটি কারখানার শ্রমিক কাজ বন্ধ করে বসে আছেন।"
-  ],
-  "image_prompt": "Illustration of empty garment factory interiors with idle workstations and machinery, no people, neutral industrial scene.",
-  "category": "Business",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/district/l7usjywzwa",
-  "source_title": "সাভারে পোশাক কারখানা খোলার পর ২০টিতে আবার ছুটি ঘোষণা",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/district/l7usjywzwa",
-    "title": "সাভারে পোশাক কারখানা খোলার পর ২০টিতে আবার ছুটি ঘোষণা"
-   }
-  ],
-  "published": "2026-11-08T09:11:16+00:00",
-  "added": "2026-11-08T09:41:37.375496+00:00",
-  "hidden": false
- },
- {
-  "id": "9f3d6f681de3",
-  "headline": "Former Palestinian Detainees Face Repeated Detention in West Bank",
-  "summary": "Al Jazeera English reports that former Palestinian detainees in the West Bank are repeatedly re-arrested by Israeli forces, impacting their families.",
-  "body": [
-   "Al Jazeera English reports that former Palestinian detainees in the West Bank are being repeatedly detained by Israeli forces. The pattern of re‑arrest extends beyond initial incarceration and occurs without clear resolution.",
-   "These successive detentions are reported to have a direct impact on the families of the detainees, adding to their social and economic strain.",
-   "Human rights observers note that the practice raises concerns about due process and the broader implications for community stability.",
-   "The repeated arrests often occur shortly after release, leaving families with limited ability to plan for the future."
-  ],
-  "headline_bn": "প্রাক্তন ফিলিস্তিনি বন্দীদের উপর পশ্চিম তীরের পুনরাবৃত্তি গ্রেফতার",
-  "summary_bn": "Al Jazeera English রিপোর্ট করেছে যে পশ্চিম তীরে প্রাক্তন ফিলিস্তিনি বন্দীদের ইসরায়েলি বাহিনী বারবার গ্রেফতার করছে, যা তাদের পরিবারকে প্রভাবিত করছে।",
-  "body_bn": [
-   "Al Jazeera English জানিয়েছে যে পশ্চিম তীরে প্রাক্তন ফিলিস্তিনি বন্দীদের ইসরায়েলি বাহিনী বারবার গ্রেফতার করছে। এই পুনরাবৃত্তি গ্রেফতার প্রাথমিক কারাদণ্ডের পরেও চলতে থাকে এবং স্পষ্ট সমাধান ছাড়া হয়।",
-   "এই ধারাবাহিক গ্রেফতার বন্দীদের পরিবারগুলোর ওপর সরাসরি প্রভাব ফেলে, যা তাদের সামাজিক ও আর্থিক চাপ বাড়ায়।",
-   "মানবাধিকার পর্যবেক্ষকরা উল্লেখ করছেন যে এই প্র্যাকটিসটি ন্যায়প্রক্রিয়া এবং সম্প্রদায়ের স্থিতিশীলতার উপর বিস্তৃত উদ্বেগ উত্থাপন করে।",
-   "পুনরায় গ্রেফতার প্রায়শই মুক্তির কিছু সময়ের মধ্যে ঘটে, যা পরিবারগুলোকে ভবিষ্যৎ পরিকল্পনা করতে সীমিত করে।"
-  ],
-  "image_prompt": "illustration of West Bank landscape with barbed wire fences and empty detention cells, symbolizing repeated arrests, no people, no flags, no text",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/features/2026/11/8/former-palestinian-detainees-at-mercy-of-israel-amid-perpetual-detention?traffic_source=rss",
-  "source_title": "Former Palestinian detainees at mercy of Israel amid perpetual detention",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/features/2026/11/8/former-palestinian-detainees-at-mercy-of-israel-amid-perpetual-detention?traffic_source=rss",
-    "title": "Former Palestinian detainees at mercy of Israel amid perpetual detention"
-   }
-  ],
-  "published": "2026-11-08T09:09:59+00:00",
-  "added": "2026-11-08T09:41:45.730861+00:00",
-  "hidden": false
- },
- {
-  "id": "9ab1cd450cd8",
-  "headline": "Female Doctor Killed in Road Accident During Kuakata Trip",
-  "summary": "According to Prothom Alo, Dr. Nabilla Nusrat, an MD pathology student, died in a road crash while traveling to Kuakata; her husband, Dr. Mainul Islam, is also a physician.",
-  "body": [
-   "A road accident claimed the life of a female doctor during a trip to Kuakata, Prothom Alo reported.",
-   "The doctor, Nabilla Nusrat, was pursuing an MD in pathology at Bangladesh Medical University. Her husband, Mainul Islam, a doctor from Barisal Sadar Upazila, also works in the medical field."
-  ],
-  "headline_bn": "কুয়াকাটা ভ্রমণে সড়ক দুর্ঘটনায় নারী চিকিৎসক নিহত",
-  "summary_bn": "প্রথম আলো অনুযায়ী, ডাঃ নাবিলা নুসরাত, এমডি প্যাথলজি শিক্ষার্থী, কুয়াকাটা ভ্রমণের সময় সড়ক দুর্ঘটনায় মারা যান; তার স্বামী ডাঃ মাইনুল ইসলামও চিকিৎসক।",
-  "body_bn": [
-   "প্রথম আলো জানিয়েছে, কুয়াকাটা ভ্রমণের সময় একটি সড়ক দুর্ঘটনায় নারী চিকিৎসক নিহত হয়েছেন।",
-   "ডাঃ নাবিলা নুসরাত বাংলাদেশ মেডিকেল বিশ্ববিদ্যালয়ের প্যাথলজি বিভাগে এমডি কোর্সে ছিলেন। তার স্বামী মাইনুল ইসলাম, বরিশাল সদর উপজেলার চিকিৎসক, একই পেশায় জড়িত।"
-  ],
-  "image_prompt": "illustration of a vehicle crash on a rural road with trees and clouds, no people, no logos",
-  "category": "Health",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/district/y5zmhxl5em",
-  "source_title": "কুয়াকাটা ভ্রমণে গিয়ে সড়ক দুর্ঘটনায় নারী চিকিৎসক নিহত",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/district/y5zmhxl5em",
-    "title": "কুয়াকাটা ভ্রমণে গিয়ে সড়ক দুর্ঘটনায় নারী চিকিৎসক নিহত"
-   }
-  ],
-  "published": "2026-11-08T09:07:53+00:00",
-  "added": "2026-11-08T09:41:54.165506+00:00",
-  "hidden": false
- },
- {
-  "id": "926c2b9c4cff",
-  "headline": "Innover launches brand on Nov 8, 2025, now offers over 400 products",
-  "summary": "The Innover brand began operations on 8 November 2025 and currently markets more than 400 different products.",
-  "body": [
-   "According to Prothom Alo, the Innover brand officially started its activities on 8 November 2025. The launch marked the entry of a new player into the market.",
-   "The company now lists more than 400 distinct products in its catalogue, reflecting a broadening of its product range."
-  ],
-  "headline_bn": "ইনোভার ব্র্যান্ডের উদ্বোধন ৮ নভেম্বর ২০২৫, পণ্য সংখ্যা ৪০০‑এর বেশি",
-  "summary_bn": "প্রথম আলো অনুযায়ী, ইনোভার ৮ নভেম্বর ২০২৫ থেকে কাজ শুরু করেছে এবং বর্তমানে ৪০০‑এর বেশি পণ্য সরবরাহ করে।",
-  "body_bn": [
-   "প্রথম আলো রিপোর্ট করেছে যে ইনোভার ব্র্যান্ড ৮ নভেম্বর ২০২৫ তারিখে আনুষ্ঠানিকভাবে চালু হয়েছে।",
-   "এখন কোম্পানির পণ্যের তালিকায় ৪০০‑এর বেশি ভিন্ন ভিন্ন আইটেম অন্তর্ভুক্ত, যা পণ্যের বৈচিত্র্য বাড়ানোর লক্ষ্যে।"
-  ],
-  "image_prompt": "illustration of a diverse product lineup on shelves, generic, no people, no logos, no text",
-  "category": "Business",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/technology/htqrwucydq",
-  "source_title": "পণ্যের বৈচিত্র্য বাড়িয়ে বাজার ধরছে ‘ইনোভার’",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/technology/htqrwucydq",
-    "title": "পণ্যের বৈচিত্র্য বাড়িয়ে বাজার ধরছে ‘ইনোভার’"
-   }
-  ],
-  "published": "2026-11-08T09:05:50+00:00",
-  "added": "2026-11-08T09:42:39.449216+00:00",
   "hidden": false
  }
 ]
