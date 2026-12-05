@@ -1,5 +1,246 @@
 [
  {
+  "id": "8a2203d82430",
+  "headline": "UK spy chief warns of AI weapons threat and looming cyber disruption",
+  "summary": "At a Qatar security forum, MI6 head Blaise Metreweli urged immediate action on AI weapons, warning of an upcoming period of extensive cyber disruption.",
+  "body": [
+   "MI6 chief Blaise Metreweli addressed a security forum in Qatar, stating that the world should anticipate a period of broad, complex cyber disruption. He emphasized the urgency of addressing the threat posed by AI-driven weapons.",
+   "The remarks were reported by DW, highlighting concerns that the evolving capabilities of artificial intelligence could amplify cyber threats, and calling for coordinated international measures."
+  ],
+  "headline_bn": "ইউকে গোপন এজেন্সির প্রধান AI অস্ত্রের হুমকি ও সাইবার বিঘ্নের সতর্কতা দিলেন",
+  "summary_bn": "কাতারে নিরাপত্তা ফোরামে MI6 প্রধান ব্লেইজ মেট্রেওয়েলি AI অস্ত্রের জরুরি পদক্ষেপের আহ্বান জানিয়ে ব্যাপক সাইবার বিঘ্নের পূর্বাভাস দিলেন।",
+  "body_bn": [
+   "MI6 প্রধান ব্লেইজ মেট্রেওয়েলি কাতারের নিরাপত্তা ফোরামে বলেছেন, বিশ্বকে একটি বিস্তৃত ও জটিল সাইবার বিঘ্নের সময়ের জন্য প্রস্তুত হতে হবে। তিনি AI চালিত অস্ত্রের হুমকির প্রতি ত্বরিত পদক্ষেপের প্রয়োজনীয়তা তুলে ধরেছেন।",
+   "DW এই মন্তব্যগুলো রিপোর্ট করেছে, যেখানে কৃত্রিম বুদ্ধিমত্তার উন্নত ক্ষমতা সাইবার হুমকি বাড়াতে পারে এবং আন্তর্জাতিক সমন্বিত পদক্ষেপের আহ্বান জানানো হয়েছে।"
+  ],
+  "image_prompt": "illustration of a futuristic AI weapon concept with digital cyber symbols, abstract, no people or logos",
+  "category": "World",
+  "source": "DW",
+  "source_url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-all-1573-rdf",
+  "source_title": "'Act now' on AI weapons threat, warns UK spy chief",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-all-1573-rdf",
+    "title": "'Act now' on AI weapons threat, warns UK spy chief"
+   }
+  ],
+  "published": "2026-12-05T13:45:00+00:00",
+  "added": "2026-12-05T13:55:44.322148+00:00",
+  "hidden": false,
+  "image": "data/img/8a2203d82430.jpg"
+ },
+ {
+  "id": "a80ab5305987",
+  "headline": "Prothom Alo Marks First Anniversary at Barishal Friends' Association",
+  "summary": "The leading Bangladeshi newspaper celebrated its founding anniversary in Barishal, reaffirming its commitment to truth despite attempts to undermine it.",
+  "body": [
+   "Prothom Alo, described by its own reporting as the country's leading newspaper, held its founding anniversary celebration at the Barishal Friends' Association. The outlet highlighted that its news reaches both domestic and international audiences, serving as a documented source. It noted that various forces have attempted to damage the newspaper, but according to Prothom Alo, such attempts have failed because the publication remains committed to truth. The newspaper also reiterated its call to consistently present truth before the nation and the world."
+  ],
+  "headline_bn": "প্রথম আলো উদ্‌যাপন করেছে প্রতিষ্ঠাবার্ষিকী বরিশাল বন্ধুসভায়",
+  "summary_bn": "দেশের শীর্ষ পত্রিকা প্রথম আলো বরিশাল বন্ধুসভায় প্রতিষ্ঠাবার্ষিকী উদ্‌যাপন করে সত্যের প্রতি অটল প্রতিশ্রুতি পুনর্ব্যক্ত করেছে।",
+  "body_bn": [
+   "প্রথম আলো, যা নিজস্ব প্রতিবেদনে দেশের শীর্ষ পত্রিকা হিসেবে বর্ণিত, বরিশাল বন্ধুসভায় তার প্রতিষ্ঠাবার্ষিকী উদ্‌যাপন করেছে। প্রকাশনা উল্লেখ করেছে যে তার সংবাদ দেশীয় ও আন্তর্জাতিক উভয় পাঠকের কাছে নথির মতো কাজ করে। এটি জানিয়েছে যে বিভিন্ন শক্তি পত্রিকাকে ক্ষতি করার চেষ্টা করেছে, তবে প্রথম আলোর মতে সত্যের প্রতি অটল থাকার কারণে সেসব প্রচেষ্টা ব্যর্থ হয়েছে। পত্রিকাটি আবারও জাতি ও বিশ্বের সামনে সর্বদা সত্য উপস্থাপনের আহ্বান জানিয়েছে।"
+  ],
+  "image_prompt": "Illustration of a newspaper celebration with banners and a community hall, no faces, flags, logos, or text",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.bondhushava.com/activities/wumw4kblou",
+  "source_title": "প্রথম আলোর প্রতিষ্ঠাবার্ষিকী উদ্‌যাপন বরিশাল বন্ধুসভার",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.bondhushava.com/activities/wumw4kblou",
+    "title": "প্রথম আলোর প্রতিষ্ঠাবার্ষিকী উদ্‌যাপন বরিশাল বন্ধুসভার"
+   }
+  ],
+  "published": "2026-12-05T13:37:40+00:00",
+  "added": "2026-12-05T13:55:53.746240+00:00",
+  "hidden": false
+ },
+ {
+  "id": "d75d617dadc8",
+  "headline": "Hasnat Abdullah warns BNP government cannot protect citizens, urges youth military readiness",
+  "summary": "He claims Indian support fuels hill unrest and arms separatist groups to destabilize Bangladesh.",
+  "body": [
+   "According to Prothom Alo, Hasnat Abdullah said the current BNP administration is unable to safeguard the population and that the younger generation must prepare for military action.",
+   "He added that instability in the hill regions is being created with assistance from India, which he alleges supplies weapons and training to separatist factions to undermine Bangladesh’s stability. He also said that these actions aim to create instability throughout Bangladesh.",
+   "The remarks reflect heightened tensions over cross‑border influence and internal security, according to the outlet."
+  ],
+  "headline_bn": "হাসনাত আবদুল্লাহ সতর্ক করেছেন, বিএনপি সরকার রক্ষা করতে পারবে না, তরুণদের সামরিক প্রস্তুতি দরকার",
+  "summary_bn": "তিনি বলছেন, ভারতের সহায়তায় পাহাড়ে অস্থিরতা ও বিচ্ছিন্নতাবাদী গোষ্ঠীকে অস্ত্র ও প্রশিক্ষণ দিয়ে বাংলাদেশকে অস্থিতিশীল করা হচ্ছে।",
+  "body_bn": [
+   "প্রথম আলো অনুযায়ী, হাসনাত আবদুল্লাহ বলেছেন, বর্তমান বিএনপি সরকার জনগণকে রক্ষা করতে অক্ষম এবং তরুণ প্রজন্মকে সামরিক প্রস্তুতি নিতে হবে।",
+   "তিনি যুক্তি দিয়েছেন, ভারতের সহায়তায় পাহাড়ে অস্থিরতা সৃষ্ট হচ্ছে এবং ভারত বিচ্ছিন্নতাবাদী গোষ্ঠীগুলোকে অস্ত্র ও প্রশিক্ষণ সরবরাহ করে বাংলাদেশকে অস্থিতিশীল করার চেষ্টা করছে। তিনি আরও উল্লেখ করেছেন, এসব কার্যক্রমের লক্ষ্য পুরো বাংলাদেশে অস্থিরতা সৃষ্টি করা।",
+   "এই মন্তব্যগুলো দেশীয় নিরাপত্তা ও সীমান্ত পারাপার প্রভাব সম্পর্কে উদ্বেগের প্রতিফলন।"
+  ],
+  "image_prompt": "illustration of a microphone with abstract political symbols and hill silhouettes, no faces, flags, or text",
+  "category": "Politics",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/politics/idf0kuc5gu",
+  "source_title": "বিএনপি সরকার কাউকে বাঁচাতে পারবে না, তরুণ প্রজন্মকে সামরিক প্রস্তুতি নিতে হবে: হাসনাত আবদুল্লাহ",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/politics/idf0kuc5gu",
+    "title": "বিএনপি সরকার কাউকে বাঁচাতে পারবে না, তরুণ প্রজন্মকে সামরিক প্রস্তুতি নিতে হবে: হাসনাত আবদুল্লাহ"
+   }
+  ],
+  "published": "2026-12-05T13:37:30+00:00",
+  "added": "2026-12-05T13:56:02.924315+00:00",
+  "hidden": false
+ },
+ {
+  "id": "fe7d2257c79f",
+  "headline": "Violence erupts in Indonesia's Papua as independence protests claim 62 lives",
+  "summary": "Indonesian police say at least 62 were killed in two days of clashes linked to a Papua independence movement.",
+  "body": [
+   "Indonesian police reported on Friday that deadly clashes erupted in the Papua region, leaving at least 62 people dead over a two‑day period. The violence is tied to an independence movement seeking greater autonomy for the area.",
+   "Senior researcher Vidhyandika Djati Perkasa of the Centre for Strategic and International Studies in Jakarta analysed the triggers of the unrest and examined how fully the Papua community is integrated within the broader Indonesian state."
+  ],
+  "headline_bn": "ইন্দোনেশিয়ার পাপুয়ায় স্বাধীনতা প্রতিবাদে ৬২ জনের মৃত্যু",
+  "summary_bn": "ইন্দোনেশিয়ার পুলিশ জানায় দুই দিনে সংঘটিত হিংসায় কমপক্ষে ৬২ জন নিহত হয়েছে।",
+  "body_bn": [
+   "ইন্দোনেশিয়ার পুলিশ শুক্রবার জানিয়েছে পাপুয়া অঞ্চলে হিংসাত্মক সংঘর্ষে দুই দিনে কমপক্ষে ৬২ জন নিহত হয়েছে। এই হিংসা স্বাধীনতা আন্দোলনের সঙ্গে যুক্ত।",
+   "কেন্দ্রীয় কৌশল ও আন্তর্জাতিক গবেষণা সংস্থা (CSIS) জাকার্তার সিনিয়র গবেষক বিদ্যাঙ্কিয়া দ্যাজি পার্কাসা বিশ্লেষণ করেছেন যে কীভাবে এই অশান্তি উদ্ভূত হয়েছে এবং পাপুয়া সম্প্রদায় ইন্দোনেশিয়ার বাকি অংশের সঙ্গে কতটা সংহত।"
+  ],
+  "image_prompt": "smoke rising over jungle village, police vehicles and protest barricades, no people faces",
+  "category": "World",
+  "source": "France 24",
+  "source_url": "https://www.france24.com/en/independence-claims-cost-of-living-what-sparked-papua-s-unrest-in-indonesia",
+  "source_title": "Independence claims, cost of living... What sparked Papua's unrest in Indonesia?",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/independence-claims-cost-of-living-what-sparked-papua-s-unrest-in-indonesia",
+    "title": "Independence claims, cost of living... What sparked Papua's unrest in Indonesia?"
+   }
+  ],
+  "published": "2026-12-05T13:29:29+00:00",
+  "added": "2026-12-05T13:56:10.295983+00:00",
+  "hidden": false
+ },
+ {
+  "id": "7583fc4ef5f5",
+  "headline": "Video Shows Missing BJB Member Mofazzal and Two Civilians Flanked by Armed Men",
+  "summary": "A video of the missing individuals circulated online, showing armed figures behind them, according to Prothom Alo.",
+  "body": [
+   "Prothom Alo reported that a video featuring the missing Bangladesh Jatiya Party (BJB) member Mofazzal and two civilian citizens has spread on social media. The footage shows the three individuals with armed persons standing behind them.",
+   "The circulation of the video has highlighted the disappearance of Mofazzal and the two civilians, though no further details about the circumstances have been provided.",
+   "No official comment has been released, and the incident underscores concerns about security in the area."
+  ],
+  "headline_bn": "ভিডিওতে দেখা গেল নিখোঁজ বিজিবি সদস্য মোফাজ্জল ও দুই বেসামরিকের পেছনে সশস্ত্র ব্যক্তি",
+  "summary_bn": "প্রথম আলো জানায়, সামাজিক মাধ্যমে ছড়িয়ে পড়া ভিডিওতে নিখোঁজদের পেছনে সশস্ত্র মানুষ দেখা যায়।",
+  "body_bn": [
+   "প্রথম আলো জানিয়েছে যে নিখোঁজ বিজিবি সদস্য মোফাজ্জল এবং দুই বেসামরিক নাগরিকের একটি ভিডিও সামাজিক মাধ্যমে ছড়িয়ে পড়েছে। ভিডিওতে তিনজনের পেছনে সশস্ত্র ব্যক্তিদের দাঁড়িয়ে থাকা দেখা যায়।",
+   "ভিডিওটির বিস্তার মোফাজ্জল ও দুই বেসামরিকের নিখোঁজ হওয়া বিষয়টি তুলে ধরেছে, যদিও ঘটনার বিস্তারিত কোনো তথ্য প্রকাশিত হয়নি।",
+   "এ বিষয়ে কোনো সরকারি মন্তব্য এখনো প্রকাশিত হয়নি, এবং ঘটনা নিরাপত্তা সংক্রান্ত উদ্বেগ বাড়িয়ে তুলেছে।"
+  ],
+  "image_prompt": "a dimly lit street scene with silhouettes of armed figures behind three standing people, and a missing-person poster",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/district/oijf9g2ia2",
+  "source_title": "‘আমার কলিজার টুকরাকে ফিরায়ে দাও, আমি আর কিছু চাই না’",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/district/oijf9g2ia2",
+    "title": "‘আমার কলিজার টুকরাকে ফিরায়ে দাও, আমি আর কিছু চাই না’"
+   }
+  ],
+  "published": "2026-12-05T13:25:03+00:00",
+  "added": "2026-12-05T13:56:17.993013+00:00",
+  "hidden": false
+ },
+ {
+  "id": "bf32c323d244",
+  "headline": "Trump issues posthumous pardons for Billie Holiday and Joe Louis",
+  "summary": "President Trump granted posthumous pardons to singer Billie Holiday and boxer Joe Louis as part of a larger batch of over 60 pardons, Al Jazeera reports.",
+  "body": [
+   "U.S. President Donald Trump announced a batch of more than 60 pardons, a portion of which are posthumous clemencies for the late jazz singer Billie Holiday and former heavyweight champion Joe Louis. The announcement was reported by Al Jazeera English.",
+   "Both Holiday and Louis died decades ago, yet the presidential pardon extends to them as part of the larger set of clemencies. No further details about the criteria for the posthumous pardons were provided in the report."
+  ],
+  "headline_bn": "ট্রাম্পের পোস্টহিউমাস দয়া: বিলি হলিডে ও জো লুইসকে ক্ষমা",
+  "summary_bn": "অ্যাল জাজিরা জানায়, প্রেসিডেন্ট ট্রাম্প ৬০টির বেশি দয়ার মধ্যে বিলি হলিডে ও জো লুইসকে পোস্টহিউমাস ক্ষমা দিয়েছেন।",
+  "body_bn": [
+   "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প ৬০টির বেশি দয়ার একটি ব্যাচ ঘোষণা করেছেন, যার মধ্যে মৃত জ্যাজ গায়িকা বিলি হলিডে এবং প্রাক্তন হেভিওয়েট চ্যাম্পিয়ন জো লুইসকে পোস্টহিউমাস দয়া অন্তর্ভুক্ত। অ্যাল জাজিরা ইংরেজি এই বিষয়টি রিপোর্ট করেছে।",
+   "হলিডে ও লুইস বহু বছর আগে মারা গেছেন, তবুও প্রেসিডেন্টের দয়া তাদের নামেও প্রদান করা হয়েছে। রিপোর্টে পোস্টহিউমাস দয়ার মানদণ্ড সম্পর্কে অতিরিক্ত কোনো তথ্য দেওয়া হয়নি।"
+  ],
+  "image_prompt": "illustration of a historic microphone and boxing gloves with a presidential seal, symbolic of pardons, no faces or text",
+  "category": "Politics",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/5/why-has-trump-granted-a-posthumous-pardon-to-billie-holiday?traffic_source=rss",
+  "source_title": "Why has Trump granted a posthumous pardon to Billie Holiday?",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/5/why-has-trump-granted-a-posthumous-pardon-to-billie-holiday?traffic_source=rss",
+    "title": "Why has Trump granted a posthumous pardon to Billie Holiday?"
+   }
+  ],
+  "published": "2026-12-05T13:24:16+00:00",
+  "added": "2026-12-05T13:56:26.923671+00:00",
+  "hidden": false
+ },
+ {
+  "id": "f15b3373ebaa",
+  "headline": "Taxpayers May Bear Cost of French Politicians' Misconduct Amid Fiscal Strain",
+  "summary": "France 24 reports that rising deficits and debt are prompting scrutiny over whether the public will fund the misconduct of political leaders.",
+  "body": [
+   "According to France 24, France is confronting a ballooning state deficit and mounting debt, with increasing pressure to curb public spending.",
+   "The financial strain has intensified scrutiny of whether taxpayers will ultimately bear the cost of misconduct by the political elite, raising concerns about accountability and fiscal responsibility. Officials are under growing pressure to rein in public spending as the fiscal gap widens."
+  ],
+  "headline_bn": "ফরাসি রাজনীতিবিদদের দুর্নীতির খরচ ট্যাক্সদাতারা বহন করতে পারেন আর্থিক সংকটে",
+  "summary_bn": "ফ্রান্স ২৪ জানিয়েছে যে বাড়তে থাকা ঘাটতি ও ঋণ ট্যাক্সদাতাদের উপর রাজনৈতিক নেতাদের দুর্নীতির ব্যয় চাপিয়ে দিচ্ছে।",
+  "body_bn": [
+   "ফ্রান্স ২৪ অনুযায়ী, ফ্রান্স বর্তমানে বাড়তে থাকা রাষ্ট্র ঘাটতি এবং ঋণের মুখোমুখি, এবং জন ব্যয় কমানোর জন্য বাড়তি চাপের সম্মুখীন।",
+   "এই আর্থিক চাপে রাজনৈতিক এলিটের দুর্নীতির খরচ শেষ পর্যন্ত ট্যাক্সদাতাদের ওপর পড়বে কিনা তা নিয়ে তীব্র তদন্ত বাড়ছে, যা জবাবদিহিতা ও আর্থিক দায়িত্ব সম্পর্কে উদ্বেগ উত্থাপন করছে। সরকার আর্থিক ফাঁক পূরণের জন্য জন ব্যয় হ্রাসের চাপের মুখে রয়েছে।"
+  ],
+  "image_prompt": "Illustration of a government building with a large debt chart and symbols of taxpayers, showing financial strain",
+  "category": "Politics",
+  "source": "France 24",
+  "source_url": "https://www.france24.com/en/france/20261205-who-pays-when-french-politicians-misbehave",
+  "source_title": "Who pays when French politicians misbehave?",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/france/20261205-who-pays-when-french-politicians-misbehave",
+    "title": "Who pays when French politicians misbehave?"
+   }
+  ],
+  "published": "2026-12-05T13:18:52+00:00",
+  "added": "2026-12-05T13:56:36.290460+00:00",
+  "hidden": false
+ },
+ {
+  "id": "9ea40414df3a",
+  "headline": "Execution of Fort Hood Firing Squad Members Scheduled for Today at 1 PM",
+  "summary": "The death sentences will be carried out at 1 PM local time, with families of victims and some attack survivors possibly attending.",
+  "body": [
+   "The United States will carry out the death sentences of members of a firing squad at Fort Hood today, according to Prothom Alo. The execution is set for 1 p.m. local time. Family members of those killed in the incident, as well as a few survivors of the attack, may be present at the event. No additional details about the case or the individuals involved have been provided."
+  ],
+  "headline_bn": "ফোর্ট হুডের ফায়ারিং স্কোয়াডের মৃত্যুদণ্ড আজ বিকেল ১টায় কার্যকর",
+  "summary_bn": "স্থানীয় সময় বিকেল ১টায় মৃত্যুদণ্ড কার্যকর হবে, মৃতদের পরিবার ও হামলার বেঁচে থাকা কয়েকজন উপস্থিত থাকতে পারেন।",
+  "body_bn": [
+   "প্রথম আলো অনুযায়ী যুক্তরাষ্ট্র আজ ফোর্ট হুডে ফায়ারিং স্কোয়াডের সদস্যদের মৃত্যুদণ্ড কার্যকর করবে। সময় নির্ধারিত হয়েছে স্থানীয় সময় বিকেল একটায়। মৃতদের পরিবার এবং হামলায় বেঁচে থাকা কয়েকজন সম্ভবত অনুষ্ঠানে উপস্থিত থাকবেন। ঘটনাটি বা সংশ্লিষ্ট ব্যক্তিদের সম্পর্কে অতিরিক্ত কোনো তথ্য প্রকাশ করা হয়নি।"
+  ],
+  "image_prompt": "Illustration of a solemn execution scene with a firing squad silhouette and a clock showing 1 PM, no faces or logos",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/world/usa/bjswfwanw6",
+  "source_title": "ফোর্ট হুডে ফায়ারিং স্কোয়াডে নিদালের মৃত্যুদণ্ড কার্যকর হচ্ছে আজ",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/world/usa/bjswfwanw6",
+    "title": "ফোর্ট হুডে ফায়ারিং স্কোয়াডে নিদালের মৃত্যুদণ্ড কার্যকর হচ্ছে আজ"
+   }
+  ],
+  "published": "2026-12-05T13:11:07+00:00",
+  "added": "2026-12-05T13:56:44.464303+00:00",
+  "hidden": false
+ },
+ {
   "id": "c804ff8693c3",
   "headline": "Bangladesh Test Team Reflects on Mixed 2026 Season After Historic Darwin Win",
   "summary": "Prothom Alo reports that Bangladesh’s test side experienced a year of highs and lows, highlighted by a landmark victory in Darwin and a missed century in 2026.",
@@ -18348,250 +18589,5 @@
   "added": "2026-11-10T21:33:39.675446+00:00",
   "hidden": false,
   "image": "data/img/6bc481b81826.jpg"
- },
- {
-  "id": "c5e22111d6b7",
-  "headline": "Exhibition Links Colonialism and Nazism, Sparks Debate Over Historical Comparisons",
-  "summary": "A new exhibition explores ties between colonialism and Nazism, prompting heated debate among historians.",
-  "body": [
-   "A new exhibition is examining connections between European colonialism and the Nazi regime, noting Hitler’s description of Eastern Europe as “Germany’s India.” The display presents artifacts and narratives that trace how imperial ideologies may have informed Nazi policies.",
-   "The exhibition has ignited a contentious debate among historians and the public. Some argue that comparing colonialism with the Holocaust highlights shared mechanisms of domination, while others warn that such parallels risk oversimplifying distinct atrocities. The discussion reflects broader tensions over how history is interpreted."
-  ],
-  "headline_bn": "প্রদর্শনীতে ঔপনিবেশিকতা ও নাৎসিবাদের সম্পর্ক, ঐতিহাসিক তুলনার বিতর্ক তীব্র",
-  "summary_bn": "একটি নতুন প্রদর্শনী ঔপনিবেশিকতা ও নাৎসিবাদের সংযোগ দেখায়, ইতিহাসবিদদের মধ্যে তীব্র আলোচনা উস্কে দেয়।",
-  "body_bn": [
-   "একটি নতুন প্রদর্শনী ঔপনিবেশিকতা এবং নাৎসি শাসনের মধ্যে সংযোগ অনুসন্ধান করে, যেখানে হিটলারের পূর্ব ইউরোপকে “জার্মানির ভারত” বলে উল্লেখ করা হয়েছে। প্রদর্শনীতে ঐতিহাসিক বস্তু ও বর্ণনা দেখানো হয়েছে, যা কীভাবে সাম্রাজ্যবাদী মতাদর্শ নাৎসি নীতিতে প্রভাব ফেলতে পারে তা চিত্রিত করে।",
-   "এই প্রদর্শনী ইতিহাসবিদ ও দর্শকদের মধ্যে তীব্র বিতর্কের কারণ হয়েছে। কিছুজন যুক্তি দেন যে ঔপনিবেশিকতা ও হলোকাস্টের তুলনা শাসনমূলক পদ্ধতির সাদৃশ্য প্রকাশ করে, অন্যদিকে অন্যরা সতর্ক করেন যে এ ধরনের তুলনা পৃথক নিধনকে সরলীকরণ করতে পারে। এই আলোচনা ইতিহাসের ব্যাখ্যার বিস্তৃত উত্তেজনা প্রতিফলিত করে।"
-  ],
-  "image_prompt": "Museum gallery with historical artifacts, maps and displays juxtaposing colonial and Nazi-era items",
-  "category": "World",
-  "source": "DW",
-  "source_url": "https://www.dw.com/en/controversial-kinship-from-colonial-rule-to-the-holocaust/a-79902228?maca=en-rss-en-all-1573-rdf",
-  "source_title": "Controversial kinship: From colonial rule to the Holocaust?",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/controversial-kinship-from-colonial-rule-to-the-holocaust/a-79902228?maca=en-rss-en-all-1573-rdf",
-    "title": "Controversial kinship: From colonial rule to the Holocaust?"
-   }
-  ],
-  "published": "2026-11-10T15:49:00+00:00",
-  "added": "2026-11-10T15:55:29.522444+00:00",
-  "hidden": false,
-  "image": "data/img/c5e22111d6b7.jpg"
- },
- {
-  "id": "95398d0e0f29",
-  "headline": "Polish gunman reportedly researched Norway's 2011 neo‑Nazi attacker, says minister",
-  "summary": "A minister said the Krakow shooter had looked up Anders Breivik, the neo‑Nazi who killed dozens in Norway in 2011.",
-  "body": [
-   "According to Al Jazeera English, a minister disclosed that the suspect behind the recent Krakow shooting had searched for information on Anders Breivik, the Norwegian extremist responsible for a 2011 mass killing. The reference links the Polish attacker to the white supremacist ideology associated with Breivik, though no further details about motive or connections were provided.",
-   "The revelation adds a new dimension to the investigation of the Krakow incident, highlighting the potential influence of past extremist acts on current violent offenders."
-  ],
-  "headline_bn": "পোল্যান্ডের গুলিবিদ নরওয়ের ২০১১ সালের নেয়ো-নাজি হত্যাকারীকে গবেষণা করেছেন, মন্ত্রীর বক্তব্য",
-  "summary_bn": "একজন মন্ত্রী জানান, ক্রাকভের গুলিবিদ অ্যান্ডার্স ব্রেভিকের তথ্য অনুসন্ধান করেছিলেন, যিনি ২০১১ সালে নরওয়েতে বহু মানুষকে হত্যা করেন।",
-  "body_bn": [
-   "আল জাজিরা ইংরেজি অনুসারে, একটি মন্ত্রীর প্রকাশে জানা যায় যে সাম্প্রতিক ক্রাকভ গুলিবিদ নরওয়ের অ্যান্ডার্স ব্রেভিকের তথ্য অনুসন্ধান করেছেন, যিনি ২০১১ সালে নরওয়েতে একাধিক মানুষকে হত্যা করে নোয়া-নাজি আক্রমণ চালিয়েছিলেন। এই তথ্য গুলিবিদের সাদা-সুপ্রিমেসি মতাদর্শের সঙ্গে সম্ভাব্য সংযোগ নির্দেশ করে, যদিও উদ্দেশ্য বা সম্পর্কের অতিরিক্ত কোনো বিবরণ দেওয়া হয়নি।",
-   "এই প্রকাশনা ক্রাকভ ঘটনার তদন্তে নতুন দিক যোগ করে, যা পূর্বের চরমপন্থী হামলার প্রভাব বর্তমান হিংসাত্মক অপরাধীর ওপর থাকতে পারে তা নির্দেশ করে।"
-  ],
-  "image_prompt": "city street at night with police tape, newspaper headlines about a shooting, and a shadowy silhouette, no faces or logos",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/10/polish-gunman-visited-websites-about-norwegian-neo-nazi-serial-killer?traffic_source=rss",
-  "source_title": "Poland gunman fascinated by Norway’s neo-Nazi mass killer Breivik",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/10/polish-gunman-visited-websites-about-norwegian-neo-nazi-serial-killer?traffic_source=rss",
-    "title": "Poland gunman fascinated by Norway’s neo-Nazi mass killer Breivik"
-   }
-  ],
-  "published": "2026-11-10T15:36:49+00:00",
-  "added": "2026-11-10T15:55:36.566675+00:00",
-  "hidden": false
- },
- {
-  "id": "c362fc547f8a",
-  "headline": "Polish justice minister says Krakow shooting suspect fascinated by Breivik",
-  "summary": "A 24‑year‑old Krakow shooting suspect reportedly studied Anders Breivik and other far‑right figures, prompting a political feud in Warsaw, DW reports.",
-  "body": [
-   "Polish authorities identified a 24‑year‑old man as the suspect in a recent shooting in Krakow. The justice minister said the individual had read a large amount of material about Norwegian mass murderer Anders Breivik and other far‑right personalities.",
-   "The revelation has fueled speculation about the suspect’s motives and has ignited a sharp political dispute in Warsaw, according to DW.",
-   "The issue has become a point of contention among Warsaw’s political parties, with opponents accusing each other of exploiting the case for partisan gain."
-  ],
-  "headline_bn": "পোল্যান্ডের বিচার মন্ত্রী বলেন ক্রাকভের গুলিবিদ্ধ সন্দেহভাজন ব্রেভিকের প্রতি মুগ্ধ",
-  "summary_bn": "২৪ বছর বয়সী ক্রাকভের গুলিবিদ্ধ সন্দেহভাজন ব্রেভিক ও ডানপন্থী লেখার প্রতি মুগ্ধ, যা ওয়ারশায় রাজনৈতিক বিবাদ উস্কে দিয়েছে, DW জানায়।",
-  "body_bn": [
-   "পোলিশ কর্তৃপক্ষ ক্রাকভে সাম্প্রতিক গুলিবিদ্ধ ঘটনায় ২৪ বছর বয়সী এক ব্যক্তিকে সন্দেহভাজন হিসেবে চিহ্নিত করেছে। বিচার মন্ত্রী জানান, সন্দেহভাজন নরওয়ের গণহত্যাকারী অ্যান্ডার্স ব্রেভিক এবং অন্যান্য ডানপন্থী ব্যক্তিত্বের ব্যাপক লেখা পড়েছেন।",
-   "এই প্রকাশনা সন্দেহভাজনের প্রেরণা নিয়ে অনুমান বাড়িয়ে তুলেছে এবং DW অনুসারে ওয়ারশায় তীব্র রাজনৈতিক বিবাদের সৃষ্টি করেছে।",
-   "এই বিষয়টি ওয়ারশার রাজনৈতিক দলগুলোর মধ্যে তর্কের কেন্দ্রবিন্দু হয়ে উঠেছে, যেখানে বিরোধীরা একে অপরকে পার্টি স্বার্থে ব্যবহার করার অভিযোগ তুলছে।"
-  ],
-  "image_prompt": "Illustration of a dim city street with newspaper headlines about a shooting and far‑right symbols, no people faces",
-  "category": "Politics",
-  "source": "DW",
-  "source_url": "https://www.dw.com/en/poland-krakow-shooting-suspect-fascinated-by-norwegian-mass-murder-anders-breivik-says-justice-minister/a-79910435?maca=en-rss-en-all-1573-rdf",
-  "source_title": "Poland: Krakow shooting suspect 'fascinated' by Norwegian mass murder Anders Breivik, says justice minister",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/poland-krakow-shooting-suspect-fascinated-by-norwegian-mass-murder-anders-breivik-says-justice-minister/a-79910435?maca=en-rss-en-all-1573-rdf",
-    "title": "Poland: Krakow shooting suspect 'fascinated' by Norwegian mass murder Anders Breivik, says justice minister"
-   }
-  ],
-  "published": "2026-11-10T15:30:00+00:00",
-  "added": "2026-11-10T15:55:46.581985+00:00",
-  "hidden": false
- },
- {
-  "id": "b1331849bdbe",
-  "headline": "Khulna clinic attacked; doctors and nurses give seven‑day ultimatum",
-  "summary": "Prothom Alo says nationalist medical staff staged a rally at Sat Rasta intersection on Tuesday, demanding action after a clinic was attacked.",
-  "body": [
-   "According to Prothom Alo, a hospital‑clinic in Khulna was attacked, prompting the medical personnel to issue a seven‑day ultimatum demanding a response.",
-   "The protest took place on Tuesday at approximately 11:30 a.m. at the Sat Rasta intersection in the city, with participants gathered under the banner of nationalist doctors, nurses, officials and staff.",
-   "The gathering highlighted the concerns of the healthcare workers, who warned that if their demands are not met within the stipulated week, further actions may follow. They called on local authorities to ensure the safety of patients and staff."
-  ],
-  "headline_bn": "খুলনা ক্লিনিকের ওপর হামলা, চিকিৎসক-নার্স দিলেন সাত‑দিনের আলটিমেটাম",
-  "summary_bn": "প্রথম আলো জানায়, জাতীয়তাবাদী চিকিৎসক, নার্স, কর্মকর্তা ও কর্মচারীরা মঙ্গলবার সাত রাস্তা মোড়ে র‍্যালি করে ক্লিনিকের নিরাপত্তা দাবি করেছেন।",
-  "body_bn": [
-   "প্রথম আলো অনুসারে খুলনা শহরের একটি হাসপাতাল‑ক্লিনিকের ওপর হামলা হয়, ফলে চিকিৎসক ও নার্স সাত‑দিনের আলটিমেটাম প্রকাশ করেন।",
-   "র‍্যালি মঙ্গলবার দুপুর ১১:৩০ টার দিকে শহরের সাত রাস্তা মোড়ে অনুষ্ঠিত হয়, যেখানে জাতীয়তাবাদী চিকিৎসক, নার্স, কর্মকর্তা ও কর্মচারীরা ব্যানার তুলে অংশগ্রহণ করেন।",
-   "এই সমাবেশে স্বাস্থ্য কর্মীরা তাদের উদ্বেগ প্রকাশ করেন এবং এক সপ্তাহের মধ্যে চাহিদা পূরণ না হলে অতিরিক্ত পদক্ষেপ নেওয়া হতে পারে বলে সতর্ক করেন। তারা স্থানীয় কর্তৃপক্ষকে রোগী ও কর্মীদের নিরাপত্তা নিশ্চিত করার আহ্বান জানায়।"
-  ],
-  "image_prompt": "Illustration of a hospital building with protest signs and a clock showing 11:30 at a city intersection",
-  "category": "Health",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/district/1at1sxsxj9",
-  "source_title": "খুলনায় হাসপাতাল–ক্লিনিকে হামলা, সাত দিনের আলটিমেটাম দিলেন চিকিৎসক–নার্সরা",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/district/1at1sxsxj9",
-    "title": "খুলনায় হাসপাতাল–ক্লিনিকে হামলা, সাত দিনের আলটিমেটাম দিলেন চিকিৎসক–নার্সরা"
-   }
-  ],
-  "published": "2026-11-10T15:29:35+00:00",
-  "added": "2026-11-10T15:56:00.763633+00:00",
-  "hidden": false
- },
- {
-  "id": "1af921259329",
-  "headline": "Deadly Train Collision in Egypt's al‑Ayyat Sparks Calls for Political Accountability",
-  "summary": "The crash has led to demands for political responsibility and a review of rail upgrades.",
-  "body": [
-   "A train collision in the al‑Ayyat region of Egypt resulted in multiple fatalities, according to Al Jazeera English. The incident has drawn significant attention to safety concerns on the country's rail network.",
-   "In response, officials and observers are urging political accountability and calling for a comprehensive review of planned rail upgrades to prevent future tragedies."
-  ],
-  "headline_bn": "মিশরের আল-আয়্যাতে মারাত্মক রেল দুর্ঘটনা, রাজনৈতিক জবাবদিহিতার দাবি",
-  "summary_bn": "দুর্ঘটনা রাজনৈতিক দায়িত্ব এবং রেল উন্নয়ন পর্যালোচনার আহ্বান তুলেছে।",
-  "body_bn": [
-   "মিশরের আল-আয়্যাতে একটি ট্রেন ধাক্কা মারাত্মকভাবে বহু প্রাণহানি ঘটিয়েছে, আল জাজিরা ইংরেজি রিপোর্ট করেছে। এই ঘটনা দেশের রেল নেটওয়ার্কের নিরাপত্তা উদ্বেগকে তীব্র করেছে।",
-   "এর প্রতিক্রিয়ায়, কর্মকর্তাবৃন্দ ও পর্যবেক্ষকরা রাজনৈতিক জবাবদিহিতা দাবি করছেন এবং ভবিষ্যৎ দুর্ঘটনা রোধে রেল উন্নয়ন পরিকল্পনার ব্যাপক পর্যালোচনা আহ্বান জানাচ্ছেন।"
-  ],
-  "image_prompt": "illustration of a train collision on tracks with smoke and damaged cars, no people, flags, or logos",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/10/deadly-egypt-train-collision-prompts-calls-for-political-accountability?traffic_source=rss",
-  "source_title": "Deadly Egypt train collision prompts calls for political accountability",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/10/deadly-egypt-train-collision-prompts-calls-for-political-accountability?traffic_source=rss",
-    "title": "Deadly Egypt train collision prompts calls for political accountability"
-   }
-  ],
-  "published": "2026-11-10T15:22:17+00:00",
-  "added": "2026-11-10T15:56:07.919917+00:00",
-  "hidden": false
- },
- {
-  "id": "ee2fbbcd8f1f",
-  "headline": "F1 Star Lewis Hamilton Visits Rafah Crossing to Observe Gaza Aid Operations",
-  "summary": "Lewis Hamilton toured the Rafah crossing to see humanitarian aid being delivered to Gaza, Al Jazeera reports.",
-  "body": [
-   "British Formula One driver Lewis Hamilton made a visit to the Rafah crossing in the Gaza Strip, according to Al Jazeera English. The purpose of the trip was to observe the ongoing humanitarian aid efforts being coordinated at the border.",
-   "During the visit, Hamilton observed the delivery of supplies intended for civilians in Gaza, highlighting the significance of the crossing as a conduit for relief assistance. The appearance of the high‑profile athlete drew attention to the challenges faced in moving aid through the area."
-  ],
-  "headline_bn": "এফ১ তারকা লুইস হ্যামিল্টন রাফাহ সীমান্তে গাজা সহায়তা পর্যবেক্ষণ করতে গেছেন",
-  "summary_bn": "আল জাজিরা রিপোর্ট করেছে, লুইস হ্যামিল্টন রাফাহ সীমান্তে গাজায় মানবিক সহায়তা সরবরাহ দেখেছেন।",
-  "body_bn": [
-   "ব্রিটিশ ফর্মুলা ওয়ান ড্রাইভার লুইস হ্যামিল্টন আল জাজিরা ইংলিশের মতে রাফাহ সীমান্তে গাজা স্ট্রিপে সফর করেন। সফরের উদ্দেশ্য ছিল সীমান্তে চলমান মানবিক সহায়তা কার্যক্রম পর্যবেক্ষণ করা।",
-   "ভ্রমণের সময় হ্যামিল্টন গাজার নাগরিকদের জন্য সরবরাহিত সামগ্রীর বিতরণ দেখেন, যা সীমান্তকে সহায়তা প্রবাহের গুরুত্বপূর্ণ পথ হিসেবে তুলে ধরে। তার উপস্থিতি এই এলাকায় সহায়তা পৌঁছানোর চ্যালেঞ্জগুলোর প্রতি দৃষ্টি আকর্ষণ করে।"
-  ],
-  "image_prompt": "Illustration of a border crossing with aid trucks and pallets, showing a road and open gate, no people or logos",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/10/lewis-hamilton-visits-rafah-crossing-to-witness-gaza-aid-efforts?traffic_source=rss",
-  "source_title": "Lewis Hamilton visits Rafah crossing to witness Gaza aid efforts",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/10/lewis-hamilton-visits-rafah-crossing-to-witness-gaza-aid-efforts?traffic_source=rss",
-    "title": "Lewis Hamilton visits Rafah crossing to witness Gaza aid efforts"
-   }
-  ],
-  "published": "2026-11-10T15:21:11+00:00",
-  "added": "2026-11-10T15:56:16.215414+00:00",
-  "hidden": false
- },
- {
-  "id": "e5eb01cfdb56",
-  "headline": "US-Iran Conflict Shows Signs of Diplomatic Revival Amid Domestic Pressures",
-  "summary": "Domestic pressures are reviving stalled US-Iran talks, but analysts warn peace remains fragile.",
-  "body": [
-   "According to Al Jazeera English, growing domestic pressures in the United States and Iran are injecting new momentum into diplomatic negotiations that had previously stalled. The shift is seen as a positive development in the broader context of the ongoing US‑Iran conflict.",
-   "Analysts, however, caution that despite the renewed energy, the prospect of lasting peace remains tenuous and could unravel without sustained commitment."
-  ],
-  "headline_bn": "যুক্তরাষ্ট্র-ইরান সংঘাতের কূটনৈতিক পুনর্জাগরণে দেশীয় চাপ",
-  "summary_bn": "দেশীয় চাপ কূটনৈতিক আলোচনায় নতুন প্রাণ দিচ্ছে, তবে বিশ্লেষকরা শান্তিকে ঝুঁকিতে দেখছেন।",
-  "body_bn": [
-   "আল জাজিরা ইংলিশের মতে, যুক্তরাষ্ট্র ও ইরানে বাড়তে থাকা দেশীয় চাপ পূর্বে থেমে থাকা কূটনৈতিক আলোচনায় নতুন প্রাণ সঞ্চার করছে। এই পরিবর্তন চলমান যুক্তরাষ্ট্র‑ইরান সংঘাতের প্রেক্ষাপটে একটি ইতিবাচক উন্নয়ন হিসেবে দেখা হচ্ছে।",
-   "তবে বিশ্লেষকরা সতর্ক করছেন, পুনর্জাগরণ সত্ত্বেও স্থায়ী শান্তি এখনও ঝুঁকির মধ্যে এবং ধারাবাহিক প্রতিশ্রুতি ছাড়া তা নষ্ট হতে পারে।"
-  ],
-  "image_prompt": "illustration of diplomatic negotiations with US and Iran maps, symbolic peace dove, no faces, flags, logos or text",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/10/positive-momentum-is-the-us-war-on-iran-about-to-end?traffic_source=rss",
-  "source_title": "‘Positive momentum’: Is the US war on Iran about to end?",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/10/positive-momentum-is-the-us-war-on-iran-about-to-end?traffic_source=rss",
-    "title": "‘Positive momentum’: Is the US war on Iran about to end?"
-   }
-  ],
-  "published": "2026-11-10T15:18:32+00:00",
-  "added": "2026-11-10T15:56:23.800826+00:00",
-  "hidden": false
- },
- {
-  "id": "64238d521983",
-  "headline": "Banned Rajshahi Medical College student league leaders beaten, egged, taken into police custody",
-  "summary": "Prothom Alo reports the president and general secretary of the banned Rajshahi Medical College Chhatra League were assaulted, had eggs thrown at them, and were detained by police.",
-  "body": [
-   "According to Prothom Alo, the president and general secretary of the banned Rajshahi Medical College branch of the Chhatra League were subjected to physical assault and had eggs thrown at them.",
-   "Both leaders, identified as Shuvo Kumar Mondal and Nahid Hasan, were subsequently taken into police custody."
-  ],
-  "headline_bn": "নিষিদ্ধ রাজশাহী মেডিকেল কলেজ ছাত্রলীগের দুই নেতা মারধর, ডিম নিক্ষেপ, পুলিশে সোপর্দ",
-  "summary_bn": "প্রথম আলো অনুযায়ী, নিষিদ্ধ ছাত্রলীগের সভাপতি ও সাধারণ সম্পাদককে মারধর ও ডিম নিক্ষেপের পর পুলিশ গ্রেফতার করেছে।",
-  "body_bn": [
-   "প্রথম আলো জানিয়েছে, রাজশাহী মেডিকেল কলেজ শাখার নিষিদ্ধ ছাত্রলীগের সভাপতি ও সাধারণ সম্পাদককে শারীরিক মারধর করা হয় এবং ডিম নিক্ষেপ করা হয়।",
-   "শুভ কুমার মণ্ডল ও নাহিদ হাসান উভয়কে পরে পুলিশে সোপর্দ করা হয়েছে।"
-  ],
-  "image_prompt": "Illustration of police escorting two men while eggs are thrown, on a college campus, with onlookers, no faces or logos",
-  "category": "Politics",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/district/pb1mwa7yvc",
-  "source_title": "নিষিদ্ধ ছাত্রলীগের দুই নেতাকে মারধর-ডিম নিক্ষেপ, পুলিশে সোপর্দ",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/district/pb1mwa7yvc",
-    "title": "নিষিদ্ধ ছাত্রলীগের দুই নেতাকে মারধর-ডিম নিক্ষেপ, পুলিশে সোপর্দ"
-   }
-  ],
-  "published": "2026-11-10T15:12:17+00:00",
-  "added": "2026-11-10T15:57:09.783138+00:00",
-  "hidden": false
  }
 ]
