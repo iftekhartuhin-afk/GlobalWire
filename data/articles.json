@@ -1,5 +1,258 @@
 [
  {
+  "id": "a5b3c0f2ee0a",
+  "headline": "Oxford professor's Iqbal lecture cancelled in Kolkata",
+  "summary": "An Oxford professor scheduled to discuss Pakistan's poet Iqbal in Kolkata was unable to appear, with a CSSSC notice giving no reason.",
+  "body": [
+   "The CSSSC website posted a notice that an Oxford professor, who had been invited to speak on Pakistani poet Allama Iqbal in Kolkata, did not attend the event. The notice did not explain why the lecture was cancelled.",
+   "The cancellation comes after earlier debate over Iqbal and the professor's previous writings, which had generated controversy. No further information has been released."
+  ],
+  "headline_bn": "অক্সফোর্ডের অধ্যাপক ইকবাল‑সংক্রান্ত বক্তৃতা কলকাতায় বাতিল",
+  "summary_bn": "সিএসএসএসসির নোটিশে কোনো কারণ না জানিয়ে ইকবাল‑বক্তৃতা রদ করা হয়েছে।",
+  "body_bn": [
+   "সিএসএসএসসির ওয়েবসাইটে জানানো হয়েছে যে, পাকিস্তানের কবি আল্লামা ইকবাল নিয়ে কলকাতায় বক্তৃতা দিতে আমন্ত্রিত অক্সফোর্ডের একজন অধ্যাপক উপস্থিত হতে পারেননি। নোটিশে বাতিলের কারণ উল্লেখ করা হয়নি।",
+   "বক্তৃতা বাতিলের আগে ইকবাল ও অধ্যাপকের পূর্বের লেখার ওপর বিতর্ক শুরু হওয়ায় বিষয়টি আলোচনায় এসেছে। অতিরিক্ত কোনো তথ্য প্রকাশ করা হয়নি।"
+  ],
+  "image_prompt": "illustration of an empty lecture hall with a podium and a poetry banner, no people, no flags, no logos",
+  "category": "Culture",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/world/india/6e50drj6ci",
+  "source_title": "পাকিস্তানের কবি ইকবালকে নিয়ে কলকাতায় বক্তৃতা দিতে পারলেন না অক্সফোর্ডের অধ্যাপক",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/world/india/6e50drj6ci",
+    "title": "পাকিস্তানের কবি ইকবালকে নিয়ে কলকাতায় বক্তৃতা দিতে পারলেন না অক্সফোর্ডের অধ্যাপক"
+   }
+  ],
+  "published": "2026-12-08T20:47:32+00:00",
+  "added": "2026-12-08T21:09:06.694574+00:00",
+  "hidden": false
+ },
+ {
+  "id": "96de8c8e83b7",
+  "headline": "Zelensky Calls on US to Pressure Russia as Trump Threatens Aid Cuts",
+  "summary": "Ukrainian President Zelensky urged the United States to pressure Moscow to end the war, while former President Trump warned of further reductions in aid to Kyiv.",
+  "body": [
+   "Ukrainian President Volodymyr Zelensky appealed to the United States on Monday, urging Washington to exert pressure on Moscow to bring an end to the conflict in Ukraine, according to France 24.",
+   "At the same time, former U.S. President Donald Trump signaled that his administration could further cut financial assistance to Kyiv, highlighting ongoing tension between the two leaders."
+  ],
+  "headline_bn": "যেলেনস্কি ইউএসকে রাশিয়ার ওপর চাপ দিতে আহ্বান, ট্রাম্প হুমকি দিলো আর্থিক সহায়তা কমানোর",
+  "summary_bn": "ইউক্রেনের প্রেসিডেন্ট জেলেনস্কি যুক্তরাষ্ট্রকে যুদ্ধ শেষের জন্য রাশিয়ার ওপর চাপ দিতে বলছেন, আর ট্রাম্প কিয়েভের সহায়তা আরও কমাতে হুমকি দিয়েছেন।",
+  "body_bn": [
+   "ইউক্রেনের প্রেসিডেন্ট ভ্লাদিমির জেলেনস্কি সোমবার যুক্তরাষ্ট্রকে আহ্বান জানিয়ে রাশিয়ার ওপর চাপ দিয়ে দেশের যুদ্ধ শেষ করার অনুরোধ করেছেন, ফ্রান্স ২৪ প্রতিবেদনের মতে।",
+   "এদিকে, প্রাক্তন মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প কিয়েভের আর্থিক সহায়তা আরও কমিয়ে দিতে পারেন বলে সতর্কতা দিয়েছেন, যা দু'নেতার মধ্যে সম্পর্কের তীব্রতা বাড়িয়ে তুলছে।"
+  ],
+  "image_prompt": "illustration of diplomatic negotiation between Ukraine and United States with symbols of pressure and aid, no faces or logos",
+  "category": "Politics",
+  "source": "France 24",
+  "source_url": "https://www.france24.com/en/ukraine-s-zelensky-urges-us-pressure-on-russia-as-trump-threatens-more-funding-cuts",
+  "source_title": "Ukraine's Zelensky urges US pressure on Russia as Trump threatens more funding cuts",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/ukraine-s-zelensky-urges-us-pressure-on-russia-as-trump-threatens-more-funding-cuts",
+    "title": "Ukraine's Zelensky urges US pressure on Russia as Trump threatens more funding cuts"
+   }
+  ],
+  "published": "2026-12-08T20:40:47+00:00",
+  "added": "2026-12-08T21:09:14.702482+00:00",
+  "hidden": false
+ },
+ {
+  "id": "39957341533b",
+  "headline": "Trump’s apparent lapse on midterm elections fuels cognitive health speculation",
+  "summary": "A video shows the 80‑year‑old former president seeming to forget the recent US midterm results, prompting online debate.",
+  "body": [
+   "Donald Trump, 80, during a recent speech appeared to forget that the United States midterm elections had already taken place. The clip quickly spread online, leading some users to question whether the footage was AI‑generated. France 24 confirmed the video is authentic and noted that Trump had earlier in the same address acknowledged the Republican defeat.",
+   "Observers have not determined whether the remark was a simple slip, a mix‑up between elections, or a genuine memory lapse. Vedika Bahl discussed the uncertainty in the outlet’s “Truth or Fake” segment."
+  ],
+  "headline_bn": "ট্রাম্পের মধ্যমেয়াদী নির্বাচন ভুলে যাওয়া জ্ঞানীয় স্বাস্থ্য নিয়ে উদ্বেগ বাড়াল",
+  "summary_bn": "একটি ভিডিওতে ৮০‑বছর বয়সী প্রাক্তন প্রেসিডেন্টকে সাম্প্রতিক মার্কিন মধ্যমেয়াদী ফলাফল ভুলতে দেখা যায়, যা অনলাইনে বিতর্ক উস্কে দিল।",
+  "body_bn": [
+   "ডোনাল্ড ট্রাম্প, ৮০ বছর বয়সী, সাম্প্রতিক একটি ভাষণে যুক্তরাষ্ট্রের মধ্যমেয়াদী নির্বাচন ইতিমধ্যে শেষ হয়েছে তা ভুলে যাওয়া মতো দেখায়। ক্লিপটি দ্রুত অনলাইনে ছড়িয়ে পড়ে, কিছু ব্যবহারকারী ভিডিওটি এআই‑সৃষ্ট কিনা প্রশ্ন তোলেন। ফ্রান্স ২৪ নিশ্চিত করেছে যে ভিডিওটি আসল এবং উল্লেখ করেছে যে ট্রাম্প একই ভাষণে রিপাবলিকান পরাজয় স্বীকার করেছিলেন।",
+   "পর্যবেক্ষকরা এখনও নির্ধারণ করতে পারেননি মন্তব্যটি কি কেবল একটি ভুল, দুইটি নির্বাচনের গুলিয়ে যাওয়া, নাকি প্রকৃত স্মৃতি হ্রাসের ফল। ভেদিকা বাহল ‘ট্রুথ অর ফেক’ সেগমেন্টে এই অনিশ্চয়তা নিয়ে আলোচনা করেছেন।"
+  ],
+  "image_prompt": "An empty podium with a microphone and a backdrop suggesting a political speech, symbolizing a controversial statement",
+  "category": "Politics",
+  "source": "France 24",
+  "source_url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261208-trump-appears-to-forget-midterm-elections-have-already-happened",
+  "source_title": "Trump appears to forget midterm elections have already happened",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261208-trump-appears-to-forget-midterm-elections-have-already-happened",
+    "title": "Trump appears to forget midterm elections have already happened"
+   }
+  ],
+  "published": "2026-12-08T20:35:29+00:00",
+  "added": "2026-12-08T21:09:23.071490+00:00",
+  "hidden": false
+ },
+ {
+  "id": "e983a6dd15a9",
+  "headline": "Filmmakers label Israeli military's civilian killings in Gaza as “NAZA”",
+  "summary": "Israeli directors Yuval Abraham and Rachel Szor say the term “NAZA”, meaning collateral damage, normalizes civilian deaths in Gaza, NPR reports.",
+  "body": [
+   "Israeli filmmakers Yuval Abraham and Rachel Szor have released a documentary titled “NAZA” that examines the Israeli military’s actions in Gaza. According to NPR World, “NAZA” is an acronym for the Hebrew term for collateral damage, a concept the directors argue has been used to normalize the killing of civilians in the enclave.",
+   "The film argues that labeling civilian deaths as collateral damage desensitizes the public and obscures accountability. The directors hope the documentary will prompt broader discussion about the language used in wartime reporting."
+  ],
+  "headline_bn": "ইসরায়েলি চলচ্চিত্র নির্মাতারা গাজায় বেসামরিক মৃত্যুকে “NAZA” বলে প্রকাশ",
+  "summary_bn": "ইসরায়েলি পরিচালক ইউভাল আব্রাহাম ও র‍্যাচেল সোর “NAZA” শব্দটি বেসামরিক মৃত্যুকে স্বাভাবিক করে তুলছে, NPR জানায়।",
+  "body_bn": [
+   "ইসরায়েলি চলচ্চিত্র নির্মাতা ইউভাল আব্রাহাম ও র‍্যাচেল সোর গাজায় ইসরায়েলি সেনাবাহিনীর কর্মকাণ্ড নিয়ে “NAZA” শীর্ষক একটি ডকুমেন্টারি প্রকাশ করেছেন।",
+   "NPR World অনুযায়ী, “NAZA” হল হিব্রু শব্দের সংক্ষিপ্ত রূপ, যার অর্থ পার্শ্বিক ক্ষতি; পরিচালকরা দাবি করেন এই ধারণা বেসামরিক মৃত্যুকে স্বাভাবিক করে তুলেছে।",
+   "চলচ্চিত্রটি যুক্তি দেয় যে বেসামরিক মৃত্যুকে পার্শ্বিক ক্ষতি হিসেবে লেবেল করা জনমতকে অববোধ করে এবং দায়িত্বহীনতা ঢেকে রাখে। পরিচালকরা আশা করেন এই ডকুমেন্টারি যুদ্ধকালের ভাষা নিয়ে বিস্তৃত আলোচনা উত্সাহিত করবে।"
+  ],
+  "image_prompt": "Illustration of a film camera overlooking a war‑damaged city skyline with smoke, symbolizing documentary coverage of conflict",
+  "category": "World",
+  "source": "NPR World",
+  "source_url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
+  "source_title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
+  "sources": [
+   {
+    "name": "NPR World",
+    "url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
+    "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza"
+   }
+  ],
+  "published": "2026-12-08T20:34:56+00:00",
+  "added": "2026-12-08T21:09:31.294613+00:00",
+  "hidden": false
+ },
+ {
+  "id": "1091bc234f02",
+  "headline": "Carney remains silent on attending Modi rally as Sikh community condemns visit",
+  "summary": "Canada’s Sikh community denounces Prime Minister Modi’s Toronto rally and criticises Finance Minister Carney’s silence as a breach of fundamental rights, according to Al Jazeera English.",
+  "body": [
+   "Al Jazeera English reports that Canada’s Sikh community has voiced strong opposition to Prime Minister Narendra Modi’s rally in Toronto, labeling the visit a violation of fundamental rights. Community leaders have expressed disappointment over the event, calling it contrary to the values they uphold.",
+   "In response, Finance Minister Jerome Carney has not commented on whether he will attend the rally, a silence that the Sikh community describes as a betrayal of basic freedoms and a diplomatic approach that disregards their concerns."
+  ],
+  "headline_bn": "মোডির টরন্টো র্যালিতে অংশগ্রহণে কার্নির নীরবতা, সিখ সম্প্রদায়ের নিন্দা",
+  "summary_bn": "আল জাজিরা ইংলিশের মতে, কানাডার সিখ সম্প্রদায় মোদির সফরকে নিন্দা করে এবং কার্নির নীরবতাকে মৌলিক অধিকার লঙ্ঘন বলে বিবেচনা করেছে।",
+  "body_bn": [
+   "আল জাজিরা ইংলিশের রিপোর্টে জানা যায়, কানাডার সিখ সম্প্রদায় মোদির টরন্টো র্যালিতে অংশগ্রহণের বিষয়ে উদ্বেগ প্রকাশ করেছে। সম্প্রদায়ের নেতারা ভ্রমণকে মানবাধিকার লঙ্ঘন হিসেবে উল্লেখ করে।",
+   "বিনিময়ে, কানাডার ফাইন্যান্স মন্ত্রী যেরোম কার্নি র্যালিতে উপস্থিত হওয়ার প্রশ্নে কোনো মন্তব্য করেননি, যা সিখ সম্প্রদায়ের মতে সরকারের কূটনৈতিক নীতি মৌলিক অধিকারকে ত্যাগ করেছে।"
+  ],
+  "image_prompt": "city rally with crowds and banners, a silhouetted diplomat standing aside, no faces or logos",
+  "category": "Politics",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns?traffic_source=rss",
+  "source_title": "Carney silent on attending Modi’s Toronto rally amid Sikh-Canadian concerns",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns?traffic_source=rss",
+    "title": "Carney silent on attending Modi’s Toronto rally amid Sikh-Canadian concerns"
+   }
+  ],
+  "published": "2026-12-08T20:33:18+00:00",
+  "added": "2026-12-08T21:09:38.703789+00:00",
+  "hidden": false
+ },
+ {
+  "id": "9a6750c3cb52",
+  "headline": "Qatar's Mediation Prospects Questioned After Iran Attacks LNG Carrier",
+  "summary": "Al Jazeera English reports that Iran's attack on a Qatari LNG carrier has prompted analyst Abdulla Al-Otaibi to warn that hardliners are gaining influence, raising doubts about Qatar's mediation role.",
+  "body": [
+   "Iran launched an attack on a liquefied natural gas (LNG) carrier owned by Qatar, according to Al Jazeera English. The incident has heightened regional tensions and placed Qatar's diplomatic initiatives under scrutiny.",
+   "Analyst Abdulla Al-Otaibi said the strike signals a rise in hard‑line influence within the region, suggesting that Qatar's ability to act as a mediator may be compromised.",
+   "The development raises concerns about the future of diplomatic efforts aimed at de‑escalating disputes in the Gulf, as Qatar has previously positioned itself as a neutral facilitator."
+  ],
+  "headline_bn": "ইরানের আক্রমণের পর কাতারের মধ্যস্থতা সম্ভাবনা প্রশ্নবিদ্ধ",
+  "summary_bn": "আল জাজিরা ইংরেজি জানায়, ইরানের কাতারীয় LNG ক্যারিয়ারে আক্রমণ কঠোরপন্থীদের শক্তি বাড়িয়ে তুলেছে, যা কাতারের মধ্যস্থতা ভূমিকা নিয়ে উদ্বেগ বাড়ায়।",
+  "body_bn": [
+   "আল জাজিরা ইংরেজি অনুসারে, ইরান কাতারের মালিকানাধীন একটি লিকুইফাইড ন্যাচারাল গ্যাস (LNG) ক্যারিয়ারে আক্রমণ চালায়। এই ঘটনা আঞ্চলিক উত্তেজনা বাড়িয়ে তুলেছে এবং কাতারের কূটনৈতিক উদ্যোগকে প্রশ্নের মুখে ফেলেছে।",
+   "বিশ্লেষক আবদুল্লা আল‑ওতাইবি বলেন, এই আক্রমণ কঠোরপন্থী শক্তির উত্থানকে নির্দেশ করে, যা কাতারের মধ্যস্থতা ক্ষমতাকে ক্ষতিগ্রস্ত করতে পারে।",
+   "এটি গালফ অঞ্চলের বিরোধ হ্রাসে কাতারের নিরপেক্ষ সুবিধাদাতা ভূমিকা নিয়ে উদ্বেগ সৃষ্টি করে।"
+  ],
+  "image_prompt": "Illustration of a gas carrier ship on water with a distant explosion, showing tension in a maritime setting",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss",
+  "source_title": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss",
+    "title": "Can Qatar still mediate after Iran’s attack on its LNG carrier?"
+   }
+  ],
+  "published": "2026-12-08T20:32:03+00:00",
+  "added": "2026-12-08T21:09:48.506627+00:00",
+  "hidden": false
+ },
+ {
+  "id": "5a9da4e50d42",
+  "headline": "Hezbollah Calls for Nationwide Strike Over Seized Explosives Case",
+  "summary": "Hezbollah urges a Wednesday general strike, citing a court case on seized explosives and a government crackdown.",
+  "body": [
+   "According to Al Jazeera English, Hezbollah announced a call for a nationwide strike on Wednesday after a criminal court case involving explosives seized from the group. The militant organization said the case reflects a broader government crackdown that threatens its existence.",
+   "France 24 reported that the call follows President Joseph Aoun’s statement that there is “no going back” on the court decision, prompting further street protests by Hezbollah supporters."
+  ],
+  "headline_bn": "হেজবোল্লাহা বিস্ফোরক মামলার প্রতিক্রিয়ায় জাতীয় ধর্মঘটের আহ্বান",
+  "summary_bn": "হেজবোল্লাহা বুধবারের সাধারণ ধর্মঘটের দাবি জানিয়েছে, আদালতের সিদ্ধান্ত ও সরকারী দমনকে লক্ষ্য করে।",
+  "body_bn": [
+   "আল জাজিরা ইংলিশের মতে, হেজবোল্লাহা একটি জাতীয় ধর্মঘটের আহ্বান জানিয়েছে, যা বুধবার অনুষ্ঠিত হবে, কারণ একটি ফৌজদারি আদালতে গ্রেফতারকৃত হেজবোল্লাহার বিস্ফোরক নিয়ে মামলা চলছে। সংগঠনটি দাবি করে যে এই মামলা সরকারী দমনকে প্রতিফলিত করে, যা তার অস্তিত্বকে হুমকি দেয়।",
+   "ফ্রান্স ২৪ রিপোর্ট করেছে যে এই আহ্বানটি প্রেসিডেন্ট জোসেফ আউনের “কোনো ফিরে যাওয়া নেই” মন্তব্যের পর এসেছে, যা আদালতের সিদ্ধান্তে অটল থাকার ইঙ্গিত দেয় এবং হেজবোল্লাহা সমর্থকদের আরও রাস্তায় প্রতিবাদে চালিত করেছে।"
+  ],
+  "image_prompt": "Illustration of crowds gathering in streets with protest signs and empty streets, representing a nationwide strike, no faces or logos",
+  "category": "Politics",
+  "source": "Al Jazeera English, France 24",
+  "source_url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
+  "source_title": "Hezbollah urges nationwide strike in Lebanon over explosives case",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
+    "title": "Hezbollah urges nationwide strike in Lebanon over explosives case"
+   },
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/middle-east/20261208-hezbollah-calls-for-nationwide-strike-as-president-aoun-vows-to-pursue-explosives-case",
+    "title": "Hezbollah calls for nationwide strike as President Aoun vows to pursue explosives case"
+   }
+  ],
+  "published": "2026-12-08T20:29:18+00:00",
+  "added": "2026-12-08T21:08:51.382419+00:00",
+  "hidden": false
+ },
+ {
+  "id": "c1c0853f82bc",
+  "headline": "Germany’s far‑right AfD leads Saxony‑Anhalt, first state rule since WWII",
+  "summary": "For the first time since the Nazi era, the Alternative for Germany party secured the governorship of Saxony‑Anhalt, prompting the chancellor to call it a profound turning point.",
+  "body": [
+   "According to Al Jazeera English and NPR World, the Alternative for Germany (AfD) party’s Ulrich Siegmund has been elected governor of Saxony‑Anhalt, marking the first time a far‑right party has taken power in a German state since the fall of Nazi Germany.",
+   "Germany’s chancellor described the development as a \"profound turning point,\" underscoring its significance for the nation’s political landscape."
+  ],
+  "headline_bn": "জার্মানির ফার‑রাইট আফডি স্যাক্সনি‑আনহাল্টে শাসন, দ্বিতীয় বিশ্বযুদ্ধের পর প্রথমবার",
+  "summary_bn": "নাজি যুগের পর প্রথমবার, আল্টারনেটিভ ফর জার্মানি পার্টি স্যাক্সনি‑আনহাল্টের গভার্নর পদে জয়ী, চ্যান্সেলর এটিকে গভীর পরিবর্তন বলে উল্লেখ করেছেন।",
+  "body_bn": [
+   "আল জাজিরা ইংলিশ এবং এনপিআর ওয়ার্ল্ডের মতে, আল্টারনেটিভ ফর জার্মানি (AfD) পার্টির উলরিখ সিগমুন্ড স্যাক্সনি‑আনহাল্টের গভর্নর হিসেবে নির্বাচিত হয়েছেন, যা নাজি জার্মানির পর প্রথমবারের মতো একটি ফার‑রাইট দল একটি জার্মান রাজ্যে শাসন করে।",
+   "জার্মানির চ্যান্সেলর এই ঘটনাকে \"গভীর পরিবর্তন\" হিসেবে উল্লেখ করেছেন, যা দেশের রাজনৈতিক দৃশ্যপটে গুরুত্বপূর্ণ প্রভাব ফেলতে পারে।"
+  ],
+  "image_prompt": "illustration of a German state parliament building with a far‑right party emblem, no faces, flags, or text",
+  "category": "Politics",
+  "source": "Al Jazeera English, NPR World",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss",
+  "source_title": "Germany’s far-right AfD takes power in a state, a first since WWII",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss",
+    "title": "Germany’s far-right AfD takes power in a state, a first since WWII"
+   },
+   {
+    "name": "NPR World",
+    "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+    "title": "A far-right party will lead a German state for the first time since the Nazi era"
+   }
+  ],
+  "published": "2026-12-08T18:21:33+00:00",
+  "added": "2026-12-08T21:08:59.529953+00:00",
+  "hidden": false
+ },
+ {
   "id": "510098533439",
   "headline": "India's Foreign Secretary Says Government Unaware of Sheikh Hasina's Return Plans",
   "summary": "Bikram Mishra told a parliamentary committee that New Delhi has no information on any plan by Bangladesh's prime minister to come back.",
@@ -18320,247 +18573,6 @@
   ],
   "published": "2026-11-13T07:55:01+00:00",
   "added": "2026-11-13T08:17:32.438065+00:00",
-  "hidden": false
- },
- {
-  "id": "5f7df267401f",
-  "headline": "Friday’s Cultural Line‑up in the Capital Features Drama, Music and Stand‑up Comedy",
-  "summary": "Prothom Alo reports a variety of performances in the capital on Friday, highlighted by stand‑up comedy.",
-  "body": [
-   "According to Prothom Alo, the capital hosts a range of cultural events on Friday, including theatrical productions and musical performances. The schedule reflects a lively weekend program aimed at offering entertainment options for residents and visitors alike.",
-   "The week’s standout attraction is a stand‑up comedy show, positioned as the special highlight among the diverse offerings scheduled for the day."
-  ],
-  "headline_bn": "শুক্রবার রাজধানীতে নাটক, গান ও স্ট্যান্ড‑আপ কমেডি",
-  "summary_bn": "প্রথম আলো অনুযায়ী, রাজধানীতে শুক্রবার নানা অনুষ্ঠান, বিশেষ আকর্ষণ স্ট্যান্ড‑আপ কমেডি।",
-  "body_bn": [
-   "প্রথম আলোর মতে, রাজধানীতে শুক্রবার নাটক ও গানের মতো বিভিন্ন সাংস্কৃতিক অনুষ্ঠান অনুষ্ঠিত হচ্ছে। এই অনুষ্ঠানগুলো শহরের বাসিন্দা ও দর্শকদের জন্য একটি প্রাণবন্ত সপ্তাহান্তের পরিবেশ তৈরি করছে।",
-   "সপ্তাহের বিশেষ আকর্ষণ হিসেবে স্ট্যান্ড‑আপ কমেডি শোটি উল্লেখ করা হয়েছে, যা অন্যান্য অনুষ্ঠানের মধ্যে প্রধান হাইলাইট হিসেবে উপস্থাপিত হয়েছে।"
-  ],
-  "image_prompt": "Illustration of a city square stage with microphones, musical instruments and a comedy spotlight, showing diverse cultural performances",
-  "category": "Culture",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/entertainment/mrochsq4jg",
-  "source_title": "ছুটির দিনে রাজধানীতে কী দেখবেন",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/entertainment/mrochsq4jg",
-    "title": "ছুটির দিনে রাজধানীতে কী দেখবেন"
-   }
-  ],
-  "published": "2026-11-13T01:00:00+00:00",
-  "added": "2026-11-13T01:15:49.113050+00:00",
-  "hidden": false,
-  "image": "data/img/5f7df267401f.jpg"
- },
- {
-  "id": "fa38c0f743a3",
-  "headline": "Humayun Ahmed's childhood travels linked to father's job",
-  "summary": "Prothom Alo reports that Foyzur Rahman's job as a baddali caused Humayun Ahmed's family to move frequently during his youth.",
-  "body": [
-   "According to Prothom Alo, Humayun Ahmed’s early years were marked by frequent relocations because his father, Foyzur Rahman, worked as a baddali. The nature of the job required the family to shift from one place to another, shaping Ahmed’s childhood environment.",
-   "The writer’s autobiographical works later reflect these itinerant experiences, with scattered recollections of the moves appearing throughout his memoirs."
-  ],
-  "headline_bn": "হুমায়ূন আহমেদের শৈশবের ঘুরে বেড়ানো, বাবার চাকরির প্রভাব",
-  "summary_bn": "প্রথম আলো জানায়, ফয়জুর রহমানের বদলি চাকরি হুমায়ূন আহমেদের পরিবারকে শৈশবে ঘুরে বেড়াতে বাধ্য করে।",
-  "body_bn": [
-   "প্রথম আলো অনুসারে, হুমায়ূন আহমেদের শৈশব তার বাবার বদলি কাজের কারণে ধারাবাহিক স্থানান্তরের সঙ্গে যুক্ত ছিল। এই কাজের স্বভাবের ফলে পরিবারটি এক স্থান থেকে অন্য স্থানে ঘুরে বেড়াতো, যা তার প্রারম্ভিক জীবনে প্রভাব ফেলেছিল।",
-   "লেখকের আত্মজীবনীমূলক বইগুলোতে এই ঘুরে বেড়ানোর স্মৃতিগুলো ছড়িয়ে ছিটিয়ে দেখা যায়, যা তার জীবনের এই দিককে তুলে ধরে।"
-  ],
-  "image_prompt": "illustration of a child traveling with a family in a rural setting, a driver with a vehicle, scattered books nearby, no faces or logos",
-  "category": "Culture",
-  "source": "Prothom Alo",
-  "source_url": "https://www.kishoralo.com/feature/97nr6u7pys",
-  "source_title": "বাবার সঙ্গে হুমায়ূন আহমেদের স্মৃতি",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.kishoralo.com/feature/97nr6u7pys",
-    "title": "বাবার সঙ্গে হুমায়ূন আহমেদের স্মৃতি"
-   }
-  ],
-  "published": "2026-11-13T01:00:00+00:00",
-  "added": "2026-11-13T01:15:56.400053+00:00",
-  "hidden": false
- },
- {
-  "id": "e2b3a60d14a6",
-  "headline": "New York judge rejects FIFA's bid to block UEFA evidence collection",
-  "summary": "A New York judge dismissed FIFA's attempt to shield its president as UEFA seeks evidence of wrongdoing, DW reports.",
-  "body": [
-   "A federal judge in New York has dismissed FIFA's effort to prevent UEFA from gathering evidence related to its president, Gianni Infantino. The ruling removes a legal obstacle that FIFA had raised to shield the official from investigation.",
-   "UEFA is pursuing the evidence collection as part of its inquiry into possible misconduct by Infantino. The decision, reported by DW, underscores the court's stance on allowing the investigation to proceed.",
-   "The dismissal means UEFA can continue its evidence‑gathering efforts without FIFA's legal interference, potentially advancing the probe into Infantino's actions."
-  ],
-  "headline_bn": "নিউ ইয়র্কের বিচারক ইউইফা-র প্রমাণ সংগ্রহে ফিফার বাধা প্রত্যাখ্যান",
-  "summary_bn": "ডব্লিউ অনুযায়ী, নিউ ইয়র্কের বিচারক ফিফার আইনের চ্যালেঞ্জ বাতিল করে ইউইফা-কে ইন্টারফ্যান্টো সম্পর্কিত প্রমাণ সংগ্রহে অনুমতি দিয়েছেন।",
-  "body_bn": [
-   "নিউ ইয়র্কের একটি ফেডারেল বিচারক ফিফার প্রচেষ্টা বাতিল করেছেন, যাতে ইউইফা গিয়ানি ইন্টারফ্যান্টো-র বিরুদ্ধে প্রমাণ সংগ্রহ করতে না পারে। এই রায় ফিফার আইনি বাধা সরিয়ে দেয়, যা প্রেসিডেন্টকে তদন্ত থেকে রক্ষা করতে চেয়েছিল।",
-   "ইউইফা ইন্টারফ্যান্টো-র সম্ভাব্য দোষারোপের তদন্তের অংশ হিসেবে প্রমাণ সংগ্রহ চালিয়ে যাচ্ছে। ডব্লিউ রিপোর্ট করেছে যে, আদালত এই তদন্তকে বাধা না দিয়ে এগিয়ে যাওয়ার অনুমতি দিয়েছে।",
-   "এই রায়ের ফলে ইউইফা ফিফার আইনি হস্তক্ষেপ ছাড়াই তার প্রমাণ সংগ্রহ চালিয়ে যেতে পারবে, যা ইন্টারফ্যান্টো-র কর্মকাণ্ডের উপর আরও স্পষ্টতা আনতে পারে।"
-  ],
-  "image_prompt": "Illustration of a courtroom with soccer symbols and legal documents, no faces or logos",
-  "category": "Sports",
-  "source": "DW",
-  "source_url": "https://www.dw.com/en/fifa-loses-bid-to-block-uefa-evidence-gathering-against-infantino/a-79935807?maca=en-rss-en-all-1573-rdf",
-  "source_title": "FIFA loses bid to block UEFA evidence gathering against Infantino",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/fifa-loses-bid-to-block-uefa-evidence-gathering-against-infantino/a-79935807?maca=en-rss-en-all-1573-rdf",
-    "title": "FIFA loses bid to block UEFA evidence gathering against Infantino"
-   }
-  ],
-  "published": "2026-11-13T00:02:00+00:00",
-  "added": "2026-11-13T01:16:05.854545+00:00",
-  "hidden": false
- },
- {
-  "id": "5d21b1e6d150",
-  "headline": "Trump says Gulf allies urged pause in Iran strikes",
-  "summary": "At the White House, Trump said Gulf countries asked him to hold off further attacks on Iran, Al Jazeera reports.",
-  "body": [
-   "Speaking at the White House, President Donald Trump told reporters that Gulf nations had requested a pause in any additional strikes against Iran. The comment was reported by Al Jazeera English."
-  ],
-  "headline_bn": "ট্রাম্প বলেছেন গাল্ফ দেশগুলো ইরানের আক্রমণ থামাতে বলেছে",
-  "summary_bn": "হোয়াইট হাউসে ট্রাম্প গাল্ফ দেশগুলোর ইরানের অতিরিক্ত আক্রমণ বন্ধের অনুরোধ উল্লেখ করেছেন, আল জাজিরা জানায়।",
-  "body_bn": [
-   "হোয়াইট হাউসে কথা বলার সময় প্রেসিডেন্ট ডোনাল্ড ট্রাম্প জানান গাল্ফ দেশগুলো ইরানের বিরুদ্ধে আরও কোনো আক্রমণ না করার জন্য বিরতি চাইছিল। আল জাজিরা ইংলিশ এই তথ্য প্রকাশ করেছে।"
-  ],
-  "image_prompt": "illustration of diplomatic discussion in a conference room with maps and documents, no faces",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/liveblog/2026/11/13/iran-war-live-riyadh-china-discuss-houthis-as-group-claims-aramco-attacks?traffic_source=rss",
-  "source_title": "Iran war live: Trump says Gulf allies urged pause in Iran strikes",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/11/13/iran-war-live-riyadh-china-discuss-houthis-as-group-claims-aramco-attacks?traffic_source=rss",
-    "title": "Iran war live: Trump says Gulf allies urged pause in Iran strikes"
-   }
-  ],
-  "published": "2026-11-13T00:00:26+00:00",
-  "added": "2026-11-13T01:16:12.780178+00:00",
-  "hidden": false
- },
- {
-  "id": "d2e11db3e954",
-  "headline": "Houthis resume drone attacks on Saudi Arabia as UN sanctions are extended",
-  "summary": "Saudi-led coalition says it shot down several suspected Houthi drones aimed at oil and military sites, while the UN Security Council prolongs sanctions on the group.",
-  "body": [
-   "According to Al Jazeera English, Yemen's Houthi movement has renewed strikes against Saudi Arabia, launching a flurry of drones that the Saudi-led coalition intercepted.",
-   "The drones were reported to target oil and military infrastructure, and the United Nations Security Council has extended sanctions on the Houthis."
-  ],
-  "headline_bn": "হৌতি গোষ্ঠী পুনরায় সৌদি আরবে ড্রোন আক্রমণ, ইউএন নিষেধাজ্ঞা বাড়াল",
-  "summary_bn": "সৌদি-নেতৃত্বাধীন জোট বলেছে, হৌতি ড্রোনগুলো তেল ও সামরিক স্থাপনা লক্ষ্য করেছিল; meanwhile, জাতিসংঘ নিরাপত্তা পরিষদ গোষ্ঠীর উপর নিষেধাজ্ঞা বাড়িয়েছে।",
-  "body_bn": [
-   "Al Jazeera English অনুযায়ী, ইয়েমেনের হৌতি গোষ্ঠী সৌদি আরবের বিরুদ্ধে নতুন আক্রমণ চালু করেছে, যেখানে জোটের বাহিনী সন্দেহজনক হৌতি ড্রোনের একাধিক পালা আটক করেছে।",
-   "ড্রোনগুলো তেল ও সামরিক অবকাঠামোকে লক্ষ্য করেছিল, এবং জাতিসংঘ নিরাপত্তা পরিষদ হৌতি গোষ্ঠীর উপর নিষেধাজ্ঞা বাড়িয়ে দিয়েছে।"
-  ],
-  "image_prompt": "Illustration of drones over oil and military facilities with interception icons, no people, flags, logos, or text",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/12/yemens-houthis-renew-strikes-on-saudi-arabia-as-unsc-extends-sanctions?traffic_source=rss",
-  "source_title": "Yemen’s Houthis renew strikes on Saudi Arabia as UNSC extends sanctions",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/12/yemens-houthis-renew-strikes-on-saudi-arabia-as-unsc-extends-sanctions?traffic_source=rss",
-    "title": "Yemen’s Houthis renew strikes on Saudi Arabia as UNSC extends sanctions"
-   }
-  ],
-  "published": "2026-11-12T23:52:38+00:00",
-  "added": "2026-11-13T01:16:21.467798+00:00",
-  "hidden": false
- },
- {
-  "id": "df8154f62aa5",
-  "headline": "Russian Court Sentences Rights Lawyer to 12 Years for Treason",
-  "summary": "A Russian court sentenced a rights lawyer to 12 years in prison on treason charges, alleging she passed security information to Ukraine.",
-  "body": [
-   "A Russian court has handed down a 12‑year prison term to a lawyer known for defending human‑rights cases, convicting her of treason. The judgment reflects the prosecution's claim that she transmitted security‑related details to Ukrainian authorities.",
-   "The defence argues that the information in question was not classified, contesting the treason allegation and maintaining that no secret material was shared."
-  ],
-  "headline_bn": "রাশিয়ার আদালত মানবাধিকার আইনজীবীকে ১২ বছর জেলদণ্ডে দণ্ডিত করেছে",
-  "summary_bn": "একজন রাশিয়ান মানবাধিকার আইনজীবীকে ত্রাসদোষে ১২ বছরের কারাদণ্ড দেওয়া হয়েছে, অভিযোগে তিনি ইউক্রেনে নিরাপত্তা তথ্য শেয়ার করেছেন।",
-  "body_bn": [
-   "রাশিয়ার আদালত মানবাধিকার মামলায় জড়িত এক আইনজীবীকে ত্রাসদোষে দোষী সাব্যস্ত করে ১২ বছরের কারাদণ্ড প্রদান করেছে। প্রসিকিউশন দাবি করে তিনি ইউক্রেনীয় কর্তৃপক্ষকে নিরাপত্তা সংক্রান্ত তথ্য পাঠিয়েছেন।",
-   "অভিযুক্তের আইনজীবীরা যুক্তি দেন যে উক্ত তথ্য গোপনীয় নয় এবং ত্রাসের অভিযোগ ভিত্তিহীন, কারণ কোনো গোপন তথ্য শেয়ার করা হয়নি।"
-  ],
-  "image_prompt": "illustration of a courtroom with a judge's bench, legal documents and a gavel, no faces or logos",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/12/russian-court-jails-rights-lawyer-for-12-years-on-treason-charge?traffic_source=rss",
-  "source_title": "Russian court jails rights lawyer for 12 years on treason charge",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/12/russian-court-jails-rights-lawyer-for-12-years-on-treason-charge?traffic_source=rss",
-    "title": "Russian court jails rights lawyer for 12 years on treason charge"
-   }
-  ],
-  "published": "2026-11-12T23:18:50+00:00",
-  "added": "2026-11-13T01:16:29.134146+00:00",
-  "hidden": false
- },
- {
-  "id": "710214022f76",
-  "headline": "Eight dead, including two children, after Brooklyn building collapse",
-  "summary": "A residential building in Brooklyn collapsed into a nearby construction site, killing eight people, including two children, as firefighters ended the search on Thursday, authorities investigate.",
-  "body": [
-   "A residential building in Brooklyn collapsed into an adjacent construction site on Wednesday, killing eight people, including two children, according to France 24. The sudden failure sent debris onto the neighboring site, prompting an immediate emergency response. Rescue teams faced unstable conditions as they cleared the site.",
-   "Firefighters worked through the night searching the rubble and declared the operation concluded on Thursday. The search involved hours of careful excavation, but no additional survivors were found. Authorities have opened an investigation into the cause of the collapse."
-  ],
-  "headline_bn": "ব্রুকলিনে ভবন ধসে আটজন নিহত, দুই শিশু সহ",
-  "summary_bn": "ব্রুকলিনের একটি আবাসিক ভবন পার্শ্ববর্তী নির্মাণ সাইটে ধসে আটজন নিহত, দুই শিশুও অন্তর্ভুক্ত, অগ্নিনির্বাপকরা সন্ধ্যা শেষ করে তদন্ত শুরু।",
-  "body_bn": [
-   "ব্রুকলিনে একটি আবাসিক ভবন বুধবার পার্শ্ববর্তী নির্মাণ সাইটে ধসে আটজন নিহত হয়েছেন, যার মধ্যে দুই শিশুও অন্তর্ভুক্ত, ফ্রান্স ২৪ অনুযায়ী। হঠাৎ ধসের ফলে ধ্বংসাবশেষ পাশের সাইটে পড়ে তৎক্ষণাৎ জরুরি সাড়া দেওয়া হয়। উদ্ধার দলগুলো সাইট পরিষ্কারে অস্থিতিশীল পরিস্থিতির মুখোমুখি হয়।",
-   "অগ্নিনির্বাপকরা রাতভর ধ্বংসাবশেষের মধ্যে অনুসন্ধান চালিয়ে বৃহস্পতিবার অপারেশন শেষ ঘোষণা করেন। অনুসন্ধানে সতর্কভাবে বহু ঘণ্টা খনন করা হয়, তবে অতিরিক্ত কোনো বেঁচে থাকা পাওয়া যায়নি। কর্তৃপক্ষ ধসের কারণ তদন্তের জন্য তদন্ত শুরু করেছে।"
-  ],
-  "image_prompt": "Illustration of a collapsed residential building beside a construction site with emergency workers and rubble",
-  "category": "World",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/americas/20261112-eight-killed-including-two-children-in-new-york-building-collapse",
-  "source_title": "Eight killed, including two children, in New York building collapse",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/americas/20261112-eight-killed-including-two-children-in-new-york-building-collapse",
-    "title": "Eight killed, including two children, in New York building collapse"
-   }
-  ],
-  "published": "2026-11-12T22:58:23+00:00",
-  "added": "2026-11-13T01:16:38.455156+00:00",
-  "hidden": false
- },
- {
-  "id": "086093dcba5c",
-  "headline": "Russia employs illegal tactics in hybrid warfare, Europe unlikely to mirror, says expert",
-  "summary": "France 24 reports an expert warning that Russia’s use of illegal and unethical methods in hybrid warfare aims to boost its power while Europe refrains from similar tactics.",
-  "body": [
-   "Concerns are growing across Europe that recent hoax threats and cyber attacks may be part of a broader hybrid warfare campaign. France 24’s Sharon Gaffney interviewed Elisabeth Braw, a senior fellow with the Atlantic Council’s Transatlantic Security Initiative, about these developments.",
-   "Braw said Russia’s objective is to increase its power at the expense of European countries, and the easiest way to do so is to wage a continuous “dirty war” using illegal and unethical means, because Russia knows Europe will not respond with the same tactics."
-  ],
-  "headline_bn": "রাশিয়া অবৈধ পদ্ধতিতে হাইব্রিড যুদ্ধ চালাচ্ছে, ইউরোপ একই পথে যাবে না, বিশেষজ্ঞের মন্তব্য",
-  "summary_bn": "ফ্রান্স ২৪ রিপোর্ট করেছে, এক বিশেষজ্ঞের মতে রাশিয়া অবৈধ ও অনৈতিক পদ্ধতিতে হাইব্রিড যুদ্ধ চালিয়ে ইউরোপের শক্তি বৃদ্ধি করছে, তবে ইউরোপ একই পদ্ধতি ব্যবহার করবে না।",
-  "body_bn": [
-   "ইউরোপ জুড়ে সাম্প্রতিক হোয়াক হুমকি এবং সাইবার আক্রমণকে বৃহত্তর হাইব্রিড যুদ্ধের অংশ হিসেবে দেখা নিয়ে উদ্বেগ বাড়ছে। ফ্রান্স ২৪‑এর শারন গ্যাফনি এটলান্টিক কাউন্সিলের ট্রান্সঅ্যাটলান্টিক সিকিউরিটি ইনিশিয়েটিভের সিনিয়র ফেলো এলিজাবেথ ব্রাউকে সাক্ষাৎকার নিয়েছেন।",
-   "ব্রাউ বলেন রাশিয়ার লক্ষ্য ইউরোপীয় দেশগুলোর ক্ষতির মাধ্যমে তার শক্তি বৃদ্ধি করা, এবং এর সর্বোচ্চ উপায় হল অবৈধ ও অনৈতিক পদ্ধতিতে ধারাবাহিক “ময়লা যুদ্ধ” চালানো, কারণ রাশিয়া জানে ইউরোপ একই পদ্ধতি ব্যবহার করবে না।"
-  ],
-  "image_prompt": "A stylized map of Europe with digital network lines and abstract symbols of cyber attacks, representing hybrid warfare, no faces or logos",
-  "category": "World",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/tv-shows/a-propos/20261112-russia-using-illegal-and-unethical-means-knows-europe-won-t-use-same-means-back-expert-says",
-  "source_title": "Russia using 'illegal and unethical means, knows Europe won't use same means back', expert says",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/tv-shows/a-propos/20261112-russia-using-illegal-and-unethical-means-knows-europe-won-t-use-same-means-back-expert-says",
-    "title": "Russia using 'illegal and unethical means, knows Europe won't use same means back', expert says"
-   }
-  ],
-  "published": "2026-11-12T22:19:34+00:00",
-  "added": "2026-11-13T01:16:46.850812+00:00",
   "hidden": false
  }
 ]
