@@ -1,5 +1,249 @@
 [
  {
+  "id": "6d6355fb378f",
+  "headline": "Nipah Virus Outbreak Claims Five Lives in Southern India",
+  "summary": "Authorities suspect contaminated alcohol at a gathering as the source, Al Jazeera reports.",
+  "body": [
+   "An outbreak of Nipah virus in southern India has resulted in the deaths of five individuals, as reported by Al Jazeera English. The fatalities were confirmed in the same region, where the virus is known to cause severe illness.",
+   "Local health authorities have indicated that the cluster of cases may be linked to consumption of a contaminated alcoholic drink at a recent gathering. Officials are investigating the source of the contamination and have warned that similar exposures could pose a risk to public health."
+  ],
+  "headline_bn": "দক্ষিণ ভারতের নিপাহ ভাইরাস সংক্রমণে পাঁচজনের মৃত্যু",
+  "summary_bn": "অধিকাংশের মতে, মদ্যপ পানীয়ের দূষণই সংক্রমণের কারণ, আল জাজিরা জানায়।",
+  "body_bn": [
+   "দক্ষিণ ভারতের নিপাহ ভাইরাস সংক্রমণে পাঁচজনের মৃত্যু হয়েছে, আল জাজিরা ইংরেজি জানায়। একই অঞ্চলে রোগের তীব্রতা সম্পর্কে তথ্য পাওয়া গেছে।",
+   "স্থানীয় স্বাস্থ্য কর্তৃপক্ষের মতে, এই সংক্রমণটি একটি সমাবেশে পান করা দূষিত মদ্যপ পানীয়ের সঙ্গে যুক্ত হতে পারে। তারা দূষণের উৎস তদন্ত করছে এবং অনুরূপ সংস্পর্শে জনস্বাস্থ্যের ঝুঁকি বাড়তে পারে বলে সতর্ক করেছে।"
+  ],
+  "image_prompt": "Illustration of virus particles near a glass of alcoholic drink with warning symbols",
+  "category": "Health",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
+  "source_title": "Nipah virus outbreak kills five people in southern India",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
+    "title": "Nipah virus outbreak kills five people in southern India"
+   }
+  ],
+  "published": "2026-12-09T19:48:54+00:00",
+  "added": "2026-12-09T19:54:07.560378+00:00",
+  "hidden": false
+ },
+ {
+  "id": "1ebd08a58a81",
+  "headline": "Student Rights Council protests airspace violation at Dhaka University",
+  "summary": "Leaders demand Bangladesh‑India ties be based on equality, fairness and mutual respect, urging state‑to‑state relations over party links.",
+  "body": [
+   "Student Rights Council organized a demonstration at Dhaka University to protest what it described as a violation of Bangladesh's airspace. The protest was aimed at drawing attention to the issue and calling for a response from authorities.",
+   "Council leaders said the relationship between Bangladesh and India must rest on equality, fairness and mutual respect. They urged that ties be built directly between the two states rather than through political parties, emphasizing a state‑to‑state approach."
+  ],
+  "headline_bn": "ঢাকা বিশ্ববিদ্যালয়ে ছাত্র অধিকার পরিষদ আকাশসীমা লঙ্ঘনের প্রতিবাদে র্যালি",
+  "summary_bn": "নেতারা দাবি করছেন বাংলাদেশ‑ভারত সম্পর্ক সমতা, ন্যায্যতা ও পারস্পরিক মর্যাদার ভিত্তিতে, রাজনৈতিক দলের পরিবর্তে রাষ্ট্র‑থেকে‑রাষ্ট্র সংযোগ স্থাপন করতে।",
+  "body_bn": [
+   "ছাত্র অধিকার পরিষদ ঢাকা বিশ্ববিদ্যালয়ে একটি প্রতিবাদ র্যালি আয়োজন করে, যা তারা বাংলাদেশের আকাশসীমা লঙ্ঘন হিসেবে উল্লেখ করেছে। এই প্রতিবাদে বিষয়টি উত্থাপন ও কর্তৃপক্ষের সাড়া চাওয়া হয়েছে।",
+   "পরিষদের নেতারা বলেন, বাংলাদেশ‑ভারত সম্পর্ক সমতা, ন্যায্যতা ও পারস্পরিক মর্যাদার উপর ভিত্তি করে গড়ে উঠতে হবে। তারা রাজনৈতিক দলের মাধ্যমে নয়, সরাসরি রাষ্ট্র‑থেকে‑রাষ্ট্র সংযোগ স্থাপনকে গুরুত্ব দিতে আহ্বান জানিয়েছে।"
+  ],
+  "image_prompt": "Illustration of a university campus with students holding placards protesting an airspace violation, abstract symbols of equality and diplomatic dialogue",
+  "category": "Politics",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/pxfoc91ogm",
+  "source_title": "বাংলাদেশের আকাশসীমা লঙ্ঘনের প্রতিবাদে ঢাকা বিশ্ববিদ্যালয়ে ছাত্র অধিকার পরিষদের বিক্ষোভ",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/pxfoc91ogm",
+    "title": "বাংলাদেশের আকাশসীমা লঙ্ঘনের প্রতিবাদে ঢাকা বিশ্ববিদ্যালয়ে ছাত্র অধিকার পরিষদের বিক্ষোভ"
+   }
+  ],
+  "published": "2026-12-09T19:41:38+00:00",
+  "added": "2026-12-09T19:54:15.038550+00:00",
+  "hidden": false
+ },
+ {
+  "id": "c61286beeae7",
+  "headline": "Palestinian veteran Manal al‑Tamimi says first Intifada still guides resistance",
+  "summary": "Manal al‑Tamimi reflects on her participation in the first Intifada and its lasting influence on Palestinian resistance, according to Al Jazeera English.",
+  "body": [
+   "Manal al‑Tamimi, a Palestinian who was involved in the first Intifada, speaks about her personal role in the uprising and how it shaped her outlook on resistance.",
+   "She emphasizes that the experience continues to inform contemporary Palestinian resistance, suggesting that the spirit of the original movement remains a guiding force today."
+  ],
+  "headline_bn": "প্রথম ইন্তিফাদা এখনও পথ দেখায়, বলেন ফিলিস্তিনি প্রবীণ মানাল আল‑তামিমি",
+  "summary_bn": "মানাল আল‑তামিমি প্রথম ইন্তিফাদায় তার অংশগ্রহণ এবং ফিলিস্তিনি প্রতিরোধে তার স্থায়ী প্রভাব নিয়ে আল জাজিরা ইংলিশের সঙ্গে কথা বলেছেন।",
+  "body_bn": [
+   "মানাল আল‑তামিমি, যিনি প্রথম ইন্তিফাদায় অংশগ্রহণ করেছিলেন, তার ব্যক্তিগত ভূমিকা এবং তা কীভাবে তার প্রতিরোধের দৃষ্টিভঙ্গি গড়ে তুলেছে তা ব্যাখ্যা করেছেন।",
+   "তিনি জোর দিয়ে বলেছেন যে ঐ অভিজ্ঞতা আজকের ফিলিস্তিনি প্রতিরোধকে এখনও প্রভাবিত করে, এবং মূল আন্দোলনের আত্মা এখনও পথনির্দেশক হিসেবে কাজ করছে।"
+  ],
+  "image_prompt": "Illustration of a historic street protest with banners and crowds, symbolizing early Palestinian resistance",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/features/2026/12/9/we-havent-lost-our-compass-yet-a-palestinian-remembers-the-first-intifada?traffic_source=rss",
+  "source_title": "‘We haven’t lost our compass’: A Palestinian remembers the first Intifada",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/features/2026/12/9/we-havent-lost-our-compass-yet-a-palestinian-remembers-the-first-intifada?traffic_source=rss",
+    "title": "‘We haven’t lost our compass’: A Palestinian remembers the first Intifada"
+   }
+  ],
+  "published": "2026-12-09T19:40:20+00:00",
+  "added": "2026-12-09T19:54:22.321222+00:00",
+  "hidden": false
+ },
+ {
+  "id": "cf8bbbd3b6d9",
+  "headline": "Rubio urges Zelenskyy to show US gratitude after Trump criticism",
+  "summary": "US Secretary of State Marco Rubio called Zelenskyy's criticism of Trump ungrateful, urging gratitude to the United States.",
+  "body": [
+   "According to Al Jazeera English, US Secretary of State Marco Rubio said Ukrainian President Volodymyr Zelenskyy's criticism of former President Donald Trump was ungrateful and urged the Ukrainian leader to show gratitude to the United States. Rubio's remarks followed Zelenskyy's public criticism of Trump. The exchange highlights diplomatic friction between Washington and Kyiv, with the US official emphasizing the need for appreciation of American support."
+  ],
+  "headline_bn": "রুবিও জেলেনস্কিকে ট্রাম্পের সমালোচনার পরে মার্কিন কৃতজ্ঞতা দেখাতে আহ্বান জানালেন",
+  "summary_bn": "মার্কো রুবিও জেলেনস্কির ট্রাম্পের সমালোচনাকে অমর্যাদাপূর্ণ বলে যুক্তরাষ্ট্রের প্রতি কৃতজ্ঞতা প্রকাশের পরামর্শ দিলেন।",
+  "body_bn": [
+   "আল জাজিরা ইংলিশের মতে, মার্কিন যুক্তরাষ্ট্রের সেক্রেটারি অব স্টেট মার্কো রুবিও জেলেনস্কি (ভলোদিমির জেলেনস্কি) এর ডোনাল্ড ট্রাম্পের সমালোচনাকে অমর্যাদাপূর্ণ বলে উল্লেখ করে ইউক্রেনের প্রেসিডেন্টকে যুক্তরাষ্ট্রের প্রতি কৃতজ্ঞতা প্রকাশ করতে আহ্বান জানিয়েছেন। রুবিওর এই মন্তব্য জেলেনস্কির ট্রাম্পের সমালোচনার পর প্রকাশিত হয়। এই বিনিময় ওয়াশিংটন ও কিয়েভের মধ্যে কূটনৈতিক উত্তেজনা নির্দেশ করে, যেখানে যুক্তরাষ্ট্রের কর্মকর্তা আমেরিকান সমর্থনের প্রশংসা করার গুরুত্ব তুলে ধরেছেন।"
+  ],
+  "image_prompt": "Illustration of diplomatic discussion between officials in a conference room, with flags blurred in background",
+  "category": "Politics",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/rubio-urges-zelenskyy-to-show-us-gratitude-after-trump-remarks?traffic_source=rss",
+  "source_title": "Rubio urges Zelenskyy to show US ‘gratitude’ after Trump remarks",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/rubio-urges-zelenskyy-to-show-us-gratitude-after-trump-remarks?traffic_source=rss",
+    "title": "Rubio urges Zelenskyy to show US ‘gratitude’ after Trump remarks"
+   }
+  ],
+  "published": "2026-12-09T19:33:19+00:00",
+  "added": "2026-12-09T19:54:29.915087+00:00",
+  "hidden": false
+ },
+ {
+  "id": "2433edae650a",
+  "headline": "Former Police Officer Questions Witness in July Uttara Murder Case",
+  "summary": "Ex‑Additional Superintendent Mirza Salauddin interrogated witness Naeemur Rahman in the trial over the July killing of 11 people in Uttara, including Mughd.",
+  "body": [
+   "According to Prothom Alo, the former Additional Police Superintendent Mirza Salauddin questioned Naeemur Rahman, a key witness in the case concerning the July public uprising in Uttara. The investigation concerns the killing of eleven individuals, among them the figure known as Mughd, during the unrest. The questioning forms part of the ongoing legal process to establish the circumstances of the murders."
+  ],
+  "headline_bn": "প্রাক্তন পুলিশ কর্মকর্তা জিজ্ঞাসা করলেন জুলাই উত্তরা হত্যার সাক্ষীকে",
+  "summary_bn": "মির্জা সালাউদ্দিন প্রাক্তন অতিরিক্ত সুপারইন্টেন্ডেন্ট নাঈমুর রহমানকে জিজ্ঞাসা করেন, যেখানে জুলাই উত্তরা এলাকায় ১১ জনের মধ্যে শহীদ মুগ্ধসহ নিহতদের মামলা চলছে।",
+  "body_bn": [
+   "প্রোথোম আলো অনুযায়ী, প্রাক্তন অতিরিক্ত পুলিশ সুপারইন্টেন্ডেন্ট মির্জা সালাউদ্দিন নাঈমুর রহমানকে, যিনি জুলাই গণ-অভ্যুত্থানের সময় উত্তরা এলাকায় ১১ জনের মধ্যে শহীদ মুগ্ধসহ নিহতদের মামলার সাক্ষী, জিজ্ঞাসা করেছেন। এই জিজ্ঞাসা চলমান আইনি প্রক্রিয়ার অংশ, যা হত্যাকাণ্ডের প্রকৃতি ও দায়িত্ব নির্ধারণের লক্ষ্যে পরিচালিত হচ্ছে।"
+  ],
+  "image_prompt": "Illustration of a former police officer questioning a witness in a courtroom setting, with documents and a gavel, no faces",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/fvl6tb2zgj",
+  "source_title": "জুলাই শহীদ মুগ্ধ হত্যা মামলার সাক্ষীকে জেরা করলেন আসামি সাবেক পুলিশ কর্মকর্তা",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/fvl6tb2zgj",
+    "title": "জুলাই শহীদ মুগ্ধ হত্যা মামলার সাক্ষীকে জেরা করলেন আসামি সাবেক পুলিশ কর্মকর্তা"
+   }
+  ],
+  "published": "2026-12-09T19:31:31+00:00",
+  "added": "2026-12-09T19:54:37.871143+00:00",
+  "hidden": false
+ },
+ {
+  "id": "cd9f11a686bd",
+  "headline": "Israel may remove Smotrich’s West Bank settlement authority",
+  "summary": "Al Jazeera English reports that abolishing Smotrich’s settlement administration would transfer West Bank control to Israel’s Defence Ministry.",
+  "body": [
+   "Israel is reportedly considering the removal of Finance Minister Bezalel Smotrich’s authority over settlement affairs in the occupied West Bank, according to Al Jazeera English.",
+   "If the settlement administration is abolished, the responsibility for the territory would be transferred to the Defence Ministry, shifting control from a civilian official to the military establishment.",
+   "The proposed change would place the occupied West Bank under the Defence Ministry’s jurisdiction, consolidating military oversight of settlement policy. The Defence Ministry would assume the functions previously handled by Smotrich’s settlement administration."
+  ],
+  "headline_bn": "ইসরায়েল স্মোত্রিচের পশ্চিম তীর বসতি ক্ষমতা বাতিল করতে পারে",
+  "summary_bn": "আল জাজিরা ইংলিশের মতে, স্মোত্রিচের বসতি প্রশাসন শেষ হলে পশ্চিম তীরের নিয়ন্ত্রণ প্রতিরক্ষা মন্ত্রণালয়ে যাবে।",
+  "body_bn": [
+   "আল জাজিরা ইংলিশের মতে, ইসরায়েল সরকার অর্থ মন্ত্রী বেজালেল স্মোত্রিচের পশ্চিম তীরের বসতি বিষয়ক ক্ষমতা বাতিল করার কথা বিবেচনা করছে।",
+   "যদি বসতি প্রশাসন শেষ করা হয়, তবে ওই অঞ্চলের দায়িত্ব প্রতিরক্ষা মন্ত্রণালয়ে হস্তান্তর হবে, যা নাগরিক কর্মকর্তার পরিবর্তে সামরিক প্রতিষ্ঠানের নিয়ন্ত্রণে স্থানান্তর নির্দেশ করে।",
+   "প্রস্তাবিত পরিবর্তনটি পশ্চিম তীরকে প্রতিরক্ষা মন্ত্রণালয়ের অধীনে নিয়ে যাবে, যা বসতি নীতির সামরিক তত্ত্বাবধানকে একত্রিত করবে। প্রতিরক্ষা মন্ত্রণালয় স্মোত্রিচের বসতি প্রশাসনের পূর্বে পরিচালিত কার্যাবলী গ্রহণ করবে।"
+  ],
+  "image_prompt": "Illustration showing a West Bank map with a government building labeled 'settlement administration' being replaced by a 'Defence Ministry' icon, no people or logos",
+  "category": "Politics",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/9/israel-may-strip-smotrichs-west-bank-settlement-powers-whats-next?traffic_source=rss",
+  "source_title": "Israel may strip Smotrich’s West Bank settlement powers; what’s next?",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/9/israel-may-strip-smotrichs-west-bank-settlement-powers-whats-next?traffic_source=rss",
+    "title": "Israel may strip Smotrich’s West Bank settlement powers; what’s next?"
+   }
+  ],
+  "published": "2026-12-09T19:28:05+00:00",
+  "added": "2026-12-09T19:54:47.264146+00:00",
+  "hidden": false
+ },
+ {
+  "id": "4e604c6ab001",
+  "headline": "Anti-corruption bodies weakened in nine months, says Jamayat Amir",
+  "summary": "Prothom Alo reports Jamayat Amir claims democratic institutions have weakened, while Shafiqul Rahman warns citizens suffer from unchecked land grabs and nepotism.",
+  "body": [
+   "According to Prothom Alo, Jamayat Amir stated that anti-corruption and democratic institutions have become weak during the government's nine‑month tenure.",
+   "Shafiqul Rahman added that the lack of effective action against land grabbing, occupation and nepotism has made everyday life unbearable for citizens."
+  ],
+  "headline_bn": "সরকারের ৯ মাসে দুর্নীতিবিরোধী ও গণতান্ত্রিক প্রতিষ্ঠান দুর্বল, জামায়াত আমির",
+  "summary_bn": "প্রথম আলোতে প্রকাশিত প্রতিবেদনে জামায়াত আমিরের মন্তব্যে বলা হয়েছে প্রতিষ্ঠানগুলো দুর্বল, শফিকুর রহমানের মতে চাঁদাবাজি ও স্বজনপ্রীতি নাগরিকদের জীবন কঠিন করে তুলেছে।",
+  "body_bn": [
+   "প্রথম আলোর রিপোর্টে উল্লেখ করা হয়েছে যে জামায়াত আমির সরকারে নেয়া নয় মাসের সময়ে দুর্নীতিবিরোধী ও গণতান্ত্রিক প্রতিষ্ঠানগুলো দুর্বল হয়ে গেছে বলে দাবি করেছেন।",
+   "শফিকুর রহমানের মন্তব্যে বলা হয়েছে চাঁদাবাজি, দখল ও স্বজনপ্রীতি প্রতিরোধে কার্যকর ব্যবস্থা না থাকায় নাগরিকদের জীবন দুর্বিষহ হয়ে উঠেছে।"
+  ],
+  "image_prompt": "Illustration of a city scene showing neglected public institutions and citizens facing hardship, with symbolic broken scales and empty offices",
+  "category": "Politics",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/politics/v4l8zqang4",
+  "source_title": "সরকারের ৯ মাসে দুর্নীতিবিরোধী ও গণতান্ত্রিক প্রতিষ্ঠানগুলো দুর্বল হয়েছে: জামায়াত আমির",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/politics/v4l8zqang4",
+    "title": "সরকারের ৯ মাসে দুর্নীতিবিরোধী ও গণতান্ত্রিক প্রতিষ্ঠানগুলো দুর্বল হয়েছে: জামায়াত আমির"
+   }
+  ],
+  "published": "2026-12-09T19:21:48+00:00",
+  "added": "2026-12-09T19:54:55.925453+00:00",
+  "hidden": false
+ },
+ {
+  "id": "d0bfe66eaa86",
+  "headline": "Ulrich Siegmund Becomes Germany’s First AfD Premier in Saxony-Anhalt",
+  "summary": "Ulrich Siegmund's appointment marks the first time the AfD has secured a state premier role, signaling a shift in Germany’s political landscape.",
+  "body": [
+   "According to France 24, Ulrich Siegmund has taken office as the premier of Saxony-Anhalt, becoming the first Alternative for Germany (AfD) politician to hold such a position in the eastern state. The appointment represents a historic first for Germany, giving the AfD real political power at the state level.",
+   "DW notes that Siegmund will now seek to change the course of Saxony-Anhalt, while the broader commentary from France 24 suggests that Germany’s political centre is losing ground as parties on the margins gain influence."
+  ],
+  "headline_bn": "উলরিখ সিগমুন্ড স্যাক্সনি-আনহাল্টে জার্মানির প্রথম আফডি প্রধানমন্ত্রীর পদে অধিষ্ঠিত",
+  "summary_bn": "সিগমুন্ডের নিয়োগ জার্মানির রাজনৈতিক দৃশ্যপটে পরিবর্তন আনে, কারণ এটি আফডির প্রথম রাজ্য প্রধানমন্ত্রীর পদ",
+  "body_bn": [
+   "ফ্রান্স ২৪ অনুযায়ী, উলরিখ সিগমুন্ড স্যাক্সনি-আনহাল্টের প্রধানমন্ত্রীর পদ গ্রহণ করেছেন, যা পূর্ব জার্মানির এই রাজ্যে আফডি (বিকল্প জার্মানি) প্রথমবারের মতো শীর্ষ পদে পৌঁছেছে। এই ঐতিহাসিক পদগ্রহণ জার্মানিতে আফডিকে রাজ্য পর্যায়ে বাস্তব রাজনৈতিক ক্ষমতা প্রদান করে।",
+   "ডব্লিউ অনুযায়ী, সিগমুন্ড এখন স্যাক্সনি-আনহাল্টের পথ পরিবর্তনের লক্ষ্য রাখবেন, আর ফ্রান্স ২৪ উল্লেখ করেছে যে জার্মানির কেন্দ্রীয় রাজনৈতিক শক্তি দুর্বল হয়ে পার্শ্ববর্তী দলগুলো বাড়ছে।"
+  ],
+  "image_prompt": "Illustration of a state parliament building with symbols of political shift, showing an empty chair labeled 'Premier' and AfD emblem abstractly represented",
+  "category": "Politics",
+  "source": "France 24, DW",
+  "source_url": "https://www.france24.com/en/video/20261209-afd-takes-power-in-saxony-anhalt",
+  "source_title": "AfD takes power in Saxony-Anhalt",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/video/20261209-afd-takes-power-in-saxony-anhalt",
+    "title": "AfD takes power in Saxony-Anhalt"
+   },
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/who-is-ulrich-siegmund-germany-s-first-afd-premier/a-80164823?maca=en-rss-en-all-1573-rdf",
+    "title": "Who is Ulrich Siegmund, Germany's first AfD premier?"
+   }
+  ],
+  "published": "2026-12-09T16:44:31+00:00",
+  "added": "2026-12-09T19:53:58.709277+00:00",
+  "hidden": false,
+  "image": "data/img/d0bfe66eaa86.jpg"
+ },
+ {
   "id": "5bed9bdb60a8",
   "headline": "Cyclone Kaani expected to intensify into severe storm over Indian Ocean",
   "summary": "DW reports that Cyclone Kaani is strengthening over the Indian Ocean with winds of 110‑120 kph and may become a severe cyclonic storm.",
@@ -18329,253 +18573,6 @@
   ],
   "published": "2026-11-13T20:32:42+00:00",
   "added": "2026-11-13T22:18:57.897798+00:00",
-  "hidden": false
- },
- {
-  "id": "b06303284909",
-  "headline": "Russia threatens legal action against Canada and Germany over ice‑hockey exclusion",
-  "summary": "Two weeks after a CAS ruling to readmit Russia to international ice hockey, Moscow says it may sue Canada and Germany, the tournament hosts, over their exclusion.",
-  "body": [
-   "The Court of Arbitration for Sport ordered the International Ice Hockey Federation to readmit Russia to international competition. According to DW, two weeks later a concrete plan to implement the ruling has not been reached.",
-   "Moscow has warned that it may pursue legal proceedings against Canada and Germany, the countries hosting the upcoming tournaments, over the continued exclusion of Russian teams. The threat underscores the growing tension between the federation’s hosts and the Russian federation as they seek a resolution."
-  ],
-  "headline_bn": "রাশিয়া কানাডা ও জার্মানির বিরুদ্ধে আইস হকি বাদের মামলা হুমকি",
-  "summary_bn": "CAS-এর রাশিয়া পুনঃসংযোজনের আদেশের দুই সপ্তাহ পর, মস্কো কানাডা ও জার্মানির বিরুদ্ধে আইনি পদক্ষেপের সতর্কতা জানিয়েছে।",
-  "body_bn": [
-   "আন্তর্জাতিক আইস হকি ফেডারেশনকে রাশিয়া পুনরায় আন্তর্জাতিক প্রতিযোগিতায় অন্তর্ভুক্ত করার আদেশ দিয়েছিল কোর্ট অফ আরবিট্রেশন ফর স্পোর্টস। DW অনুযায়ী, দুই সপ্তাহের মধ্যে এই আদেশ কার্যকর করার কোনো স্পষ্ট পরিকল্পনা এখনো নির্ধারিত হয়নি।",
-   "মস্কো জানিয়েছে যে কানাডা ও জার্মানি, যেগুলি আসন্ন টুর্নামেন্টের আয়োজক, তাদের বিরুদ্ধে রাশিয়ান দলগুলোর বাদের বিষয়টি নিয়ে আইনি মামলা দায়ের করতে পারে। এই হুমকি হোস্ট দেশ ও রাশিয়ান ফেডারেশনের মধ্যে উত্তেজনা বাড়িয়ে তুলছে।"
-  ],
-  "image_prompt": "Ice hockey arena with broken trophy and legal documents scattered on the ice",
-  "category": "Sports",
-  "source": "DW",
-  "source_url": "https://www.dw.com/en/ice-hockey-russia-threatens-against-canada-and-germany-over-exclusion-from-tournaments/a-79942676?maca=en-rss-en-all-1573-rdf",
-  "source_title": "Ice hockey: Russia threatens against Canada and Germany over exclusion from tournaments",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/ice-hockey-russia-threatens-against-canada-and-germany-over-exclusion-from-tournaments/a-79942676?maca=en-rss-en-all-1573-rdf",
-    "title": "Ice hockey: Russia threatens against Canada and Germany over exclusion from tournaments"
-   }
-  ],
-  "published": "2026-11-13T16:02:00+00:00",
-  "added": "2026-11-13T16:36:25.318366+00:00",
-  "hidden": false,
-  "image": "data/img/b06303284909.jpg"
- },
- {
-  "id": "9fdfc1088b36",
-  "headline": "Truck and Bus Collision in Assam Leaves At Least 24 Dead",
-  "summary": "A crash in India's Assam state killed at least 24 people, including children and the bus driver, with fatalities expected to increase.",
-  "body": [
-   "A truck collided with a passenger bus in Assam state, India, killing at least 24 people, officials said. The crash claimed the lives of several children and the bus driver.",
-   "Officials indicated that the final toll remains uncertain. Local authorities confirmed that the death count could increase as additional victims are identified.",
-   "The incident was reported by Al Jazeera English, which noted the expected rise in fatalities.",
-   "Children were among those killed, officials confirmed. The bus driver was also among the deceased, officials added."
-  ],
-  "headline_bn": "আসামের ট্রাক ও বাস ধাক্কা, কমপক্ষে ২৪ জন নিহত",
-  "summary_bn": "আসাম রাজ্যে একটি দুর্ঘটনায় ২৪ জন মারা গেছেন, যার মধ্যে শিশুরা এবং বাস চালকও অন্তর্ভুক্ত, মৃত্যুর সংখ্যা বাড়তে পারে।",
-  "body_bn": [
-   "ভারতে আসাম রাজ্যে একটি ট্রাক এবং যাত্রী বাসের ধাক্কা ঘটায় কমপক্ষে ২৪ জনের মৃত্যু হয়েছে, কর্মকর্তারা জানিয়েছেন। এই দুর্ঘটনায় কয়েকজন শিশু এবং বাস চালকও নিহত হয়েছেন।",
-   "স্থানীয় কর্তৃপক্ষ জানিয়েছেন যে, অতিরিক্ত শিকারের শনাক্তকরণের সঙ্গে সঙ্গে মৃত্যুর সংখ্যা বাড়তে পারে। শেষ সংখ্যা এখনও অনিশ্চিত রয়েছে।",
-   "আল জাজিরা ইংলিশ এই ঘটনার প্রতিবেদন করেছে এবং মৃত্যুর সংখ্যা বাড়ার সম্ভাবনা উল্লেখ করেছে।",
-   "শিশুদের মৃত্যুর বিষয়টি কর্মকর্তারা নিশ্চিত করেছেন। বাস চালকও নিহতদের মধ্যে ছিলেন, কর্মকর্তারা যোগ করেন।"
-  ],
-  "image_prompt": "illustration of a truck colliding with a bus on a road, showing wreckage and emergency lights, no people, flags, logos or text",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/13/truck-and-bus-crash-in-indias-assam-state-kills-at-least-24-people?traffic_source=rss",
-  "source_title": "Truck and bus crash in India’s Assam state kills at least 24 people",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/13/truck-and-bus-crash-in-indias-assam-state-kills-at-least-24-people?traffic_source=rss",
-    "title": "Truck and bus crash in India’s Assam state kills at least 24 people"
-   }
-  ],
-  "published": "2026-11-13T16:01:45+00:00",
-  "added": "2026-11-13T16:36:36.190746+00:00",
-  "hidden": false
- },
- {
-  "id": "299b2ce00057",
-  "headline": "World Cup Qualifier Ends After 17 Seconds in Chile’s ‘Ghost Match’",
-  "summary": "A 1973 World Cup qualifying game in Santiago was halted after just 17 seconds, becoming known as the ‘Ghost Match’, according to Prothom Alo.",
-  "body": [
-   "On 21 November 1973, a World Cup qualifying match held in Santiago, Chile, was abruptly stopped after only 17 seconds of play. The incident has entered football lore as the “Ghost Match”, a term used to describe its eerie brevity.",
-   "Prothom Alo reports that the match remains one of the sport’s most unusual occurrences, though the specific reason for the sudden termination is not detailed in the available notes."
-  ],
-  "headline_bn": "চিলিতে ১৭ সেকেন্ডে শেষ হওয়া বিশ্বকাপ বাছাই ম্যাচকে ‘ভুতুড়ে ম্যাচ’ বলা হয়",
-  "summary_bn": "১৯৭৩ সালের ২১ নভেম্বর সান্তিয়াগোতে অনুষ্ঠিত বিশ্বকাপ বাছাই ম্যাচটি মাত্র ১৭ সেকেন্ডে থেমে যায়, যা ‘ভুতুড়ে ম্যাচ’ নামে পরিচিত।",
-  "body_bn": [
-   "২১ নভেম্বর ১৯৭৩-এ চিলির সান্তিয়াগোতে অনুষ্ঠিত বিশ্বকাপ বাছাই ম্যাচটি মাত্র ১৭ সেকেন্ডের পরই আকস্মিকভাবে বন্ধ হয়ে যায়। এই ঘটনা ফুটবল ইতিহাসে ‘ভুতুড়ে ম্যাচ’ নামে পরিচিত।",
-   "প্রথম আলো জানায় যে, এই ম্যাচটি ক্রীড়া জগতের অন্যতম অদ্ভুত ঘটনা হিসেবে স্বীকৃত, যদিও কেন এত দ্রুত শেষ হয়েছে তা নোটে উল্লেখ নেই।"
-  ],
-  "image_prompt": "An empty football stadium with a ghostly ball halted moments after kickoff, no players visible",
-  "category": "Sports",
-  "source": "Prothom Alo",
-  "source_url": "https://www.bondhushava.com/sports/sf8r2ufnsy",
-  "source_title": "কেন ১৭ সেকেন্ডেই শেষ হয়েছিল বিশ্বকাপ বাছাইয়ের একটি ফুটবল ম্যাচ",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.bondhushava.com/sports/sf8r2ufnsy",
-    "title": "কেন ১৭ সেকেন্ডেই শেষ হয়েছিল বিশ্বকাপ বাছাইয়ের একটি ফুটবল ম্যাচ"
-   }
-  ],
-  "published": "2026-11-13T16:00:00+00:00",
-  "added": "2026-11-13T16:36:44.292608+00:00",
-  "hidden": false
- },
- {
-  "id": "21bdae75bfbf",
-  "headline": "UN শরণার্থী প্রধান বারহাম সালি হুদানে যুদ্ধকে 'লজ্জাজনক' বলে সমাধান দাবি",
-  "summary": "ফ্রান্স ২৪-এ সাক্ষাৎকারে তিনি যুদ্ধ শেষ ও রাজনৈতিক সমাধানের আহ্বান জানিয়েছেন।",
-  "body": [
-   "UN শরণার্থী প্রধান বারহাম সালি হুদানে চলমান যুদ্ধকে \"লজ্জাজনক\" বলে বর্ণনা করে, রাজনৈতিক সমাধানের প্রয়োজনীয়তা তুলে ধরেছেন, ফ্রান্স ২৪-এ সাক্ষাৎকারে। তিনি আন্তর্জাতিক সম্প্রদায়কে সংঘাত শেষ করার আহ্বান জানান।",
-   "তিনি উল্লেখ করেন যে বাধ্যতামূলক স্থানান্তর রেকর্ড উচ্চতায় পৌঁছেছে এবং সাম্প্রতিক তহবিল কাটছাঁট দরিদ্রদের ওপর প্রভাব ফেলছে। তিনি বলেন দক্ষতা সীমাবদ্ধ এবং শরণার্থী সিস্টেমের অখণ্ডতা রক্ষা করা জরুরি।"
-  ],
-  "headline_bn": "UN শরণার্থী প্রধান বারহাম সালি হুদানে যুদ্ধকে 'লজ্জাজনক' বলে সমাধান দাবি",
-  "summary_bn": "ফ্রান্স ২৪-এ সাক্ষাৎকারে তিনি যুদ্ধ শেষ ও রাজনৈতিক সমাধানের আহ্বান জানিয়েছেন।",
-  "body_bn": [
-   "UN শরণার্থী প্রধান বারহাম সালি হুদানে চলমান যুদ্ধকে \"লজ্জাজনক\" বলে বর্ণনা করে, রাজনৈতিক সমাধানের প্রয়োজনীয়তা তুলে ধরেছেন, ফ্রান্স ২৪-এ সাক্ষাৎকারে। তিনি আন্তর্জাতিক সম্প্রদায়কে সংঘাত শেষ করার আহ্বান জানান।",
-   "তিনি উল্লেখ করেন যে বাধ্যতামূলক স্থানান্তর রেকর্ড উচ্চতায় পৌঁছেছে এবং সাম্প্রতিক তহবিল কাটছাঁট দরিদ্রদের ওপর প্রভাব ফেলছে। তিনি বলেন দক্ষতা সীমাবদ্ধ এবং শরণার্থী সিস্টেমের অখণ্ডতা রক্ষা করা জরুরি।"
-  ],
-  "image_prompt": "Illustration of displaced families and refugees under tents with a backdrop of a war-torn landscape, symbolizing humanitarian crisis",
-  "category": "World",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/tv-shows/t%C3%AAte-%C3%A0-t%C3%AAte/20261113-un-refugee-chief-barham-salih-slams-shameful-war-in-sudan-urges-political-solution",
-  "source_title": "UN refugee chief Barham Salih slams 'shameful' war in Sudan, urges 'political solution'",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/tv-shows/t%C3%AAte-%C3%A0-t%C3%AAte/20261113-un-refugee-chief-barham-salih-slams-shameful-war-in-sudan-urges-political-solution",
-    "title": "UN refugee chief Barham Salih slams 'shameful' war in Sudan, urges 'political solution'"
-   }
-  ],
-  "published": "2026-11-13T15:56:30+00:00",
-  "added": "2026-11-13T16:36:54.297410+00:00",
-  "hidden": false
- },
- {
-  "id": "c8b0e8ab75eb",
-  "headline": "France urges EU Commission to review Algeria's breach of association pact",
-  "summary": "France 24 says Paris will ask the European Commission to examine Algeria's failure to meet its EU association agreement obligations.",
-  "body": [
-   "France announced on Friday that it will request the European Commission to assess Algeria's non‑compliance with the EU association agreement, France 24 reported.",
-   "The near‑blanket ban imposed by Algeria in July covered a wide range of French imports, and the suspension of urea shipments last month halted deliveries to France.",
-   "France says the examination will determine Algeria's adherence to the association pact and could shape future EU‑Algeria trade relations, France 24 added. The move underscores ongoing tensions over trade policies between Paris and Algiers."
-  ],
-  "headline_bn": "ফ্রান্স ইউরোপীয় কমিশনকে আলজেরিয়ার চুক্তি লঙ্ঘন পর্যালোচনা করতে অনুরোধ করেছে",
-  "summary_bn": "ফ্রান্স ২৪ জানিয়েছে প্যারিস ইউরোপীয় কমিশনকে আলজেরিয়ার EU সহযোগিতা চুক্তি লঙ্ঘন পরীক্ষা করতে বলবে।",
-  "body_bn": [
-   "ফ্রান্স শুক্রবার ঘোষণা করেছে যে এটি ইউরোপীয় কমিশনকে আলজেরিয়ার EU সহযোগিতা চুক্তি লঙ্ঘন মূল্যায়ন করার অনুরোধ করবে, ফ্রান্স ২৪ রিপোর্ট করেছে।",
-   "জুলাই মাসে আলজেরিয়া যে প্রায়-সম্পূর্ণ ফরাসি পণ্যের আমদানি নিষেধাজ্ঞা আরোপ করেছিল এবং গত মাসে ইউরিয়া শিপমেন্ট স্থগিত করার ফলে ফ্রান্সে সরবরাহ বন্ধ হয়ে গিয়েছিল, তা উল্লেখযোগ্য বাণিজ্যিক উত্তেজনা সৃষ্টি করেছে।",
-   "ফ্রান্সের মতে, এই পর্যালোচনা আলজেরিয়ার চুক্তি মেনে চলা নির্ধারণ করবে এবং ভবিষ্যৎ EU‑আলজেরিয়া বাণিজ্য সম্পর্ককে প্রভাবিত করতে পারে, ফ্রান্স ২৪ যোগ করেছে। এই পদক্ষেপ প্যারিস ও আলজেরিয়ার মধ্যে বাণিজ্য নীতির চলমান উত্তেজনা তুলে ধরে।"
-  ],
-  "image_prompt": "A symbolic scene showing a European building and North African architecture with trade documents and a balance scale",
-  "category": "World",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/france/20261113-france-asks-brussels-to-examine-algeria-s-non-compliance-of-eu-association-agreement",
-  "source_title": "France asks Brussels to examine Algeria's non-compliance of EU association agreement",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/france/20261113-france-asks-brussels-to-examine-algeria-s-non-compliance-of-eu-association-agreement",
-    "title": "France asks Brussels to examine Algeria's non-compliance of EU association agreement"
-   }
-  ],
-  "published": "2026-11-13T15:54:52+00:00",
-  "added": "2026-11-13T16:37:06.242468+00:00",
-  "hidden": false
- },
- {
-  "id": "5d8aa148ca78",
-  "headline": "US Lawmakers Summon Ex-Nvidia CEO Over China Spy Scandal and Trump Ties",
-  "summary": "সন্দেহভাজন এক চীনা গুপ্তচরের সঙ্গে সম্পর্কের জেরে পদত্যাগকারী সাবেক এনভিডিয়া প্রধান জেনসেন হুয়াংকে ডিসেম্বরে জিজ্ঞাসাবাদ করবেন মার্কিন আইন প্রণেতারা।",
-  "body": [
-   "US legislators have summoned former Nvidia chief executive Jensen Huang to appear for questioning in December, according to France 24. The Taiwanese-born businessman recently resigned from his position following revelations of extramarital affairs, which included a relationship with an individual suspected of being a Chinese spy.",
-   "Prior to his departure, Huang served as a close informal adviser to President Donald Trump regarding artificial intelligence. He also spent years lobbying against restrictions on selling advanced artificial intelligence chips to China, citing national security concerns. According to France 24 reporter Douglas Herbert, questions remain regarding the true extent of Huang's relationship with Trump and the broader influence technology corporations hold over the administration."
-  ],
-  "headline_bn": "চীনা গুপ্তচর কেলেঙ্কারি ও ট্রাম্পের সঙ্গে সম্পর্কের জেরে সাবেক এনভিডিয়া সিইওকে তলব",
-  "summary_bn": "",
-  "body_bn": [
-   "ফ্রান্স ২৪-এর তথ্য অনুযায়ী, সাবেক এনভিডিয়া প্রধান নির্বাহী জেনসেন হুয়াংকে ডিসেম্বরে মার্কিন আইন প্রণেতাদের সামনে জিজ্ঞাসাবাদের মুখোমুখি হওয়ার জন্য তলব করা হয়েছে। বিবাহবহির্ভূত সম্পর্কের জেরে সম্প্রতি পদত্যাগ করেন এই তাইওয়ানিজ বংশোদ্ভূত ব্যবসায়ী। প্রকাশিত তথ্য অনুযায়ী, তার ওই সম্পর্কগুলোর একটি ছিল এক সন্দেহভাজন চীনা গুপ্তচরের সঙ্গে।",
-   "পদত্যাগের আগে হুয়াং কৃত্রিম বুদ্ধিমত্তা বা এআই বিষয়ে প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের একজন ঘনিষ্ট অনানুষ্ঠানিক উপদেষ্টা হিসেবে দায়িত্ব পালন করেছিলেন। এছাড়া জাতীয় নিরাপত্তার যুক্তিতে চীনের কাছে উন্নত এআই চিপ বিক্রির ওপর আরোপিত নিষেধাজ্ঞা বিরোধী লবিংয়ে তিনি বছরব্যাপী সময় ব্যয় করেন। ফ্রান্স ২৪-এর রিপোর্টার ডগলাস হার্বার্টের মতে, ট্রাম্পের সঙ্গে হুয়াংয়ের সম্পর্ক ঠিক কতটা গভীর ছিল এবং প্রযুক্তি জায়ান্টগুলো প্রশাসনের ওপর ঠিক কতখানি প্রভাব বিস্তার করে, সে বিষয়ে এখনও বিভিন্ন প্রশ্নের উত্তর খোঁজা প্রয়োজন।"
-  ],
-  "image_prompt": "A modern corporate office building with digital circuit board graphics overlaid, symbolizing technology and political lobbying.",
-  "category": "Technology",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/video/20261113-nvidia-scandal-how-close-was-ex-ceo-to-trump",
-  "source_title": "Nvidia scandal: How close was ex-CEO to Trump?",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/video/20261113-nvidia-scandal-how-close-was-ex-ceo-to-trump",
-    "title": "Nvidia scandal: How close was ex-CEO to Trump?"
-   }
-  ],
-  "published": "2026-11-13T15:50:41+00:00",
-  "added": "2026-11-13T16:38:11.896231+00:00",
-  "hidden": false
- },
- {
-  "id": "e714f1ca4c54",
-  "headline": "Russia bombards Ukraine as Kyiv unleashes nearly 1,200 drones",
-  "summary": "Russian strikes hit multiple sites across Ukraine, including a hospital, while Ukraine launched almost 1,200 drones at Russian targets in one of its largest attacks since 2022.",
-  "body": [
-   "According to France 24, Russian strikes hit targets across Ukraine on Thursday, damaging a hospital among other sites.",
-   "Ukraine responded by launching almost 1,200 drones at Russian positions overnight, an operation described as one of the biggest aerial attacks since Moscow’s full‑scale invasion began nearly five years ago."
-  ],
-  "headline_bn": "রাশিয়া ইউক্রেনকে বোমাবর্ষণ, কিয়েভ প্রায় ১,২০০ ড্রোন চালু",
-  "summary_bn": "ফ্রান্স ২৪ জানায় রাশিয়ার হামলায় হাসপাতাল ক্ষতিগ্রস্ত, ইউক্রেন প্রায় ১,২০০ ড্রোন দিয়ে রাশিয়ান লক্ষ্যবস্তুতে আক্রমণ করেছে, যা ২০২২ থেকে বৃহত্তম আক্রমণ।",
-  "body_bn": [
-   "ফ্রান্স ২৪ রিপোর্ট করেছে যে রাশিয়া বৃহস্পতিবার ইউক্রেনের বিভিন্ন স্থানে বোমা হামলা চালিয়ে একটি হাসপাতালকে ক্ষতিগ্রস্ত করেছে।",
-   "একই সময়ে ইউক্রেন প্রায় ১,২০০ ড্রোন ব্যবহার করে রাশিয়ান লক্ষ্যবস্তুতে রাতারাতি আক্রমণ চালায়, যা মস্কোর পূর্ণ-স্কেল আক্রমণ শুরু হওয়া প্রায় পাঁচ বছর পরের অন্যতম বৃহৎ আকাশীয় আক্রমণ হিসেবে বিবেচিত।"
-  ],
-  "image_prompt": "A landscape with distant explosions, silhouettes of drones in the sky, and smoke plumes, representing aerial attacks without identifiable people or symbols",
-  "category": "World",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/video/20261113-russian-airstrikes-continue-ukraine-launches-nearly-1-200-drones",
-  "source_title": "Russia strikes targets across Ukraine as Kyiv launches nearly 1,200 drones",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/video/20261113-russian-airstrikes-continue-ukraine-launches-nearly-1-200-drones",
-    "title": "Russia strikes targets across Ukraine as Kyiv launches nearly 1,200 drones"
-   }
-  ],
-  "published": "2026-11-13T15:46:36+00:00",
-  "added": "2026-11-13T16:38:20.157243+00:00",
-  "hidden": false
- },
- {
-  "id": "3c1e98e0ed51",
-  "headline": "EU seeks seat at Ukraine peace talks, but lacks unified stance",
-  "summary": "EU leaders say a US-backed process could let Moscow and Washington determine the conflict’s outcome, while Europe pushes for a seat at the negotiations.",
-  "body": [
-   "The European Union is pressing for a place at the Ukraine peace negotiations, though its member states have not reached a common position.",
-   "EU officials argue that a process backed by the United States would enable Moscow and Washington to decide the fate of the conflict."
-  ],
-  "headline_bn": "ইইউ ইউক্রেন শান্তি আলোচনায় আসনের জন্য চাপ দিচ্ছে, তবে একমত নয়",
-  "summary_bn": "ইইউ নেতারা বলেন, মার্কিন সমর্থিত প্রক্রিয়া মস্কো ও ওয়াশিংটনকে সংঘাতের ফল নির্ধারণের সুযোগ দেবে, আর ইউরোপ আলোচনায় আসন চাইছে।",
-  "body_bn": [
-   "ইউরোপীয় ইউনিয়ন ইউক্রেনের শান্তি আলোচনায় একটি আসন দাবি করছে, তবে সদস্য দেশগুলোর মধ্যে একমত হওয়া কঠিন।",
-   "ইইউ নেতারা যুক্তি দেন, যুক্তরাষ্ট্রের সমর্থিত প্রক্রিয়া মস্কো ও ওয়াশিংটনকে সংঘাতের ভবিষ্যৎ নির্ধারণের অনুমতি দেবে।"
-  ],
-  "image_prompt": "Illustration of a diplomatic conference table with empty chairs and abstract symbols of Europe, Ukraine, Russia, and the United States, no faces",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/13/europe-seeks-seat-at-ukraine-peace-talks-but-lacks-unified-voice?traffic_source=rss",
-  "source_title": "Europe seeks seat at Ukraine peace talks but lacks unified voice",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/13/europe-seeks-seat-at-ukraine-peace-talks-but-lacks-unified-voice?traffic_source=rss",
-    "title": "Europe seeks seat at Ukraine peace talks but lacks unified voice"
-   }
-  ],
-  "published": "2026-11-13T15:43:39+00:00",
-  "added": "2026-11-13T16:38:27.616240+00:00",
   "hidden": false
  }
 ]
