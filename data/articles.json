@@ -1,5 +1,249 @@
 [
  {
+  "id": "5bed9bdb60a8",
+  "headline": "Cyclone Kaani expected to intensify into severe storm over Indian Ocean",
+  "summary": "DW reports that Cyclone Kaani is strengthening over the Indian Ocean with winds of 110‑120 kph and may become a severe cyclonic storm.",
+  "body": [
+   "DW reported that Cyclone Kaani continues to develop over the Indian Ocean. Observations indicate the system maintains sustained winds of 110 to 120 kilometres per hour, a speed that approaches the threshold for a severe cyclonic storm.",
+   "Based on the current intensity, meteorologists expect the cyclone to intensify further and potentially be classified as a severe cyclonic storm, according to DW. The cyclone remains over open water in the Indian Ocean."
+  ],
+  "headline_bn": "কানী সাইক্লোনের তীব্রতা বাড়বে, ভারতীয় মহাসাগরে",
+  "summary_bn": "DW জানায়, কানী সাইক্লোনের গতি ১১০‑১২০ কিমি/ঘণ্টা, এবং এটি তীব্র সাইক্লোনে রূপান্তরিত হতে পারে।",
+  "body_bn": [
+   "DW জানিয়েছে যে কানী সাইক্লোন ভারতীয় মহাসাগরে অব্যাহতভাবে বিকশিত হচ্ছে। পর্যবেক্ষণে দেখা গেছে, সাইক্লোনের স্থায়ী বাতাসের গতি ১১০ থেকে ১২০ কিলোমিটার প্রতি ঘণ্টা, যা তীব্র সাইক্লোনের সীমার কাছাকাছি।",
+   "বর্তমান তীব্রতার ভিত্তিতে, মেটিওরোলজিস্টরা সাইক্লোনের আরও তীব্রতা অর্জন এবং তীব্র সাইক্লোন হিসেবে শ্রেণীবদ্ধ হওয়ার সম্ভাবনা উল্লেখ করেছেন, DW অনুযায়ী। সাইক্লোনটি এখনও ভারতীয় মহাসাগরের খোলা পানিতে অবস্থান করছে।"
+  ],
+  "image_prompt": "illustration of a powerful tropical cyclone swirling over the open Indian Ocean, with dark clouds and strong winds, no people or logos",
+  "category": "World",
+  "source": "DW",
+  "source_url": "https://www.dw.com/en/india-news-cyclone-kaani-likely-to-intensify/live-80174536?maca=en-rss-en-all-1573-rdf",
+  "source_title": "India news: Cyclone Kaani likely to intensify",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/india-news-cyclone-kaani-likely-to-intensify/live-80174536?maca=en-rss-en-all-1573-rdf",
+    "title": "India news: Cyclone Kaani likely to intensify"
+   }
+  ],
+  "published": "2026-12-09T05:52:00+00:00",
+  "added": "2026-12-09T05:57:49.302258+00:00",
+  "hidden": false
+ },
+ {
+  "id": "d4939d9c4727",
+  "headline": "Afghan Defense Ministry claims air strike on Pakistan's ISI base in Balochistan, 24 killed",
+  "summary": "Afghan officials say a retaliatory air raid hit a Pakistani intelligence facility, killing 24 personnel.",
+  "body": [
+   "According to Prothom Alo, the Afghan Defense Ministry said on Wednesday that it carried out an air strike on a Pakistani ISI installation in Balochistan in response to a Monday night attack.",
+   "The ministry reported that the strike resulted in the deaths of 24 Pakistani intelligence and military personnel."
+  ],
+  "headline_bn": "আফগান প্রতিরক্ষা মন্ত্রণালয় দাবি, পাকিস্তানের আইএসআই বেসে বেলুচিস্তানে বিমান হামলা, ২৪ নিহত",
+  "summary_bn": "আফগান কর্মকর্তারা বলছেন, প্রতিশোধমূলক বিমান হামলায় পাকিস্তানি গোয়েন্দা ও সামরিক কর্মী ২৪জন নিহত হয়েছে।",
+  "body_bn": [
+   "প্রথম আলো অনুযায়ী, আফগান প্রতিরক্ষা মন্ত্রণালয় বুধবার জানিয়েছে যে, সোমবার রাতের হামলার প্রতিক্রিয়ায় পাকিস্তানের বেলুচিস্তানের আইএসআই স্থাপনার ওপর বিমান হামলা চালানো হয়েছে।",
+   "মন্ত্রণালয় জানিয়েছে, এই হামলায় ২৪ জন পাকিস্তানি গোয়েন্দা ও সামরিক কর্মী নিহত হয়েছে।"
+  ],
+  "image_prompt": "illustration of military aircraft over mountainous region with smoke, no people, flags, or text",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/world/asia/cvsvszybgu",
+  "source_title": "পাকিস্তানের আইএসআইয়ের স্থাপনায় আফগানিস্তানের পাল্টা হামলার দাবি, হতাহত ২৪",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/world/asia/cvsvszybgu",
+    "title": "পাকিস্তানের আইএসআইয়ের স্থাপনায় আফগানিস্তানের পাল্টা হামলার দাবি, হতাহত ২৪"
+   }
+  ],
+  "published": "2026-12-09T05:47:29+00:00",
+  "added": "2026-12-09T05:57:56.780089+00:00",
+  "hidden": false
+ },
+ {
+  "id": "2ac69f98ffde",
+  "headline": "Bank accounts with deposits over a crore rise by 3,918, deposits up by 28,415 crore rupees",
+  "summary": "In July‑September, the number of high‑value accounts grew while total deposits surged, reports Prothom Alo.",
+  "body": [
+   "According to Prothom Alo, the count of bank accounts holding more than one crore rupees increased by 3,918 during the July‑September period.",
+   "In the same timeframe, the total amount deposited in these accounts rose by 28,415 crore rupees.",
+   "The simultaneous rise in account numbers and deposit volume marks a notable shift in the distribution of large deposits within the banking system."
+  ],
+  "headline_bn": "কোটি টাকার বেশি আমানত থাকা ব্যাংক হিসাবের সংখ্যা ৩,৯১৮ বৃদ্ধি, জমা ২৮,৪১৫ কোটি টাকা বৃদ্ধি",
+  "summary_bn": "প্রথম আলো অনুযায়ী, জুলাই‑সেপ্টেম্বর সময়কালে উচ্চ মূল্যের হিসাবের সংখ্যা ও জমা উভয়ই বেড়েছে।",
+  "body_bn": [
+   "প্রথম আলো জানিয়েছে, জুলাই থেকে সেপ্টেম্বর পর্যন্ত এক কোটি টাকার বেশি আমানত থাকা ব্যাংক হিসাবের সংখ্যা ৩,৯১৮টি বৃদ্ধি পেয়েছে।",
+   "একই সময়ে, এসব হিসাবের মোট জমা ২৮,৪১৫ কোটি টাকায় বৃদ্ধি পেয়েছে।",
+   "হিসাবের সংখ্যা ও জমার উভয়ই উল্লেখযোগ্য বৃদ্ধি ব্যাংকিং খাতে বড় পরিমাণের আমানতের পরিবর্তন নির্দেশ করে।"
+  ],
+  "image_prompt": "illustration of bank ledger with rising charts and stacks of currency symbols, no faces or logos",
+  "category": "Business",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/business/bank/ov93tjkphu",
+  "source_title": "কোটি টাকার ব্যাংক হিসাব বেড়েছে, ৯ লাখ কোটি টাকা জমা দেড় লাখ হিসাবে",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/business/bank/ov93tjkphu",
+    "title": "কোটি টাকার ব্যাংক হিসাব বেড়েছে, ৯ লাখ কোটি টাকা জমা দেড় লাখ হিসাবে"
+   }
+  ],
+  "published": "2026-12-09T05:43:06+00:00",
+  "added": "2026-12-09T05:58:04.626642+00:00",
+  "hidden": false
+ },
+ {
+  "id": "ff8eec5587fd",
+  "headline": "Fire traps elderly couple as neighbors fail to rescue them",
+  "summary": "Neighbors could not extract the elderly couple from a house engulfed in a severe fire, according to Prothom Alo.",
+  "body": [
+   "A fire broke out in a residential building, drawing the attention of nearby residents. According to Prothom Alo, neighbors rushed to the scene when they saw the flames, but the blaze quickly intensified.",
+   "The intense fire prevented rescuers from reaching the elderly couple inside the house, and they were unable to pull the pair to safety."
+  ],
+  "headline_bn": "আগুনে বয়স্ক দম্পতি আটকে, প্রতিবেশীরা রক্ষা করতে ব্যর্থ",
+  "summary_bn": "প্রতিবেশীরা আগুনের তীব্রতা দেখে বয়স্ক দম্পতিকে বের করতে পারেননি, প্রোথোম আলোর প্রতিবেদন।",
+  "body_bn": [
+   "একটি আবাসিক বাড়িতে অগ্নিকাণ্ড ঘটায় প্রতিবেশীদের দৃষ্টি আকর্ষণ করে। প্রোথোম আলোর মতে, শিখা দেখার সঙ্গে সঙ্গে তারা ঘটনাস্থলে পৌঁছায়, তবে অগ্নি দ্রুত বাড়ে।",
+   "অগ্নিকাণ্ডের তীব্রতা এমন ছিল যে বাড়ির ভিতরে থাকা বয়স্ক দম্পতিকে রক্ষা করা সম্ভব হয়নি, এবং কেউ তাদের নিরাপদে বের করতে পারেনি।"
+  ],
+  "image_prompt": "A burning house with flames and smoke, neighbors standing outside looking helpless",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/district/ue5cig4ekn",
+  "source_title": "‘নানা-নানি সব সময় একসঙ্গে থাকতেন, মৃত্যুও তাঁদের আলাদা করতে পারেনি’",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/district/ue5cig4ekn",
+    "title": "‘নানা-নানি সব সময় একসঙ্গে থাকতেন, মৃত্যুও তাঁদের আলাদা করতে পারেনি’"
+   }
+  ],
+  "published": "2026-12-09T05:38:07+00:00",
+  "added": "2026-12-09T05:58:12.978430+00:00",
+  "hidden": false
+ },
+ {
+  "id": "b34d644aa96a",
+  "headline": "Six Simple Acts That Earn Reward Without Money, Says Prophet",
+  "summary": "Prophet Muhammad highlighted six easy deeds that require no money or extra time, according to Prothom Alo.",
+  "body": [
+   "Prophet Muhammad outlined six straightforward actions that, according to Islamic teachings, can generate spiritual merit without the need for monetary donation or additional time commitment.",
+   "Prothom Alo reports that these practices are presented as easy to incorporate into daily life, highlighting that the majority of them do not require any financial outlay or extra effort, thereby making them accessible to all believers.",
+   "The emphasis on simplicity aims to encourage participation across socioeconomic backgrounds, ensuring that the pursuit of good deeds remains inclusive."
+  ],
+  "headline_bn": "অর্থ ব্যয় না করে সওয়াবের ছয়টি সহজ কাজ",
+  "summary_bn": "প্রফেট মুহাম্মদ ছয়টি সহজ আমল উল্লেখ করেছেন, যেগুলোতে কোনো টাকা বা অতিরিক্ত সময়ের প্রয়োজন নেই, প্রথম আলো অনুযায়ী।",
+  "body_bn": [
+   "প্রফেট মুহাম্মদ ছয়টি সরল কাজের কথা উল্লেখ করেছেন, যেগুলো আধ্যাত্মিক পুরস্কার এনে দেয় এবং কোনো আর্থিক দান বা অতিরিক্ত সময়ের প্রয়োজন হয় না।",
+   "প্রথম আলো জানিয়েছে, এই কাজগুলোকে সহজভাবে সম্পন্ন করা যায় এবং অধিকাংশই কোনো অর্থ ব্যয় বা অতিরিক্ত পরিশ্রমের প্রয়োজন হয় না, ফলে সকল বিশ্বাসীর জন্য সহজলভ্য।",
+   "এই সরলতার ওপর জোর দেওয়া হয়েছে যাতে বিভিন্ন সামাজিক-অর্থনৈতিক স্তরের মানুষও সওয়াবের পথে অংশ নিতে পারে।"
+  ],
+  "image_prompt": "A symbolic scene showing hands offering help and light, representing simple deeds that require no money or extra time",
+  "category": "Culture",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/religion/islam/yo4u0n0uun",
+  "source_title": "অর্থ দান ছাড়াই সদকার সওয়াব মেলে যে ৬ আমলে",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/religion/islam/yo4u0n0uun",
+    "title": "অর্থ দান ছাড়াই সদকার সওয়াব মেলে যে ৬ আমলে"
+   }
+  ],
+  "published": "2026-12-09T05:36:48+00:00",
+  "added": "2026-12-09T05:58:21.483874+00:00",
+  "hidden": false
+ },
+ {
+  "id": "02f6286ae1ad",
+  "headline": "Heerman Tiars Draw Birdwatchers to Nawaga Village as Johnson Grass Boosts Avian Visits",
+  "summary": "Local photographers report 150‑200 birds gathering in 2026 after a youth planted Johnson grass.",
+  "body": [
+   "Recent observations in a village of Nawaga district have highlighted the presence of Heerman Tiars, drawing attention from nature enthusiasts and photographers. According to Prothom Alo, local photographers recorded roughly 150 to 200 birds in the Donail area and its surroundings during 2026.",
+   "The increase in bird activity is linked to a local youth, Arif Afran, who cultivated Johnson grass on his land; the seeds attract the birds to the fields, further enhancing the area's appeal for wildlife observers."
+  ],
+  "headline_bn": "হীরামন টিয়ার উপস্থিতি নওগাঁ গ্রামে, জনসন ঘাসে পাখির সংখ্যা বৃদ্ধি",
+  "summary_bn": "স্থানীয় আলোকচিত্রীদের মতে ২০২৬ সালে ১৫০‑২০০টি পাখি দোনইল ও আশপাশে দেখা গেছে, যখন এক যুবক জনসন ঘাস রোপণ করেছেন।",
+  "body_bn": [
+   "নওগাঁ জেলার একটি গ্রামে হীরামন টিয়ার উপস্থিতি সম্প্রতি প্রকৃতিপ্রেমী ও আলোকচিত্রীদের দৃষ্টি আকর্ষণ করেছে। প্রথাম আলোর প্রতিবেদন অনুযায়ী, স্থানীয় আলোকচিত্রীরা ২০২৬ সালে দোনইল ও পার্শ্ববর্তী এলাকায় প্রায় ১৫০ থেকে ২০০টি পাখি পর্যবেক্ষণ করেছেন।",
+   "এই পাখিরা গ্রামবাসী আরিফ আফরানের নিজ জমিতে রোপিত জনসন ঘাসের বীজের দিকে আকৃষ্ট হচ্ছে, যা ক্ষেত্রকে পাখির জন্য আকর্ষণীয় করে তুলেছে এবং পর্যবেক্ষকদের আগ্রহ বাড়িয়ে দিয়েছে।"
+  ],
+  "image_prompt": "illustration of many birds gathering over a grassy field at sunrise, no people, flags, logos or text",
+  "category": "Environment",
+  "source": "Prothom Alo",
+  "source_url": "https://www.bondhushava.com/feature/ivp6ehgufj",
+  "source_title": "হীরামন টিয়ার জীবন ও প্রকৃতির কথা",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.bondhushava.com/feature/ivp6ehgufj",
+    "title": "হীরামন টিয়ার জীবন ও প্রকৃতির কথা"
+   }
+  ],
+  "published": "2026-12-09T05:10:00+00:00",
+  "added": "2026-12-09T05:58:30.312203+00:00",
+  "hidden": false
+ },
+ {
+  "id": "aa02189c40cf",
+  "headline": "Health Facilities Ordered to Heighten Vigilance Against Mpox",
+  "summary": "Prothom Alo reports a nationwide directive urging all health institutions to intensify prevention, detection and management of suspected mpox cases.",
+  "body": [
+   "According to Prothom Alo, the health ministry has issued a directive requiring every health‑care establishment in the country to maintain the highest level of alertness concerning mpox. The order emphasizes strict preventive measures to curb transmission and forms part of a broader effort to contain the virus.",
+   "The guidance also calls for prompt identification of patients presenting symptoms consistent with mpox and for careful management of such cases, aiming to limit the spread of the disease."
+  ],
+  "headline_bn": "স্বাস্থ্যসেবা প্রতিষ্ঠানকে এমপক্সে সর্বোচ্চ সতর্কতা বজায় রাখতে নির্দেশ",
+  "summary_bn": "প্রথম আলো অনুযায়ী, দেশের সব স্বাস্থ্যসেবা সংস্থাকে এমপক্সের প্রতিরোধ, সন্দেহজনক রোগী শনাক্তকরণ এবং ব্যবস্থাপনা বাড়াতে নির্দেশ দেওয়া হয়েছে।",
+  "body_bn": [
+   "প্রথম আলো জানিয়েছে, স্বাস্থ্য মন্ত্রণালয় দেশের সব স্বাস্থ্যসেবা প্রতিষ্ঠানকে এমপক্স সংক্রমণ রোধে সর্বোচ্চ সতর্কতা বজায় রাখতে নির্দেশ দিয়েছে। এই নির্দেশে রোগের বিস্তার রোধে কঠোর প্রতিরোধমূলক ব্যবস্থা গ্রহণের ওপর জোর দেওয়া হয়েছে এবং এটি ভাইরাস নিয়ন্ত্রণের বিস্তৃত প্রচেষ্টার অংশ।",
+   "নির্দেশে সন্দেহজনক এমপক্স রোগীর দ্রুত সনাক্তরণ এবং তাদের সতর্কতার সঙ্গে ব্যবস্থাপনা করার আহ্বান জানানো হয়েছে, যাতে রোগের বিস্তার সীমিত করা যায়।"
+  ],
+  "image_prompt": "illustration of a medical clinic with caution signs and a stylized virus symbol, emphasizing prevention and vigilance",
+  "category": "Health",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/xz991m2w87",
+  "source_title": "এমপক্স: দেশের সব স্বাস্থ্যসেবা প্রতিষ্ঠানকে সর্বোচ্চ সতর্ক থাকতে নির্দেশ",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/xz991m2w87",
+    "title": "এমপক্স: দেশের সব স্বাস্থ্যসেবা প্রতিষ্ঠানকে সর্বোচ্চ সতর্ক থাকতে নির্দেশ"
+   }
+  ],
+  "published": "2026-12-09T05:08:46+00:00",
+  "added": "2026-12-09T05:58:38.817439+00:00",
+  "hidden": false
+ },
+ {
+  "id": "c7e269df0377",
+  "headline": "Polls Highlight JD Vance, Marco Rubio and Ron DeSantis as Front‑Runners for GOP Nomination",
+  "summary": "Recent surveys show the three officials leading the Republican field ahead of the primary, Prothom Alo reports.",
+  "body": [
+   "Recent opinion polls have identified Vice President JD Vance, former Secretary of State Marco Rubio and Governor Ron DeSantis as the most prominent potential Republican candidates, according to Prothom Alo.",
+   "The rankings place the three figures ahead of other contenders as the party prepares for its primary selection process, indicating early momentum before the primary."
+  ],
+  "headline_bn": "জনমত জরিপে জেডি ভ্যান্স, মার্কো রুবিও ও রন ডিস্যান্টিস রিপাবলিকান প্রার্থীর শীর্ষে",
+  "summary_bn": "প্রোথোম আলোর মতে, সাম্প্রতিক জরিপে এই তিনজন প্রার্থী প্রাথমিক বাছাইয়ের আগে শীর্ষে।",
+  "body_bn": [
+   "সাম্প্রতিক জনমত জরিপগুলোতে ভাইস প্রেসিডেন্ট জেডি ভ্যান্স, প্রাক্তন পররাষ্ট্রমন্ত্রী মার্কো রুবিও এবং গভার্নর রন ডিস্যান্টিসকে সম্ভাব্য রিপাবলিকান প্রার্থীর মধ্যে শীর্ষে দেখা গেছে, প্রোথোম আলো জানিয়েছে।",
+   "এই ফলাফলগুলো প্রাথমিক বাছাইয়ের আগে পার্টির অভ্যন্তরে তাদের প্রাথমিক শক্তি ও সমর্থনকে নির্দেশ করে।"
+  ],
+  "image_prompt": "A stylized bar chart showing three political candidates' poll numbers, generic office setting, no faces or logos.",
+  "category": "Politics",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/world/usa/0qqnxcst1n",
+  "source_title": "ট্রাম্পের পর কে, রিপাবলিকানদের প্রাথমিক বাছাইয়ের আগে জরিপে কারা এগিয়ে",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/world/usa/0qqnxcst1n",
+    "title": "ট্রাম্পের পর কে, রিপাবলিকানদের প্রাথমিক বাছাইয়ের আগে জরিপে কারা এগিয়ে"
+   }
+  ],
+  "published": "2026-12-09T05:00:00+00:00",
+  "added": "2026-12-09T05:59:24.824173+00:00",
+  "hidden": false
+ },
+ {
   "id": "a5b3c0f2ee0a",
   "headline": "Oxford professor's Iqbal lecture cancelled in Kolkata",
   "summary": "An Oxford professor scheduled to discuss Pakistan's poet Iqbal in Kolkata was unable to appear, with a CSSSC notice giving no reason.",
@@ -18332,247 +18576,6 @@
   ],
   "published": "2026-11-13T15:43:39+00:00",
   "added": "2026-11-13T16:38:27.616240+00:00",
-  "hidden": false
- },
- {
-  "id": "ea191cc8732b",
-  "headline": "TFFF rainforest fund faces funding shortfall, threatens conservation goals",
-  "summary": "The TFFF fund, designed to make forest preservation more profitable than logging, may stall due to insufficient financing, according to DW.",
-  "body": [
-   "The TFFF rainforest fund was created to shift economic incentives toward protecting forests rather than clearing them. Its goal is to generate profits from conservation that exceed those from deforestation.",
-   "DW reports that the initiative is struggling to secure the capital needed to launch, and the lack of money could keep the project from taking off, jeopardizing its intended impact on forest protection."
-  ],
-  "headline_bn": "টিএফএফএফ রেইনফরেস্ট ফান্ডে তহবিলের ঘাটতি, সংরক্ষণ লক্ষ্য ঝুঁকিতে",
-  "summary_bn": "বনের সংরক্ষণকে কাঠ কাটার চেয়ে লাভজনক করতে চাওয়া টিএফএফএফ ফান্ড, তহবিলের অভাবে অগ্রসর হতে পারছে না, ডিডব্লিউ জানায়।",
-  "body_bn": [
-   "টিএফএফএফ রেইনফরেস্ট ফান্ডের লক্ষ্য হল বনের সংরক্ষণকে কাঠ কাটার চেয়ে বেশি লাভজনক করা, যাতে অর্থনৈতিক প্রণোদনা রক্ষা দিকের দিকে সরানো যায়।",
-   "ডিডব্লিউ অনুযায়ী, তহবিল সংগ্রহে সমস্যার কারণে ফান্ডটি এখনও চালু হতে পারেনি; আর্থিক ঘাটতি প্রকল্পের শুরুতে বাধা সৃষ্টি করে, যা বন সংরক্ষণের প্রত্যাশিত প্রভাবকে বিপন্ন করতে পারে।"
-  ],
-  "image_prompt": "illustration of a dense rainforest with trees and a financial chart overlay, symbolizing conservation funding",
-  "category": "Environment",
-  "source": "DW",
-  "source_url": "https://www.dw.com/en/is-the-tfff-rainforest-fund-failing-due-to-a-lack-of-money/a-79878673?maca=en-rss-en-all-1573-rdf",
-  "source_title": "Is the TFFF rainforest fund failing due to a lack of money?",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/is-the-tfff-rainforest-fund-failing-due-to-a-lack-of-money/a-79878673?maca=en-rss-en-all-1573-rdf",
-    "title": "Is the TFFF rainforest fund failing due to a lack of money?"
-   }
-  ],
-  "published": "2026-11-13T08:12:00+00:00",
-  "added": "2026-11-13T08:16:34.003282+00:00",
-  "hidden": false,
-  "image": "data/img/ea191cc8732b.jpg"
- },
- {
-  "id": "15ca2a489eb0",
-  "headline": "US Senate asks Nvidia’s Jensen Huang and Commerce Secretary Lutnick to testify",
-  "summary": "Senate Banking Committee Chairman Tim Scott has summoned the two officials amid House Republican calls for closed-door interviews over national security concerns.",
-  "body": [
-   "The Senate Banking Committee, led by Chairman Tim Scott, has formally requested that former Nvidia chief Jensen Huang and Commerce Secretary Howard Lutnick appear before the committee. The move comes as House Republicans have pressed for closed‑door interviews, citing concerns that Nvidia’s technology may pose national‑security risks. According to DW, the request reflects growing scrutiny of the semiconductor firm’s role in U.S. defense and technology supply chains. Both officials are expected to provide testimony on the issues raised by lawmakers."
-  ],
-  "headline_bn": "মার্কিন সেনেট নভিডিয়ার জেনসেন হুয়াং ও বাণিজ্য সচিব লুটনিককে সাক্ষ্য দিতে আহ্বান করেছে",
-  "summary_bn": "সেনেট ব্যাংকিং কমিটি চেয়ারম্যান টিম স্কট হাউস রিপাবলিকানদের জাতীয় নিরাপত্তা উদ্বেগের মধ্যে বন্ধ দরজার সাক্ষাৎকারের দাবি সত্ত্বেও দুই কর্মকর্তাকে সমন্বিতভাবে ডেকেছেন।",
-  "body_bn": [
-   "সেনেট ব্যাংকিং কমিটির চেয়ারম্যান টিম স্কট নভিডিয়ার প্রাক্তন সিইও জেনসেন হুয়াং এবং বাণিজ্য সচিব হাওয়ার্ড লুটনিককে কমিটিতে সাক্ষ্য দিতে আনুষ্ঠানিকভাবে আহ্বান জানিয়েছেন। হাউস রিপাবলিকানরা নভিডিয়ার প্রযুক্তি জাতীয় নিরাপত্তা ঝুঁকি সৃষ্টি করতে পারে বলে বন্ধ দরজার সাক্ষাৎকারের দাবি তুলেছেন। DW অনুসারে, এই অনুরোধ সেমিকন্ডাক্টর কোম্পানির যুক্তরাষ্ট্রের প্রতিরক্ষা ও প্রযুক্তি সরবরাহ শৃঙ্খলে ভূমিকা নিয়ে বাড়তে থাকা তদারকি প্রতিফলিত করে। উভয় কর্মকর্তাকে আইনপ্রণেতাদের উত্থাপিত বিষয়গুলোর ওপর সাক্ষ্য দিতে আশা করা হচ্ছে।"
-  ],
-  "image_prompt": "Illustration of a U.S. Senate hearing room with microphones, documents, and a gavel, no faces or logos",
-  "category": "Politics",
-  "source": "DW",
-  "source_url": "https://www.dw.com/en/us-senate-asks-huang-lutnick-to-testify-on-nvidia/a-79936707?maca=en-rss-en-all-1573-rdf",
-  "source_title": "US Senate asks Huang, Lutnick to testify on Nvidia",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/us-senate-asks-huang-lutnick-to-testify-on-nvidia/a-79936707?maca=en-rss-en-all-1573-rdf",
-    "title": "US Senate asks Huang, Lutnick to testify on Nvidia"
-   }
-  ],
-  "published": "2026-11-13T08:02:00+00:00",
-  "added": "2026-11-13T08:16:42.405523+00:00",
-  "hidden": false
- },
- {
-  "id": "80a074447dfd",
-  "headline": "Microsoft services face global outage, Outlook communication halted",
-  "summary": "Prothom Alo reports a worldwide disruption of Microsoft services, leaving companies and government agencies unable to use Outlook for communication.",
-  "body": [
-   "Microsoft’s suite of online services experienced a global failure, according to Prothom Alo. The outage affected users across multiple continents, disrupting routine operations.",
-   "Several companies and government bodies reported that they could not send or receive messages through Outlook, the email platform that forms part of Microsoft’s productivity tools.",
-   "The incident highlights the reliance on cloud‑based services for essential communication, though no further details on the cause or expected resolution were provided."
-  ],
-  "headline_bn": "মাইক্রোসফটের সেবায় বিশ্বব্যাপী বিপর্যয়, আউটলুক যোগাযোগ বন্ধ",
-  "summary_bn": "প্রথম আলো জানিয়েছে, মাইক্রোসফটের সেবার বিশ্বব্যাপী ব্যাঘাতে কোম্পানি ও সরকারি সংস্থা আউটলুকের মাধ্যমে যোগাযোগ করতে পারছে না।",
-  "body_bn": [
-   "প্রথম আলো অনুসারে, মাইক্রোসফটের অনলাইন সেবাগুলিতে বিশ্বব্যাপী ব্যাঘাত ঘটেছে, যা বিভিন্ন মহাদেশে ব্যবহারকারীদের প্রভাবিত করেছে।",
-   "বহু কোম্পানি ও সরকারি সংস্থা জানিয়েছে, তারা আউটলুক ইমেইল প্ল্যাটফর্মের মাধ্যমে বার্তা পাঠানো বা গ্রহণ করতে পারছে না।",
-   "এই ঘটনার ফলে ক্লাউড‑ভিত্তিক যোগাযোগ সেবার ওপর নির্ভরশীলতা প্রকাশ পেয়েছে, যদিও কারণ বা সমাধানের সময়সীমা সম্পর্কে কোনো অতিরিক্ত তথ্য দেওয়া হয়নি।"
-  ],
-  "image_prompt": "illustration of a computer network with error symbols and email icons, representing a global service outage",
-  "category": "Technology",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/world/7rqz7esh65",
-  "source_title": "বিশ্বজুড়ে মাইক্রোসফটের বিভিন্ন সেবায় বিপর্যয়",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/world/7rqz7esh65",
-    "title": "বিশ্বজুড়ে মাইক্রোসফটের বিভিন্ন সেবায় বিপর্যয়"
-   }
-  ],
-  "published": "2026-11-13T08:00:49+00:00",
-  "added": "2026-11-13T08:16:50.909333+00:00",
-  "hidden": false
- },
- {
-  "id": "466613a9e5ff",
-  "headline": "Nobel Laureate Narges Mohammadi’s Prison Memoir Exposes Iran’s Repression",
-  "summary": "DW reports the Nobel Peace Prize winner’s smuggled memoir details the personal cost of opposing Iran’s regime.",
-  "body": [
-   "According to DW, Nobel Peace Prize laureate Narges Mohammadi wrote a memoir while incarcerated and managed to smuggle it out of prison. The book presents her personal account of resistance against Iran’s authorities.",
-   "The memoir, as described by DW, reveals the price she paid for defying the regime and fighting for freedom, highlighting the broader challenges faced by dissidents in the country."
-  ],
-  "headline_bn": "নোবেল বিজয়ী নারগেস মোহাম্মদির কারাগার স্মৃতিকথা ইরানের দমনকে উন্মোচন করে",
-  "summary_bn": "DW জানায়, নোবেল শান্তি পুরস্কারধারীর গোপন স্মৃতিকথা ইরানের শাসনের বিরোধে ব্যক্তিগত মূল্য প্রকাশ করে।",
-  "body_bn": [
-   "DW অনুযায়ী, নোবেল শান্তি পুরস্কারপ্রাপ্ত নারগেস মোহাম্মদি কারাগারে থাকাকালীন একটি স্মৃতিকথা রচনা করেন এবং তা গোপনে বেরিয়ে আনা হয়। বইটি তার ব্যক্তিগত প্রতিরোধের গল্প তুলে ধরে।",
-   "DW উল্লেখ করেছে, এই স্মৃতিকথা শাসনের বিরোধে তিনি যে মূল্য দিয়েছেন তা প্রকাশ করে, যা দেশের বিরোধী আন্দোলনের বৃহত্তর চ্যালেঞ্জগুলোকে আলোকিত করে।"
-  ],
-  "image_prompt": "illustration of a handwritten memoir being passed secretly, with prison bars in background, symbolic representation of freedom struggle",
-  "category": "World",
-  "source": "DW",
-  "source_url": "https://www.dw.com/en/iranian-activist-and-nobel-peace-prize-winner-narges-mohammadi-shares-her-story-in-memoir/a-79868167?maca=en-rss-en-all-1573-rdf",
-  "source_title": "Iranian activist and Nobel Peace Prize winner Narges Mohammadi shares her story in memoir",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/iranian-activist-and-nobel-peace-prize-winner-narges-mohammadi-shares-her-story-in-memoir/a-79868167?maca=en-rss-en-all-1573-rdf",
-    "title": "Iranian activist and Nobel Peace Prize winner Narges Mohammadi shares her story in memoir"
-   }
-  ],
-  "published": "2026-11-13T08:00:00+00:00",
-  "added": "2026-11-13T08:16:58.114413+00:00",
-  "hidden": false
- },
- {
-  "id": "d7ebca75e570",
-  "headline": "Fresh Look Over Youthful Appearance Becomes New Beauty Trend",
-  "summary": "Current beauty standards favor looking vibrant at one's own age rather than trying to appear younger.",
-  "body": [
-   "A shift in beauty expectations is emerging, with emphasis placed on looking fresh and attractive at one's actual age rather than attempting to appear younger. The change reflects a growing preference for authenticity in personal appearance.",
-   "Prothom Alo reports that the new trend prioritises a vibrant look that aligns with the individual's age, signaling a move away from the traditional focus on youthful deception. This approach encourages people to embrace their natural age while maintaining a lively aesthetic. Fashion editors note that this perspective is influencing product lines and marketing campaigns."
-  ],
-  "headline_bn": "সতেজ চেহারা, কম বয়সের চেয়ে, নতুন সৌন্দর্যের ট্রেন্ড",
-  "summary_bn": "বয়সের সাথে সুন্দর ও সতেজ দেখানো এখন বেশি গুরুত্ব পাচ্ছে, কম বয়সী দেখানোর চেয়ে।",
-  "body_bn": [
-   "সৌন্দর্যের প্রত্যাশায় একটি পরিবর্তন দেখা যাচ্ছে, যেখানে নিজের বয়সে সতেজ ও আকর্ষণীয় দেখানোর ওপর বেশি জোর দেওয়া হচ্ছে, কম বয়সী দেখানোর চেয়ে। এই পরিবর্তন ব্যক্তিগত চেহারায় স্বচ্ছলতা ও প্রকৃতিত্বের দিকে ঝোঁক প্রকাশ করে।",
-   "প্রথম আলো অনুযায়ী, নতুন ট্রেন্ডটি বয়সের সঙ্গে সামঞ্জস্যপূর্ণ উজ্জ্বল চেহারাকে অগ্রাধিকার দিচ্ছে, যা ঐতিহ্যগতভাবে কম বয়সের ভানকে পিছনে ফেলে। এই দৃষ্টিভঙ্গি পণ্য লাইন এবং বিপণন ক্যাম্পেইনগুলিকেও প্রভাবিত করছে।"
-  ],
-  "image_prompt": "illustration of a calendar with blooming flowers symbolizing age and freshness",
-  "category": "Culture",
-  "source": "Prothom Alo",
-  "source_url": "https://www.haal.fashion/beauty/trend/noi95v3xhj",
-  "source_title": "কম বয়সী দেখানো নয়, সতেজ দেখানোই এখন সৌন্দর্যের নতুন ট্রেন্ড",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.haal.fashion/beauty/trend/noi95v3xhj",
-    "title": "কম বয়সী দেখানো নয়, সতেজ দেখানোই এখন সৌন্দর্যের নতুন ট্রেন্ড"
-   }
-  ],
-  "published": "2026-11-13T08:00:00+00:00",
-  "added": "2026-11-13T08:17:06.111073+00:00",
-  "hidden": false
- },
- {
-  "id": "1bbd674e5ed6",
-  "headline": "Classic Horror Icons Boris Karloff and Christopher Lee Shared Film Roles",
-  "summary": "Prothom Alo notes both actors appeared in Frankenstein’s Monster, The Mummy, Dr. Fu Manchu and Dr. Jekyll & Mr. Hyde.",
-  "body": [
-   "Prothom Alo reports that the horror film community recognizes Boris Karloff and Christopher Lee as its two leading icons.",
-   "Both actors have appeared in the classic monster picture Frankenstein’s Monster, the ancient‑curse adventure The Mummy, the exotic thriller Dr. Fu Manchu, and the split‑personality drama Dr. Jekyll & Mr. Hyde.",
-   "Their overlapping filmography underscores a shared legacy that continues to define the genre’s golden era. These titles remain reference points for fans and scholars of horror cinema."
-  ],
-  "headline_bn": "হরর আইকন বোরিস কার্লফ ও ক্রিস্টোফার লি শেয়ার করেছেন চলচ্চিত্র ভূমিকা",
-  "summary_bn": "প্রথম আলো জানায় দুজনই ‘ফ্রাঙ্কেনস্টাইন’স মনস্টার’, ‘দ্য মমি’, ‘ডি. ফু মানচু’ ও ‘ডি. জেকিল ও মি. হাইড’ ছবিতে অভিনয় করেছেন।",
-  "body_bn": [
-   "প্রথম আলো রিপোর্ট করেছে যে হরর চলচ্চিত্রের দুই প্রধান আইকন হলেন বোরিস কার্লফ এবং ক্রিস্টোফার লি।",
-   "উভয় অভিনেতা ‘ফ্রাঙ্কেনস্টাইন’স মনস্টার’, ‘দ্য মমি’, ‘ডি. ফু মানচু’ এবং ‘ডি. জেকিল ও মি. হাইড’ ছবিতে কাজ করেছেন।",
-   "এই শেয়ার করা চলচ্চিত্রগুলো হরর ধারার স্বর্ণযুগের গুরুত্বপূর্ণ অংশ হিসেবে বিবেচিত। এই শিরোনামগুলো হরর সিনেমার ভক্ত ও গবেষকদের জন্য রেফারেন্স হিসেবে রয়ে গেছে।"
-  ],
-  "image_prompt": "Illustration of classic horror movie posters featuring silhouettes of a monster, a mummy, and a split‑face figure, in a dimly lit cinema lobby",
-  "category": "Culture",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/fun/wxnllcrht0",
-  "source_title": "রিপলি’স বিলিভ ইট অর নট!",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/fun/wxnllcrht0",
-    "title": "রিপলি’স বিলিভ ইট অর নট!"
-   }
-  ],
-  "published": "2026-11-13T07:59:26+00:00",
-  "added": "2026-11-13T08:17:15.297970+00:00",
-  "hidden": false
- },
- {
-  "id": "13f1779bdee2",
-  "headline": "Mosquito Fogging Scheduled for 4 PM in Local Area",
-  "summary": "Prothom Alo reports that mosquito control spray will be applied today at 4 p.m.",
-  "body": [
-   "According to Prothom Alo, a mosquito spray operation is scheduled for today at 4 p.m. in the specified locality. Residents have been informed that the application will take place in the afternoon, with the intent to treat the area at the designated time. The announcement was made by the local authorities, and the timing has been set for 16:00 hours. No further details about the scope or duration of the spraying have been provided. The timing of the operation has been confirmed for the afternoon hour of 4 p.m."
-  ],
-  "headline_bn": "স্থানীয় এলাকায় আজ বিকেল ৪টায় মশার স্প্রে",
-  "summary_bn": "প্রথম আলো জানিয়েছে, আজ বিকেল ৪টায় মশার ওষুধ দেওয়া হবে।",
-  "body_bn": [
-   "প্রথম আলো অনুসারে, আজ বিকেল চারটায় অত্র এলাকায় মশার ওষুধের স্প্রে কার্যক্রম নির্ধারিত হয়েছে। স্থানীয় কর্তৃপক্ষের মাধ্যমে এই সময়সূচি জানানো হয়েছে এবং স্প্রে নির্দিষ্ট সময়ে সম্পন্ন হবে বলে জানানো হয়েছে। স্প্রে কার্যক্রমের সঠিক সময় ১৬:০০ ঘণ্টা নির্ধারিত এবং অতিরিক্ত কোনো তথ্য প্রদান করা হয়নি।"
-  ],
-  "image_prompt": "illustration of mosquito fogging equipment spraying in a neighborhood, generic scene, no people, no logos",
-  "category": "Health",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/fun/frgdl1bnyr",
-  "source_title": "ভাবুক সম্রাট",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/fun/frgdl1bnyr",
-    "title": "ভাবুক সম্রাট"
-   }
-  ],
-  "published": "2026-11-13T07:57:22+00:00",
-  "added": "2026-11-13T08:17:24.270124+00:00",
-  "hidden": false
- },
- {
-  "id": "ffdaab2662af",
-  "headline": "Child Killed and Two Injured in Ferry Collision on Shariatpur‑Chandpur Waterway",
-  "summary": "A ferry collided with a sand‑laden bulkhead on the Shariatpur–Chandpur route, killing 11‑year‑old Tarikul Islam and injuring two others, reports Prothom Alo.",
-  "body": [
-   "According to Prothom Alo, a ferry traveling the Shariatpur–Chandpur waterway struck a bulkhead loaded with sand. The impact occurred on the Shariatpur‑Chandpur route, prompting an immediate emergency response.",
-   "The collision resulted in the death of 11‑year‑old Tarikul Islam. Two additional passengers sustained injuries and were taken for medical care."
-  ],
-  "headline_bn": "শরীয়তপুর‑চাঁদপুর নৌপথে ফেরি-ব্যাল্কহেড সংঘর্ষে শিশু নিহত, দুজন আহত",
-  "summary_bn": "প্রথম আলো জানায়, শ্রীযতপুর‑চাঁদপুর নৌপথে ফেরি ও বালু ভর্তি ব্যাল্কহেডের ধাক্কায় ১১ বছর বয়সী তরিকুল ইসলাম নিহত, দুজন আহত।",
-  "body_bn": [
-   "প্রথম আলো অনুসারে, শরীয়তপুর‑চাঁদপুর নৌপথে চলমান একটি ফেরি বালু ভর্তি ব্যাল্কহেডের সঙ্গে ধাক্কা খায়। সংঘর্ষের পর সঙ্গে সঙ্গে জরুরি সেবা পাঠানো হয়।",
-   "ধাক্কায় ১১ বছর বয়সী তরিকুল ইসলাম নিহত হন। আরও দুইজন যাত্রী আহত হন এবং চিকিৎসা গ্রহণ করেন।"
-  ],
-  "image_prompt": "A ferry striking a sand‑filled bulkhead on a river, with splashing water and rescue boats, no visible people or logos.",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/district/yv35jfcba2",
-  "source_title": "মেঘনায় ফেরিতে বাল্কহেডের ধাক্কায় শিশু নিহত, আহত আরও দুজন",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/district/yv35jfcba2",
-    "title": "মেঘনায় ফেরিতে বাল্কহেডের ধাক্কায় শিশু নিহত, আহত আরও দুজন"
-   }
-  ],
-  "published": "2026-11-13T07:55:01+00:00",
-  "added": "2026-11-13T08:17:32.438065+00:00",
   "hidden": false
  }
 ]
