@@ -1,5 +1,261 @@
 [
  {
+  "id": "8d4611246d25",
+  "headline": "Catalan leader Puigdemont returns to Spain after nine-year exile",
+  "summary": "After a Spanish Supreme Court amnesty, Carles Puigdemont arrived in Spain on Saturday without being arrested.",
+  "body": [
+   "Carles Puigdemont, who headed Catalonia's unsuccessful 2017 independence bid, ended his nine-year self-imposed exile by entering Spain on Saturday, according to France 24."
+  ],
+  "headline_bn": "কাতালান নেতা পুইগডেমন্ট নৌকা-নির্বাসনের পর স্পেনে ফিরে এলেন",
+  "summary_bn": "স্পেনের সুপ্রিম কোর্টের ক্ষমা পত্রের পর কার্লেস পুইগডেমন্ট শনিবার স্পেনে পৌঁছেছেন, কোনো গ্রেফতার হয়নি।",
+  "body_bn": [
+   "কার্লেস পুইগডেমন্ট, যিনি ২০১৭ সালে কাতালোনিয়ার ব্যর্থ স্বাধীনতা প্রচেষ্টার নেতৃত্ব দেন, নৌকা-নির্বাসনের পর নয় বছর পর শনিবার স্পেনে প্রবেশ করেছেন, ফ্রান্স ২৪ অনুযায়ী।",
+   "তার ফিরে আসা স্পেনের সুপ্রিম কোর্টের গত মাসের রায়ের পরিণতি, যা তাকে ক্ষমা প্রদান করে এবং ২০১৭ সালের রেফারেন্ডাম সংক্রান্ত অপরাধমূলক অভিযোগ বাতিল করেছে, ফলে তাকে গ্রেফতার করা হয়নি। আদালতের সিদ্ধান্ত তার বিদেশে থাকা আইনি বাধা দূর করেছে।"
+  ],
+  "image_prompt": "illustration of a lone figure stepping onto a map of Spain with legal documents hovering, no faces or logos",
+  "category": "Politics",
+  "source": "France 24",
+  "source_url": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile",
+  "source_title": "Catalan separatist leader Puigdemont arrives in Spain after self-imposed exile",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile",
+    "title": "Catalan separatist leader Puigdemont arrives in Spain after self-imposed exile"
+   }
+  ],
+  "published": "2026-12-12T09:48:44+00:00",
+  "added": "2026-12-12T09:51:02.389256+00:00",
+  "hidden": false
+ },
+ {
+  "id": "e506c3a71a8a",
+  "headline": "Catalan leader Carles Puigdemont returns to Barcelona after decade in exile",
+  "summary": "After nearly ten years abroad, Carles Puigdemont lands in Barcelona as an amnesty law clears his rebellion charges.",
+  "body": [
+   "According to France 24, former Catalan separatist leader Carles Puigdemont arrived in Barcelona after almost ten years in exile. He fled to Belgium in 2017 to avoid arrest on rebellion charges following the failed independence bid.",
+   "An amnesty law now permits his return, and Puigdemont says he intends to revive the Catalan independence drive. The development coincides with right‑wing parties in Madrid preparing for a possible return to power, as noted by DW."
+  ],
+  "headline_bn": "কাতালান নেতা কার্লেস পুইগডেমন্ট দশ বছর পর বার্সেলোনায় ফিরে আসেন",
+  "summary_bn": "প্রায় দশ বছর পর, পুইগডেমন্ট বার্সেলোনায় অবতরণ করেন, অম্নেসি আইন তার বিদ্রোহের অভিযোগ মুছে দেয়।",
+  "body_bn": [
+   "ফ্রান্স ২৪ অনুসারে, প্রাক্তন কাতালান বিচ্ছিন্নতাবাদী নেতা কার্লেস পুইগডেমন্ট প্রায় দশ বছর পর বার্সেলোনায় পৌঁছেছেন। ২০১৭ সালে তিনি ব্যালজিয়ামে পালিয়ে গিয়েছিলেন, যাতে ব্যর্থ স্বাধীনতা প্রচেষ্টার পর বিদ্রোহের অভিযোগে গ্রেফতার এড়াতে পারেন।",
+   "একটি অম্নেসি আইন এখন তার ফিরে আসা সম্ভব করেছে, এবং পুইগডেমন্ট কাতালান স্বাধীনতার প্রচেষ্টা পুনরুজ্জীবিত করার ইচ্ছা প্রকাশ করেছেন। এই ঘটনা মাদ্রিদের ডব্লিউ রিপোর্ট করেছে, যেখানে উল্লেখ করা হয়েছে যে মাদ্রিদে ডানপন্থী দলগুলো সম্ভাব্য শাসন পুনরায় অর্জনের প্রস্তুতি নিচ্ছে।"
+  ],
+  "image_prompt": "illustration of Barcelona skyline with a symbolic open road and a faded Catalan flag silhouette, no people",
+  "category": "Politics",
+  "source": "France 24, DW",
+  "source_url": "https://www.france24.com/en/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nearly-a-decade-in-exile",
+  "source_title": "Catalan separatist leader Carles Puigdemont returns to Spain after nearly a decade in exile",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nearly-a-decade-in-exile",
+    "title": "Catalan separatist leader Carles Puigdemont returns to Spain after nearly a decade in exile"
+   },
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-all-1573-rdf",
+    "title": "Catalan separatist Puigdemont lands in Spain as power shifts in Madrid"
+   }
+  ],
+  "published": "2026-12-12T09:27:35+00:00",
+  "added": "2026-12-12T09:50:36.227837+00:00",
+  "hidden": false
+ },
+ {
+  "id": "5bcb1a574fde",
+  "headline": "One farmer killed in Narail clash over local dominance, three injured sent to Khulna",
+  "summary": "A fight between supporters of current and former UP members in Kalai, Narail left one farmer dead and three wounded, who were transferred to Khulna for treatment.",
+  "body": [
+   "According to Prothom Alo, a clash erupted in the Kalai area of Narail as supporters of a current UP member and a former UP member fought over local dominance, resulting in the death of a farmer.",
+   "Three other people were injured in the confrontation and have been taken to Khulna for advanced medical care."
+  ],
+  "headline_bn": "নড়াইলের কালিয়ায় সংঘর্ষে এক কৃষক নিহত, তিনজন আহত খুলনায় পাঠানো",
+  "summary_bn": "বর্তমান ও প্রাক্তন ইউপি সদস্যের সমর্থকদের মধ্যে আধিপত্য নিয়ে নড়াইলের কালিয়ায় সংঘর্ষে এক কৃষক মারা গেছেন, তিনজন আহতকে উন্নত চিকিৎসার জন্য খুলনায় পাঠানো হয়েছে।",
+  "body_bn": [
+   "প্রথম আলো অনুযায়ী, নড়াইলের কালিয়ায় বর্তমান ও প্রাক্তন ইউপি সদস্যের সমর্থকদের মধ্যে আধিপত্য নিয়ে সংঘর্ষে এক কৃষক নিহত হয়েছেন।",
+   "সংঘর্ষে তিনজন আহত হয়েছেন; তাদের উন্নত চিকিৎসার জন্য খুলনা হাসপাতালে পাঠানো হয়েছে।"
+  ],
+  "image_prompt": "illustration of a rural clash with police tape, medical stretcher and damaged fences, no faces or logos",
+  "category": "Politics",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/district/x0khgdnj2i",
+  "source_title": "নড়াইলে আধিপত্য বিস্তারকে কেন্দ্র করে দুই পক্ষের সংঘর্ষে একজন নিহত",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/district/x0khgdnj2i",
+    "title": "নড়াইলে আধিপত্য বিস্তারকে কেন্দ্র করে দুই পক্ষের সংঘর্ষে একজন নিহত"
+   }
+  ],
+  "published": "2026-12-12T09:27:31+00:00",
+  "added": "2026-12-12T09:51:10.359521+00:00",
+  "hidden": false
+ },
+ {
+  "id": "f844f7cb3e74",
+  "headline": "EU reaches preliminary deal on 22nd Russia sanctions package",
+  "summary": "The draft measures would ban visas for Russian combatants and bar athletes and cultural officials from international events, pending approval on Monday.",
+  "body": [
+   "France 24 reported that the European Union has reached a preliminary agreement on its 22nd sanctions package against Russia. The draft measures propose visa bans for Russian combatants and would prevent Russian athletes and cultural officials from taking part in international competitions and events. The package also includes restrictions related to shipping activities. It follows a series of earlier sanction rounds, marking the EU's 22nd package of measures against Moscow.",
+   "The sanctions package still requires formal approval by EU foreign ministers, scheduled for Monday, before it can be implemented."
+  ],
+  "headline_bn": "ইইউ রাশিয়া বিরুদ্ধে ২২তম নিষেধাজ্ঞা প্যাকেজের প্রাথমিক চুক্তি সম্পন্ন",
+  "summary_bn": "প্রস্তাবিত ব্যবস্থা রাশিয়ান যোদ্ধাদের ভিসা নিষেধাজ্ঞা এবং ক্রীড়া ও সাংস্কৃতিক কর্মকর্তাদের আন্তর্জাতিক ইভেন্টে অংশগ্রহণে বাধা, সোমবার অনুমোদনের অপেক্ষায়।",
+  "body_bn": [
+   "ফ্রান্স ২৪ জানিয়েছে ইউরোপীয় ইউনিয়ন রাশিয়ার বিরুদ্ধে তার ২২তম নিষেধাজ্ঞা প্যাকেজের প্রাথমিক চুক্তিতে পৌঁছেছে। প্রস্তাবিত পদক্ষেপগুলো রাশিয়ান যোদ্ধাদের ভিসা নিষেধাজ্ঞা এবং রাশিয়ান ক্রীড়া ও সাংস্কৃতিক কর্মকর্তাদের আন্তর্জাতিক প্রতিযোগিতা ও ইভেন্টে অংশগ্রহণে বাধা দেয়। প্যাকেজে শিপিং কার্যক্রম সম্পর্কিত সীমাবদ্ধতাও অন্তর্ভুক্ত। এটি পূর্বের নিষেধাজ্ঞা রাউন্ডের ধারাবাহিকতা, যা ইইউয়ের রাশিয়ার বিরুদ্ধে ২২তম ব্যবস্থা চিহ্নিত করে।",
+   "প্যাকেজটি ইইউ বিদেশি মন্ত্রণালয়গুলোর আনুষ্ঠানিক অনুমোদন প্রয়োজন, যা সোমবার নির্ধারিত, অনুমোদনের পরই কার্যকর হবে।"
+  ],
+  "image_prompt": "illustration showing a European map with a ship, athlete silhouette and crossed-out visa stamp, no faces or logos",
+  "category": "World",
+  "source": "France 24",
+  "source_url": "https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping",
+  "source_title": "EU agrees 22nd sanctions package against Russia, targeting athletes and shipping",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping",
+    "title": "EU agrees 22nd sanctions package against Russia, targeting athletes and shipping"
+   }
+  ],
+  "published": "2026-12-12T09:25:36+00:00",
+  "added": "2026-12-12T09:51:18.656851+00:00",
+  "hidden": false
+ },
+ {
+  "id": "3e5d8c5c049b",
+  "headline": "Haitians Flee Carrefour, Criticise Government Anti‑Gang Measures",
+  "summary": "Al Jazeera English reports that residents of Carrefour are leaving the area and denouncing the government's anti‑gang strategy.",
+  "body": [
+   "According to Al Jazeera English, a wave of residents is leaving the northern suburb of Carrefour in Haiti, expressing dissatisfaction with the government's anti‑gang campaign. The exodus reflects growing frustration among locals who say the measures have failed to improve security.",
+   "The people departing cite continued gang activity and a lack of effective protection, prompting them to seek safety elsewhere. The criticism highlights challenges faced by authorities in curbing violence and maintaining public confidence. The report underscores the urgency of addressing gang‑related insecurity in the capital region."
+  ],
+  "headline_bn": "হাইতিয়ানরা ক্যারফুর ছেড়ে যাচ্ছে, সরকারের গ্যাংবিরোধী পদক্ষেপে সমালোচনা",
+  "summary_bn": "Al Jazeera English জানায়, ক্যারফুরের বাসিন্দারা এলাকাটি ত্যাগ করে সরকারের গ্যাংবিরোধী নীতি নিয়ে সমালোচনা করছেন।",
+  "body_bn": [
+   "Al Jazeera English অনুযায়ী, হাইতির ক্যারফুর উপশহরে বাসিন্দারা নিরাপত্তা হ্রাসের কারণে শহর ত্যাগ করছেন এবং সরকারের গ্যাংবিরোধী প্রচেষ্টাকে অকার্যকর বলে সমালোচনা করছেন।",
+   "স্থানীয়রা উল্লেখ করছেন যে গ্যাংয়ের কার্যক্রম অব্যাহত রয়েছে এবং যথাযথ সুরক্ষা না পাওয়ায় তারা নিরাপদ স্থানে যাওয়ার সিদ্ধান্ত নিয়েছেন। এই সমালোচনা সরকারকে গ্যাং-সংক্রান্ত হিংসা কমাতে এবং জনসাধারণের আস্থা পুনরুদ্ধারে চ্যালেঞ্জের মুখে ফেলছে।"
+  ],
+  "image_prompt": "illustration of a crowded street with people leaving a town, police presence, abstract symbols of gangs, no faces",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/haitians-flee-carrefour-criticise-govt-anti-gang-efforts?traffic_source=rss",
+  "source_title": "Haitians flee Carrefour, criticise gov’t anti-gang efforts",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/haitians-flee-carrefour-criticise-govt-anti-gang-efforts?traffic_source=rss",
+    "title": "Haitians flee Carrefour, criticise gov’t anti-gang efforts"
+   }
+  ],
+  "published": "2026-12-12T09:24:17+00:00",
+  "added": "2026-12-12T09:51:28.803487+00:00",
+  "hidden": false
+ },
+ {
+  "id": "1b18648c4eea",
+  "headline": "Banned Jubo League Leader Detained in Cox's Bazar Over Gopalganj Sabotage",
+  "summary": "Police have apprehended an organizational secretary of the banned Jubo League in Cox's Bazar for alleged involvement in vandalism and sabotage.",
+  "body": [
+   "Police have detained Shahabuddin Hitu, the organizational secretary of the Gopalganj district branch of the banned Jubo League, from Cox's Bazar, Prothom Alo reported.",
+   "According to authorities, Hitu faces allegations of planning and coordinating acts of sabotage, road blockades, and vandalism directed at government establishments located in Gopalganj."
+  ],
+  "headline_bn": "নাশকতার অভিযোগে কক্সবাজার থেকে নিষিদ্ধ যুবলীগের নেতা আটক",
+  "summary_bn": "সরকারি প্রতিষ্ঠানে ভাঙচুর ও নাশকতার পরিকল্পনার অভিযোগে গোপালগঞ্জ জেলা যুবলীগের এক নেতাকে কক্সবাজার থেকে আটক করেছে পুলিশ।",
+  "body_bn": [
+   "গোপালগঞ্জে সরকারি প্রতিষ্ঠানে ভাঙচুর, অবরোধ এবং নাশকতামূলক কর্মকাণ্ডের পরিকল্পনা ও সমন্বয়ের অভিযোগে শাহাবুদ্দিন হিটুকে কক্সবাজার থেকে আটক করেছে পুলিশ। প্রথম আলোর প্রতিবেদনে এ তথ্য জানানো হয়েছে।",
+   "আটক শাহাবুদ্দিন হিতু কার্যক্রম নিষিদ্ধ ঘোষিত গোপালগঞ্জ জেলা যুবলীগের সাংগঠনিক সম্পাদকের দায়িত্বে ছিলেন।"
+  ],
+  "image_prompt": "Emergency vehicle lights flashing on an empty street outside a government building at night, creating dramatic blue and red reflections without any people.",
+  "category": "Politics",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/jc47gbmwbp",
+  "source_title": "গোপালগঞ্জে নাশকতার অভিযোগে কক্সবাজার থেকে কার্যক্রম নিষিদ্ধ যুবলীগ নেতা আটক",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/jc47gbmwbp",
+    "title": "গোপালগঞ্জে নাশকতার অভিযোগে কক্সবাজার থেকে কার্যক্রম নিষিদ্ধ যুবলীগ নেতা আটক"
+   }
+  ],
+  "published": "2026-12-12T09:23:59+00:00",
+  "added": "2026-12-12T09:51:52.834034+00:00",
+  "hidden": false
+ },
+ {
+  "id": "3e1f12fe6d9e",
+  "headline": "Explosion at Serbian explosives plant near Belgrade kills firefighter, injures hundreds",
+  "summary": "A massive blast at an explosives factory near Belgrade killed at least one firefighter and injured over 600 residents, prompting evacuations.",
+  "body": [
+   "Early Saturday, a huge explosion ripped through an explosives factory located near Serbia's capital, Belgrade, according to reports from NPR World and France 24. The blast caused extensive damage to nearby houses and forced the evacuation of local residents.",
+   "Serbian officials said at least one firefighter died in the incident and more than 600 people were injured. The explosion damaged residential structures and prompted emergency services to respond rapidly.",
+   "Authorities ordered the evacuation of surrounding neighborhoods as they assessed the damage and provided medical assistance to the injured, while investigations into the cause of the blast began."
+  ],
+  "headline_bn": "বেলগ্রেডের কাছের সিরিয়ান বিস্ফোরক কারখানায় বিস্ফোরণ, একজন দমকলকর্মী নিহত, শত শত আহত",
+  "summary_bn": "বেলগ্রেডের নিকটস্থ বিস্ফোরক কারখানায় বিশাল বিস্ফোরণে একজন দমকলকর্মী নিহত, ৬০০েরও বেশি মানুষ আহত, বাসিন্দাদের স্থানান্তর করা হয়েছে।",
+  "body_bn": [
+   "শনি-রাতে, বেলগ্রেডের নিকটে অবস্থিত একটি বিস্ফোরক কারখানায় বিশাল বিস্ফোরণ ঘটায়, NPR World এবং France 24-এর রিপোর্ট অনুসারে। বিস্ফোরণ আশেপাশের বাড়িগুলোকে ক্ষতিগ্রস্ত করে এবং বাসিন্দাদের স্থানান্তর বাধ্য করে।",
+   "সিরিয়ান কর্মকর্তাদের মতে, এই ঘটনার ফলে অন্তত একজন দমকলকর্মী নিহত এবং ৬০০েরও বেশি মানুষ আহত হয়েছে। বিস্ফোরণ আশেপাশের আবাসিক এলাকায় উল্লেখযোগ্য ক্ষতি করেছে।",
+   "অধিকর্তারা ক্ষতি মূল্যায়ন এবং আহতদের চিকিৎসা সেবা প্রদান করতে স্থানীয় বাসিন্দাদের ত্বরিত স্থানান্তর আদেশ দেন, এবং বিস্ফোরণের কারণ তদন্তের কাজ শুরু হয়েছে।"
+  ],
+  "image_prompt": "illustration of an industrial explosion with billowing smoke, damaged warehouses and nearby houses, no people faces",
+  "category": "World",
+  "source": "NPR World, France 24",
+  "source_url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+  "source_title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+  "sources": [
+   {
+    "name": "NPR World",
+    "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+    "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds"
+   },
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+    "title": "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds"
+   }
+  ],
+  "published": "2026-12-12T09:18:01+00:00",
+  "added": "2026-12-12T09:50:44.426634+00:00",
+  "hidden": false
+ },
+ {
+  "id": "48a283cca911",
+  "headline": "Explosion at Serbian explosives factory kills several, injures hundreds",
+  "summary": "An explosion at a Serbian explosives plant killed multiple people, including a firefighter, and left around 700 injured as residents were evacuated.",
+  "body": [
+   "An explosion ripped through an explosives factory in Serbia, killing several people, among them a firefighter, authorities said. The Serbian Interior Ministry confirmed the deaths and reported about 700 injured. Residents were evacuated from the area as firefighters battled blazes.",
+   "Emergency services responded to the incident, evacuating nearby residents while firefighters worked to control the resulting fires. The scale of the blast underscores ongoing risks associated with handling hazardous materials in industrial settings and highlights safety concerns at facilities dealing with high‑explosive substances."
+  ],
+  "headline_bn": "সার্বিয়ার বিস্ফোরক কারখানায় বিস্ফোরণ, বহু প্রাণহানি ও শত শত আহত",
+  "summary_bn": "সার্বিয়ার একটি বিস্ফোরক কারখানায় বিস্ফোরণে কয়েকজন নিহত, একজন দমকলকর্মীসহ, প্রায় ৭০০ জন আহত এবং বাসিন্দারা স্থানান্তরিত হয়েছেন।",
+  "body_bn": [
+   "সার্বিয়ার একটি বিস্ফোরক কারখানায় বিস্ফোরণ ঘটায় কয়েকজনের মৃত্যু, যার মধ্যে একজন দমকলকর্মী অন্তর্ভুক্ত, স্থানীয় কর্তৃপক্ষ জানিয়েছেন।",
+   "সার্বিয়ার অভ্যন্তরীণ মন্ত্রণালয় প্রায় ৭০০ জনের আঘাতের তথ্য জানিয়েছে। জরুরি সেবা কর্মীরা আশেপাশের বাসিন্দাদের স্থানান্তর করেছে এবং দমকলকর্মীরা আগুন নিভাতে কাজ চালিয়ে যাচ্ছে। এই ঘটনার ফলে উচ্চ-স্ফোটন উপাদান সংক্রান্ত শিল্পে নিরাপত্তা উদ্বেগ বাড়ছে।"
+  ],
+  "image_prompt": "Illustration of an industrial explosion with smoke, fire, and emergency vehicles, no people faces or logos",
+  "category": "World",
+  "source": "DW, Al Jazeera English",
+  "source_url": "https://www.dw.com/en/several-killed-hundreds-hurt-by-blast-at-serbian-explosives-factory/a-80206839?maca=en-rss-en-all-1573-rdf",
+  "source_title": "Several killed, hundreds hurt by blast at Serbian explosives factory",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/several-killed-hundreds-hurt-by-blast-at-serbian-explosives-factory/a-80206839?maca=en-rss-en-all-1573-rdf",
+    "title": "Several killed, hundreds hurt by blast at Serbian explosives factory"
+   },
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
+    "title": "Several dead, hundreds injured, in Serbian explosives factory blast"
+   }
+  ],
+  "published": "2026-12-12T08:30:00+00:00",
+  "added": "2026-12-12T09:50:53.705319+00:00",
+  "hidden": false
+ },
+ {
   "id": "a096d41e5c49",
   "headline": "EU to More Than Double Minimum Tobacco Tax and Include Vapes",
   "summary": "The EU plans to more than double its minimum cigarette tax and extend excise duties to vaping products, DW reports.",
@@ -18335,251 +18591,6 @@
   ],
   "published": "2026-11-14T19:46:36+00:00",
   "added": "2026-11-14T20:51:37.005750+00:00",
-  "hidden": false
- },
- {
-  "id": "86cee693d648",
-  "headline": "Chile's far‑right president Kast faces rising anger over fuel price hikes",
-  "summary": "Fuel price spikes have sparked transport strikes and nationwide protests, intensifying pressure on President José Antonio Kast, NPR reports.",
-  "body": [
-   "Chile's far‑right leader José Antonio Kast is confronting escalating public discontent, NPR World reports. A surge in fuel prices has prompted transport workers to launch strikes and sparked demonstrations in multiple cities across the country.",
-   "The protests highlight broader frustration with living costs, while the transport sector’s shutdown is disrupting travel and commerce nationwide, increasing pressure on the Kast administration to address the fuel crisis."
-  ],
-  "headline_bn": "চিলির দূরদর্শী প্রেসিডেন্ট কাস্টের মুখে জ্বালানি সংকট ও প্রতিবাদ",
-  "summary_bn": "বর্ধিত জ্বালানি মূল্যের ফলে দেশের জুড়ে পরিবহন ধর্মঘট ও প্রতিবাদে প্রেসিডেন্ট কাস্টের প্রতি জনসাধারণের ক্রমবর্ধমান অসন্তোষ।",
-  "body_bn": [
-   "চিলির দূরদর্শী নেতা জোসে আন্তোনিও কাস্ট বর্ধিত জ্বালানি মূল্যের ফলে বাড়তে থাকা জনঅসন্তোষের মুখোমুখি, NPR World জানায়। জ্বালানি দামের উত্থান পরিবহন কর্মীদের ধর্মঘটের দিকে ধাবিত করেছে এবং দেশের বিভিন্ন শহরে প্রতিবাদে রূপান্তরিত হয়েছে।",
-   "প্রতিবাদগুলি জীবনের ব্যয় বৃদ্ধির প্রতি বিস্তৃত অসন্তোষ প্রকাশ করে, আর পরিবহন খাতের বন্ধ হয়ে যাওয়া দেশব্যাপী ভ্রমণ ও বাণিজ্যকে ব্যাহত করছে, ফলে কাস্ট সরকারের উপর জ্বালানি সংকট সমাধানের চাপ বাড়ছে।"
-  ],
-  "image_prompt": "illustration of fuel pumps, protest signs, and stalled buses on a city street, no faces or logos",
-  "category": "Politics",
-  "source": "NPR World",
-  "source_url": "https://www.npr.org/2026/11/14/nx-s1-6040144/chile-protests-fuel-kast-students",
-  "source_title": "Fuel crisis and protests pressure Chile's far-right president",
-  "sources": [
-   {
-    "name": "NPR World",
-    "url": "https://www.npr.org/2026/11/14/nx-s1-6040144/chile-protests-fuel-kast-students",
-    "title": "Fuel crisis and protests pressure Chile's far-right president"
-   }
-  ],
-  "published": "2026-11-14T16:05:12+00:00",
-  "added": "2026-11-14T16:13:44.484146+00:00",
-  "hidden": false,
-  "image": "data/img/86cee693d648.jpg"
- },
- {
-  "id": "aba212013333",
-  "headline": "EU urges Israel to allow UN humanitarian operations in Gaza",
-  "summary": "The European Union demanded that Israel grant immediate access to UN agencies for aid delivery after they were blocked from Gaza.",
-  "body": [
-   "The European Union has called for immediate humanitarian access to Gaza, stating that Israel must enable the work of the United Nations and its agencies to deliver aid.",
-   "The call comes after the United Nations and its agencies were blocked from entering the enclave, a development reported by Al Jazeera English, prompting the EU to urge Israel to lift the restrictions.",
-   "The EU emphasized that unhindered UN operations are essential for addressing the humanitarian situation in Gaza."
-  ],
-  "headline_bn": "ইইউ ইসরায়েলকে গাজায় ইউএন মানবিক কাজের অনুমতি দিতে আহ্বান",
-  "summary_bn": "ইউরোপীয় ইউনিয়ন দাবি করেছে ইসরায়েলকে অবিলম্বে গাজায় ইউএন সংস্থাগুলোর কাজের অনুমতি দিতে, যখন তাদের প্রবেশাধিকার বাধা দেওয়া হয়েছে।",
-  "body_bn": [
-   "ইউরোপীয় ইউনিয়ন গাজায় অবিলম্বে মানবিক প্রবেশের আহ্বান জানিয়েছে, দাবি করেছে ইসরায়েলকে জাতিসংঘ ও তার সংস্থাগুলোর কাজের অনুমতি দিতে।",
-   "এই দাবি এসেছে যখন জাতিসংঘ ও তার সংস্থাগুলোকে গাজায় প্রবেশের অনুমতি থেকে বাধা দেওয়া হয়েছিল, আল জাজিরা ইংলিশের রিপোর্ট অনুসারে, এবং ইইউ ইসরায়েলকে সীমাবদ্ধতা তুলে দিতে বলেছে।",
-   "ইইউ জোর দিয়ে বলেছে যে, সীমাহীন জাতিসংঘের কার্যক্রম গাজায় মানবিক পরিস্থিতি মোকাবেলায় অপরিহার্য।"
-  ],
-  "image_prompt": "illustration of humanitarian aid trucks and UN symbols approaching a war-torn coastal city under a cloudy sky",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/14/eu-calls-for-immediate-humanitarian-access-to-gaza?traffic_source=rss",
-  "source_title": "EU calls for immediate humanitarian access to Gaza",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/14/eu-calls-for-immediate-humanitarian-access-to-gaza?traffic_source=rss",
-    "title": "EU calls for immediate humanitarian access to Gaza"
-   }
-  ],
-  "published": "2026-11-14T15:57:22+00:00",
-  "added": "2026-11-14T16:13:53.348066+00:00",
-  "hidden": false
- },
- {
-  "id": "bbcd3df10450",
-  "headline": "Hamza Chowdhury's courtyard in Bahubale becomes a makeshift mini‑stadium",
-  "summary": "A large curtain installed by his father lets villagers watch a game from the yard, reports Prothom Alo.",
-  "body": [
-   "In the village of Bahubale in Habiganj, the courtyard of Hamza Chowdhury’s home has been turned into a makeshift viewing area for a local game, according to Prothom Alo.",
-   "His father has hung a large curtain across the yard, creating a shaded space where residents gather to watch the match. The arrangement resembles a small stadium, with villagers standing and sitting around the curtain to follow the action."
-  ],
-  "headline_bn": "হবিগঞ্জের বাহুবলে হামজার বাড়ি মিনি স্টেডিয়াম রূপে",
-  "summary_bn": "হামজা চৌধুরীর বাড়ির আঙিনায় বড় পর্দা বসিয়ে গ্রামবাসীরা খেলায় মুগ্ধ, প্রথাম আলো রিপোর্ট।",
-  "body_bn": [
-   "হাবিগঞ্জের বাহুবলে গ্রামটি হামজা চৌধুরীর বাড়ির আঙিনাকে স্থানীয় খেলায় দেখার জন্য মিনি স্টেডিয়াম হিসেবে রূপান্তর করেছে, প্রথাম আলো জানায়।",
-   "তার বাবা আঙিনায় বড় পর্দা ঝুলিয়ে শেডেড জায়গা তৈরি করেছেন, যেখানে গ্রামবাসীরা খেলাটি দেখতে একত্রিত হয়। এই ব্যবস্থা ছোট স্টেডিয়ামের মতো, পর্দার চারপাশে মানুষ দাঁড়িয়ে বা বসে ম্যাচের দৃশ্য উপভোগ করে।"
-  ],
-  "image_prompt": "Illustration of a village courtyard with a large curtain and spectators watching a game, simple rural setting",
-  "category": "Culture",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/district/a6qq0stnue",
-  "source_title": "হামজার বাড়ি যেন ‘মিনি স্টেডিয়াম’, উঠানে খেলা দেখছেন গ্রামবাসী",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/district/a6qq0stnue",
-    "title": "হামজার বাড়ি যেন ‘মিনি স্টেডিয়াম’, উঠানে খেলা দেখছেন গ্রামবাসী"
-   }
-  ],
-  "published": "2026-11-14T15:39:29+00:00",
-  "added": "2026-11-14T16:14:00.609798+00:00",
-  "hidden": false
- },
- {
-  "id": "c5c97682f131",
-  "headline": "Israeli Forces Occupy Palestinian-American Home in West Bank for 17 Days",
-  "summary": "Al Jazeera English reports Israeli troops took over a Palestinian-American residence in the occupied West Bank for over two weeks.",
-  "body": [
-   "Israeli security forces entered and seized a house owned by a Palestinian-American citizen in the occupied West Bank, keeping the property under military control for a period of 17 days, Al Jazeera English reported.",
-   "The extended occupation of the residence underscores the persistent security and political tensions that characterize the Israeli‑Palestinian conflict in the region, according to the outlet.",
-   "After the 17‑day interval, the forces withdrew, ending the direct military presence in the home, though the broader dispute over such actions remains unresolved."
-  ],
-  "headline_bn": "ইসরায়েলি সেনাবাহিনী ১৭ দিন জেরুজালেমের পশ্চিম তটে প্যালেস্টিনীয়-আমেরিকান বাড়ি দখল করেছে",
-  "summary_bn": "আল জাজিরা ইংলিশের মতে, ইসরায়েলি সৈন্যরা পশ্চিম তটে প্যালেস্টিনীয়-আমেরিকান বাড়ি ১৭ দিন দখল করেছে।",
-  "body_bn": [
-   "ইসরায়েলি নিরাপত্তা বাহিনী পশ্চিম তটে অবস্থিত একটি প্যালেস্টিনীয়-আমেরিকান নাগরিকের বাড়িতে প্রবেশ করে তা দখল করে, এবং আল জাজিরা ইংলিশের রিপোর্ট অনুযায়ী ১৭ দিন পর্যন্ত সামরিক নিয়ন্ত্রণ বজায় রাখে।",
-   "বাড়ির দীর্ঘমেয়াদী দখল অঞ্চলটির নিরাপত্তা ও রাজনৈতিক উত্তেজনা অব্যাহত থাকার ইঙ্গিত দেয়, যা ইসরায়েল-ফিলিস্তিন সংঘাতের বৈশিষ্ট্য।",
-   "১৭ দিনের পর সেনাবাহিনী বাড়ি থেকে সরে যায়, সরাসরি সামরিক উপস্থিতি শেষ হয়, তবে এ ধরনের পদক্ষেপের উপর বিস্তৃত বিতর্ক এখনও সমাধান হয়নি।"
-  ],
-  "image_prompt": "illustration of a house in a West Bank setting with military vehicles and soldiers surrounding it, no faces or logos",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/14/jerusalem-daily-israeli-forces-occupy-palestinian-americans-home?traffic_source=rss",
-  "source_title": "Jerusalem Daily: Israeli forces occupy Palestinian-American’s home",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/14/jerusalem-daily-israeli-forces-occupy-palestinian-americans-home?traffic_source=rss",
-    "title": "Jerusalem Daily: Israeli forces occupy Palestinian-American’s home"
-   }
-  ],
-  "published": "2026-11-14T15:36:37+00:00",
-  "added": "2026-11-14T16:14:09.288651+00:00",
-  "hidden": false
- },
- {
-  "id": "70362dc4d21f",
-  "headline": "34 Residents Protest Attempted Seizure of Dhirendra Nath Dutta’s Home in Kumilla",
-  "summary": "According to Prothom Alo, Dhirendra Nath Dutta’s family says an attempted takeover of his house in Jhautala, Kumilla has sparked a 34‑person protest demanding protection.",
-  "body": [
-   "In the Jhautala area of Kumilla city, a group of 34 citizens gathered to protest after the family of Dhirendra Nath Dutta said an attempt was being made to seize his house.",
-   "The demonstrators demanded that authorities provide protection for the property, warning that the alleged takeover could threaten the safety of the occupants, Prothom Alo reported.",
-   "The gathering highlights local concerns over property rights and the need for law enforcement to intervene, according to the same Prothom Alo report."
-  ],
-  "headline_bn": "কুমিল্লা ঝাউতলা এলাকায় ধীরেন্দ্রনাথ দত্তের বাড়ি দখলের প্রতিবাদে ৩৪ জন নাগরিকের দাবি",
-  "summary_bn": "প্রথম আলো অনুযায়ী, ধীরেন্দ্রনাথ দত্তের পরিবার বাড়ি দখলের অভিযোগে নিরাপত্তা চেয়েছেন।",
-  "body_bn": [
-   "কুমিল্লা শহরের ঝাউতলা এলাকায় ৩৪ জন নাগরিক একত্রিত হয়ে ধীরেন্দ্রনাথ দত্তের বাড়ি দখলের অভিযোগের প্রতিবাদে সমবেত হয়।",
-   "পরিবারের দাবি অনুযায়ী, বাড়ি দখলের প্রচেষ্টা চলছে এবং প্রদর্শকরা নিরাপত্তা নিশ্চিত করার আহ্বান জানিয়েছেন, প্রথম আলো রিপোর্ট করেছে।",
-   "এই প্রতিবাদ স্থানীয় সম্পত্তি অধিকারের উদ্বেগ ও আইন প্রয়োগের প্রয়োজনীয়তা তুলে ধরে, একই প্রথম আলো প্রতিবেদনে উল্লেখ করা হয়েছে।"
-  ],
-  "image_prompt": "Illustration of a crowd of people holding signs outside a house in a South Asian town",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/a1x9kie3fd",
-  "source_title": "ধীরেন্দ্রনাথ দত্তের বাড়ি দখলের অপপ্রয়াসের প্রতিবাদ, সুরক্ষার দাবি ৩৪ নাগরিকের",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/a1x9kie3fd",
-    "title": "ধীরেন্দ্রনাথ দত্তের বাড়ি দখলের অপপ্রয়াসের প্রতিবাদ, সুরক্ষার দাবি ৩৪ নাগরিকের"
-   }
-  ],
-  "published": "2026-11-14T15:28:20+00:00",
-  "added": "2026-11-14T16:14:22.205736+00:00",
-  "hidden": false
- },
- {
-  "id": "36dbc6b16975",
-  "headline": "DW journalists Jaafar Abdul Karim and Katja Gloger receive Werner Holzer Prize",
-  "summary": "According to DW, journalist Jaafar Abdul Karim and Russia correspondent Katja Gloger have been honored with the Werner Holzer Prize for international journalism.",
-  "body": [
-   "DW reports that its journalist Jaafar Abdul Karim and Russia correspondent Katja Gloger have been awarded the prestigious Werner Holzer Prize for international journalism.",
-   "The award recognises both journalists for their contributions to reporting on global issues."
-  ],
-  "headline_bn": "DW-র সাংবাদিক জাফার আবদুল করিম ও রাশিয়া প্রতিবেদক কাটজা গ্লগারকে ওয়্যারনার হোলজার পুরস্কার",
-  "summary_bn": "DW অনুযায়ী, জাফার আবদুল করিম এবং কাটজা গ্লগারকে আন্তর্জাতিক সাংবাদিকতার জন্য ওয়্যারনার হোলজার পুরস্কার প্রদান করা হয়েছে।",
-  "body_bn": [
-   "DW জানিয়েছে যে তার সাংবাদিক জাফার আবদুল করিম এবং রাশিয়া প্রতিবেদক কাটজা গ্লগারকে আন্তর্জাতিক সাংবাদিকতার ক্ষেত্রে বিশিষ্ট ওয়্যারনার হোলজার পুরস্কার প্রদান করা হয়েছে।",
-   "এই স্বীকৃতি উভয় সাংবাদিকের আন্তর্জাতিক সংবাদ কভারেজে অবদানের স্বীকৃতি হিসেবে বিবেচিত হচ্ছে।"
-  ],
-  "image_prompt": "A symbolic trophy on a podium beside a globe and a microphone, representing an international journalism award",
-  "category": "World",
-  "source": "DW",
-  "source_url": "https://www.dw.com/en/werner-holzer-prize-awarded-to-katja-gloger-and-dw-s-jaafar-abdul-karim/a-79946916?maca=en-rss-en-all-1573-rdf",
-  "source_title": "Werner Holzer Prize awarded to Katja Gloger and DW's Jaafar Abdul Karim",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/werner-holzer-prize-awarded-to-katja-gloger-and-dw-s-jaafar-abdul-karim/a-79946916?maca=en-rss-en-all-1573-rdf",
-    "title": "Werner Holzer Prize awarded to Katja Gloger and DW's Jaafar Abdul Karim"
-   }
-  ],
-  "published": "2026-11-14T15:24:00+00:00",
-  "added": "2026-11-14T16:14:29.349202+00:00",
-  "hidden": false
- },
- {
-  "id": "d76b98b80e0e",
-  "headline": "Voyager 1 Set to Reach One Light-Day Distance, NASA Confirms",
-  "summary": "Al Jazeera English reports the 1977‑launched probe will mark a new distance milestone while still sending data to NASA.",
-  "body": [
-   "According to Al Jazeera English, NASA’s Voyager 1, launched in 1977, is on track to become the first spacecraft to travel a distance of one light‑day from Earth. The probe continues to transmit scientific data back to a team of NASA researchers despite its extreme distance. Reaching this milestone highlights the longevity of the mission and its ongoing contribution to space science. The achievement underscores the durability of the spacecraft’s power source and its ability to operate far beyond the outer planets. Scientists monitor the signal to study interstellar conditions as Voyager 1 moves farther into the galaxy."
-  ],
-  "headline_bn": "ভয়েজার ১ এক লাইট-ডে দূরত্বে পৌঁছাবে, নাসা নিশ্চিত করেছে",
-  "summary_bn": "আল জাজিরা ইংলিশ জানাচ্ছে ১৯৭৭ সালে উৎক্ষেপিত এই প্রকল্পটি নতুন দূরত্বের মাইলফলক ছুঁয়ে নাসার কাছে ডেটা পাঠাতে থাকবে।",
-  "body_bn": [
-   "আল জাজিরা ইংলিশের মতে, নাসার ভয়েজার ১, যা ১৯৭৭ সালে উৎক্ষেপণ করা হয়েছিল, এক লাইট‑ডে দূরত্বে পৌঁছানোর পথে রয়েছে, যা পৃথিবী থেকে প্রথম স্পেসক্রাফটের এই মাইলফলক। এই প্রোব এখনও নাসার গবেষকদের কাছে বৈজ্ঞানিক ডেটা প্রেরণ করে, যদিও এটি বিশাল দূরত্বে রয়েছে। এই সাফল্য প্রোবের শক্তি উৎসের স্থায়িত্ব এবং বহির্গ্রহীয় গ্রহের বাইরে কাজ করার সক্ষমতা তুলে ধরে। বিজ্ঞানীরা সিগন্যাল পর্যবেক্ষণ করে আন্তঃনক্ষত্রীয় পরিবেশ অধ্যয়ন করেন, যখন ভয়েজার ১ গ্যালাক্সির দিকে আরও দূরে অগ্রসর হয়।"
-  ],
-  "image_prompt": "illustration of a distant space probe traveling through deep space with stars, no faces, logos or text",
-  "category": "Science",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/14/nasas-voyager-1-to-hit-new-space-distance-record-of-one-light-day?traffic_source=rss",
-  "source_title": "NASA’s Voyager 1 to hit new space distance record of one light-day",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/14/nasas-voyager-1-to-hit-new-space-distance-record-of-one-light-day?traffic_source=rss",
-    "title": "NASA’s Voyager 1 to hit new space distance record of one light-day"
-   }
-  ],
-  "published": "2026-11-14T15:14:54+00:00",
-  "added": "2026-11-14T16:14:38.214049+00:00",
-  "hidden": false
- },
- {
-  "id": "913b219153a6",
-  "headline": "Stelco to recall 175 workers after government pressure, promises back pay",
-  "summary": "Al Jazeera reports Stelco will bring back 175 laid‑off workers and provide back pay after the Canadian government intervened.",
-  "body": [
-   "Canada’s steelmaker Stelco announced it will recall 175 workers following pressure from the federal government, according to Al Jazeera English.",
-   "The company also said it will pay back wages to those affected by recent layoffs, which its U.S. parent attributed to tariffs, weak demand and increased imports."
-  ],
-  "headline_bn": "স্টেলকো ১৭৫ কর্মীকে পুনরায় ডাকার সিদ্ধান্ত, সরকারী চাপের পর বেক-পে প্রতিশ্রুতি",
-  "summary_bn": "আল জাজিরা জানায়, স্টেলকো সরকারী হস্তক্ষেপের পর ১৭৫ কর্মীকে পুনরায় ডেকে বেক-পে দেবে।",
-  "body_bn": [
-   "কানাডার ইস্পাত কোম্পানি স্টেলকো সরকারী চাপের ফলে ১৭৫ জন কর্মীকে পুনরায় ডাকার পরিকল্পনা জানিয়েছে, আল জাজিরা ইংলিশ রিপোর্ট করেছে।",
-   "কোম্পানি অতিরিক্তভাবে বলেছে যে, সাম্প্রতিক ছাঁটাইয়ের জন্য বেক-পে প্রদান করা হবে, যা এর মার্কিন মালিক ট্যারিফ, দুর্বল চাহিদা ও আমদানি বৃদ্ধিকে দোষারোপ করেছিল।"
-  ],
-  "image_prompt": "Illustration of a steel mill with workers and machinery, showing a recall notice and financial documents, no faces or logos",
-  "category": "Business",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/economy/2026/11/14/canadas-stelco-to-recall-175-workers-after-government-pressure?traffic_source=rss",
-  "source_title": "Canada’s Stelco to recall 175 workers after government pressure",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/economy/2026/11/14/canadas-stelco-to-recall-175-workers-after-government-pressure?traffic_source=rss",
-    "title": "Canada’s Stelco to recall 175 workers after government pressure"
-   }
-  ],
-  "published": "2026-11-14T15:06:52+00:00",
-  "added": "2026-11-14T16:14:46.593838+00:00",
   "hidden": false
  }
 ]
