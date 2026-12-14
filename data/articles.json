@@ -1,5 +1,263 @@
 [
  {
+  "id": "1539b6ec66ab",
+  "headline": "Calls Grow for Stricter Space Rules Amid Satellite and Debris Clutter",
+  "summary": "DW reports that rising satellite and debris congestion is prompting calls for tighter international regulations on space activities.",
+  "body": [
+   "DW notes that the number of satellites and pieces of debris orbiting Earth is steadily increasing, leading to growing concerns about the long‑term sustainability of outer space.",
+   "The mounting clutter has sparked calls for tighter international rules governing space activities. Stakeholders are debating which actions by commercial operators and national agencies should be allowed and which should be prohibited, aiming to prevent further accumulation of hazardous material in orbit. Proponents argue that clearer limits are essential to protect critical services that rely on space infrastructure."
+  ],
+  "headline_bn": "উপগ্রহ ও ধ্বংসাবশেষে ভিড় বাড়ার ফলে কঠোর মহাকাশ নিয়মের দাবি বাড়ছে",
+  "summary_bn": "DW জানায়, উপগ্রহ ও ধ্বংসাবশেষের বাড়তি ভিড় কঠোর আন্তর্জাতিক মহাকাশ নিয়মের আহ্বান বাড়িয়ে তুলছে।",
+  "body_bn": [
+   "DW উল্লেখ করেছে যে পৃথিবীর চারপাশে উপগ্রহ এবং ধ্বংসাবশেষের সংখ্যা ক্রমাগত বাড়ছে, যা মহাকাশের দীর্ঘমেয়াদী টেকসইতা নিয়ে উদ্বেগ বাড়িয়ে তুলছে।",
+   "বর্ধিত ভিড়ের ফলে আন্তর্জাতিক মহাকাশ কার্যক্রমের জন্য কঠোর নিয়মের দাবি বাড়ছে। বাণিজ্যিক সংস্থা ও জাতীয় সংস্থাগুলোর কোন কাজ অনুমোদিত এবং কোন কাজ নিষিদ্ধ হবে, তা নিয়ে আলোচনা চলছে, যাতে কক্ষপথে অতিরিক্ত বিপজ্জনক পদার্থের সঞ্চয় রোধ করা যায়। সমর্থকরা যুক্তি দেন যে পরিষ্কার সীমা নির্ধারণ গুরুত্বপূর্ণ, যাতে মহাকাশ অবকাঠামোর ওপর নির্ভরশীল গুরুত্বপূর্ণ সেবা সুরক্ষিত থাকে।"
+  ],
+  "image_prompt": "Illustration of Earth surrounded by numerous satellites and space debris, with a symbolic regulatory document hovering nearby.",
+  "category": "Science",
+  "source": "DW",
+  "source_url": "https://www.dw.com/en/why-earthlings-want-new-rules-to-keep-companies-from-cluttering-space/a-80195154?maca=en-rss-en-all-1573-rdf",
+  "source_title": "Why earthlings want new rules to keep companies from cluttering space",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/why-earthlings-want-new-rules-to-keep-companies-from-cluttering-space/a-80195154?maca=en-rss-en-all-1573-rdf",
+    "title": "Why earthlings want new rules to keep companies from cluttering space"
+   }
+  ],
+  "published": "2026-12-14T05:38:00+00:00",
+  "added": "2026-12-14T05:48:13.305589+00:00",
+  "hidden": false
+ },
+ {
+  "id": "4042095744da",
+  "headline": "Guardian fiction editor names 28 novels as 2026's best books",
+  "summary": "The Guardian’s fiction editor Justin Jordan has compiled a list of 28 novels across genres as the best books of 2026, reported by Prothom Alo.",
+  "body": [
+   "The Guardian's fiction editor Justin Jordan announced a selection of 28 novels representing various literary genres as the best books of 2026.",
+   "The list was highlighted in Prothom Alo, indicating the international reach of the Guardian’s recommendations."
+  ],
+  "headline_bn": "দ্য গার্ডিয়ানের ফিকশন সম্পাদক ২০২৬ সালের সেরা ২৮টি উপন্যাস তালিকাভুক্ত",
+  "summary_bn": "দ্য গার্ডিয়ানের ফিকশন সম্পাদক জাস্টিন জর্ডান ২০২৬ সালের সেরা বই হিসেবে ২৮টি বিভিন্ন ধারার উপন্যাস চিহ্নিত করেছেন, যা প্রথাম আলোতে প্রকাশিত হয়েছে।",
+  "body_bn": [
+   "দ্য গার্ডিয়ানের ফিকশন সম্পাদক জাস্টিন জর্ডান ২০২৬ সালের সেরা বই হিসেবে বিভিন্ন ধারার ২৮টি উপন্যাসের তালিকা প্রকাশ করেছেন।",
+   "এই তালিকা প্রথাম আলোর প্রতিবেদনে উল্লেখ করা হয়েছে, যা গার্ডিয়ানের আন্তর্জাতিক সুপারিশের ব্যাপ্তি তুলে ধরে।"
+  ],
+  "image_prompt": "illustration of a stack of diverse novels with a literary award ribbon, no people, flags, logos, or text",
+  "category": "Culture",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/onnoalo/books/hhsu6nt4d3",
+  "source_title": "২০২৬ সালের কথাসাহিত্যের সেরা ২৮ বই",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/onnoalo/books/hhsu6nt4d3",
+    "title": "২০২৬ সালের কথাসাহিত্যের সেরা ২৮ বই"
+   }
+  ],
+  "published": "2026-12-14T05:36:56+00:00",
+  "added": "2026-12-14T05:48:20.696850+00:00",
+  "hidden": false
+ },
+ {
+  "id": "599187624679",
+  "headline": "Two arrested in Barishal raid, including banned Awami League leader, over stolen pistol",
+  "summary": "Police in Barishal's Betagi area detained two suspects, including a suspended Awami League leader, for stealing an SI's pistol and mobile phone during a raid.",
+  "body": [
+   "Police carried out a raid in Betagi, Barishal, during which a police sub‑inspector's pistol and mobile phone were taken. The incident prompted an investigation by local authorities.",
+   "The investigation led to the arrest of two individuals, one of whom is a suspended Awami League leader, on charges of theft of the weapon and the phone."
+  ],
+  "headline_bn": "বারিশাল রেইডে দুইজন গ্রেপ্তার, নিষিদ্ধ আওয়ামী লীগ নেতা সহ, চুরি করা পিস্তল নিয়ে",
+  "summary_bn": "বারিশালের বেতাগি এলাকায় পুলিশ এক এসআইয়ের পিস্তল ও মোবাইল চুরি মামলায় নিষিদ্ধ আওয়ামী লীগ নেতাসহ দুই সন্দেহভাজনকে গ্রেপ্তার করেছে।",
+  "body_bn": [
+   "বারিশালের বেতাগি এলাকায় পুলিশ একটি রেইড চালিয়ে এক সাব‑ইনস্পেক্টরের পিস্তল ও মোবাইল ফোন চুরি করে। ঘটনাটি স্থানীয় কর্তৃপক্ষের তদন্তের দিকে নিয়ে যায়।",
+   "তদন্তের ফলস্বরূপ দুইজন সন্দেহভাজন, যার মধ্যে নিষিদ্ধ আওয়ামী লীগ নেতা অন্তর্ভুক্ত, পিস্তল ও ফোন চুরির অভিযোগে গ্রেপ্তার করা হয়েছে।"
+  ],
+  "image_prompt": "illustration of police officers securing a stolen pistol and mobile phone in a rural Bangladeshi setting",
+  "category": "Politics",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/district/uouawgsj5b",
+  "source_title": "বরগুনায় এসআইয়ের পিস্তল ছিনতাইয়ের মামলায় আওয়ামী লীগ নেতাসহ গ্রেপ্তার ২",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/district/uouawgsj5b",
+    "title": "বরগুনায় এসআইয়ের পিস্তল ছিনতাইয়ের মামলায় আওয়ামী লীগ নেতাসহ গ্রেপ্তার ২"
+   }
+  ],
+  "published": "2026-12-14T05:33:51+00:00",
+  "added": "2026-12-14T05:48:30.416018+00:00",
+  "hidden": false
+ },
+ {
+  "id": "d97126594c38",
+  "headline": "CUET teachers' union suspends planned activities until admission test concludes",
+  "summary": "The teachers' association at Chittagong University of Engineering and Technology has halted its scheduled programmes until the 2026‑27 undergraduate admission exam is finished, citing smooth test organization.",
+  "body": [
+   "The teachers' association of Chittagong University of Engineering and Technology (CUET) announced that all pre‑announced activities will remain on hold until the undergraduate admission test for the 2026‑27 academic year is completed. The decision was taken to ensure the examination process proceeds without disruption.",
+   "According to Prothom Alo, the suspension applies to all scheduled programmes and will be lifted only after the admission test concludes, reflecting the union’s focus on facilitating a smooth and orderly examination environment."
+  ],
+  "headline_bn": "চুয়েট শিক্ষকদের সমিতি ভর্তি পরীক্ষা শেষ না হওয়া পর্যন্ত কার্যক্রম স্থগিত",
+  "summary_bn": "চট্টগ্রাম প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয়ের শিক্ষক সমিতি ২০২৬‑২৭ স্নাতক ভর্তি পরীক্ষা শেষ না হওয়া পর্যন্ত পূর্বনির্ধারিত কার্যক্রম স্থগিত করেছে, যাতে পরীক্ষা সুষ্ঠুভাবে অনুষ্ঠিত হয়।",
+  "body_bn": [
+   "চট্টগ্রাম প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয়ের (চুয়েট) শিক্ষক সমিতি জানিয়েছে যে ২০২৬‑২৭ শিক্ষাবর্ষের স্নাতক ভর্তি পরীক্ষা শেষ না হওয়া পর্যন্ত পূর্বঘোষিত সব কার্যক্রম স্থগিত থাকবে। এই পদক্ষেপটি পরীক্ষার সুষ্ঠু আয়োজন নিশ্চিত করার লক্ষ্যে নেওয়া হয়েছে।",
+   "প্রথম আলোর রিপোর্ট অনুযায়ী, ভর্তি পরীক্ষা সমাপ্তি পর্যন্ত সকল নির্ধারিত কর্মসূচি স্থগিত থাকবে এবং পরীক্ষা শেষ হলে কার্যক্রম পুনরায় শুরু করা হবে, যা পরীক্ষার স্বচ্ছতা ও কার্যকারিতা বজায় রাখতে সহায়তা করবে।"
+  ],
+  "image_prompt": "Illustration of a university campus with empty lecture halls and a calendar marked for an admission exam, no people, flags, logos, or text",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/district/h7lmuhspfw",
+  "source_title": "ভর্তি পরীক্ষার জন্য স্থগিত হলো চুয়েট শিক্ষকদের কর্মবিরতি",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/district/h7lmuhspfw",
+    "title": "ভর্তি পরীক্ষার জন্য স্থগিত হলো চুয়েট শিক্ষকদের কর্মবিরতি"
+   }
+  ],
+  "published": "2026-12-14T05:33:32+00:00",
+  "added": "2026-12-14T05:48:38.382586+00:00",
+  "hidden": false
+ },
+ {
+  "id": "218ca966247d",
+  "headline": "Okefenoki wetland shelters 1,270 species, from alligators to sandhill cranes",
+  "summary": "Prothom Alo reports the Okefenoki marsh supports thousands of alligators, sandhill cranes, poisonous cottonmouth snakes and diverse wildlife.",
+  "body": [
+   "According to Prothom Alo, the Okefenoki wetland shelters a recorded 1,270 distinct species of plants and animals. In this marsh, thousands of alligators are seen sunning themselves on floating mats of soil, creating a striking scene of reptilian abundance. Overhead, sandhill cranes glide across the sky, their presence marking the wetland as an important habitat for both terrestrial and avian life.",
+   "The same report notes that poisonous cottonmouth snakes hang from tree branches, adding a hazardous element to the ecosystem. A diverse group of mammals also inhabits the area, including eagles, large pythons, ibises, turtles and wild cats locally referred to as bobcats, illustrating the rich biodiversity that characterises the marsh."
+  ],
+  "headline_bn": "ওকেফেনোকি জলাভূমিতে ১,২৭০ প্রজাতি, অ্যালিগেটর ও স্যান্ডহিল সারসসহ",
+  "summary_bn": "প্রথম আলো জানায়, ওকেফেনোকি জলাভূমিতে হাজার হাজার অ্যালিগেটর, স্যান্ডহিল সারস, বিষধর কটনমাউথ সাপ এবং বিভিন্ন বন্যপ্রাণী বাস করে।",
+  "body_bn": [
+   "প্রথম আলোর মতে, ওকেফেনোকি জলাভূমিতে মোট ১,২৭০টি উদ্ভিদ ও প্রাণীর প্রজাতি রেকর্ড করা হয়েছে। এখানে হাজার হাজার অ্যালিগেটর ভাসমান মাটির ওপর সূর্যের আলোতে স্নান করে, দৃশ্যকে প্রাণবন্ত করে তোলে। আকাশে স্যান্ডহিল সারস উড়ে বেড়ায়, যা এই জলাভূমিকে স্থল ও আকাশীয় জীবের জন্য গুরুত্বপূর্ণ বাসস্থান করে তুলে ধরে।",
+   "রিপোর্টে উল্লেখ করা হয়েছে যে বিষধর কটনমাউথ সাপ গাছের ডালে ঝুলে থাকে, যা বাস্তুতন্ত্রে ঝুঁকি যোগ করে। এছাড়া, বক, প্যাঁচা, আইবিস, কচ্ছপ এবং ববক্যাট নামে বুনো বিড়ালসহ বিভিন্ন স্তন্যপায়ী প্রাণীও এখানে দেখা যায়, যা জলাভূমির সমৃদ্ধ জীববৈচিত্র্যকে প্রকাশ করে।"
+  ],
+  "image_prompt": "illustration of a diverse wetland with floating soil, alligators basking, sandhill cranes flying, trees with snakes, and various wildlife",
+  "category": "Environment",
+  "source": "Prothom Alo",
+  "source_url": "https://www.bondhushava.com/feature/zubz2jopfw",
+  "source_title": "যে জলাভূমিতে গেলে মানুষ ‘অদৃশ্য’ হয়ে যেতে পারে",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.bondhushava.com/feature/zubz2jopfw",
+    "title": "যে জলাভূমিতে গেলে মানুষ ‘অদৃশ্য’ হয়ে যেতে পারে"
+   }
+  ],
+  "published": "2026-12-14T05:30:00+00:00",
+  "added": "2026-12-14T05:49:27.358866+00:00",
+  "hidden": false
+ },
+ {
+  "id": "71741b54cbe0",
+  "headline": "Former Canadian Prime Minister Paul Martin dies at 88",
+  "summary": "Former finance minister and G20 founder Paul Martin died at 88, remembered for steering Canada out of fiscal crisis.",
+  "body": [
+   "Paul Martin, who served as Canada’s finance minister and later as prime minister, died at the age of 88, DW reported. He was instrumental in creating the Group of 20 (G20) forum in 1999, a platform that brings together major economies to coordinate policy.",
+   "Al Jazeera English added that Martin was an architect of the modern G20 and is credited with pulling Canada out of a fiscal crisis, highlighting his lasting impact on both domestic economics and international global cooperation."
+  ],
+  "headline_bn": "প্রাক্তন কানাডিয়ান প্রধানমন্ত্রী পল মার্টিনের মৃত্যু, বয়স ৮৮",
+  "summary_bn": "DW ও আল জাজিরা জানায়, তিনি G20 প্রতিষ্ঠা ও আর্থিক সংকট থেকে দেশের উত্তোলনে গুরুত্বপূর্ণ ভূমিকা রাখেন।",
+  "body_bn": [
+   "DW জানায়, কানাডার প্রাক্তন অর্থমন্ত্রী ও প্রধানমন্ত্রী পল মার্টিন ৮৮ বছর বয়সে মারা গেছেন। তিনি ১৯৯৯ সালে গ্রুপ অফ টুয়েন্টি (G20) ফোরাম গঠনে গুরুত্বপূর্ণ ভূমিকা রাখেন, যা প্রধান অর্থনীতিগুলোর নীতি সমন্বয় করে।",
+   "আল জাজিরা ইংলিশ যোগ করেছে যে মার্টিন আধুনিক G20-এর স্থপতি এবং কানাডাকে আর্থিক সংকট থেকে বের করতে সক্ষম ছিলেন, যা তার দেশীয় অর্থনীতি ও আন্তর্জাতিক সহযোগিতায় স্থায়ী প্রভাবকে তুলে ধরে।"
+  ],
+  "image_prompt": "Illustration of a globe surrounded by financial symbols and a stylized G20 conference hall",
+  "category": "Politics",
+  "source": "DW, Al Jazeera English",
+  "source_url": "https://www.dw.com/en/former-canadian-prime-minister-paul-martin-dies-at-88/a-80214602?maca=en-rss-en-all-1573-rdf",
+  "source_title": "Former Canadian Prime Minister Paul Martin dies at 88",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/former-canadian-prime-minister-paul-martin-dies-at-88/a-80214602?maca=en-rss-en-all-1573-rdf",
+    "title": "Former Canadian Prime Minister Paul Martin dies at 88"
+   },
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss",
+    "title": "Former Canadian Prime Minister and G20 pioneer Paul Martin dies at 88"
+   }
+  ],
+  "published": "2026-12-14T02:54:00+00:00",
+  "added": "2026-12-14T05:47:48.318309+00:00",
+  "hidden": false,
+  "image": "data/img/71741b54cbe0.jpg"
+ },
+ {
+  "id": "a19492a54af9",
+  "headline": "Around 40 miners trapped after West Bengal coal mine explosion",
+  "summary": "Rescue efforts are under way after a Sunday blast left two dead and about 40 miners awaiting evacuation, officials said.",
+  "body": [
+   "Officials said a blast struck an underground coal mine in West Bengal on Sunday evening, leaving roughly 40 miners trapped underground. Both Al Jazeera English and France 24 reported the incident, noting that local media mentioned two fatalities.",
+   "Rescue operations have been launched, with authorities working to evacuate the remaining miners. The reports highlight that the two deaths were confirmed by local sources, while the exact condition of the trapped workers is being monitored."
+  ],
+  "headline_bn": "পশ্চিমবঙ্গের কয়লা খনিতে বিস্ফোরণের পর প্রায় ৪০ শ্রমিক আটকে",
+  "summary_bn": "রবিবার সন্ধ্যায় ঘটিত বিস্ফোরণে দুইজন নিহত, প্রায় ৪০ শ্রমিক উদ্ধার অপেক্ষায়, কর্তৃপক্ষ জানিয়েছেন।",
+  "body_bn": [
+   "সপ্তাহের শেষ দিনে পশ্চিমবঙ্গের একটি ভূগর্ভস্থ কয়লা খনিতে বিস্ফোরণ ঘটায়, যার ফলে প্রায় ৪০ শ্রমিক ভূগর্ভে আটকে যায়। আল জাজিরা ইংলিশ ও ফ্রান্স ২৪ উভয়ই এই ঘটনার খবর জানিয়েছে, স্থানীয় মিডিয়া দুইজনের মৃত্যু নিশ্চিত করেছে।",
+   "কর্তৃপক্ষ তৎক্ষণাৎ উদ্ধার কাজ শুরু করেছে এবং বাকি শ্রমিকদের নিরাপদে বের করার চেষ্টা চলছে। রিপোর্টে উল্লেখ করা হয়েছে যে দুইজনের মৃত্যু স্থানীয় সূত্রে নিশ্চিত, বাকি শ্রমিকদের অবস্থার ওপর নজর রাখা হচ্ছে।"
+  ],
+  "image_prompt": "Illustration of a coal mine explosion with rescue teams and equipment working underground, no people faces visible",
+  "category": "World",
+  "source": "Al Jazeera English, France 24",
+  "source_url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
+  "source_title": "Forty Indian coal miners feared trapped after mine explosion",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
+    "title": "Forty Indian coal miners feared trapped after mine explosion"
+   },
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/asia-pacific/20261213-about-40-indian-miners-trapped-after-explosion-in-coal-mine",
+    "title": "About 40 Indian miners trapped after explosion in coal mine"
+   }
+  ],
+  "published": "2026-12-14T02:15:28+00:00",
+  "added": "2026-12-14T05:47:55.880812+00:00",
+  "hidden": false
+ },
+ {
+  "id": "11f7a703a457",
+  "headline": "Israeli PM Eisenkot to launch independent probe into October 7 attacks",
+  "summary": "New Prime Minister Gadi Eisenkot vows a state inquiry into the Hamas assault, fulfilling coalition and public demands.",
+  "body": [
+   "Gadi Eisenkot, who took office after Benjamin Netanyahu, announced that his government will set up an independent state commission to examine the security failures that allowed the Hamas attack on October 7. According to DW, Eisenkot pledged the inquiry as a key step toward accountability.",
+   "France 24 reported that Eisenkot intends to submit the proposal to a vote at the cabinet meeting scheduled for Monday. His coalition partners had committed to establishing the commission within two weeks of his swearing‑in, contrasting with Netanyahu’s earlier refusal to create such a body and his preference for a politicised alternative.",
+   "The call for an independent inquiry has been driven by families of hostages and enjoys broad public backing, as indicated by opinion polls cited by France 24."
+  ],
+  "headline_bn": "ইসরায়েলি প্রধানমন্ত্রী আইজেনকট অক্টোবর ৭ হামলার স্বাধীন তদন্ত শুরু করবেন",
+  "summary_bn": "নতুন প্রধানমন্ত্রী গাদি আইজেনকট হামাসের হামলার ওপর রাষ্ট্রীয় তদন্তের প্রতিশ্রুতি দেন, যা জোট ও জনগণের চাহিদা পূরণ করে।",
+  "body_bn": [
+   "গাদি আইজেনকট, যিনি বেনজামিন নেটানিয়াহুর পর প্রধানমন্ত্রী হন, ঘোষণা করেছেন যে তার সরকার অক্টোবর ৭ তারিখে হামাসের আক্রমণ ঘটার নিরাপত্তা ব্যর্থতাগুলো বিশ্লেষণ করার জন্য একটি স্বাধীন রাষ্ট্রীয় কমিশন গঠন করবে। DW অনুসারে, আইজেনকট এই তদন্তকে জবাবদিহিতার একটি গুরুত্বপূর্ণ পদক্ষেপ হিসেবে উল্লেখ করেছেন।",
+   "France 24 জানায়, আইজেনকট সোমবারের ক্যাবিনেট সভায় এই প্রস্তাবটি ভোটের জন্য উপস্থাপন করার পরিকল্পনা করছেন। তার জোটের অংশীদাররা শপথগ্রহণের দুই সপ্তাহের মধ্যে কমিশন গঠনের প্রতিশ্রুতি দিয়েছিলেন, যা নেটানিয়াহুর পূর্বের প্রত্যাখ্যান এবং তার রাজনৈতিকভাবে প্রভাবিত বিকল্পের বিপরীত।",
+   "হোস্টেজ পরিবারের দাবি এবং জনমত জরিপে দেখা যায় যে স্বাধীন তদন্তের ব্যাপক জনসমর্থন রয়েছে, যা France 24 উল্লেখ করেছে।"
+  ],
+  "image_prompt": "Illustration of a government building with documents and a magnifying glass, symbolizing an independent inquiry",
+  "category": "Politics",
+  "source": "DW, France 24",
+  "source_url": "https://www.dw.com/en/israeli-pm-eisenkot-to-launch-independent-probe-into-october-7-attacks/a-80213057?maca=en-rss-en-all-1573-rdf",
+  "source_title": "Israeli PM Eisenkot to launch independent probe into October 7 attacks",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/israeli-pm-eisenkot-to-launch-independent-probe-into-october-7-attacks/a-80213057?maca=en-rss-en-all-1573-rdf",
+    "title": "Israeli PM Eisenkot to launch independent probe into October 7 attacks"
+   },
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/israel-to-probe-october-7-failures",
+    "title": "Israel to probe October 7 failures"
+   }
+  ],
+  "published": "2026-12-13T15:57:00+00:00",
+  "added": "2026-12-14T05:48:04.253811+00:00",
+  "hidden": false
+ },
+ {
   "id": "0b72f629c47b",
   "headline": "Manchester City’s financial‑rules appeal set to start Monday",
   "summary": "The hearing, under standard directions, may run up to five days with a verdict within a month.",
@@ -18376,242 +18634,6 @@
   ],
   "published": "2026-11-15T13:58:29+00:00",
   "added": "2026-11-15T14:36:31.595733+00:00",
-  "hidden": false
- },
- {
-  "id": "83755d42a5de",
-  "headline": "Commission Finds Police, Guard and Intelligence Lapses in Presidential Security",
-  "summary": "A commission reports multiple failures by police, the Presidential Guard Regiment and intelligence agencies in safeguarding the president.",
-  "body": [
-   "The commission tasked with overseeing the president’s security has identified shortcomings across several agencies. According to Prothom Alo, the investigation highlighted that police, the Presidential Guard Regiment (PGR) and related intelligence services each displayed varying degrees of failure in fulfilling their protective duties.",
-   "The report notes specific lapses such as an unsecured main window and the absence of a guard outside the president’s room, underscoring gaps in standard security protocols. The findings call for immediate corrective measures to strengthen the protective framework around the head of state."
-  ],
-  "headline_bn": "কমিশন প্রকাশ করেছে রাষ্ট্রপতি নিরাপত্তায় পুলিশ, গার্ড ও গোয়েন্দা সংস্থার ত্রুটি",
-  "summary_bn": "একটি কমিশন রিপোর্টে পুলিশ, প্রেসিডেনশিয়াল গার্ড রেজিমেন্ট ও গোয়েন্দা সংস্থার নিরাপত্তা ব্যর্থতা প্রকাশ পেয়েছে।",
-  "body_bn": [
-   "রাষ্ট্রপতির নিরাপত্তা তদারকি করার দায়িত্বে থাকা কমিশন বিভিন্ন সংস্থার দুর্বলতা চিহ্নিত করেছে। প্রথম আলো অনুসারে, তদন্তে পুলিশ, প্রেসিডেনশিয়াল গার্ড রেজিমেন্ট (পিজিআর) এবং সংশ্লিষ্ট গোয়েন্দা সংস্থাগুলোকে নিরাপত্তা দায়িত্ব পালনেও নানা মাত্রার ব্যর্থতা দেখানো হয়েছে।",
-   "রিপোর্টে উল্লেখ করা হয়েছে যে প্রধান ফটক খোলা ছিল এবং কক্ষের সামনে প্রহরী ছিল না, যা নিরাপত্তা প্রোটোকল অনুসরণে ঘাটতি নির্দেশ করে। ফলস্বরূপ, দ্রুত সংশোধনী পদক্ষেপের আহ্বান জানানো হয়েছে যাতে রাষ্ট্রপতির সুরক্ষা ব্যবস্থাকে শক্তিশালী করা যায়।"
-  ],
-  "image_prompt": "Illustration of an empty presidential security room with an open window and no guard, showing security equipment",
-  "category": "Politics",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/opinion/column/wwxsd6b3tk",
-  "source_title": "‘প্রধান ফটক খোলা ছিল, কক্ষের সামনে প্রহরী ছিল না’",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/opinion/column/wwxsd6b3tk",
-    "title": "‘প্রধান ফটক খোলা ছিল, কক্ষের সামনে প্রহরী ছিল না’"
-   }
-  ],
-  "published": "2026-11-15T06:42:58+00:00",
-  "added": "2026-11-15T07:00:02.966494+00:00",
-  "hidden": false,
-  "image": "data/img/83755d42a5de.jpg"
- },
- {
-  "id": "25b19e6c40a6",
-  "headline": "Prothom Alo reports pornography as hidden driver of internet business",
-  "summary": "According to Prothom Alo, adult content fuels much of online commerce.",
-  "body": [
-   "Prothom Alo states that pornography is the concealed engine behind the profitability of internet enterprises, indicating that adult content generates significant revenue within the online market."
-  ],
-  "headline_bn": "প্রথম আলো রিপোর্ট করেছে ইন্টারনেট ব্যবসার গোপন চালিকাশক্তি পর্নোগ্রাফি",
-  "summary_bn": "প্রথম আলোর মতে, পর্নোগ্রাফি অনলাইন বাণিজ্যের মূল আয় উৎস",
-  "body_bn": [
-   "প্রথম আলোর তথ্য অনুযায়ী, পর্নোগ্রাফি ইন্টারনেট ব্যবসার গোপন চালিকাশক্তি, যা অনলাইন বাজারে উল্লেখযোগ্য আয় সৃষ্টি করে।"
-  ],
-  "image_prompt": "abstract illustration of a digital network with symbols representing adult content and commerce",
-  "category": "Business",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/world/inttaarnett-bybsaar-gopn-caalikaashkti-prnograaphi",
-  "source_title": "ইন্টারনেট ব্যবসার গোপন চালিকাশক্তি কী",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/world/inttaarnett-bybsaar-gopn-caalikaashkti-prnograaphi",
-    "title": "ইন্টারনেট ব্যবসার গোপন চালিকাশক্তি কী"
-   }
-  ],
-  "published": "2026-11-15T06:34:47+00:00",
-  "added": "2026-11-15T07:00:10.099294+00:00",
-  "hidden": false
- },
- {
-  "id": "b0fb73e3e27c",
-  "headline": "Beijing weighs hosting Xi‑Trump‑Putin summit amid Russia dilemma",
-  "summary": "DW reports China is cautiously considering a meeting of Xi, Putin and Trump, fearing damage to its global image.",
-  "body": [
-   "DW says Beijing is carefully evaluating the prospect of hosting a summit that would bring together Chinese President Xi Jinping, Russian President Vladimir Putin and former U.S. President Donald Trump.",
-   "While the arrangement would likely boost Moscow’s optics, Chinese officials are said to be wary because the gathering could jeopardise Beijing’s standing on the world stage."
-  ],
-  "headline_bn": "বেইজিং রাশিয়া-সংকটের মুখে, শি‑ট্রাম্প‑পুতিন শীর্ষ সম্মেলনের সম্ভাবনা",
-  "summary_bn": "DW অনুসারে, চীন শি, পুতিন ও ট্রাম্পের সম্ভাব্য শীর্ষ বৈঠকে সতর্কতা অবলম্বন করছে।",
-  "body_bn": [
-   "DW জানিয়েছে, চীন শি জিনপিং, ভ্লাদিমির পুতিন এবং ডোনাল্ড ট্রাম্পের মধ্যে সম্ভাব্য শীর্ষ সম্মেলন আয়োজনের বিষয়ে সতর্কভাবে বিবেচনা করছে।",
-   "যদিও মস্কোর চিত্রকে সমর্থন করবে এমন ধারণা রয়েছে, বেইজিংকে বৈশ্বিক মঞ্চে তার সুনাম রক্ষার জন্য এই উদ্যোগে ঝুঁকি নিতে হবে।"
-  ],
-  "image_prompt": "Illustration of an empty conference table with three chairs, world map background, symbolic diplomatic tension",
-  "category": "World",
-  "source": "DW",
-  "source_url": "https://www.dw.com/en/beijing-faces-its-russia-dilemma-amid-talk-of-xi-trump-putin-summit/a-79942427?maca=en-rss-en-all-1573-rdf",
-  "source_title": "Beijing faces its Russia dilemma amid talk of Xi-Trump-Putin summit",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/beijing-faces-its-russia-dilemma-amid-talk-of-xi-trump-putin-summit/a-79942427?maca=en-rss-en-all-1573-rdf",
-    "title": "Beijing faces its Russia dilemma amid talk of Xi-Trump-Putin summit"
-   }
-  ],
-  "published": "2026-11-15T06:31:00+00:00",
-  "added": "2026-11-15T07:00:17.571810+00:00",
-  "hidden": false
- },
- {
-  "id": "8301877d9ceb",
-  "headline": "Bangladesh Bank reports slight dip in dollar rate to 124.59 taka",
-  "summary": "The central bank says the average market price of the US dollar fell to 124.59 taka.",
-  "body": [
-   "According to data released by Bangladesh Bank and reported by Prothom Alo, the average market price of the US dollar has slipped slightly, reaching 124.59 taka. The figure reflects a modest decline in the exchange rate, indicating a marginal easing of the currency's value against the dollar."
-  ],
-  "headline_bn": "বাংলাদেশ ব্যাংক জানিয়েছে ডলারের দাম ১২৪.৫৯ টাকায় সামান্য কমেছে",
-  "summary_bn": "মার্কেটের গড় ডলার মূল্য ১২৪.৫৯ টাকা হয়েছে, কেন্দ্রীয় ব্যাংকের তথ্য অনুযায়ী।",
-  "body_bn": [
-   "প্রথম আলোতে প্রকাশিত তথ্য অনুযায়ী, বাংলাদেশ ব্যাংকের তথ্য প্রকাশে দেখা গেছে মার্কেটের গড় ডলার মূল্য সামান্য কমে ১২৪.৫৯ টাকা হয়েছে। এই সংখ্যা ডলারের তুলনায় টাকার মানে ক্ষুদ্র হ্রাস নির্দেশ করে।"
-  ],
-  "image_prompt": "illustration of a currency exchange board showing USD to BDT rates with numbers and charts, no people",
-  "category": "Business",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/business/bank/c25u4n5ibw",
-  "source_title": "আজকের বিনিময় হার",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/business/bank/c25u4n5ibw",
-    "title": "আজকের বিনিময় হার"
-   }
-  ],
-  "published": "2026-11-15T06:27:39+00:00",
-  "added": "2026-11-15T07:00:24.421247+00:00",
-  "hidden": false
- },
- {
-  "id": "0442e5c4ff08",
-  "headline": "Kidnapping for Money Leads to Fatal Bus Throwing, Highway Protest Erupts",
-  "summary": "According to Prothom Alo, a ransom kidnapping ended with two people thrown from a moving bus and a highway blockade by angry locals.",
-  "body": [
-   "Prothom Alo reported that a kidnapping motivated by money resulted in two individuals being thrown from a moving bus, leading to their deaths.",
-   "Following the incident, agitated residents blocked a major highway in protest, demanding action."
-  ],
-  "headline_bn": "টাকার জন্য জিম্মি, বাসে ফেলে দুজনের মৃত্যু, মহাসড়কে প্রতিবাদ",
-  "summary_bn": "প্রথম আলো অনুযায়ী, টাকা পাওয়ার জন্য জিম্মি করা হয় এবং দুজনকে চলন্ত বাস থেকে ফেলে হত্যা করা হয়, ফলে স্থানীয় মানুষ মহাসড়ক অবরোধ করে প্রতিবাদ করে।",
-  "body_bn": [
-   "প্রথম আলো জানিয়েছে, টাকা পাওয়ার উদ্দেশ্যে জিম্মি করা হয় এবং দুজনকে চলন্ত বাস থেকে ফেলে হত্যা করা হয়।",
-   "এই ঘটনার পর বিক্ষুব্ধ লোকজন মহাসড়ক অবরোধ করে প্রতিবাদ জানায়।"
-  ],
-  "image_prompt": "Illustration of a highway blockade with protest signs and a moving bus, no faces or logos",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/district/dvsue9fp6l",
-  "source_title": "টাকার জন্য জিম্মি, বাঁচাতে গেলে দুজনকে চলন্ত বাস থেকে ফেলে হত্যা",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/district/dvsue9fp6l",
-    "title": "টাকার জন্য জিম্মি, বাঁচাতে গেলে দুজনকে চলন্ত বাস থেকে ফেলে হত্যা"
-   }
-  ],
-  "published": "2026-11-15T06:25:04+00:00",
-  "added": "2026-11-15T07:00:32.800969+00:00",
-  "hidden": false
- },
- {
-  "id": "5c109363bb98",
-  "headline": "Around 57,000 students skip HSC supplementary exam despite eligibility",
-  "summary": "Prothom Alo reports that roughly 57,000 regular and irregular candidates have not taken the HSC supplementary exam even though they could submit forms until Nov 9.",
-  "body": [
-   "According to Prothom Alo, about 57,000 students who are eligible for the Higher Secondary Certificate (HSC) supplementary examination have not registered for it.",
-   "Both regular and irregular candidates were allowed to apply, and the deadline for submitting the application forms was November 9."
-  ],
-  "headline_bn": "প্রায় ৫৭ হাজার শিক্ষার্থী সুযোগ পেলেও এইচএসসি সম্পূরক পরীক্ষা দিচ্ছেন না",
-  "summary_bn": "প্রথম আলো জানিয়েছে, প্রায় ৫৭ হাজার নিয়মিত ও অনিয়মিত শিক্ষার্থী ৯ নভেম্বর পর্যন্ত ফরম জমা দিলেও এইচএসসি সম্পূরক পরীক্ষা দিচ্ছেন না।",
-  "body_bn": [
-   "প্রথম আলো অনুসারে, এইচএসসি সম্পূরক পরীক্ষার জন্য প্রায় ৫৭ হাজার শিক্ষার্থী নিবন্ধন করেনি, যদিও তারা পরীক্ষায় অংশ নেওয়ার সুযোগ পেয়েছে।",
-   "নিয়মিত ও অনিয়মিত উভয় শিক্ষার্থীই ফরম জমা দিতে পারতেন, এবং ফরম জমা দেওয়ার শেষ তারিখ ছিল ৯ নভেম্বর।"
-  ],
-  "image_prompt": "Illustration of a classroom with empty desks and a calendar showing November 9, symbolizing missed exam registration",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/education/examination/szrp20xj1d",
-  "source_title": "এইচএসসি পরীক্ষা: সুযোগ পেলেও সম্পূরক পরীক্ষা দিচ্ছে না প্রায় ৫৭ হাজার শিক্ষার্থী",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/education/examination/szrp20xj1d",
-    "title": "এইচএসসি পরীক্ষা: সুযোগ পেলেও সম্পূরক পরীক্ষা দিচ্ছে না প্রায় ৫৭ হাজার শিক্ষার্থী"
-   }
-  ],
-  "published": "2026-11-15T06:22:48+00:00",
-  "added": "2026-11-15T07:00:42.036483+00:00",
-  "hidden": false
- },
- {
-  "id": "cb7eb182b333",
-  "headline": "Bangladesh faces mountain-like test against South Africa after 15‑hour flight",
-  "summary": "Bangladesh, coming off a home loss to West Indies, has only three days to prepare for South Africa after a 15‑hour journey, while the Proteas beat Australia 2‑1 at home.",
-  "body": [
-   "According to Prothom Alo, the Bangladesh cricket team travelled for 15 hours by plane and had just three days to prepare before taking on the South African side, a challenge described as mountain‑like.",
-   "The report notes that Bangladesh had previously lost a home series to the West Indies, while South Africa entered the series after defeating Australia 2‑1 in a home test series."
-  ],
-  "headline_bn": "১৫ ঘণ্টা উড়ে, ৩ দিনের প্রস্তুতি—বাংলাদেশের সাউথ আফ্রিকার বিপক্ষে পাহাড়ি চ্যালেঞ্জ",
-  "summary_bn": "বেংগালদেশ, পশ্চিম ইন্ডিজের ঘরে হারার পর, ১৫ ঘণ্টা উড়ে সাউথ আফ্রিকার মুখোমুখি, প্রস্তুতির সময় মাত্র তিন দিন; প্রোটেজরা সাম্প্রতিকভাবে অস্ট্রেলিয়াকে ২‑১ দিয়ে পরাজিত করেছে।",
-  "body_bn": [
-   "প্রোথোম আলো অনুসারে, বাংলাদেশ ক্রিকেট দল ১৫ ঘণ্টার বিমান ভ্রমণ করে মাত্র তিন দিন প্রস্তুতির সময় পেয়ে দক্ষিণ আফ্রিকার বিরুদ্ধে মাঠে নামবে, যা পাহাড়ের মতো চ্যালেঞ্জ হিসেবে বর্ণিত হয়েছে।",
-   "রিপোর্টে উল্লেখ আছে যে বাংলাদেশ ঘরের মাঠে পশ্চিম ইন্ডিজের কাছে সিরিজ হারিয়েছে, আর দক্ষিণ আফ্রিকা অস্ট্রেলিয়ার বিরুদ্ধে ২‑১ দিয়ে ঘরের মাঠে টেস্ট সিরিজ জিতেছে।"
-  ],
-  "image_prompt": "cricket stadium with pitch, players in action, stadium lights, no faces, flags, logos or text",
-  "category": "Sports",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/sports/cricket/j37wovoj5w",
-  "source_title": "১৫ ঘণ্টার বিমানভ্রমণ আর ৩ দিনের প্রস্তুতি—প্রোটিয়াদের বিপক্ষে পাহাড়সম চ্যালেঞ্জ বাংলাদেশের",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/sports/cricket/j37wovoj5w",
-    "title": "১৫ ঘণ্টার বিমানভ্রমণ আর ৩ দিনের প্রস্তুতি—প্রোটিয়াদের বিপক্ষে পাহাড়সম চ্যালেঞ্জ বাংলাদেশের"
-   }
-  ],
-  "published": "2026-11-15T06:21:36+00:00",
-  "added": "2026-11-15T07:00:51.924457+00:00",
-  "hidden": false
- },
- {
-  "id": "6ea2eb477fc7",
-  "headline": "Finnish Logician Begins Decoding Gödel’s Notebook at Helsinki University",
-  "summary": "Prothom Alo reports that Jan von Plato started a project in 2017 to decipher mathematician Kurt Gödel’s notebook at Helsinki University.",
-  "body": [
-   "According to Prothom Alo, Finnish logician Jan von Plato initiated a scholarly effort in 2017 at Helsinki University to read and interpret the notebook kept by mathematician Kurt Gödel’s. The initiative reflects a growing interest in Gödel’s unpublished notes, which are considered potentially valuable for understanding his later thoughts on mathematical foundations. Researchers hope that deciphering the notebook will shed light on unresolved questions in the field."
-  ],
-  "headline_bn": "ফিনিশ যুক্তিবিদ হেলসিংকি বিশ্ববিদ্যালয়ে গডেলের নোটবুক ডিকোড শুরু",
-  "summary_bn": "প্রথম আলো জানায়, জান ভন প্লাটো ২০১৭ সালে গডেলের নোটবুক বিশ্লেষণের কাজ হেলসিংকি বিশ্ববিদ্যালয়ে শুরু করেন।",
-  "body_bn": [
-   "প্রথম আলো অনুসারে, ফিনল্যান্ডের যুক্তিবিদ জান ভন প্লাটো ২০১৭ সালে হেলসিংকি বিশ্ববিদ্যালয়ে গডেলের নোটবুক পাঠোদ্ধারের কাজ শুরু করেন।",
-   "এই প্রকল্পটি গডেলের অপ্রকাশিত নোটের বিষয়বস্তু উন্মোচনের লক্ষ্য রাখে, যা গণিত ও যুক্তিবিদ্যার ভিত্তি সম্পর্কে তার পরবর্তী চিন্তাধারার দিকে ইঙ্গিত দিতে পারে। গবেষকরা আশা করেন নোটবুকের বিশ্লেষণ ক্ষেত্রের অনির্ধারিত প্রশ্নগুলোর উত্তর দিতে সহায়তা করবে।"
-  ],
-  "image_prompt": "A vintage notebook on a wooden desk with mathematical symbols and a magnifying glass, soft lighting",
-  "category": "Science",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/world/europe/1y3xhgdreu",
-  "source_title": "গণিতবিদ গোডেলের নোটবুকের রহস্য ভেদ",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/world/europe/1y3xhgdreu",
-    "title": "গণিতবিদ গোডেলের নোটবুকের রহস্য ভেদ"
-   }
-  ],
-  "published": "2026-11-15T06:19:19+00:00",
-  "added": "2026-11-15T07:01:00.932941+00:00",
   "hidden": false
  }
 ]
