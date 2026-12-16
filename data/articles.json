@@ -1,5 +1,251 @@
 [
  {
+  "id": "8ca755d3f913",
+  "headline": "25,000 New Applications Seek Official Freedom Fighter Status",
+  "summary": "Researchers say Bangladesh still lacks an accurate list of recognized liberation war veterans after 55 years.",
+  "body": [
+   "According to Prothom Alo, about 25,000 individuals have submitted fresh applications to be officially recognized as freedom fighters of Bangladesh's 1971 liberation war.",
+   "Researchers specializing in the war note that, despite 55 years since independence, the country has not compiled a definitive list of recognized veterans, and the issue has sparked debate within every successive government and remains contentious.",
+   "The lack of a precise register, they argue, hampers the proper acknowledgment of those who fought for independence and affects related benefits."
+  ],
+  "headline_bn": "২৫,০০০ নতুন আবেদন মুক্তিযোদ্ধা স্বীকৃতির জন্য",
+  "summary_bn": "গবেষকরা বলছেন ৫৫ বছর পরও বাংলাদেশে মুক্তিযোদ্ধাদের নির্ভুল তালিকা না থাকায় বিতর্ক চলছে।",
+  "body_bn": [
+   "প্রথম আলো অনুযায়ী, প্রায় ২৫,০০০ ব্যক্তি নতুন আবেদন জমা দিয়েছেন সরকারীভাবে মুক্তিযোদ্ধা হিসেবে স্বীকৃতি পাওয়ার জন্য।",
+   "মুক্তিযুদ্ধ গবেষকরা জানান, স্বাধীনতার ৫৫ বছর পরেও দেশের কাছে স্বীকৃত বীরদের একটি সঠিক তালিকা তৈরি হয়নি, এবং এই বিষয়টি সব সরকারের সময়ে বিতর্কের বিষয় হয়ে আছে এবং এখনও বিতর্কিত।",
+   "তালিকার অনুপস্থিতি, তারা যুক্তি দেন, স্বাধীনতার জন্য লড়াই করা মানুষদের যথাযথ স্বীকৃতি ও সংশ্লিষ্ট সুবিধা পেতে বাধা সৃষ্টি করে।"
+  ],
+  "image_prompt": "illustration of archival documents and symbolic list of freedom fighters, with historic parchment and pens",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/dkmj7qqtcq",
+  "source_title": "মুক্তিযোদ্ধা হিসেবে স্বীকৃতি পেতে নতুন আবেদন ২৫ হাজার",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/dkmj7qqtcq",
+    "title": "মুক্তিযোদ্ধা হিসেবে স্বীকৃতি পেতে নতুন আবেদন ২৫ হাজার"
+   }
+  ],
+  "published": "2026-12-16T08:00:00+00:00",
+  "added": "2026-12-16T08:08:22.424820+00:00",
+  "hidden": false
+ },
+ {
+  "id": "b753578ae043",
+  "headline": "Protests Continue at West Bengal Coal Mine After Death Toll Rises to 18",
+  "summary": "Workers' families block the main entrance of the mine, demanding answers after the latest fatalities, Prothom Alo reported.",
+  "body": [
+   "Prothom Alo reported that the death toll from a coal‑mine accident in West Bengal increased to 18.",
+   "This morning, families of the miners gathered at the mine’s main gate, obstructing access and staging a protest.",
+   "Many relatives remain waiting in hope of locating missing loved ones, continuing the demonstration."
+  ],
+  "headline_bn": "পশ্চিমবঙ্গে কয়লাখনি দুর্ঘটনায় নিহতের সংখ্যা বেড়ে ১৮, স্বজনদের প্রতিবাদ চলছে",
+  "summary_bn": "শ্রমিকদের স্বজনেরা প্রধান ফটকের সামনে অবরোধ করে, মৃতদের সংখ্যা বাড়ার পর উত্তর খোঁজার দাবি জানাচ্ছেন, প্রথম আলো রিপোর্ট করেছে।",
+  "body_bn": [
+   "প্রথম আলো জানায়, পশ্চিমবঙ্গে এক কয়লাখনি দুর্ঘটনায় নিহতের সংখ্যা ১৮-এ বেড়েছে।",
+   "আজ সকালে, শ্রমিকদের স্বজনেরা খনির প্রধান ফটকের সামনে সমবেত হয়ে প্রবেশ বাধা দিয়েছে এবং প্রতিবাদ চালু করেছে।",
+   "অনেক আত্মীয় এখনও হারিয়ে যাওয়া প্রিয়জনের সন্ধানে অপেক্ষা করছেন, ফলে প্রতিবাদ অব্যাহত রয়েছে।"
+  ],
+  "image_prompt": "Illustration of a crowd protesting at a coal mine entrance with barriers and signs, no faces, flags, logos or text",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/world/india/dwu4qmuz17",
+  "source_title": "পশ্চিমবঙ্গে কয়লাখনি দুর্ঘটনায় নিহতের সংখ্যা বেড়ে ১৮",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/world/india/dwu4qmuz17",
+    "title": "পশ্চিমবঙ্গে কয়লাখনি দুর্ঘটনায় নিহতের সংখ্যা বেড়ে ১৮"
+   }
+  ],
+  "published": "2026-12-16T07:58:50+00:00",
+  "added": "2026-12-16T08:08:30.304218+00:00",
+  "hidden": false
+ },
+ {
+  "id": "6f037fb6ea1f",
+  "headline": "Woolworths online shopping halted after December cyberattack, not returning until new year",
+  "summary": "Woolworths says a December cyberattack exposing 14 million records will keep its online store closed through the holiday season, with fixes not expected until 2027.",
+  "body": [
+   "Australia's Woolworths announced on Wednesday that its online shopping platform will remain offline until the new year following a cyberattack in early December that compromised a database of 14 million customer records, according to France 24. The breach has also disrupted the supply of fresh produce ahead of the holiday period. The retailer indicated that full restoration of the service may not be completed until 2027, highlighting the severity of the incident."
+  ],
+  "headline_bn": "ডিসেম্বরে সাইবার আক্রমণের পর উলওয়ার্থসের অনলাইন শপিং বন্ধ, নতুন বছর পর্যন্ত পুনরায় চালু হবে না",
+  "summary_bn": "উলওয়ার্থস জানিয়েছে যে ১৪ মিলিয়ন রেকর্ড ফাঁস হওয়া সাইবার আক্রমণ তার অনলাইন স্টোর বন্ধ রাখবে, পুনরুদ্ধার ২০২৭ পর্যন্ত হতে পারে।",
+  "body_bn": [
+   "অস্ট্রেলিয়ার উলওয়ার্থস বুধবার জানিয়েছে যে ডিসেম্বরে একটি সাইবার আক্রমণের ফলে ১৪ মিলিয়ন গ্রাহকের রেকর্ড ফাঁস হওয়ার পর তার অনলাইন শপিং সেবা নতুন বছর পর্যন্ত বন্ধ থাকবে, ফ্রান্স ২৪ অনুসারে। এই হ্যাকের ফলে ছুটির মৌসুমে তাজা পণ্যের সরবরাহেও ব্যাঘাত ঘটেছে। রিটেইলার উল্লেখ করেছে যে সেবার পূর্ণ পুনরুদ্ধার ২০২৭ পর্যন্ত সম্পন্ন নাও হতে পারে, যা ঘটনার তীব্রতা নির্দেশ করে।"
+  ],
+  "image_prompt": "illustration of a computer screen with warning icons and grocery symbols, showing a cyber breach, no faces, logos, or text",
+  "category": "Business",
+  "source": "France 24",
+  "source_url": "https://www.france24.com/en/asia-pacific/20261216-australian-woolworths-says-cyberattack-hit-online-shopping-won-t-be-fixed-until-2027",
+  "source_title": "Australian Woolworths says cyberattack-hit online shopping won’t be fixed until 2027",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/asia-pacific/20261216-australian-woolworths-says-cyberattack-hit-online-shopping-won-t-be-fixed-until-2027",
+    "title": "Australian Woolworths says cyberattack-hit online shopping won’t be fixed until 2027"
+   }
+  ],
+  "published": "2026-12-16T07:52:41+00:00",
+  "added": "2026-12-16T08:08:37.916035+00:00",
+  "hidden": false
+ },
+ {
+  "id": "f98ab4c26eeb",
+  "headline": "German coalition denounces AfD's Saxony-Anhalt remigration office plan",
+  "summary": "The coalition government criticizes AfD's proposal for a remigration office while a suspected high‑speed train attacker faces sentencing, DW reports.",
+  "body": [
+   "The coalition government in Germany has criticized the Alternative for Germany (AfD) party's proposal to establish a \"remigration\" office in Saxony-Anhalt, according to DW.",
+   "In a separate development, a man suspected of planning an attack on a high‑speed train is set to be sentenced, DW adds."
+  ],
+  "headline_bn": "জার্মানী কোয়ালিশন সরকার আফডি'র স্যাক্সনি-আনহাল্ট রিমাইগ্রেশন অফিস পরিকল্পনা সমালোচনা করেছে",
+  "summary_bn": "কোয়ালিশন সরকার আফডি'র রিমাইগ্রেশন অফিসের প্রস্তাবের বিরোধিতা করে, একই সঙ্গে একটি উচ্চগতির ট্রেনের আক্রমণ পরিকল্পনা করা সন্দেহভাজনকে শাস্তি দেওয়ার প্রস্তুতি চলছে।",
+  "body_bn": [
+   "DW অনুযায়ী, জার্মানির কোয়ালিশন সরকার স্যাক্সনি-আনহাল্টে আফডি'র \"রিমাইগ্রেশন\" অফিস প্রতিষ্ঠার প্রস্তাবের সমালোচনা করেছে।",
+   "একই সূত্রে জানানো হয়েছে যে, উচ্চগতির ট্রেনের আক্রমণ পরিকল্পনা করা সন্দেহভাজনকে শাস্তি দেওয়ার প্রস্তুতি চলছে।"
+  ],
+  "image_prompt": "Illustration of German parliament building with documents and a map of Saxony-Anhalt, symbolizing political debate over migration policy",
+  "category": "Politics",
+  "source": "DW",
+  "source_url": "https://www.dw.com/en/germany-news-parties-criticize-afd-s-saxony-anhalt-remigration-plan/live-80235752?maca=en-rss-en-all-1573-rdf",
+  "source_title": "Germany news: Parties criticize AfD's Saxony-Anhalt 'remigration' plan",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/germany-news-parties-criticize-afd-s-saxony-anhalt-remigration-plan/live-80235752?maca=en-rss-en-all-1573-rdf",
+    "title": "Germany news: Parties criticize AfD's Saxony-Anhalt 'remigration' plan"
+   }
+  ],
+  "published": "2026-12-16T07:45:00+00:00",
+  "added": "2026-12-16T08:08:45.065364+00:00",
+  "hidden": false
+ },
+ {
+  "id": "28fa6a142ee2",
+  "headline": "Patwari–Hasanat Shares Map Depicting Undivided Bengal",
+  "summary": "Prothom Alo reports that Patwari–Hasanat posted a map labeled ‘Undivided Bengal’.",
+  "body": [
+   "Patwari–Hasanat, a social media user, posted an illustration of a map titled ‘Undivided Bengal’ on an online platform. The image outlines the historic boundaries of Bengal before the 1947 partition.",
+   "The posting was noted by the Bangladeshi news outlet Prothom Alo, which highlighted the map in its coverage. No further context or commentary accompanied the image, and the outlet did not report reactions."
+  ],
+  "headline_bn": "পাটওয়ারী‑হাসনাত পোস্ট করেছেন ‘অখণ্ড বাংলার’ মানচিত্র",
+  "summary_bn": "প্রথম আলো প্রতিবেদনে পাটওয়ারী‑হাসনাতের ‘অখণ্ড বাংলার’ মানচিত্র পোস্টের তথ্য প্রকাশিত হয়েছে।",
+  "body_bn": [
+   "পাটওয়ারী‑হাসনাত, একটি অনলাইন ব্যবহারকারী, ‘অখণ্ড বাংলার’ শিরোনামে একটি মানচিত্রের ছবি সামাজিক মাধ্যমে শেয়ার করেছেন। ছবিতে ১৯৪৭ সালের পূর্বের ঐতিহাসিক বাংলার সীমানা দেখানো হয়েছে।",
+   "এই পোস্টটি বাংলাদেশের সংবাদমাধ্যম প্রথম আলোতে উল্লেখ করা হয়েছে। অতিরিক্ত কোনো বিশ্লেষণ বা মন্তব্য ছাড়াই মানচিত্রটি প্রকাশ করা হয়েছে।"
+  ],
+  "image_prompt": "illustration of a historic Bengal map showing pre‑partition borders, without people, flags or text",
+  "category": "Politics",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/politics/akhnndd-baanlaar-maancitr-postt-krlen-paattoyyaarii-haasnaat",
+  "source_title": "‘অখণ্ড বাংলার’ মানচিত্র পোস্ট করলেন পাটওয়ারী–হাসনাত",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/politics/akhnndd-baanlaar-maancitr-postt-krlen-paattoyyaarii-haasnaat",
+    "title": "‘অখণ্ড বাংলার’ মানচিত্র পোস্ট করলেন পাটওয়ারী–হাসনাত"
+   }
+  ],
+  "published": "2026-12-16T07:37:48+00:00",
+  "added": "2026-12-16T08:08:52.971251+00:00",
+  "hidden": false
+ },
+ {
+  "id": "4a9dcd487469",
+  "headline": "AI fuels new exploitation of skills and labor in the Global South",
+  "summary": "Al Jazeera English reports that tech firms are extracting cheap labor and generational knowledge from the Global South as AI expands.",
+  "body": [
+   "Al Jazeera English reports that artificial intelligence is opening a new frontier of exploitation in the Global South, where technology companies are extracting not only cheap labour but also skills and knowledge accumulated over generations.",
+   "The shift highlights that the extraction extends beyond labour to the intellectual assets of communities, raising concerns about equity and long‑term development in the affected regions."
+  ],
+  "headline_bn": "এআই গ্লোবাল সাউথে নতুন শোষণের সীমানা উন্মোচন",
+  "summary_bn": "আল জাজিরা ইংলিশের মতে, প্রযুক্তি কোম্পানিগুলি সস্তা শ্রম ও প্রজন্মগত জ্ঞান গ্লোবাল সাউথ থেকে সংগ্রহ করছে।",
+  "body_bn": [
+   "আল জাজিরা ইংলিশ রিপোর্ট করেছে যে কৃত্রিম বুদ্ধিমত্তা গ্লোবাল সাউথে শোষণের নতুন একটি সীমান্ত উন্মোচন করছে, যেখানে প্রযুক্তি কোম্পানিগুলি সস্তা শ্রমের পাশাপাশি প্রজন্মের পর প্রজন্মে সঞ্চিত দক্ষতা ও জ্ঞান সংগ্রহ করছে।",
+   "এই প্রবণতা শ্রমের পাশাপাশি জ্ঞানসম্পদকে লক্ষ্যবস্তু করে, যা সমতা ও উন্নয়নের ওপর প্রভাব ফেলতে পারে বলে উদ্বেগ প্রকাশ করা হয়েছে।"
+  ],
+  "image_prompt": "Illustration of AI symbols pulling labor and knowledge icons from a stylized map of developing regions, generic, no faces or logos",
+  "category": "Technology",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south?traffic_source=rss",
+  "source_title": "AI is opening a new frontier of exploitation in the Global South",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south?traffic_source=rss",
+    "title": "AI is opening a new frontier of exploitation in the Global South"
+   }
+  ],
+  "published": "2026-12-16T07:32:30+00:00",
+  "added": "2026-12-16T08:09:02.490536+00:00",
+  "hidden": false
+ },
+ {
+  "id": "b1003c409228",
+  "headline": "Trump placed at centre of G20 photo, Burnham positioned at back, sparking debate",
+  "summary": "Al Jazeera English reports the US president was central in the G20 snapshot, flanked by China’s Xi and Turkey’s Erdogan, while Britain’s Burnham stood at the rear.",
+  "body": [
+   "According to Al Jazeera English, the photograph taken at the recent G20 summit placed US President Donald Trump in the centre of the frame. He is shown standing beside China’s President Xi Jinping and Turkey’s President Recep Tayyip Erdogan. The United Kingdom’s Burnham appears at the back of the lineup. The composition has prompted commentary about the visual hierarchy of the meeting, with observers noting that the arrangement highlights the prominence of the United States, China and Turkey while relegating the United Kingdom to a less visible position."
+  ],
+  "headline_bn": "ট্রাম্পকে কেন্দ্রে, বার্নহ্যামকে পেছনে: জি২০ ফটোতে বিতর্ক",
+  "summary_bn": "আল জাজিরা ইংলিশের মতে, যুক্তরাষ্ট্রের প্রেসিডেন্ট ট্রাম্প জি২০ ছবিতে কেন্দ্রে, চীনের শি ও তুর্কির এরদোয়ান পাশে, আর যুক্তরাজ্যের বার্নহ্যাম পেছনে।",
+  "body_bn": [
+   "আল জাজিরা ইংলিশের রিপোর্ট অনুযায়ী, সাম্প্রতিক জি২০ শীর্ষ সম্মেলনে তোলা ছবিতে যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পকে কেন্দ্রে স্থাপন করা হয়েছে। তাকে চীনের প্রেসিডেন্ট শি জিনপিং এবং তুর্কির প্রেসিডেন্ট রেসেপ তায়িপ ইরদোয়ান পাশে দেখা যায়। যুক্তরাজ্যের বার্নহ্যামকে ছবির পেছনে রাখা হয়েছে। এই বিন্যাসটি বৈঠকের দৃশ্যমান ক্রম নিয়ে আলোচনা উস্কে দিয়েছে; পর্যবেক্ষকরা উল্লেখ করছেন যে এটি যুক্তরাষ্ট্র, চীন ও তুর্কির প্রাধান্যকে তুলে ধরে, আর যুক্তরাজ্যকে কম দৃশ্যমান করে রেখেছে।"
+  ],
+  "image_prompt": "abstract silhouettes of world leaders at a summit, central figure highlighted, others arranged behind, no faces, flags or logos",
+  "category": "Politics",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back?traffic_source=rss",
+  "source_title": "Trump’s G20 photo lineup sparks debate as UK’s Burnham put at the back",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back?traffic_source=rss",
+    "title": "Trump’s G20 photo lineup sparks debate as UK’s Burnham put at the back"
+   }
+  ],
+  "published": "2026-12-16T07:24:57+00:00",
+  "added": "2026-12-16T08:09:49.297872+00:00",
+  "hidden": false
+ },
+ {
+  "id": "f5f827b7432d",
+  "headline": "Ukraine and Russia exchange 500 prisoners each in first phase of major swap",
+  "summary": "Both sides confirmed the exchange of 500 captives on Tuesday, marking the first stage of the largest prisoner swap of the nearly five‑year conflict.",
+  "body": [
+   "NPR reported that on Tuesday Ukraine and Russia each released 500 prisoners of war, marking the first stage of what officials expect to be the largest ever prisoner swap since the start of the almost five‑year war.",
+   "France 24 noted that U.S. President Donald Trump, who facilitated the deal, said on Friday that about 1,702 prisoners from each side are slated to be swapped during the week. Both governments confirmed the numbers publicly. He said the total for the week would reach approximately 1,702 detainees per side."
+  ],
+  "headline_bn": "ইউক্রেন ও রাশিয়া প্রতিটি ৫০০ বন্দি বিনিময় করেছে, বড় বিনিময়ের প্রথম ধাপ",
+  "summary_bn": "উভয় পক্ষ মঙ্গলবার ৫০০ করে বন্দি বিনিময় নিশ্চিত করেছে, যা প্রায় পাঁচ বছর চলা সংঘাতের সর্ববৃহৎ বিনিময়ের প্রথম ধাপ।",
+  "body_bn": [
+   "NPR জানিয়েছে, মঙ্গলবার ইউক্রেন ও রাশিয়া প্রত্যেকেই ৫০০ করে যুদ্ধবন্দি মুক্ত করেছে, যা প্রায় পাঁচ বছর চলা সংঘাতের শুরু থেকে সর্ববৃহৎ বন্দি বিনিময়ের প্রথম ধাপ হিসেবে বিবেচিত হচ্ছে।",
+   "France 24 রিপোর্টে উল্লেখ করা হয়েছে, যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প, যিনি চুক্তি সহজতর করেছেন, শুক্রবার জানিয়েছিলেন যে এই সপ্তাহে প্রতিটি পক্ষ প্রায় ১,৭০২ বন্দি বিনিময় করবে। উভয় সরকারই এই সংখ্যাগুলি জনসাধারণে নিশ্চিত করেছে এবং তিনি উল্লেখ করেছেন যে সপ্তাহের মোট সংখ্যা প্রায় ১,৭০২ বন্দি প্রতি পক্ষ হবে।"
+  ],
+  "image_prompt": "illustration of two groups of soldiers exchanging handcuffed figures on neutral ground",
+  "category": "World",
+  "source": "NPR World, France 24",
+  "source_url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+  "source_title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+  "sources": [
+   {
+    "name": "NPR World",
+    "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+    "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side"
+   },
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says",
+    "title": "Russia, Ukraine exchange 500 prisoners of war each in first leg of major swap"
+   }
+  ],
+  "published": "2026-12-16T06:48:18+00:00",
+  "added": "2026-12-16T08:08:12.681743+00:00",
+  "hidden": false,
+  "image": "data/img/f5f827b7432d.jpg"
+ },
+ {
   "id": "3db03e0b98fb",
   "headline": "Teenage Rape Victim Gives Birth After Sudden Abdominal Pain, Family Discovers Pregnancy",
   "summary": "A teenage girl, assaulted by a relative, delivered a boy two weeks ago after her family learned of her pregnancy following sudden stomach pain, reports Prothom Alo.",
@@ -18387,264 +18633,5 @@
   "published": "2026-11-16T02:28:13+00:00",
   "added": "2026-11-16T06:55:50.547151+00:00",
   "hidden": false
- },
- {
-  "id": "8668d6d7cd9f",
-  "headline": "Musk, Uber co‑founder join 158,000‑strong petition to reinstate Nvidia CEO Jensen Huang",
-  "summary": "More than 158,000 signatories, including Elon Musk, demand Jensen Huang’s return pending an independent probe.",
-  "body": [
-   "According to France 24, Elon Musk and an Uber co‑founder were among over 158,000 people who signed a petition on Sunday calling for the reinstatement of Jensen Huang as chief executive of Nvidia. The petition urges that Huang be restored to his position while an independent investigation proceeds.",
-   "Huang resigned on Thursday after reports disclosed two extramarital affairs, one involving a subordinate and another with a woman alleged to have spied for China. The revelations ended his 33‑year tenure at the chipmaker."
-  ],
-  "headline_bn": "মাস্ক ও উবার সহ-প্রতিষ্ঠাতা জেনসেন হুয়াংকে পুনঃস্থাপনের জন্য ১,৫৮,০০০ স্বাক্ষরকারীর মধ্যে যোগদান",
-  "summary_bn": "১,৫৮,০০০‑এর বেশি স্বাক্ষরকারীর মধ্যে এলন মাস্কসহ, জেনসেন হুয়াংকে স্বাধীন তদন্তের সময় পুনঃস্থাপন চাওয়া হয়েছে।",
-  "body_bn": [
-   "ফ্রান্স ২৪ অনুযায়ী, এলন মাস্ক এবং উবারের সহ-প্রতিষ্ঠাতা রবিবার ১,৫৮,০০০ের বেশি স্বাক্ষরকারীর মধ্যে ছিলেন, যারা এনভিডিয়ার সিইও জেনসেন হুয়াংকে পুনঃস্থাপনের জন্য আবেদনপত্রে স্বাক্ষর করেছেন। আবেদনপত্রে হুয়াংকে স্বাধীন তদন্ত চলাকালীন তার পদে ফিরে আসার আহ্বান জানানো হয়েছে।",
-   "হুয়াং বৃহস্পতিবার পদত্যাগ করেন, যখন প্রকাশিত হয় যে তিনি দুইটি বৈবাহিক সম্পর্কের মধ্যে জড়িত ছিলেন; একটি অধীনস্থের সঙ্গে এবং অন্যটি চীনের গোপনচর হিসেবে অভিযুক্ত এক নারীর সঙ্গে। এই প্রকাশ তার ৩৩ বছরব্যাপী কোম্পানিতে কাজের শেষ করে দেয়।"
-  ],
-  "image_prompt": "A stylized petition document with many signatures and corporate icons, representing a tech CEO reinstatement request, no faces or logos",
-  "category": "Business",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/technology/20261115-elon-musk-uber-co-founder-jensen-huang-nvidia-reinstate",
-  "source_title": "Elon Musk, Uber co-founder join calls to reinstate Jensen Huang as Nvidia chief",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/technology/20261115-elon-musk-uber-co-founder-jensen-huang-nvidia-reinstate",
-    "title": "Elon Musk, Uber co-founder join calls to reinstate Jensen Huang as Nvidia chief"
-   }
-  ],
-  "published": "2026-11-15T23:31:15+00:00",
-  "added": "2026-11-16T00:04:34.573962+00:00",
-  "hidden": false
- },
- {
-  "id": "936ba9688655",
-  "headline": "Anti-Houthi forces retreat as Houthis advance toward Aden",
-  "summary": "Government and Saudi-aligned troops are pulling back while Iran-backed Houthis move closer to Aden, prompting efforts to tighten control of the interim capital.",
-  "body": [
-   "In Yemen, forces aligned with the internationally recognized government and Saudi Arabia are pulling back as Iran‑backed Houthi rebels advance toward the interim capital Aden. The shift reflects growing pressure on anti‑Houthi positions as the rebels close in on the city.",
-   "According to DW, the anti‑Houthi side is seeking to strengthen its hold over Aden in response to the Houthi approach, aiming to maintain control of the strategic port and administrative hub."
-  ],
-  "headline_bn": "হৌথি বাহিনী অগ্রসর হওয়ায় বিরোধী বাহিনী পিছু হটে",
-  "summary_bn": "সরকারি ও সৌদি সমর্থিত সৈন্যরা পিছু হটে, ইরান-সমর্থিত হৌথি গোষ্ঠী আদেনের দিকে এগিয়ে যাওয়ায় interim রাজধানীকে শক্তিশালী করার চেষ্টা করছে।",
-  "body_bn": [
-   "ইয়েমেনে, সরকার ও সৌদি আরবের সমর্থিত বাহিনী হৌথি গোষ্ঠীর অগ্রগতির ফলে পিছু হটে।",
-   "DW অনুসারে, ইরান-সমর্থিত হৌথি যখন আদেনের নিকটে আসছে, তখন বিরোধী বাহিনী interim রাজধানীর নিয়ন্ত্রণ দৃঢ় করার চেষ্টা করছে।"
-  ],
-  "image_prompt": "A war-torn cityscape with military vehicles, smoke and distant explosions, representing a contested capital, no identifiable faces or logos",
-  "category": "World",
-  "source": "DW",
-  "source_url": "https://www.dw.com/en/yemen-anti-houthi-forces-pull-back-as-rebels-advance/a-79953692?maca=en-rss-en-all-1573-rdf",
-  "source_title": "Yemen: Anti-Houthi forces pull back as rebels advance",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/yemen-anti-houthi-forces-pull-back-as-rebels-advance/a-79953692?maca=en-rss-en-all-1573-rdf",
-    "title": "Yemen: Anti-Houthi forces pull back as rebels advance"
-   }
-  ],
-  "published": "2026-11-15T23:29:00+00:00",
-  "added": "2026-11-16T00:04:42.307791+00:00",
-  "hidden": false
- },
- {
-  "id": "a198c7b6263b",
-  "headline": "Founder of Mexico’s Guadalajara Cartel, Miguel Angel Felix Gallardo, Dies at 80",
-  "summary": "France 24 reports the cartel founder died in hospital from organ failure after being moved from prison.",
-  "body": [
-   "Miguel Angel Felix Gallardo, identified as a founder of the Guadalajara cartel and dubbed the “boss of bosses,” died on Sunday at the age of 80, according to France 24.",
-   "The Jalisco state security ministry said he succumbed to multiple organ failure while receiving treatment in a hospital. Gallardo had been incarcerated since 1989 and was transferred to the medical facility two days before his death.",
-   "His death marks the end of a figure who played a central role in Mexico’s drug trade for decades, authorities noted."
-  ],
-  "headline_bn": "মিগুয়েল অ্যাঞ্জেল ফেলিক্স গ্যালার্ডো, গুয়াদালাজার কার্টেল প্রতিষ্ঠাতা, ৮০ বছর বয়সে মারা গেছেন",
-  "summary_bn": "France 24 জানায়, কার্টেল প্রতিষ্ঠাতা হাসপাতালে অঙ্গ ব্যর্থতার কারণে মৃত্যুবরণ করেছেন।",
-  "body_bn": [
-   "মিগুয়েল অ্যাঞ্জেল ফেলিক্স গ্যালার্ডো, গুয়াদালাজার কার্টেল প্রতিষ্ঠাতা এবং “বস অফ বসেস” নামে পরিচিত, রবিবার ৮০ বছর বয়সে মারা গেছেন, France 24 রিপোর্ট করেছে।",
-   "জালিস্কো রাজ্যের নিরাপত্তা মন্ত্রণালয় জানায়, তিনি হাসপাতালে বহু অঙ্গের ব্যর্থতার কারণে মৃত্যু বরণ করেন। গ্যালার্ডো ১৯৮৯ সাল থেকে কারাগারে ছিলেন এবং মৃত্যুর দুই দিন আগে তাকে হাসপাতালে স্থানান্তর করা হয়েছিল।",
-   "তার মৃত্যু মেক্সিকোর মাদক ব্যবসার দীর্ঘ ইতিহাসে একটি গুরুত্বপূর্ণ ব্যক্তিত্বের শেষের সূচক, কর্তৃপক্ষ উল্লেখ করেছে।"
-  ],
-  "image_prompt": "Illustration of a hospital scene with a medical bed and a symbolic broken chain, representing a former drug cartel leader's death",
-  "category": "World",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/americas/20261115-miguel-angel-felix-gallardo-mexican-drug-lord-dies",
-  "source_title": "Miguel Angel Felix Gallardo, architect of Mexico’s drug trade, dies aged 80",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/americas/20261115-miguel-angel-felix-gallardo-mexican-drug-lord-dies",
-    "title": "Miguel Angel Felix Gallardo, architect of Mexico’s drug trade, dies aged 80"
-   }
-  ],
-  "published": "2026-11-15T22:48:31+00:00",
-  "added": "2026-11-16T00:04:50.593154+00:00",
-  "hidden": false
- },
- {
-  "id": "5347c05b78ad",
-  "headline": "England defeat Spain 3-2, ending La Roja's 43-game unbeaten streak",
-  "summary": "England beat Spain 3-2 in Madrid, handing La Roja its first loss since March 2024 and ending a 43‑match unbeaten run, reports Al Jazeera English.",
-  "body": [
-   "England stunned Spain with a 3-2 victory in Madrid, ending La Roja's 43-game unbeaten streak. According to Al Jazeera English, the result marked Spain's first defeat since March 2024.",
-   "The match concluded with a grandstand finish, and the win gave England a notable triumph over the long‑dominant Spanish side.",
-   "The 3-2 scoreline reflects England's offensive performance, while Spain's unbeaten run of 43 matches ended.",
-   "The defeat ends a streak that began after March 2024. Observers note the match could influence upcoming international fixtures."
-  ],
-  "headline_bn": "ইংল্যান্ড ৩-২ স্কোরে স্পেনকে পরাজিত করে, লা রোজার ৪৩ ম্যাচের অপ্রতিদ্বন্দ্বী শৃঙ্খল শেষ",
-  "summary_bn": "ইংল্যান্ডের জয় স্পেনের প্রথম পরাজয় মার্চ ২০২৪ থেকে, ৪৩ ম্যাচের অপ্রতিদ্বন্দ্বী শৃঙ্খল শেষ করেছে, আল জাজিরা ইংলিশের মতে।",
-  "body_bn": [
-   "ইংল্যান্ড স্পেনকে ৩-২ স্কোরে পরাজিত করে, মাদ্রিদে লা রোজার ৪৩ ম্যাচের অপ্রতিদ্বন্দ্বী শৃঙ্খল শেষ করেছে। আল জাজিরা ইংলিশের মতে, এই ফলাফল স্পেনের মার্চ ২০২৪ থেকে প্রথম পরাজয় নির্দেশ করে।",
-   "ম্যাচটি গ্র্যান্ডস্ট্যান্ড ফিনিশে শেষ হয়েছে, এবং এই জয় ইংল্যান্ডকে দীর্ঘ সময়ের শাসনকারী স্প্যানিশ দলের ওপর উল্লেখযোগ্য বিজয় এনে দিয়েছে।",
-   "৩-২ স্কোর লাইন ইংল্যান্ডের আক্রমণাত্মক পারফরম্যান্সকে প্রতিফলিত করে, আর স্পেনের ৪৩ ম্যাচের অপ্রতিদ্বন্দ্বী শৃঙ্খল শেষ হয়েছে।",
-   "এই পরাজয় মার্চ ২০২৪ থেকে শুরু হওয়া শৃঙ্খল শেষ করে। পর্যবেক্ষকরা উল্লেখ করেন যে, এই ম্যাচটি আসন্ন আন্তর্জাতিক প্রতিযোগিতায় প্রভাব ফেলতে পারে।"
-  ],
-  "image_prompt": "Illustration of a football stadium with two teams playing, a scoreboard showing 3-2, and cheering crowds, no faces or logos",
-  "category": "Sports",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/sports/2026/11/15/england-stun-spain-to-end-la-rojas-43-game-unbeaten-run?traffic_source=rss",
-  "source_title": "England stun Spain to end La Roja’s 43-game unbeaten run",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/sports/2026/11/15/england-stun-spain-to-end-la-rojas-43-game-unbeaten-run?traffic_source=rss",
-    "title": "England stun Spain to end La Roja’s 43-game unbeaten run"
-   }
-  ],
-  "published": "2026-11-15T22:40:01+00:00",
-  "added": "2026-11-16T00:05:00.179388+00:00",
-  "hidden": false
- },
- {
-  "id": "5680d7505325",
-  "headline": "Mystery of Surah Al‑Fatiha’s Structure: Balanced Seven‑Verse Circle",
-  "summary": "Prothom Alo notes readers wonder why belief, law and history converge in the same tone.",
-  "body": [
-   "Prothom Alo reports that a common question arises among ordinary readers of the Quran regarding the composition of Surah Al‑Fatiha. The inquiry focuses on why belief, legal injunctions and historical references appear together in a single melodic line.",
-   "The outlet highlights the chapter’s seven verses as a balanced circle that merges these elements, describing the arrangement as a structural mystery that invites further reflection and underscores the seamless integration of faith, legislation and history within the concise text."
-  ],
-  "headline_bn": "সুরা ফাতেহার গঠন‑রহস্য: সাত আয়াতের সুষম বৃত্ত",
-  "summary_bn": "প্রথম আলো জানায়, পাঠকরা প্রশ্ন করে কেন একই সুরে বিশ্বাস, বিধান ও ইতিহাস একসঙ্গে আসে।",
-  "body_bn": [
-   "প্রথম আলো জানায় যে কোরআন পাঠের সময় সাধারণ পাঠকদের মধ্যে সুরা ফাতেহার গঠন নিয়ে একটি সাধারণ প্রশ্ন উঠে। এই প্রশ্নটি জিজ্ঞাসা করে কেন বিশ্বাস, বিধান এবং ঐতিহাসিক উল্লেখ একই সুরে একত্রিত হয়।",
-   "মাধ্যমটি সাতটি আয়াতকে একটি সুষম বৃত্ত হিসেবে তুলে ধরে, যেখানে এই উপাদানগুলো মিশে থাকে এবং এই গঠনকে একটি রহস্য হিসেবে উপস্থাপন করে, যা পাঠকদের আরও চিন্তা করার আহ্বান জানায়।"
-  ],
-  "image_prompt": "illustration of an open Quran with seven highlighted verses forming a balanced circle, abstract, no faces or text",
-  "category": "Culture",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/religion/islam/ehk7wvc0cf",
-  "source_title": "সুরা ফাতেহার গঠন-রহস্য: সাত আয়াতের সুষম বৃত্ত",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/religion/islam/ehk7wvc0cf",
-    "title": "সুরা ফাতেহার গঠন-রহস্য: সাত আয়াতের সুষম বৃত্ত"
-   }
-  ],
-  "published": "2026-11-15T22:30:00+00:00",
-  "added": "2026-11-16T00:05:07.817886+00:00",
-  "hidden": false
- },
- {
-  "id": "25181e535952",
-  "headline": "Trump, Xi and Putin set to meet at APEC summit in Shenzhen",
-  "summary": "NPR World previews the upcoming discussions among U.S., Chinese and Russian leaders at the Asia‑Pacific Economic Cooperation summit in Shenzhen this week.",
-  "body": [
-   "President Donald Trump is scheduled to meet Chinese President Xi Jinping and Russian President Vladimir Putin at the Asia‑Pacific Economic Cooperation (APEC) summit in Shenzhen, China, later this week.",
-   "According to NPR World, the gathering will be closely watched for indications of how the three leaders will address bilateral and multilateral issues, with the summit providing a platform for dialogue among the United States, China and Russia."
-  ],
-  "headline_bn": "ট্রাম্প, শি এবং পুতিন শেনঝেনে এপেক শীর্ষ সম্মেলনে মিলিত হবেন",
-  "summary_bn": "NPR World এই সপ্তাহে শেনঝেনের এশিয়া‑প্রশান্তিক অর্থনৈতিক সহযোগিতা শীর্ষ সম্মেলনে যুক্তরাষ্ট্র, চীন ও রাশিয়ার নেতাদের আলোচনার পূর্বাভাস দিয়েছে।",
-  "body_bn": [
-   "প্রেসিডেন্ট ডোনাল্ড ট্রাম্প শেনঝেন, চীনে অনুষ্ঠিত এশিয়া‑প্রশান্তিক অর্থনৈতিক সহযোগিতা (APEC) শীর্ষ সম্মেলনে চীনের প্রেসিডেন্ট শি জিনপিং এবং রাশিয়ার প্রেসিডেন্ট ভ্লাদিমির পুতিনের সঙ্গে সাক্ষাৎ করবেন।",
-   "NPR World জানিয়েছে, এই তিন নেতার মধ্যে দ্বিপাক্ষিক ও বহুপাক্ষিক বিষয়গুলো কীভাবে আলোচনা হবে তা বিশ্ব নজরে থাকবে, এবং সম্মেলনটি যুক্তরাষ্ট্র, চীন ও রাশিয়ার মধ্যে সংলাপের মঞ্চ সরবরাহ করবে।"
-  ],
-  "image_prompt": "Illustration of an international summit with three symbolic leader figures at a conference table in a modern conference hall",
-  "category": "World",
-  "source": "NPR World",
-  "source_url": "https://www.npr.org/2026/11/15/nx-s1-6038814/what-to-expect-from-trump-and-xis-upcoming-meeting-in-china",
-  "source_title": "What to expect from Trump and Xi's upcoming meeting in China",
-  "sources": [
-   {
-    "name": "NPR World",
-    "url": "https://www.npr.org/2026/11/15/nx-s1-6038814/what-to-expect-from-trump-and-xis-upcoming-meeting-in-china",
-    "title": "What to expect from Trump and Xi's upcoming meeting in China"
-   }
-  ],
-  "published": "2026-11-15T22:11:26+00:00",
-  "added": "2026-11-16T00:05:53.871049+00:00",
-  "hidden": false
- },
- {
-  "id": "917b9a52c807",
-  "headline": "Sydney Sweeney's jeans spark questions on factory conditions",
-  "summary": "American Eagle Outfitters praises Sydney Sweeney's jeans while concerns arise about the working conditions in Pakistan and Bangladesh garment factories.",
-  "body": [
-   "American Eagle Outfitters notes that actress Sydney Sweeney is wearing great jeans, according to NPR World.",
-   "The brand’s comment prompts questions about the origins of the denim and the labor environment in garment factories in Pakistan and Bangladesh."
-  ],
-  "headline_bn": "সিডনি সুইনি'র জিন্সে উত্থাপিত ফ্যাক্টরি শর্তের প্রশ্ন",
-  "summary_bn": "American Eagle Outfitters সিডনি সুইনি'র জিন্সের প্রশংসা করে, তবে পাকিস্তান ও বাংলাদেশে গার্মেন্ট ফ্যাক্টরির কাজের পরিবেশ নিয়ে উদ্বেগ দেখা দেয়।",
-  "body_bn": [
-   "American Eagle Outfitters উল্লেখ করেছে যে অভিনেত্রী সিডনি সুইনি চমৎকার জিন্স পরেছেন, NPR World অনুযায়ী।",
-   "ব্র্যান্ডের এই মন্তব্য গার্মেন্ট ফ্যাক্টরিগুলোর উৎপত্তি এবং পাকিস্তান ও বাংলাদেশে শ্রমিকদের কাজের পরিবেশ সম্পর্কে প্রশ্ন উত্থাপন করে।"
-  ],
-  "image_prompt": "illustration of denim jeans beside silhouettes of garment factories and a map highlighting Pakistan and Bangladesh",
-  "category": "World",
-  "source": "NPR World",
-  "source_url": "https://www.npr.org/2026/11/15/nx-s1-6013327/sydney-sweeney-jeans-american-eagle-garment-industry",
-  "source_title": "Sydney Sweeney has great jeans. Who made them? (Psst: Workers)",
-  "sources": [
-   {
-    "name": "NPR World",
-    "url": "https://www.npr.org/2026/11/15/nx-s1-6013327/sydney-sweeney-jeans-american-eagle-garment-industry",
-    "title": "Sydney Sweeney has great jeans. Who made them? (Psst: Workers)"
-   }
-  ],
-  "published": "2026-11-15T22:07:55+00:00",
-  "added": "2026-11-16T00:06:01.210980+00:00",
-  "hidden": false
- },
- {
-  "id": "5f695e82cc55",
-  "headline": "Estonia to shut all Russia border crossings after drone factory arson",
-  "summary": "Estonia will close every crossing with Russia from Dec 1, citing a suspected sabotage attack on a Viimsi drone factory.",
-  "body": [
-   "Estonia announced that it will close all of its border crossing points with Russia starting on December 1. The move follows a suspected sabotage incident in which a drone factory in Viimsi was set on fire. The foreign minister disclosed the decision on Sunday, linking it to the alleged arson.",
-   "Tallinn has accused Moscow of conducting hybrid warfare, saying the fire was part of a broader effort to undermine Estonian defence capabilities. The closure was reported by Al Jazeera English, Deutsche Welle and France 24, which all cited the suspected sabotage as the trigger.",
-   "The government says the border shutdown is intended to enhance national security and respond to the alleged attack, reinforcing Estonia’s defensive posture amid heightened regional tensions."
-  ],
-  "headline_bn": "এস্তোনিয়া রাশিয়ার সব সীমান্ত পারাপার বন্ধ করবে ড্রোন কারখানার অগ্নিকাণ্ডের পর",
-  "summary_bn": "এস্তোনিয়া ১ ডিসেম্বর থেকে রাশিয়ার সঙ্গে সব সীমান্ত পারাপার বন্ধ করবে, ভিমসিতে ড্রোন কারখানায় সন্দেহজনক অগ্নিকাণ্ডের পর",
-  "body_bn": [
-   "এস্তোনিয়া ঘোষণা করেছে যে ১ ডিসেম্বর থেকে রাশিয়ার সঙ্গে সব সীমান্ত পারাপার পয়েন্ট বন্ধ করা হবে। এই পদক্ষেপটি ভিমসিতে একটি ড্রোন কারখানা অগ্নিকাণ্ডে জ্বলে যাওয়ার সন্দেহজনক ঘটনা অনুসরণে নেওয়া হয়েছে। বিদেশ মন্ত্রী রবিবার এই সিদ্ধান্ত প্রকাশ করেন, যা অগ্নিকাণ্ডের সঙ্গে যুক্ত।",
-   "তালিন মস্কোকে হাইব্রিড যুদ্ধের অংশ হিসেবে অভিযুক্ত করেছে, বলছে আগুনটি এস্তোনিয়ার প্রতিরক্ষা সক্ষমতাকে দুর্বল করার বৃহত্তর প্রচেষ্টার অংশ। আল জাজিরা ইংলিশ, ডি ডব্লিউ এবং ফ্রান্স ২৪ এই বন্ধের খবর জানিয়েছে, যা সন্দেহজনক অগ্নিকাণ্ডকে ট্রিগার হিসেবে উল্লেখ করেছে।",
-   "সরকার বলছে সীমান্ত বন্ধটি জাতীয় নিরাপত্তা শক্তিশালী করতে এবং অভিযোগিত হামলায় প্রতিক্রিয়া জানাতে নেওয়া হয়েছে, যা আঞ্চলিক উত্তেজনা বাড়িয়ে তুলেছে।"
-  ],
-  "image_prompt": "Illustration of a closed border checkpoint with fences and warning signs, snowy landscape, no people, flags, or logos",
-  "category": "World",
-  "source": "Al Jazeera English, DW, France 24",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/15/estonia-to-close-border-crossings-with-russia-after-alleged-arson-attack?traffic_source=rss",
-  "source_title": "Estonia to close border crossings with Russia after alleged arson attack",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/15/estonia-to-close-border-crossings-with-russia-after-alleged-arson-attack?traffic_source=rss",
-    "title": "Estonia to close border crossings with Russia after alleged arson attack"
-   },
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/estonia-closes-border-to-russia-after-suspected-drone-factory-arson/a-79953115?maca=en-rss-en-all-1573-rdf",
-    "title": "Estonia closes border to Russia after suspected drone factory arson"
-   },
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/europe/20261115-estonia-to-close-russian-border-crossings-after-sabotage-attempt-at-drone-factory",
-    "title": "Estonia to close Russian border crossings after 'sabotage' attempt at drone factory"
-   }
-  ],
-  "published": "2026-11-15T20:31:18+00:00",
-  "added": "2026-11-16T00:04:24.624838+00:00",
-  "hidden": false,
-  "image": "data/img/5f695e82cc55.jpg"
  }
 ]
