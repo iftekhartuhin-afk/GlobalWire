@@ -1,5 +1,258 @@
 [
  {
+  "id": "799db1da9249",
+  "headline": "Tunisians protest on uprising anniversary, decry repression and economic hardships",
+  "summary": "On the anniversary of the uprising, Tunisians gathered to condemn political repression, soaring costs and failing public services, Al Jazeera English reports.",
+  "body": [
+   "On the anniversary of the 2011 uprising, demonstrators took to the streets in Tunisia to voice opposition to President Kais Saied's policies.",
+   "According to Al Jazeera English, the crowds condemned what they described as political repression, rising living costs and the deterioration of public services, calling for change."
+  ],
+  "headline_bn": "উদ্বোধনের বার্ষিকীতে তিউনিসিয়ানদের প্রতিবাদ, দমন ও আর্থিক সমস্যার নিন্দা",
+  "summary_bn": "উদ্বোধনের বার্ষিকীতে, তিউনিসিয়ানরা রাজনৈতিক দমন, বাড়তি খরচ এবং অবনতি পাবলিক সেবার বিরুদ্ধে প্রতিবাদ করেছে, আল জাজিরা ইংলিশ রিপোর্ট করেছে।",
+  "body_bn": [
+   "উদ্বোধনের বার্ষিকীতে, তিউনিসিয়ায় প্রদর্শকরা রাস্তায় নেমে প্রেসিডেন্ট কাইস সাঈদের নীতির বিরোধিতা প্রকাশ করেছে।",
+   "আল জাজিরা ইংলিশের মতে, ভিড় রাজনৈতিক দমন, বাড়তি জীবিকা ব্যয় এবং অবনতি পাবলিক সেবার বিরুদ্ধে অভিযোগ তুলেছে এবং পরিবর্তনের আহ্বান জানিয়েছে।"
+  ],
+  "image_prompt": "illustration of a crowd of protesters holding signs in a city square, generic, no faces, flags, logos or text",
+  "category": "Politics",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss",
+  "source_title": "‘We want life’: Tunisians rally against Saied on uprising anniversary",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss",
+    "title": "‘We want life’: Tunisians rally against Saied on uprising anniversary"
+   }
+  ],
+  "published": "2026-12-17T18:28:15+00:00",
+  "added": "2026-12-17T18:45:08.903201+00:00",
+  "hidden": false
+ },
+ {
+  "id": "3f8ce03a83ae",
+  "headline": "Qatar to Supply 2.7 Million Litres of Fuel to Gaza Amid Energy Shortage",
+  "summary": "Doha will fund 2.7 million litres of fuel for Gaza, aiming to alleviate severe energy shortages that are affecting medical services, Al Jazeera reports.",
+  "body": [
+   "Doha announced a grant to provide Gaza with 2.7 million litres of fuel, according to Al Jazeera English. The shipment is intended to address the territory’s acute energy deficit that has persisted for months.",
+   "The shortage has strained medical care, with hospitals struggling to operate equipment and maintain services. The fuel grant is expected to ease these pressures and support essential health facilities."
+  ],
+  "headline_bn": "কাতার গাজা-তে ২.৭ মিলিয়ন লিটারের জ্বালানি সরবরাহ করবে",
+  "summary_bn": "দোহা গাজার জন্য ২.৭ মিলিয়ন লিটারের জ্বালানি অনুদান দিচ্ছে, যা শক্তি সংকটের ফলে চিকিৎসা সেবায় প্রভাব ফেলছে, আল জাজিরা জানায়।",
+  "body_bn": [
+   "আল জাজিরা ইংরেজি অনুযায়ী, দোহা গাজাকে ২.৭ মিলিয়ন লিটারের জ্বালানি সরবরাহের জন্য অনুদান ঘোষণা করেছে। এই সরবরাহটি অঞ্চলের দীর্ঘস্থায়ী শক্তি ঘাটতি কমাতে লক্ষ্যযুক্ত।",
+   "শক্তি ঘাটতি হাসপাতালগুলোকে সরঞ্জাম চালাতে এবং সেবা বজায় রাখতে কঠিন করে তুলেছে। জ্বালানি অনুদানটি এই চাপ কমিয়ে গুরুত্বপূর্ণ স্বাস্থ্যসেবা সমর্থন করবে বলে আশা করা হচ্ছে।"
+  ],
+  "image_prompt": "fuel drums being transported to a coastal region, with a city skyline under darkness, no faces, flags, or text",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
+  "source_title": "Qatar grant aims to ease Gaza’s fuel crisis",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
+    "title": "Qatar grant aims to ease Gaza’s fuel crisis"
+   }
+  ],
+  "published": "2026-12-17T18:17:15+00:00",
+  "added": "2026-12-17T18:45:16.704489+00:00",
+  "hidden": false
+ },
+ {
+  "id": "c56f054099c2",
+  "headline": "Global buzz as Marvel's Avengers: Dumsday and Warner's Dune Part Three clash on release day",
+  "summary": "Two big-budget blockbusters, Avengers: Dumsday and Dune: Part Three, open the same day, sparking worldwide excitement and comparisons to the Barbenheimer phenomenon.",
+  "body": [
+   "The upcoming release day has generated worldwide attention as Marvel's Avengers: Dumsday and Warner Brothers' Dune: Part Three are set to debut simultaneously, each representing a major budget investment.",
+   "The simultaneous launch has prompted observers to wonder whether the event can match the cultural impact of the earlier Barbenheimer phenomenon, highlighting the rare competition between two high‑profile franchises."
+  ],
+  "headline_bn": "বিশ্বব্যাপী তোলপাড়, মার্ভেল ‘অ্যাভেঞ্জার্স: ডুমসডে’ ও ওয়ার্নার ‘ডুন: পার্ট থ্রি’ একসাথে মুক্তি",
+  "summary_bn": "দুটি বিশাল বাজেটের ছবি একই দিনে মুক্তি পেতে চলেছে, যা ‘বার্বেনহেইমার’ তুলনার সৃষ্টিকর।",
+  "body_bn": [
+   "আসন্ন মুক্তির দিনটি বিশ্বব্যাপী মনোযোগ আকর্ষণ করেছে, কারণ মার্ভেলের ‘অ্যাভেঞ্জার্স: ডুমসডে’ এবং ওয়ার্নার ব্রাদার্সের ‘ডুন: পার্ট থ্রি’ একসাথে মুক্তি পাবে, উভয়ই বিশাল বাজেটের ছবি।",
+   "একসাথে প্রকাশের এই ঘটনা পর্যবেক্ষকদের মধ্যে ‘বার্বেনহেইমার’ ঘটনার মতো সাংস্কৃতিক প্রভাবের তুলনা উত্থাপন করেছে, যা দু’টি উচ্চপ্রোফাইল ফ্র্যাঞ্চাইজের বিরল প্রতিযোগিতা নির্দেশ করে।"
+  ],
+  "image_prompt": "movie theater marquee displaying two blockbuster titles side by side, crowds of excited viewers outside",
+  "category": "Culture",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/entertainment/hollywood/w1v1a9k50v",
+  "source_title": "‘ডুনসডে’ নিয়ে বিশ্বজুড়ে তোলপাড়, ‘বার্বেনহেইমার’কে ছুঁতে পারবে কি",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/entertainment/hollywood/w1v1a9k50v",
+    "title": "‘ডুনসডে’ নিয়ে বিশ্বজুড়ে তোলপাড়, ‘বার্বেনহেইমার’কে ছুঁতে পারবে কি"
+   }
+  ],
+  "published": "2026-12-17T18:15:16+00:00",
+  "added": "2026-12-17T18:45:24.551989+00:00",
+  "hidden": false
+ },
+ {
+  "id": "68f145be4c33",
+  "headline": "Trump vetoes bill demanding release of additional Epstein files",
+  "summary": "President Donald Trump rejected the Epstein Files Transparency Act II, saying he will keep vetoing any effort to force disclosure.",
+  "body": [
+   "According to Al Jazeera English, President Donald Trump vetoed a bill that would have required his administration to release more Jeffrey Epstein files.",
+   "France 24 reports that Trump said he would veto the measure \"again and again\" if Congress attempts to override his decision, even though he lacks constitutional authority to do so.",
+   "Lawmakers are set to vote on overriding the veto minutes before a midnight deadline, as detailed by France 24's International Affairs commentator."
+  ],
+  "headline_bn": "ট্রাম্প ভেটো করেছেন অতিরিক্ত এপস্টেইন ফাইল প্রকাশের আইন",
+  "summary_bn": "প্রেসিডেন্ট ডোনাল্ড ট্রাম্প এপস্টেইন ফাইল স্বচ্ছতা আইন II-কে প্রত্যাখ্যান করেছেন, প্রকাশ বাধ্য করার কোনো প্রচেষ্টা তিনি বারবার ভেটো করবেন বলে জানান।",
+  "body_bn": [
+   "Al Jazeera English অনুযায়ী, প্রেসিডেন্ট ডোনাল্ড ট্রাম্প এমন একটি বিলের ওপর ভেটো করেছেন, যা তার প্রশাসনকে আরও জেফ্রি এপস্টেইন ফাইল প্রকাশ করতে বাধ্য করত।",
+   "France 24 জানিয়েছে, কংগ্রেস যদি তার ভেটো অতিক্রম করার চেষ্টা করে তবে ট্রাম্প \"বারবার\" ভেটো করবেন বলে দাবি করেছেন, যদিও তার এমন করার সংবিধানিক ক্ষমতা নেই।",
+   "France 24 এর আন্তর্জাতিক বিষয় বিশ্লেষক অনুযায়ী, আইনসভা সদস্যরা মধ্যরাতের সময়সীমার ঠিক আগে ভেটো অতিক্রমের ভোট দিতে প্রস্তুত।"
+  ],
+  "image_prompt": "illustration of US Capitol with legislative documents and a veto stamp, generic scene",
+  "category": "Politics",
+  "source": "Al Jazeera English, France 24",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
+  "source_title": "Why did Donald Trump veto the Epstein files transparency bill?",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
+    "title": "Why did Donald Trump veto the Epstein files transparency bill?"
+   },
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/video/20261217-trump-claims-will-veto-epstein-bill-again-and-again",
+    "title": "Trump claims will veto Epstein bill 'again and again'"
+   }
+  ],
+  "published": "2026-12-17T18:09:44+00:00",
+  "added": "2026-12-17T18:45:00.899022+00:00",
+  "hidden": false,
+  "image": "data/img/68f145be4c33.jpg"
+ },
+ {
+  "id": "c9bdc5eadc82",
+  "headline": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold as PM orders brigade disbandment",
+  "summary": "Dozens of Kataib Hezbollah fighters have left an Iraqi stronghold as the prime minister orders Iran-aligned brigades to be disbanded to centralise control.",
+  "body": [
+   "According to Al Jazeera English, dozens of Kataib Hezbollah fighters have left an Iraqi stronghold.",
+   "Iraq's prime minister has ordered the disbandment of Iran-aligned brigades as part of an effort to centralise control over armed groups."
+  ],
+  "headline_bn": "কাতাইব হিজবুল্লাহ ফৌজের সদস্যরা ইরাকে থেকে বেরিয়ে যায়, প্রধানমন্ত্রী ব্রিগেড ভাঙ্গার আদেশ দেন",
+  "summary_bn": "কাতাইব হিজবুল্লাহর ডজনখানেক যোদ্ধা ইরাকি ঘাঁটি ত্যাগ করেছেন, প্রধানমন্ত্রী ইরান-সংযুক্ত ব্রিগেডগুলোকে কেন্দ্রীয় নিয়ন্ত্রণের জন্য ভাঙ্গার নির্দেশ দিয়েছেন।",
+  "body_bn": [
+   "আল জাজিরা ইংলিশের মতে, কাতাইব হিজবুল্লাহর ডজনখানেক যোদ্ধা ইরাকের একটি ঘাঁটি ত্যাগ করেছেন।",
+   "ইরাকের প্রধানমন্ত্রী ইরান-সংযুক্ত ব্রিগেডগুলোকে কেন্দ্রীয় নিয়ন্ত্রণের অংশ হিসেবে ভাঙ্গার আদেশ দিয়েছেন।"
+  ],
+  "image_prompt": "Illustration of armed fighters exiting a fortified compound with government documents and maps, no faces, flags, or logos",
+  "category": "Politics",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
+  "source_title": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss",
+    "title": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold"
+   }
+  ],
+  "published": "2026-12-17T18:07:28+00:00",
+  "added": "2026-12-17T18:45:31.892595+00:00",
+  "hidden": false
+ },
+ {
+  "id": "431824c0a8a5",
+  "headline": "Email Threats Target UK Mosques with New Year Gift Warning",
+  "summary": "According to Prothom Alo, emails threatening attacks were sent to several UK mosques, claiming a pre‑New Year gift is prepared.",
+  "body": [
+   "Emails containing threats of violence were sent to multiple mosques across the United Kingdom, the report says. The messages were delivered by electronic mail and specifically targeted religious sites.",
+   "The threat text reads, “I have prepared a gift for you on the night before New Year,” indicating an intended attack around the holiday period, according to Prothom Alo."
+  ],
+  "headline_bn": "ই-মেইল হুমকি যুক্তরাজ্যের মসজিদে, নববর্ষের উপহার দাবি",
+  "summary_bn": "প্রথম আলো অনুযায়ী, যুক্তরাজ্যের বিভিন্ন মসজিদে হুমকি সম্বলিত ই-মেইল পাঠানো হয়েছে, যেখানে নববর্ষের আগের রাতের উপহার উল্লেখ করা হয়েছে।",
+  "body_bn": [
+   "যুক্তরাজ্যের বিভিন্ন মসজিদে হুমকি সম্বলিত ই-মেইল পাঠানো হয়েছে, প্রতিবেদনে বলা হয়েছে। এই মেসেজগুলো ইলেকট্রনিক মেইলের মাধ্যমে ধর্মীয় স্থাপনাকে লক্ষ্য করেছে।",
+   "হুমকির বার্তায় লেখা আছে, “আপনাদের জন্য নববর্ষের আগের রাতের উপহার প্রস্তুত করেছি,” যা ছুটির সময়ে আক্রমণের ইঙ্গিত দেয়, প্রথম আলো অনুযায়ী।"
+  ],
+  "image_prompt": "illustration of an email envelope with a warning sign hovering over a mosque silhouette",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/world/europe/lzbhndcf1g",
+  "source_title": "‘উপহার প্রস্তুত করেছি’: যুক্তরাজ্যের বিভিন্ন মসজিদে ই-মেইলে হামলার হুমকি",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/world/europe/lzbhndcf1g",
+    "title": "‘উপহার প্রস্তুত করেছি’: যুক্তরাজ্যের বিভিন্ন মসজিদে ই-মেইলে হামলার হুমকি"
+   }
+  ],
+  "published": "2026-12-17T18:03:00+00:00",
+  "added": "2026-12-17T18:45:39.154415+00:00",
+  "hidden": false
+ },
+ {
+  "id": "649124c14851",
+  "headline": "Child Killed by Falling Metal Object in Faridpur, District Administrator Visits Scene",
+  "summary": "A child died after being struck by a metal object in Sadarpur, Faridpur, prompting a visit from the district administrator, Prothom Alo reports.",
+  "body": [
+   "Prothom Alo reported that a child named Yamin Byapari died in Sadarpur, a locality within Faridpur district, after being struck by a falling metal object. The incident occurred when the object hit the child, resulting in fatal injuries.",
+   "In response to the tragedy, Faridpur District Administrator Mazharul Islam traveled to the Byapari household to assess the situation and meet with the family, according to the same report.",
+   "The coverage by Prothom Alo brings attention to the fatal accident and the subsequent official visit, underscoring the local impact of the tragedy."
+  ],
+  "headline_bn": "ফরিদপুরে ধাতব বস্তুর আঘাতে শিশুর মৃত্যু, জেলা প্রশাসক পরিদর্শন",
+  "summary_bn": "প্রথম আলো অনুযায়ী, সাদরপুরে ধাতব বস্তুর আঘাতে শিশুর মৃত্যু ঘটেছে এবং জেলা প্রশাসক বাড়ি পরিদর্শন করেছেন।",
+  "body_bn": [
+   "প্রথম আলো জানিয়েছে যে সাদরপুর, ফরিদপুর জেলার একটি এলাকায় ইয়ামিন ব্যাপারী নামের একটি শিশুকে ধাতব বস্তুর আঘাতে মারা গিয়ে। ঘটনাটি ঘটে যখন বস্তুটি শিশুর উপর পড়ে এবং তা মারাত্মক আঘাতের কারণ হয়।",
+   "দুর্ঘটনার পর, ফরিদপুর জেলা প্রশাসক মাজহারুল ইসলাম শিশুর বাড়িতে গিয়ে পরিস্থিতি মূল্যায়ন করেন এবং পরিবারকে সমবেদনা জানান, প্রথম আলো একই প্রতিবেদনে জানিয়েছে।",
+   "প্রথম আলোর এই প্রতিবেদন ঘটনাটিকে এবং প্রশাসকের পরিদর্শনকে তুলে ধরে, যা স্থানীয় সম্প্রদায়ের ওপর প্রভাবকে নির্দেশ করে।"
+  ],
+  "image_prompt": "A metal object falling near a rural house with an official standing at the doorway, no faces, neutral scene",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/district/38pywrq2sm",
+  "source_title": "‘পৃথিবীতে সবচেয়ে ভারী বস্তু হচ্ছে পিতার কাঁধে সন্তানের লাশ’",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/district/38pywrq2sm",
+    "title": "‘পৃথিবীতে সবচেয়ে ভারী বস্তু হচ্ছে পিতার কাঁধে সন্তানের লাশ’"
+   }
+  ],
+  "published": "2026-12-17T17:55:56+00:00",
+  "added": "2026-12-17T18:45:49.482648+00:00",
+  "hidden": false
+ },
+ {
+  "id": "ec68529ca5f6",
+  "headline": "Bangladesh Border Guard Fires on Indian Drone at Meherpur Border",
+  "summary": "BGB shot at an Indian drone near the 136/4 pillar of Rangmahal border in Meherpur, after which the drone returned to India, Prothom Alo reports.",
+  "body": [
+   "Bangladesh’s Border Guard (BGB) opened fire on a drone that had entered from India near the Rangmahal border in Meherpur on Tuesday evening, Prothom Alo reported.",
+   "The BGB officials said the shots were fired close to the 136/4 pillar, and that the unmanned aircraft immediately turned back toward Indian territory after being hit.",
+   "The event took place at the Meherpur border, a crossing point that links the two neighboring nations.",
+   "No injuries or damage were reported on either side of the border."
+  ],
+  "headline_bn": "বিজিবি মেহেরপুর সীমান্তে ভারতীয় ড্রোনে গুলি করে",
+  "summary_bn": "প্রথম আলো জানায়, মেহেরপুরের রংমহল সীমান্তে ১৩৬/৪ পিলারের কাছে বাংলাদেশি সীমান্ত রক্ষী ড্রোনে গুলি করে, যা তৎক্ষণাৎ ভারতের দিকে ফিরে যায়।",
+  "body_bn": [
+   "প্রথম আলো অনুসারে, বাংলাদেশ সীমান্ত রক্ষী (বিজিবি) মেহেরপুরের রংমহল সীমান্তে ভারত থেকে আসা একটি ড্রোনের ওপর গুলি চালায়।",
+   "বিজিবি কর্মকর্তারা জানান, গুলি ১৩৬/৪ পিলারের কাছাকাছি করা হয় এবং ড্রোনটি তৎক্ষণাৎ ভারতীয় ভূখণ্ডের দিকে ফিরে যায়।",
+   "এই ঘটনার ফলে কোনো আহত বা সম্পত্তি ক্ষতি রিপোর্ট করা হয়নি।"
+  ],
+  "image_prompt": "illustration of a border scene with a drone and border guard firing, no faces, flags, logos, or text",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/district/uy6k32zjq4",
+  "source_title": "মেহেরপুর সীমান্তে ভারত থেকে আসা ড্রোন লক্ষ্য করে বিজিবির গুলি",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/district/uy6k32zjq4",
+    "title": "মেহেরপুর সীমান্তে ভারত থেকে আসা ড্রোন লক্ষ্য করে বিজিবির গুলি"
+   }
+  ],
+  "published": "2026-12-17T17:37:48+00:00",
+  "added": "2026-12-17T18:45:59.121304+00:00",
+  "hidden": false
+ },
+ {
   "id": "e65156c1336e",
   "headline": "Trump Vetoes Bill Requiring Release of Epstein Files Hours Before Deadline",
   "summary": "President Donald Trump rejected a bipartisan bill to make more Jeffrey Epstein documents public, prompting criticism and a possible congressional override.",
@@ -18386,251 +18639,5 @@
   "added": "2026-11-18T00:32:56.258427+00:00",
   "hidden": false,
   "image": "data/img/0bf4639870be.jpg"
- },
- {
-  "id": "d214fe0f4e38",
-  "headline": "Fire Breaks Out at Former Liberation War Minister Mozammel Haque's Former Home in Gazipur",
-  "summary": "Two fire service units are battling a blaze at the ex‑minister’s old house in Jorapukur, Gazipur, reports Prothom Alo.",
-  "body": [
-   "A fire broke out at the old house of A K M Mozammel Haque, a former minister responsible for Liberation War affairs, in the Jorapukur locality of Gazipur, Prothom Alo reported.",
-   "Two units of the Gazipur fire service have been dispatched to the scene and are working to bring the blaze under control, according to the same outlet.",
-   "The swift deployment of two fire‑service units reflects the authorities' effort to contain the incident promptly.",
-   "The blaze remains under control according to the latest update."
-  ],
-  "headline_bn": "গাজীপুরের জোড়পুকুরে সাবেক মুক্তিযুদ্ধ মন্ত্রী মোজাম্মেল হকের পুরোনো বাড়িতে অগ্নিকাণ্ড",
-  "summary_bn": "প্রথম আলো জানিয়েছে, দুইটি ফায়ার সার্ভিস ইউনিট জোড়পুকুরের বাড়ির অগ্নি নিয়ন্ত্রণে কাজ করছে।",
-  "body_bn": [
-   "প্রথম আলো রিপোর্ট করেছে যে গাজীপুরের জোড়পুকুর এলাকায় সাবেক মুক্তিযুদ্ধ বিষয়ক মন্ত্রী এ কে এম মোজাম্মেল হকের পুরোনো বাড়িতে অগ্নিকাণ্ড ঘটেছে।",
-   "গাজীপুর ফায়ার সার্ভিসের দুটি ইউনিট ঘটনাস্থলে তৎক্ষণাৎ পৌঁছে অগ্নি নিয়ন্ত্রণে কাজ করছে, একই সূত্রে জানানো হয়েছে।",
-   "দুটি ফায়ার সার্ভিস ইউনিটের দ্রুত মোতায়েন ঘটনাটিকে দ্রুত নিয়ন্ত্রণে আনতে সহায়তা করছে।",
-   "সর্বশেষ আপডেট অনুযায়ী অগ্নিকাণ্ডটি নিয়ন্ত্রণে রয়েছে।"
-  ],
-  "image_prompt": "A house engulfed in flames with two fire trucks and firefighters battling the blaze, no faces or logos.",
-  "category": "Politics",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/video/bangladesh/gruvhhcxuz",
-  "source_title": "সাবেক মুক্তিযুদ্ধবিষয়ক মন্ত্রী মোজাম্মেল হকের পুরোনো বাড়িতে আগুন",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/video/bangladesh/gruvhhcxuz",
-    "title": "সাবেক মুক্তিযুদ্ধবিষয়ক মন্ত্রী মোজাম্মেল হকের পুরোনো বাড়িতে আগুন"
-   }
-  ],
-  "published": "2026-11-17T17:45:35+00:00",
-  "added": "2026-11-17T17:58:57.169995+00:00",
-  "hidden": false
- },
- {
-  "id": "45000b836c0d",
-  "headline": "India and Pakistan Exchange Guard of Honor at SAF Football Final in Dhaka",
-  "summary": "The two rivals displayed sportsmanship by saluting each other after the championship match.",
-  "body": [
-   "At the conclusion of the South Asian Football (SAF) championship final in Dhaka, the Indian and Pakistani squads performed a mutual guard of honor. According to Prothom Alo, the gesture highlighted a notable display of camaraderie between the two traditional rivals.",
-   "The act, described as a rare sight in cricket but evident on the football field, underscored the potential of sport to foster goodwill. Observers noted that the ceremony set a positive example for future encounters between the neighboring nations in the region."
-  ],
-  "headline_bn": "ঢাকায় SAF ফুটবল ফাইনালে ভারত ও পাকিস্তান গার্ড অব অনার বিনিময়",
-  "summary_bn": "চ্যাম্পিয়নশিপের পর দুই দল পারস্পরিক সম্মানসূচক গার্ড অব অনার দিয়ে সৌহার্দ্য প্রদর্শন করেছে।",
-  "body_bn": [
-   "ঢাকায় অনুষ্ঠিত SAF চ্যাম্পিয়নশিপের ফাইনালের সমাপ্তিতে ভারত ও পাকিস্তান দলের খেলোয়াড়রা পারস্পরিক গার্ড অব অনার প্রদান করে। প্রথম আলো অনুসারে, এই কাজটি দুই প্রতিদ্বন্দ্বীর মধ্যে বন্ধুত্বের একটি উল্লেখযোগ্য উদাহরণ হিসেবে তুলে ধরা হয়েছে।",
-   "ক্রিকেটে বিরল এই দৃশ্য ফুটবলে দেখা যায়, যা ক্রীড়া মাধ্যমে পারস্পরিক মৈত্রী গড়ে তোলার সম্ভাবনা নির্দেশ করে। পর্যবেক্ষকরা উল্লেখ করেছেন যে, এই অনুষ্ঠানটি ভবিষ্যতে উভয় দেশের মুখোমুখি ম্যাচে ইতিবাচক উদাহরণ স্থাপন করবে, অঞ্চলে।"
-  ],
-  "image_prompt": "illustration of two football teams exchanging a guard of honor on a stadium field, with neutral colors, no faces or logos",
-  "category": "Sports",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/sports/football/z2hkg1sf55",
-  "source_title": "যে দৃশ্য ক্রিকেটে বিরল, সাফ ফুটবলে সেটাই দেখাল ভারত-পাকিস্তান",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/sports/football/z2hkg1sf55",
-    "title": "যে দৃশ্য ক্রিকেটে বিরল, সাফ ফুটবলে সেটাই দেখাল ভারত-পাকিস্তান"
-   }
-  ],
-  "published": "2026-11-17T17:40:44+00:00",
-  "added": "2026-11-17T17:59:12.075221+00:00",
-  "hidden": false
- },
- {
-  "id": "ddbe88e354f5",
-  "headline": "Iraqi Prime Minister Visits Lebanon to Discuss New Oil Pipeline Link",
-  "summary": "The Iraqi premier's trip aims to explore a project connecting Tripoli to the Kirkuk‑Baniyas pipeline, expanding oil routes beyond Hormuz.",
-  "body": [
-   "Iraqi Prime Minister Ali al‑Zaidi travelled to Lebanon, according to Al Jazeera English, to discuss a proposed oil infrastructure project. The talks are expected to focus on a plan to link the Lebanese port city of Tripoli with the existing Kirkuk‑Baniyas pipeline that runs through Iraq. Officials see the connection as a way to diversify export routes and reduce reliance on the Strait of Hormuz, a strategic chokepoint for global oil shipments. The meeting reflects a broader regional effort to develop alternative pathways for petroleum trade."
-  ],
-  "headline_bn": "ইরাকি প্রধানমন্ত্রী লেবাননে সফর, ত্রিপলি‑কিরকুক‑বানিয়াস পাইপলাইন প্রকল্প আলোচনা",
-  "summary_bn": "প্রধানমন্ত্রীর সফর ত্রিপলিকে কিরকুক‑বানিয়াস পাইপলাইনের সঙ্গে সংযোগের প্রকল্প নিয়ে, হরমুজের বাইরে তেল রুট বিস্তারের লক্ষ্য।",
-  "body_bn": [
-   "আল জাজিরা ইংলিশের মতে ইরাকি প্রধানমন্ত্রী আলি আল‑যাইদি লেবাননে সফর করেন, যেখানে ত্রিপলি শহরকে কিরকুক‑বানিয়াস পাইপলাইনের সঙ্গে যুক্ত করার প্রস্তাবিত তেল অবকাঠামো প্রকল্প নিয়ে আলোচনা হবে। এই সংযোগটি রপ্তানি রুট বৈচিত্র্যকরণ এবং হরমুজ প্রণালী, যা বৈশ্বিক তেল পরিবহনের গুরুত্বপূর্ণ গেটওয়ে, তার ওপর নির্ভরতা কমানোর লক্ষ্য রাখে। এই বৈঠক তেল বাণিজ্যের বিকল্প পথ তৈরি করার জন্য আঞ্চলিক প্রচেষ্টার অংশ হিসেবে দেখা হচ্ছে।"
-  ],
-  "image_prompt": "Illustration of an oil pipeline map linking Lebanon's Tripoli to Iraq's Kirkuk-Baniyas route, with maritime routes beyond Hormuz.",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/economy/2026/11/17/iraq-pm-heads-to-lebanon-amid-push-to-explore-oil-routes-beyond-hormuz?traffic_source=rss",
-  "source_title": "Iraqi PM heads to Lebanon amid push to explore oil routes beyond Hormuz",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/economy/2026/11/17/iraq-pm-heads-to-lebanon-amid-push-to-explore-oil-routes-beyond-hormuz?traffic_source=rss",
-    "title": "Iraqi PM heads to Lebanon amid push to explore oil routes beyond Hormuz"
-   }
-  ],
-  "published": "2026-11-17T17:34:27+00:00",
-  "added": "2026-11-17T17:59:20.432460+00:00",
-  "hidden": false
- },
- {
-  "id": "6ca89969d594",
-  "headline": "Religious Ruling Stirs Memories of Rabin Assassination Amid Israeli Political Tensions",
-  "summary": "A recent religious decision has revived recollections of the Rabin assassination, intensifying concerns over far‑right violence as hostility grows toward Palestinian involvement in Israel’s government.",
-  "body": [
-   "According to Al Jazeera English, a recent religious ruling has brought back memories of the Rabin assassination in Israel. The report links the ruling to renewed public reflection on that historic political violence.",
-   "The outlet adds that growing hostility toward Palestinian participation in Israel’s government is fueling fears of far‑right political violence, heightening tension in the country."
-  ],
-  "headline_bn": "ধর্মীয় রায় ইসরায়েলে রবিন হত্যার স্মৃতি জাগিয়ে তুলেছে",
-  "summary_bn": "একটি সাম্প্রতিক ধর্মীয় সিদ্ধান্ত রবিন হত্যার স্মৃতি পুনরুজ্জীবিত করেছে, ইসরায়েলের সরকারে ফিলিস্তিনি অংশগ্রহণের প্রতি বাড়তে থাকা শত্রুতার ফলে ডানপন্থী সহিংসতার উদ্বেগ বাড়ছে।",
-  "body_bn": [
-   "Al Jazeera English অনুযায়ী, সাম্প্রতিক ধর্মীয় রায় রবিন হত্যার স্মৃতি পুনরায় উন্মোচন করেছে।",
-   "একই প্রতিবেদনে উল্লেখ করা হয়েছে যে, ইসরায়েলের সরকারে ফিলিস্তিনি অংশগ্রহণের প্রতি বাড়তে থাকা শত্রুতা ডানপন্থী রাজনৈতিক সহিংসতার আশঙ্কা বাড়িয়ে তুলছে।"
-  ],
-  "image_prompt": "A courtroom scene with religious symbols and a subtle backdrop suggesting political tension, no people, flags, logos, or text",
-  "category": "Politics",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/17/religious-ruling-revives-memories-in-israel-of-rabin-assassination?traffic_source=rss",
-  "source_title": "Religious ruling revives memories in Israel of Rabin assassination",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/17/religious-ruling-revives-memories-in-israel-of-rabin-assassination?traffic_source=rss",
-    "title": "Religious ruling revives memories in Israel of Rabin assassination"
-   }
-  ],
-  "published": "2026-11-17T17:33:18+00:00",
-  "added": "2026-11-17T17:59:29.001776+00:00",
-  "hidden": false
- },
- {
-  "id": "da1f577e4a23",
-  "headline": "Outsourcing Worker Arrested for Alleged Rape of Patient at Satkhira Hospital",
-  "summary": "A case has been filed against an outsourcing employee accused of trapping and raping a female patient in a hospital room.",
-  "body": [
-   "An outsourcing worker has been arrested following allegations that a woman seeking medical treatment was confined inside a hospital room and raped, according to Prothom Alo. The incident occurred after the victim went to the pathology department of Satkhira Sadar Hospital to complete several medical tests based on a doctor's recommendation."
-  ],
-  "headline_bn": "সাতক্ষীরা হাসপাতালে চিকিৎসা নিতে আসা নারীকে ধর্ষণের অভিযোগে আউটসোর্সিং কর্মী গ্রেপ্তার",
-  "summary_bn": "হাসপাতালের কক্ষে আটকে রেখে এক নারীকে ধর্ষণের অভিযোগে করা মামলায় এক আউটসোর্সিং কর্মীকে গ্রেপ্তার করা হয়েছে।",
-  "body_bn": [
-   "প্রথম আলোর তথ্য অনুযায়ী, চিকিৎসকের পরামর্শে কয়েকটি পরীক্ষা করাতে সাতক্ষীরা সদর হাসপাতালের প্যাথলজি বিভাগে যাওয়া এক নারীকে হাসপাতালের কক্ষে আটকে রেখে ধর্ষণের অভিযোগে মামলা হয়েছে এবং এ ঘটনায় এক আউটসোর্সিং কর্মীকে গ্রেপ্তার করা হয়েছে।"
-  ],
-  "image_prompt": "Generic hospital building exterior and medical signage, professional and neutral, no people, no text, no flags",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/district/ox85t3ot4x",
-  "source_title": "চিকিৎসা নিতে আসা নারীকে হাসপাতালের কক্ষে আটকে ধর্ষণের অভিযোগে মামলা, আউটসোর্সিং কর্মী গ্রেপ্তার",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/district/ox85t3ot4x",
-    "title": "চিকিৎসা নিতে আসা নারীকে হাসপাতালের কক্ষে আটকে ধর্ষণের অভিযোগে মামলা, আউটসোর্সিং কর্মী গ্রেপ্তার"
-   }
-  ],
-  "published": "2026-11-17T17:32:14+00:00",
-  "added": "2026-11-17T18:00:39.330242+00:00",
-  "hidden": false
- },
- {
-  "id": "c836d781132f",
-  "headline": "Home Minister vows legal action after reviewing all footage, criticizes Awami League",
-  "summary": "The minister said every video will be examined and all involved will face the law, accusing the Awami League of urging government violence.",
-  "body": [
-   "The Home Minister announced that each piece of footage and photograph will be scrutinised, and everyone shown will be brought under the law. He added that the recent incidents have revealed a new side to the Awami League's character, stating that the party wants the government to fire on the road. The remarks were reported by Prothom Alo."
-  ],
-  "headline_bn": "স্বরাষ্ট্রমন্ত্রী সব ফুটেজ পর্যালোচনা করে আইনি ব্যবস্থা নেবেন, আওয়ামী লীগকে সমালোচনা",
-  "summary_bn": "মন্ত্রীর মতে প্রতিটি ভিডিও পরীক্ষা করে সংশ্লিষ্ট সবাইকে আইনের আওতায় আনা হবে, তিনি আওয়ামী লীগের সরকারকে রাস্তায় গুলি করার ইচ্ছা প্রকাশের অভিযোগ করেছেন।",
-  "body_bn": [
-   "স্বরাষ্ট্রমন্ত্রী জানিয়েছেন যে প্রতিটি ফুটেজ ও ছবি পরীক্ষা করা হবে এবং তাতে দেখা সবাইকে আইনের আওতায় আনা হবে। তিনি মন্তব্য করে বলেন যে সাম্প্রতিক ঘটনাগুলো আওয়ামী লীগের চরিত্রকে নতুনভাবে প্রকাশ করেছে এবং দলটি সরকারের রাজপথে গুলি করার ইচ্ছা প্রকাশ করেছে। এই বিবৃতি প্রথাম আলো প্রকাশ করেছে।"
-  ],
-  "image_prompt": "illustration of a government office with surveillance screens and legal documents, no faces, flags or text",
-  "category": "Politics",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/v1ogkkisxp",
-  "source_title": "প্রতিটি ফুটেজ ও ছবি দেখে সবাইকে আইনের আওতায় আনা হবে: স্বরাষ্ট্রমন্ত্রী",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/v1ogkkisxp",
-    "title": "প্রতিটি ফুটেজ ও ছবি দেখে সবাইকে আইনের আওতায় আনা হবে: স্বরাষ্ট্রমন্ত্রী"
-   }
-  ],
-  "published": "2026-11-17T17:22:18+00:00",
-  "added": "2026-11-17T18:00:47.421051+00:00",
-  "hidden": false
- },
- {
-  "id": "67cd0d03e57b",
-  "headline": "Parent assaults school headmaster after student fails six SSC subjects in Jessore",
-  "summary": "A parent reportedly attacked the principal of a Jessore school after a pupil failed six subjects in the SSC exam, according to Prothom Alo.",
-  "body": [
-   "A parent allegedly assaulted the headmaster of a school in Jhikargacha, Jessore, after a student was ineffective in six subjects of the SSC (Secondary School Certificate) examination. The assault involved physical blows against the headmaster.",
-   "The incident was reported by the Bangladeshi daily Prothom Alo, which noted that the assault was a reaction to the student’s poor performance. Prothom Alo reported the incident on its website.",
-   "The case highlights concerns about violence in educational settings."
-  ],
-  "headline_bn": "যশোরের ঝিকরগাছায় শিক্ষার্থী ছয় বিষয়ে অকৃতকার্য হওয়ায় অভিভাবক প্রধান শিক্ষকের ওপর আক্রমণ",
-  "summary_bn": "একজন অভিভাবক শিক্ষার্থীর ছয়টি বিষয়ের ব্যর্থতার পর ঝিকরগাছার বিদ্যালয়ের প্রধান শিক্ষকের ওপর শারীরিক হামলা করেন, প্রথম আলো রিপোর্ট করেছে।",
-  "body_bn": [
-   "ঝিকরগাছা, যশোরে একটি বিদ্যালয়ের প্রধান শিক্ষকের ওপর একটি অভিভাবক শারীরিক আক্রমণ করেন, কারণ একটি শিক্ষার্থী এসএসসির নির্বাচনী পরীক্ষায় ছয়টি বিষয়ের অকৃতকার্যতা দেখিয়েছে। আক্রমণটি প্রধান শিক্ষকের শারীরিক আঘাতের মাধ্যমে ঘটেছে।",
-   "প্রথম আলো এই ঘটনার প্রতিবেদন করেছে, যেখানে উল্লেখ করা হয়েছে যে আক্রমণটি শিক্ষার্থীর ফলাফলের প্রতি অভিভাবকের রাগের ফলে ঘটেছে। প্রথম আলো এই ঘটনাটি তার ওয়েবসাইটে প্রকাশ করেছে।",
-   "এই ঘটনা শিক্ষাপ্রতিষ্ঠানে হিংসা নিয়ে উদ্বেগ বাড়িয়ে তুলেছে।"
-  ],
-  "image_prompt": "illustration of a school building with a broken window and a silhouette of a figure confronting a teacher, no faces",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/district/g5f9uunw5n",
-  "source_title": "পরীক্ষায় শিক্ষার্থী ছয় বিষয়ে অকৃতকার্য, প্রধান শিক্ষককে চড়থাপ্পড় মারলেন অভিভাবক",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/district/g5f9uunw5n",
-    "title": "পরীক্ষায় শিক্ষার্থী ছয় বিষয়ে অকৃতকার্য, প্রধান শিক্ষককে চড়থাপ্পড় মারলেন অভিভাবক"
-   }
-  ],
-  "published": "2026-11-17T17:12:58+00:00",
-  "added": "2026-11-17T18:00:58.455987+00:00",
-  "hidden": false
- },
- {
-  "id": "2de18d8eb339",
-  "headline": "Ukraine hits key Russian bridge to Crimea with drones and missiles",
-  "summary": "Ukraine says drones and missiles struck a vital bridge linking Russia to occupied Crimea, while Russia reports downing many drones and hitting Kyiv bridges.",
-  "body": [
-   "Ukrainian President Volodymyr Zelensky said on Tuesday that drones and missiles attacked a vital rail and road bridge connecting Russia to the occupied Crimean Peninsula. He described the operation as unprecedented and noted it had been prepared over several weeks.",
-   "Russian authorities said their forces shot down a record number of Ukrainian drones for the second consecutive day and that Russia responded by striking two major bridges in Kyiv. The strikes on Kyiv's bridges were described as major by Russian officials."
-  ],
-  "headline_bn": "ইউক্রেন ড্রোন ও ক্ষেপণাস্ত্র দিয়ে ক্রিমিয়ার দিকে রাশিয়ার গুরুত্বপূর্ণ সেতুতে আঘাত",
-  "summary_bn": "ইউক্রেন বলছে ড্রোন ও ক্ষেপণাস্ত্র দিয়ে রাশিয়া-অধিগ্রহণকৃত ক্রিমিয়ার সেতুতে আঘাত, আর রাশিয়া বহু ড্রোন ধ্বংস ও কিয়েভের সেতুতে হামলা জানিয়েছে।",
-  "body_bn": [
-   "ইউক্রেনের প্রেসিডেন্ট ভ্লাদিমির জেলেনস্কি মঙ্গলবার জানিয়েছেন যে ড্রোন ও ক্ষেপণাস্ত্র ব্যবহার করে রাশিয়ার ক্রিমিয়ার দখলকৃত উপদ্বীপের সাথে যুক্ত গুরুত্বপূর্ণ রেল ও সড়ক সেতুতে আক্রমণ করা হয়েছে। তিনি এটিকে অপ্রতিদ্বন্দ্বী অপারেশন বলে উল্লেখ করেন এবং জানান এটি কয়েক সপ্তাহের প্রস্তুতির ফল।",
-   "রাশিয়ান কর্তৃপক্ষ জানিয়েছে যে তাদের বাহিনী ধারাবাহিকভাবে ইউক্রেনীয় ড্রোনের রেকর্ড সংখ্যক ধ্বংস করেছে এবং রাশিয়া কিয়েভের দুইটি বড় সেতুতে আঘাত হানে। কিয়েভের সেতুগুলোর ওপর হামলা রাশিয়ান কর্মকর্তাদের মতে বড় আকারের ছিল।"
-  ],
-  "image_prompt": "illustration of drones and missiles striking a large bridge over water, with smoke and debris, no people, flags, logos or text",
-  "category": "World",
-  "source": "France 24, NPR World",
-  "source_url": "https://www.france24.com/en/video/20261117-ukraine-strikes-major-russian-bridge-in-crimea-with-drones-and-missiles",
-  "source_title": "Ukraine strikes major Russian bridge in Crimea with drones and missiles",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/video/20261117-ukraine-strikes-major-russian-bridge-in-crimea-with-drones-and-missiles",
-    "title": "Ukraine strikes major Russian bridge in Crimea with drones and missiles"
-   },
-   {
-    "name": "NPR World",
-    "url": "https://www.npr.org/2026/11/17/g-s1-153946/russia-ukraine-war",
-    "title": "Ukraine strikes major Russian bridge with drones and missiles as aerial attacks escalate"
-   }
-  ],
-  "published": "2026-11-17T12:17:34+00:00",
-  "added": "2026-11-17T17:58:46.533937+00:00",
-  "hidden": false,
-  "image": "data/img/2de18d8eb339.jpg"
  }
 ]
