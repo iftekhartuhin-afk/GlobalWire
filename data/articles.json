@@ -1,5 +1,252 @@
 [
  {
+  "id": "18a695fb61bd",
+  "headline": "Canada hints at Iranian link to Toronto shootings, says spy chief",
+  "summary": "Canada's intelligence chief noted Iranian-style tactics in Toronto attacks but did not directly accuse Tehran, Al Jazeera reports.",
+  "body": [
+   "Canada suggested a possible Iranian connection to recent Toronto shootings, according to Al Jazeera English. The country's spy chief said the attacks bear hallmarks of Iranian tradecraft, but stopped short of directly blaming Tehran.",
+   "The intelligence chief highlighted the resemblance to Iranian methods without assigning formal responsibility, leaving the exact nature of any involvement unclear."
+  ],
+  "headline_bn": "কানাডা ইরানীয় সংযোগের ইঙ্গিত দিল টরন্টো গুলিবিদ্ধে",
+  "summary_bn": "ইন্টেলিজেন্স প্রধান ইরানীয় কৌশল উল্লেখ করলেও তেহরানের সরাসরি দোষারোপ করেননি, আল জাজিরা জানিয়েছে।",
+  "body_bn": [
+   "কানাডা টরন্টোতে সাম্প্রতিক গুলিবিদ্ধের সম্ভাব্য ইরানীয় সংযোগের ইঙ্গিত দিয়েছে, আল জাজিরা ইংলিশের প্রতিবেদনে জানানো হয়েছে।",
+   "দেশের গোপন তথ্য সংস্থার প্রধান বলেছেন, আক্রমণগুলোতে ইরানীয় ট্রেডক্রাফটের বৈশিষ্ট্য দেখা যায়, তবে তেহরানের সরাসরি দায়িত্ব স্বীকার করা হয়নি।"
+  ],
+  "image_prompt": "silhouette of a city skyline with subtle shadows of gunfire and a faint map overlay indicating Canada and Iran",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
+  "source_title": "Canada suggests Iran link to Toronto shootings, offers few details",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
+    "title": "Canada suggests Iran link to Toronto shootings, offers few details"
+   }
+  ],
+  "published": "2026-12-18T01:28:51+00:00",
+  "added": "2026-12-18T01:51:35.533400+00:00",
+  "hidden": false,
+  "image": "data/img/18a695fb61bd.jpg"
+ },
+ {
+  "id": "efef23f7a294",
+  "headline": "Maduro and Wife Seek Dismissal of US Drug and Torture Charges, Claim Sovereign Immunity",
+  "summary": "A US judge has yet to rule on the immunity claim filed by Venezuela’s president and his spouse, who face drug trafficking and torture accusations.",
+  "body": [
+   "Venezuelan President Nicolas Maduro and his wife have asked a United States court to dismiss the criminal case against them, invoking sovereign immunity. The filing argues that the charges, which include allegations of drug trafficking and torture, fall outside the jurisdiction of US courts over a sitting head of state. According to Al Jazeera English, the judge has not yet issued a decision on the immunity request. The outcome will determine whether the case proceeds. The case proceeds in the United States if the claim is rejected."
+  ],
+  "headline_bn": "মাদুরো ও স্ত্রীর দাবি: সার্বভৌম রায়ত্বে মার্কিন ড্রাগ‑নির্যাতন মামলার বাতিল",
+  "summary_bn": "মার্কিন আদালত এখনও মাদুরো ও তার স্ত্রীর সার্বভৌম রায়ত্বের দাবির ওপর রায় দেয়নি, যাদের ড্রাগ ট্রাফিকিং ও নির্যাতনের অভিযোগ",
+  "body_bn": [
+   "ভেনেজুয়েলার প্রেসিডেন্ট নিকোলাস মাদুরো এবং তার স্ত্রী যুক্তরাষ্ট্রের আদালতে তাদের বিরুদ্ধে আনা অপরাধমূলক মামলাটি বাতিল করার জন্য সার্বভৌম রায়ত্বের দাবি করে আবেদন করেছে। এই আবেদনটি দাবি করে যে ড্রাগ ট্রাফিকিং ও নির্যাতনের অভিযোগগুলো একটি বর্তমান রাষ্ট্রপ্রধানের উপর যুক্তরাষ্ট্রের আদালতের অধিক্ষেত্রের বাইরে। আল জাজিরা ইংরেজি অনুসারে, বিচারক এখনও রায়ত্বের দাবির ওপর কোনো সিদ্ধান্ত দেননি। ফলাফল নির্ধারণ করবে মামলাটি চলবে কি না। যদি দাবি প্রত্যাখ্যান করা হয়, তবে যুক্তরাষ্ট্রে মামলাটি চলবে।"
+  ],
+  "image_prompt": "courtroom interior with legal documents, scales of justice and a gavel, no people",
+  "category": "Politics",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss",
+  "source_title": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss",
+    "title": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity"
+   }
+  ],
+  "published": "2026-12-18T01:20:38+00:00",
+  "added": "2026-12-18T01:51:45.411110+00:00",
+  "hidden": false
+ },
+ {
+  "id": "6b132e68ad69",
+  "headline": "Zelensky blames Trump for siding with Russia after EU leaders back Kyiv",
+  "summary": "Zelensky says he aims to end the war next year, accusing Trump of favoring Moscow after a clash over a proposed deal.",
+  "body": [
+   "Ukrainian President Volodymyr Zelensky said on Thursday he hopes to bring Russia's war to an end next year. He made the remarks after European leaders expressed support for Kyiv, following a public disagreement with US President Donald Trump.",
+   "According to France 24, Trump had questioned Zelensky's commitment to a negotiated settlement, prompting the Ukrainian leader to accuse Washington of taking Russia's side. The exchange highlighted tensions between Kyiv and Washington amid broader international backing for Ukraine. The remarks come as Kyiv seeks continued European solidarity."
+  ],
+  "headline_bn": "জেলেনস্কি ট্রাম্পকে রাশিয়ার পাশে থাকার অভিযোগ, ইউরোপীয় নেতারা কিয়েভকে সমর্থন",
+  "summary_bn": "জেলেনস্কি বলছেন তিনি আগামী বছর যুদ্ধ শেষ করতে চান, ট্রাম্পের মন্তব্যের পর রাশিয়ার পক্ষে অভিযোগ করেছেন",
+  "body_bn": [
+   "ইউক্রেনের প্রেসিডেন্ট ভ্লাদিমির জেলেনস্কি বৃহস্পতিবার বললেন তিনি রাশিয়ার যুদ্ধ আগামী বছর শেষ করার আশা রাখেন। ইউরোপীয় নেতারা কিয়েভের পক্ষে একত্রিত হওয়ার পর তিনি যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের সঙ্গে প্রকাশ্য মতবিরোধের কথা উল্লেখ করেন।",
+   "ফ্রান্স ২৪ অনুযায়ী, ট্রাম্প জেলেনস্কির চুক্তি প্রতি প্রতিশ্রুতিকে প্রশ্নবিদ্ধ করেন, যা ইউক্রেনের নেতা ওয়াশিংটনকে রাশিয়ার পাশে থাকার অভিযোগে প্ররোচিত করে। এই বিতর্ক কিয়েভ এবং ওয়াশিংটনের মধ্যে উত্তেজনা বাড়িয়ে তুলেছে, যখন ইউরোপীয় সমর্থন অব্যাহত রয়েছে।"
+  ],
+  "image_prompt": "Illustration of a diplomatic meeting room with flags of Ukraine, USA, and EU blurred, showing tension without faces",
+  "category": "World",
+  "source": "France 24",
+  "source_url": "https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs",
+  "source_title": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs",
+    "title": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs"
+   }
+  ],
+  "published": "2026-12-18T01:12:50+00:00",
+  "added": "2026-12-18T01:51:54.366887+00:00",
+  "hidden": false
+ },
+ {
+  "id": "32ba06920a51",
+  "headline": "Republicans Join Democrats to Overturn Trump Veto on Epstein Document Law",
+  "summary": "Lawmakers overrode the veto, enabling further release of Epstein-related files, Al Jazeera reports.",
+  "body": [
+   "Al Jazeera English reports that Republican members of Congress have joined Democrats to overturn President Donald Trump's veto of a bill that compels the release of additional Jeffrey Epstein files.",
+   "The successful override eliminates the presidential block, allowing the statute to take effect and obligating the relevant authorities to make the specified documents publicly available.",
+   "The congressional vote followed the president's use of the veto, demonstrating the legislature's capacity to counter executive opposition.",
+   "The decision was reported by Al Jazeera English."
+  ],
+  "headline_bn": "প্রজাতন্ত্রতাবাদীরা ডেমোক্র্যাটদের সঙ্গে ট্রাম্পের ভেটো উল্টে এপস্টেইন ফাইল প্রকাশের আইন অগ্রসর করে",
+  "summary_bn": "কংগ্রেসের ভোট ট্রাম্পের ভেটো বাতিল করে এপস্টেইন সম্পর্কিত অতিরিক্ত নথি প্রকাশের আইন কার্যকর করেছে।",
+  "body_bn": [
+   "আল জাজিরা ইংরেজি জানিয়েছে যে রিপাবলিকান কংগ্রেস সদস্যরা ডেমোক্র্যাটদের সঙ্গে যুক্ত হয়ে প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের ভেটো বাতিল করেছে, যা এপস্টেইন সম্পর্কিত অতিরিক্ত ফাইল প্রকাশের আইনকে বাধ্যতামূলক করে।",
+   "এই সফল ওভাররাইড প্রেসিডেন্টের বাধা সরিয়ে দেয়, ফলে আইন কার্যকর হয় এবং সংশ্লিষ্ট কর্তৃপক্ষকে নির্ধারিত নথিগুলি সর্বজনীনভাবে প্রকাশ করতে বাধ্য করে।",
+   "কংগ্রেসের ভোট ট্রাম্পের ভেটো ব্যবহারের পর নেওয়া হয়, যা আইনসভা শাখার নির্বাহী বিরোধকে অতিক্রম করার ক্ষমতা প্রদর্শন করে।",
+   "এই সিদ্ধান্ত আল জাজিরা ইংরেজি রিপোর্ট করেছে।"
+  ],
+  "image_prompt": "Illustration of a legislative chamber with stacked documents and a gavel, symbolizing a congressional vote to release files",
+  "category": "Politics",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
+  "source_title": "Republicans defy Trump and override veto to release Epstein files",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
+    "title": "Republicans defy Trump and override veto to release Epstein files"
+   }
+  ],
+  "published": "2026-12-18T01:01:40+00:00",
+  "added": "2026-12-18T01:52:05.670119+00:00",
+  "hidden": false
+ },
+ {
+  "id": "ae542550b733",
+  "headline": "Australian Central Bank Sells Half of Gold Reserves to Boost Foreign Currency Holdings",
+  "summary": "The Reserve Bank of Australia is selling roughly half its gold stock to strengthen its US dollar and euro reserves.",
+  "body": [
+   "The Reserve Bank of Australia has announced the sale of approximately half of its gold reserves. The move is intended to adjust the balance of its foreign exchange holdings.",
+   "Funds raised from the gold sales are being used to increase the bank’s holdings of foreign currencies such as the US dollar and the euro, according to Prothom Alo.",
+   "The action underscores the bank’s approach to managing its reserve portfolio, aligning the composition of gold and foreign currency assets to meet its balance objectives."
+  ],
+  "headline_bn": "অস্ট্রেলিয়ার কেন্দ্রীয় ব্যাংক স্বর্ণের অর্ধেক মজুত বিক্রি করে মুদ্রা মজুত বাড়াচ্ছে",
+  "summary_bn": "অস্ট্রেলিয়ার রিজার্ভ ব্যাংক স্বর্ণ বিক্রি করে মার্কিন ডলার ও ইউরো মুদ্রা মজুত বাড়াচ্ছে।",
+  "body_bn": [
+   "অস্ট্রেলিয়ার রিজার্ভ ব্যাংক তার স্বর্ণ মজুতের প্রায় অর্ধেক বিক্রি করার সিদ্ধান্ত জানিয়েছে। এই পদক্ষেপটি বৈদেশিক মুদ্রা মজুতের ভারসাম্য রক্ষার জন্য নেওয়া হয়েছে।",
+   "স্বর্ণ বিক্রয় থেকে প্রাপ্ত অর্থ ব্যবহার করে ব্যাংক মার্কিন ডলার ও ইউরোর মতো মুদ্রা মজুত বাড়াচ্ছে, প্রোথোম আলোর প্রতিবেদনে উল্লেখ করা হয়েছে।",
+   "এই ব্যবস্থা ব্যাংকের রিজার্ভ পোর্টফোলিও পরিচালনা এবং স্বর্ণ ও মুদ্রা সম্পদের গঠনকে নীতিগত লক্ষ্য অনুযায়ী সমন্বয় করার লক্ষ্যে নেওয়া হয়েছে।"
+  ],
+  "image_prompt": "illustration of gold bars next to stacks of US dollars and euros on a table",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.kishoralo.com/feature/gzejvwa2yi",
+  "source_title": "অস্ট্রেলিয়ার কেন্দ্রীয় ব্যাংক কেন স্বর্ণের মজুতের অর্ধেক বিক্রি করে দিচ্ছে",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.kishoralo.com/feature/gzejvwa2yi",
+    "title": "অস্ট্রেলিয়ার কেন্দ্রীয় ব্যাংক কেন স্বর্ণের মজুতের অর্ধেক বিক্রি করে দিচ্ছে"
+   }
+  ],
+  "published": "2026-12-18T01:00:00+00:00",
+  "added": "2026-12-18T01:52:15.782903+00:00",
+  "hidden": false
+ },
+ {
+  "id": "7a729f4b24bc",
+  "headline": "When to Use Cold or Hot Compress for Pain, Warns Prothom Alo",
+  "summary": "Prothom Alo advises choosing the right temperature to avoid worsening pain and swelling.",
+  "body": [
+   "Prothom Alo reports that applying a cold or hot compress is a frequently given recommendation when a person experiences pain or sustains an injury. The outlet notes that understanding the appropriate circumstances for each type of compress is crucial, as the benefits differ depending on the situation.",
+   "According to the same source, using the wrong temperature can backfire, causing the pain to intensify and the swelling to grow instead of diminishing. The publication therefore urges individuals to follow the correct method to avoid worsening their condition."
+  ],
+  "headline_bn": "ব্যথা হলে কখন ঠান্ডা, কখন গরম সেঁক? প্রথা আলোর সতর্কতা",
+  "summary_bn": "প্রথা আলো জানিয়েছে, সঠিক তাপমাত্রা বেছে না নিলে ব্যথা ও ফোলা বাড়তে পারে।",
+  "body_bn": [
+   "প্রথা আলো রিপোর্ট করেছে যে ব্যথা বা আঘাতের সময় ঠান্ডা বা গরম সেঁক প্রয়োগের পরামর্শ সাধারণত দেওয়া হয়। তবে প্রকাশনাটি জোর দিয়ে বলেছে যে প্রতিটি সেঁকের উপযোগী পরিস্থিতি বুঝে নেওয়া গুরুত্বপূর্ণ, কারণ সুবিধা পরিস্থিতি অনুযায়ী পরিবর্তিত হয়।",
+   "একই সূত্র অনুযায়ী, ভুল তাপমাত্রা ব্যবহার করলে ব্যথা বাড়তে পারে এবং ফোলা কমার পরিবর্তে বাড়তে পারে। তাই প্রকাশনা পাঠকদের সঠিক পদ্ধতি অনুসরণ করে অবস্থা খারাপ হওয়া থেকে রক্ষা করার আহ্বান জানায়।"
+  ],
+  "image_prompt": "Illustration of a hand holding a cold compress and a hot compress near an injured arm, generic medical setting",
+  "category": "Health",
+  "source": "Prothom Alo",
+  "source_url": "https://www.haal.fashion/lifestyle/well-being/ng1iog2a7e",
+  "source_title": "ব্যথায় কখন ঠান্ডা, কখন গরম সেঁক? ভুল পদ্ধতিতে বাড়তে পারে বিপদ",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.haal.fashion/lifestyle/well-being/ng1iog2a7e",
+    "title": "ব্যথায় কখন ঠান্ডা, কখন গরম সেঁক? ভুল পদ্ধতিতে বাড়তে পারে বিপদ"
+   }
+  ],
+  "published": "2026-12-18T01:00:00+00:00",
+  "added": "2026-12-18T01:52:25.058558+00:00",
+  "hidden": false
+ },
+ {
+  "id": "2766e05234a5",
+  "headline": "Egypt signs deal to train nearly 400 Palestinian police officers",
+  "summary": "Egypt will host a police training programme for about 400 Palestinians, according to The New York Times.",
+  "body": [
+   "Egypt has entered into an agreement with the Board of Peace and a Gaza-based body to provide police training. The arrangement was announced by Al Jazeera English.",
+   "The New York Times reports that nearly 400 Palestinians are expected to take part in the programme in Egypt. The training aims to enhance policing skills and cooperation, though details on curriculum were not disclosed.",
+   "The deal was reported by Al Jazeera English, while the participant count was cited by The New York Times."
+  ],
+  "headline_bn": "মিশর স্বাক্ষর করেছে গাজা ও শান্তি বোর্ডের সঙ্গে পুলিশ প্রশিক্ষণ চুক্তি",
+  "summary_bn": "মিশর প্রায় ৪০০ ফিলিস্তিনি পুলিশকে প্রশিক্ষণ দেবে, নিউ ইয়র্ক টাইমসের মতে।",
+  "body_bn": [
+   "মিশর শান্তি বোর্ড এবং গাজা ভিত্তিক একটি সংস্থার সঙ্গে চুক্তি স্বাক্ষর করেছে, যাতে পুলিশ প্রশিক্ষণ প্রদান করা হবে। আল জাজিরা ইংরেজি এই চুক্তি জানিয়েছে।",
+   "নিউ ইয়র্ক টাইমসের প্রতিবেদনে বলা হয়েছে, প্রায় ৪০০ ফিলিস্তিনীয় প্রশিক্ষণে অংশ নেবে। প্রশিক্ষণ মিশরে অনুষ্ঠিত হবে এবং এটি পুলিশ দক্ষতা ও সহযোগিতা বাড়ানোর লক্ষ্যে।",
+   "চুক্তি ও অংশগ্রহণের সংখ্যা আল জাজিরা ইংরেজি ও নিউ ইয়র্ক টাইমসের রিপোর্টে উল্লেখ করা হয়েছে।"
+  ],
+  "image_prompt": "illustration of police trainees in a classroom with instructors and training equipment, no faces",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+  "source_title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+    "title": "Egypt signs agreement with Board of Peace, Gaza body for police training"
+   }
+  ],
+  "published": "2026-12-18T00:07:56+00:00",
+  "added": "2026-12-18T01:53:34.723732+00:00",
+  "hidden": false
+ },
+ {
+  "id": "3b7adc77c943",
+  "headline": "Iran hits eight oil tankers in Hormuz, setting record daily tally",
+  "summary": "According to Al Jazeera English, Iran struck at least eight oil tankers in the Strait of Hormuz within 24 hours, the highest daily count since the US-Israel war began.",
+  "body": [
+   "Al Jazeera English reports that Iran attacked at least eight oil tankers in the Strait of Hormuz over a 24‑hour period.",
+   "The strikes represent the highest single‑day tally of tanker attacks since the US‑Israel war began."
+  ],
+  "headline_bn": "ইরান হরমুজে আটটি তেল ট্যাঙ্কার আঘাত করে, রেকর্ড দৈনিক সংখ্যা",
+  "summary_bn": "Al Jazeera English অনুযায়ী, ইরান ২৪ ঘণ্টার মধ্যে স্ট্রেট অব হরমুজে কমপক্ষে আটটি তেল ট্যাঙ্কার আঘাত করেছে, যা ইউএস-ইসরায়েল যুদ্ধের পর থেকে সর্বোচ্চ দৈনিক সংখ্যা।",
+  "body_bn": [
+   "Al Jazeera English রিপোর্ট করেছে যে ইরান স্ট্রেট অব হরমুজে ২৪ ঘণ্টার মধ্যে কমপক্ষে আটটি তেল ট্যাঙ্কারকে আঘাত করেছে।",
+   "এই আক্রমণ ইউএস-ইসরায়েল যুদ্ধের সূচনা থেকে একদিনে সর্বোচ্চ ট্যাঙ্কার আঘাতের রেকর্ড স্থাপন করেছে।"
+  ],
+  "image_prompt": "Illustration of oil tankers in a narrow sea strait with explosions, no people, flags, logos, or text",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+  "source_title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+    "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll"
+   }
+  ],
+  "published": "2026-12-18T00:00:00+00:00",
+  "added": "2026-12-18T01:53:43.005781+00:00",
+  "hidden": false
+ },
+ {
   "id": "09f3944789bd",
   "headline": "Trump Suggests Vance-Rubio Ticket for 2028 Election",
   "summary": "France 24 said the former president floated JD Vance and Marco Rubio as a possible Republican duo on Thursday.",
@@ -18385,256 +18632,5 @@
   "added": "2026-11-18T17:23:53.739911+00:00",
   "hidden": false,
   "image": "data/img/5437ee344e72.jpg"
- },
- {
-  "id": "7381d254f12a",
-  "headline": "Unilever Bangladesh appoints Mohammad Shahidul Islam as director",
-  "summary": "Mohammad Shahidul Islam assumes the director role at Unilever Bangladesh effective 15 November and joins its management committee.",
-  "body": [
-   "Unilever Bangladesh has announced the appointment of Mohammad Shahidul Islam as a director, with the appointment taking effect on 15 November, according to Prothom Alo.",
-   "In addition to his new directorship, Islam will also serve as a member of the company's management committee, expanding his responsibilities within the organization."
-  ],
-  "headline_bn": "ইউনিলিভার বাংলাদেশের নতুন ডিরেক্টর মোহাম্মদ শহীদুল ইসলাম",
-  "summary_bn": "মোহাম্মদ শহীদুল ইসলাম ১৫ নভেম্বর থেকে ইউনিলিভার বাংলাদেশের ডিরেক্টর পদে যোগদান করবেন এবং ব্যবস্থাপনা কমিটিতে সদস্য হবেন।",
-  "body_bn": [
-   "প্রথম আলো অনুসারে, ইউনিলিভার বাংলাদেশ মোহাম্মদ শহীদুল ইসলামকে ডিরেক্টর পদে নিয়োগ করেছে, এবং এই নিয়োগ ১৫ নভেম্বর থেকে কার্যকর হয়েছে।",
-   "ডিরেক্টর পদে যোগদানের পাশাপাশি, তিনি প্রতিষ্ঠানের ব্যবস্থাপনা কমিটির সদস্য হিসেবেও দায়িত্ব পালন করবেন।"
-  ],
-  "image_prompt": "illustration of a corporate office with a nameplate and documents, representing a director appointment",
-  "category": "Business",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/business/corporate/80rgudxisi",
-  "source_title": "ইউনিলিভার বাংলাদেশের ডিরেক্টর পদে মোহাম্মদ শহীদুল ইসলাম",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/business/corporate/80rgudxisi",
-    "title": "ইউনিলিভার বাংলাদেশের ডিরেক্টর পদে মোহাম্মদ শহীদুল ইসলাম"
-   }
-  ],
-  "published": "2026-11-18T07:45:54+00:00",
-  "added": "2026-11-18T08:02:40.978970+00:00",
-  "hidden": false
- },
- {
-  "id": "d39f2b763ae4",
-  "headline": "Garment owner claims no funds while workers go hungry, foreign buyer watches",
-  "summary": "A garment owner says he lacks money, workers say they are not fed, and a foreign buyer smiles between the two truths, reports Prothom Alo.",
-  "body": [
-   "According to Prothom Alo, a garment factory owner has stated that he has no money to pay wages. The same report notes that the workers claim they are not receiving food, indicating a severe hardship.",
-   "Both parties assert their statements as true, while a foreign buyer is described as smiling between the conflicting claims, highlighting the tension in the supply chain. The juxtaposition of the owner’s financial denial and the workers’ hunger, observed by the smiling foreign buyer, underscores the complex dynamics of the garment trade."
-  ],
-  "headline_bn": "গার্মেন্ট মালিকের ‘টাকা নেই’, শ্রমিকের পেট চলে না, বিদেশি ক্রেতা হাসছেন",
-  "summary_bn": "মালিকের আর্থিক ঘাটতি ও শ্রমিকের ক্ষুধার মধ্যে বিদেশি ক্রেতা মুচকি হাসছেন, প্রথাম আলো রিপোর্ট করেছে।",
-  "body_bn": [
-   "প্রথম আলো অনুযায়ী, একটি গার্মেন্ট ফ্যাক্টরির মালিক বলছেন তিনি বেতন দিতে পর্যাপ্ত টাকা নেই। একই প্রতিবেদনে শ্রমিকরা দাবি করছেন তারা খাবার পাচ্ছেন না, যা গুরুতর সমস্যার ইঙ্গিত দেয়।",
-   "উভয় পক্ষই তাদের বক্তব্যকে সত্য হিসেবে উপস্থাপন করেছেন, আর একটি বিদেশি ক্রেতা উভয় দাবির মাঝখানে মুচকি হাসছেন। মালিকের আর্থিক ঘাটতি ও শ্রমিকের ক্ষুধার এই পারস্পরিক বিরোধ গার্মেন্ট শিল্পের জটিল গতিবিদ্যা প্রকাশ করে।"
-  ],
-  "image_prompt": "Illustration of a garment factory with empty wallets, hungry workers, and a smiling foreign buyer silhouette",
-  "category": "Business",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/opinion/column/72hnx1imd8",
-  "source_title": "গার্মেন্ট মালিকের ‘টাকা নেই’, শ্রমিকের পেট চলে না, সমাধান কী",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/opinion/column/72hnx1imd8",
-    "title": "গার্মেন্ট মালিকের ‘টাকা নেই’, শ্রমিকের পেট চলে না, সমাধান কী"
-   }
-  ],
-  "published": "2026-11-18T07:40:45+00:00",
-  "added": "2026-11-18T08:02:51.193406+00:00",
-  "hidden": false
- },
- {
-  "id": "fe6740c98270",
-  "headline": "US secret security communications network down, officials say it won’t affect urgent intel to President Trump",
-  "summary": "Officials say the outage of the highly classified network will not hinder the delivery of urgent intelligence to President Donald Trump.",
-  "body": [
-   "The United States national security agency has confirmed that its ultra‑secret communications network is currently non‑functional, marking a rare disruption of a system that is normally kept highly confidential.",
-   "Agency officials state that the malfunction will not impede the transmission of time‑critical intelligence to President Donald Trump, and the flow of urgent information is expected to continue through alternative channels.",
-   "The agency did not provide further details on the cause of the failure or the measures being taken to restore the network, emphasizing only that critical communications remain unaffected."
-  ],
-  "headline_bn": "মার্কিন গোপন নিরাপত্তা নেটওয়ার্ক বন্ধ, ট্রাম্পের জরুরি গোয়েন্দা তথ্য প্রেরণে প্রভাব নেই",
-  "summary_bn": "কর্মকর্তারা জানান, গোপন নেটওয়ার্কের অচলতা প্রেসিডেন্ট ডোনাল্ড ট্রাম্পকে জরুরি গোয়েন্দা তথ্য পাঠাতে বাধা দেবে না।",
-  "body_bn": [
-   "মার্কিন জাতীয় নিরাপত্তা সংস্থা জানিয়েছে যে তার অত্যন্ত গোপন যোগাযোগ নেটওয়ার্ক বর্তমানে অচল, যা সাধারণত গোপন রাখা সিস্টেমের বিরল ব্যাঘাত।",
-   "কর্মকর্তা অনুযায়ী, এই ত্রুটি প্রেসিডেন্ট ডোনাল্ড ট্রাম্পকে জরুরি গোয়েন্দা তথ্য প্রেরণে বাধা দেবে না, এবং গুরুত্বপূর্ণ তথ্য বিকল্প চ্যানেলের মাধ্যমে পাঠানো চালু থাকবে।",
-   "নেটওয়ার্কের কারণ বা পুনরুদ্ধার পরিকল্পনা সম্পর্কে সংস্থা অতিরিক্ত কোনো তথ্য প্রকাশ করেনি, তবে গুরুত্বপূর্ণ যোগাযোগের প্রভাবহীনতা নিশ্চিত করেছে।"
-  ],
-  "image_prompt": "dark server room with blinking lights and a broken network cable, representing a secret communications network outage",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/world/usa/tpldnpybx1",
-  "source_title": "এবার মার্কিন জাতীয় নিরাপত্তা সংস্থার অত্যন্ত গোপন যোগাযোগ নেটওয়ার্ক অচল, কী বলছেন কর্মকর্তারা",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/world/usa/tpldnpybx1",
-    "title": "এবার মার্কিন জাতীয় নিরাপত্তা সংস্থার অত্যন্ত গোপন যোগাযোগ নেটওয়ার্ক অচল, কী বলছেন কর্মকর্তারা"
-   }
-  ],
-  "published": "2026-11-18T07:40:00+00:00",
-  "added": "2026-11-18T08:02:59.684303+00:00",
-  "hidden": false
- },
- {
-  "id": "00bbe00c565b",
-  "headline": "Italy's parliament approves anti‑semitism bill amid free speech concerns",
-  "summary": "Italy's parliament passed a bill targeting anti‑semitism that lists some Israel criticism as anti‑semitic, sparking freedom‑of‑expression concerns.",
-  "body": [
-   "Italy's parliament approved a bill on Tuesday aimed at combating anti‑semitism. The legislation identifies certain criticisms of Israel as examples of anti‑semitic conduct.",
-   "Critics say the measure could curb freedom of expression and limit advocacy for Palestinian rights, though the law does not provide for financial penalties or criminal sanctions against offenders.",
-   "The bill passed without imposing fines or criminal charges, meaning enforcement would rely on other mechanisms. Its approval reflects ongoing debate in Italy over balancing anti‑semitism measures with civil liberties."
-  ],
-  "headline_bn": "ইতালির সংসদ অ্যান্টি-সেমিটিজম আইন অনুমোদন করল, স্বাধীনতায় উদ্বেগ",
-  "summary_bn": "ইতালির সংসদ অ্যান্টি-সেমিটিজম আইন পাশ করেছে, যা ইসরায়েল সমালোচনাকে সেমিটিক হিসেবে গণ্য করে, স্বাধীনতা নিয়ে উদ্বেগ উত্থাপন করেছে।",
-  "body_bn": [
-   "ইতালির সংসদ মঙ্গলবার অ্যান্টি-সেমিটিজম মোকাবেলায় একটি আইন অনুমোদন করেছে। এই আইন ইসরায়েল সমালোচনাকে সেমিটিক আচরণ হিসেবে তালিকাভুক্ত করে।",
-   "সমালোচকরা বলছেন, এই পদক্ষেপটি মতপ্রকাশের স্বাধীনতা ও ফিলিস্তিনি অধিকার সমর্থনকে সীমাবদ্ধ করতে পারে, যদিও আইনটি আর্থিক জরিমানা বা ফৌজদারি শাস্তি আরোপ করে না।",
-   "আইনটি কোনো আর্থিক বা ফৌজদারি শাস্তি না দিয়ে পাস হয়েছে, ফলে বাস্তবায়ন অন্য প্রক্রিয়ার ওপর নির্ভর করবে। এর অনুমোদন ইতালিতে অ্যান্টি-সেমিটিজম ব্যবস্থা ও নাগরিক স্বাধীনতার মধ্যে ভারসাম্য নিয়ে চলমান বিতর্ককে প্রতিফলিত করে।"
-  ],
-  "image_prompt": "Illustration of a parliamentary hall with a highlighted anti‑semitism bill document, neutral tones, no faces or logos.",
-  "category": "Politics",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/europe/20261118-italy-approves-anti-semitism-law-despite-concerns-over-freedom-of-expression",
-  "source_title": "Italy approves anti-semitism law despite concerns over freedom of expression",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/europe/20261118-italy-approves-anti-semitism-law-despite-concerns-over-freedom-of-expression",
-    "title": "Italy approves anti-semitism law despite concerns over freedom of expression"
-   }
-  ],
-  "published": "2026-11-18T07:37:42+00:00",
-  "added": "2026-11-18T08:03:08.102895+00:00",
-  "hidden": false
- },
- {
-  "id": "bb5018580600",
-  "headline": "Crown Plaza Airport Hosts Innovative Meat Carnival in Dhaka",
-  "summary": "The event showcases meat dishes with novel cooking methods and chocolate pairings, moving beyond traditional kebabs and roasts.",
-  "body": [
-   "Crown Plaza Airport in Dhaka has launched a meat carnival that redefines typical meat offerings. According to Prothom Alo, the festival features dishes that go beyond kebab, roast, and kalavuna, introducing new cooking techniques and chocolate combinations. The carnival emphasizes the fusion of meat flavors with chocolate, offering attendees a surprising taste profile. The initiative reflects a growing interest in experimental cuisine within the city."
-  ],
-  "headline_bn": "ঢাকায় ক্রাউন প্লাজা এয়ারপোর্টে নতুন মিট কার্নিভাল",
-  "summary_bn": "ইভেন্টে মাংসের পদে নতুন রান্নার পদ্ধতি ও চকলেটের সংমিশ্রণ, প্রচলিত কাবাব ও রোস্টের বাইরে।",
-  "body_bn": [
-   "ঢাকার ক্রাউন প্লাজা এয়ারপোর্টে একটি মিট কার্নিভাল শুরু হয়েছে, যা প্রচলিত কাবাব, রোস্ট বা কালাভুনার সীমা ছাড়িয়ে নতুন রান্নার কৌশল ও চকলেটের মেলবন্ধন উপস্থাপন করে। প্রথাম আলোর প্রতিবেদনে বলা হয়েছে, এই উৎসবে মাংসের পদে নতুন স্বাদ ও পদ্ধতি দেখা যাবে।",
-   "কার্নিভালটি মাংসের স্বাদে চকলেটের সংযোজনের ওপর জোর দিয়ে অংশগ্রহণকারীদের জন্য অপ্রত্যাশিত স্বাদ অভিজ্ঞতা তৈরি করে। এই উদ্যোগটি শহরে পরীক্ষামূলক রন্ধনপ্রণালীর প্রতি বাড়তে থাকা আগ্রহের প্রতিফলন।"
-  ],
-  "image_prompt": "illustration of a festive food market with meat dishes and chocolate, stalls, decorative lights, no people faces",
-  "category": "Culture",
-  "source": "Prothom Alo",
-  "source_url": "https://www.haal.fashion/food/review/04ydrbmtb0",
-  "source_title": "ক্রাউন প্লাজা এয়ারপোর্টের মিট কার্নিভাল: মাংসের স্বাদে নতুন চমক",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.haal.fashion/food/review/04ydrbmtb0",
-    "title": "ক্রাউন প্লাজা এয়ারপোর্টের মিট কার্নিভাল: মাংসের স্বাদে নতুন চমক"
-   }
-  ],
-  "published": "2026-11-18T07:36:04+00:00",
-  "added": "2026-11-18T08:03:16.958779+00:00",
-  "hidden": false
- },
- {
-  "id": "9b5bf19b4fcc",
-  "headline": "High Court Orders Postponement of All Public University Admission Exams Until Dec 31",
-  "summary": "According to Prothom Alo, a high court bench halted all public university entrance tests through Dec 31.",
-  "body": [
-   "A high court bench comprising Judges Ahmed Sohel and SM Iftikhar Uddin Mahmud issued an order on Wednesday to suspend the admission examinations for all public universities until the end of the year.",
-   "The decision, reported by Prothom Alo, means that prospective students will not sit for entrance tests before Dec. 31, extending the timeline for university admissions."
-  ],
-  "headline_bn": "সর্বজনীন বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষা ৩১ ডিসেম্বর পর্যন্ত স্থগিতের আদেশ",
-  "summary_bn": "প্রথম আলো অনুযায়ী, একটি হাইকোর্ট বেঞ্চ সব পাবলিক বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষা ৩১ ডিসেম্বর পর্যন্ত স্থগিত করেছে।",
-  "body_bn": [
-   "বিচারপতি আহমেদ সোহেল ও বিচারপতি এস এম ইফতেখার উদ্দিন মাহমুদের সমন্বয়ে গঠিত হাইকোর্ট বেঞ্চ বুধবার রুলসহ আদেশ জারি করে সব পাবলিক বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষা বছরের শেষ পর্যন্ত স্থগিত করার নির্দেশ দিয়েছে।",
-   "প্রথম আলো এই সিদ্ধান্তের খবর প্রকাশ করেছে, যার ফলে প্রার্থীরা ৩১ ডিসেম্বরের আগে কোনো ভর্তি পরীক্ষা দিতে পারবে না, এবং বিশ্ববিদ্যালয় ভর্তি প্রক্রিয়ার সময়সীমা বাড়বে।"
-  ],
-  "image_prompt": "Illustration of a courtroom gavel and a calendar showing December 31, symbolizing postponed university exams",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/uvpg4llu8j",
-  "source_title": "সব পাবলিক বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষা ৩১ ডিসেম্বর পর্যন্ত স্থগিত",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/uvpg4llu8j",
-    "title": "সব পাবলিক বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষা ৩১ ডিসেম্বর পর্যন্ত স্থগিত"
-   }
-  ],
-  "published": "2026-11-18T07:32:03+00:00",
-  "added": "2026-11-18T08:03:25.081593+00:00",
-  "hidden": false
- },
- {
-  "id": "61ac54e9bb94",
-  "headline": "Report Recalls August 2017 Onset of Rohingya Persecution in Myanmar",
-  "summary": "A report highlights that persecution of the Rohingya in Myanmar's Rakhine State began in August 2017 after centuries of residence.",
-  "body": [
-   "Persecution targeting the Rohingya community in Myanmar's Rakhine State began in August 2017, according to a report by Prothom Alo examining paths toward resolving the ongoing crisis.",
-   "The outlet noted that the Rohingya people had been living in Rakhine State for hundreds of years prior to the outbreak of the abuses against them."
-  ],
-  "headline_bn": "মিয়ানমারে রোহিঙ্গাদের ওপর নির্যাতন শুরু হয় ২০১৭ সালের আগস্টে",
-  "summary_bn": "মিয়ানমারের রাখাইন রাজ্যে শত শত বছর ধরে বসবাসকারী রোহিঙ্গাদের ওপর ২০১৭ সালের আগস্ট মাসে নির্যাতন শুরু হয়।",
-  "body_bn": [
-   "মিয়ানমারের রাখাইন রাজ্যে রোহিঙ্গা জনগোষ্ঠীর ওপর নির্যাতন শুরু হয়েছিল ২০১৭ সালের আগস্ট মাসে। রোহিঙ্গা সংকটের সমাধান নিয়ে প্রকাশিত এক প্রতিবেদনে এ তথ্য উল্লেখ করেছে প্রথম আলো।",
-   "প্রতিবেদনে বলা হয়, নির্যাতনের শিকার হওয়ার আগে এই জনগোষ্ঠীর মানুষ শত শত বছর ধরে রাখাইন অঞ্চলে বসবাস করে আসছিলেন।"
-  ],
-  "image_prompt": "A quiet and desolate rural pathway through green hills under a cloudy sky, depicting a remote countryside border area without people or structures.",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/opinion/column/gzmz1qbnl9",
-  "source_title": "রোহিঙ্গা সংকটের সমাধান কোন পথে",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/opinion/column/gzmz1qbnl9",
-    "title": "রোহিঙ্গা সংকটের সমাধান কোন পথে"
-   }
-  ],
-  "published": "2026-11-18T07:24:11+00:00",
-  "added": "2026-11-18T08:03:40.083285+00:00",
-  "hidden": false
- },
- {
-  "id": "44ed6596ae39",
-  "headline": "Trump to join Xi and Putin in Shenzhen for historic trilateral summit",
-  "summary": "The U.S., China and Russia will meet in Shenzhen, with Ukraine expected on the agenda, according to France 24 and NPR.",
-  "body": [
-   "President Donald Trump is traveling to Shenzhen for a series of Asian meetings that will include a rare trilateral summit with Chinese President Xi Jinping and Russian President Vladimir Putin, NPR World reports.",
-   "France 24 notes that Xi and Putin met on Wednesday ahead of Trump’s arrival. Trump has said Ukraine will be on the agenda, while Xi views the war as not China’s problem, prompting concerns that Kyiv’s fate could be discussed.",
-   "The summit is slated to address trade and security matters, underscoring the significance of a three‑way dialogue among the United States, China and Russia."
-  ],
-  "headline_bn": "ট্রাম্প শেনঝেনে শি ও পুতিনের সঙ্গে ঐতিহাসিক ত্রিপক্ষীয় শীর্ষসভার জন্য যোগদান করবেন",
-  "summary_bn": "যুক্তরাষ্ট্র, চীন ও রাশিয়া শেনঝেনে মিলিত হবে; ইউক্রেন বিষয়টি আলোচনার তালিকায় থাকবে, ফ্রান্স ২৪ ও এনপিআর জানিয়েছে।",
-  "body_bn": [
-   "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প শেনঝেনে একটি সিরিজ এশিয়ান মিটিংয়ের জন্য যাচ্ছেন, যার মধ্যে চীনের শি জিনপিং ও রাশিয়ার ভ্লাদিমির পুতিনের সঙ্গে একটি বিরল ত্রিপক্ষীয় শীর্ষসভা রয়েছে, এনপিআর ওয়ার্ল্ড জানিয়েছে।",
-   "ফ্রান্স ২৪ অনুযায়ী শি ও পুতিন বুধবার ট্রাম্পের আগমনের আগে সাক্ষাৎ করেছেন। ট্রাম্প বলেছেন ইউক্রেন আলোচনার বিষয় হবে, তবে শি যুদ্ধকে চীনের সমস্যা নয় বলে দেখেন, যা কীভের ভাগ্য আলোচনায় আসতে পারে বলে উদ্বেগ সৃষ্টি করেছে।",
-   "শীর্ষসভার এজেন্ডায় বাণিজ্য ও নিরাপত্তা বিষয়গুলো অন্তর্ভুক্ত থাকবে, যা যুক্তরাষ্ট্র, চীন ও রাশিয়ার মধ্যে তিনপক্ষীয় সংলাপের গুরুত্বকে তুলে ধরে।"
-  ],
-  "image_prompt": "Illustration of three leader silhouettes around a conference table with abstract symbols of trade and security",
-  "category": "Politics",
-  "source": "France 24, NPR World",
-  "source_url": "https://www.france24.com/en/asia-pacific/20261118-xi-putin-meet-ahead-of-historic-trump-trilateral-summit",
-  "source_title": "Xi, Putin meet ahead of Trump's arrival in China for historic trilateral summit",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/asia-pacific/20261118-xi-putin-meet-ahead-of-historic-trump-trilateral-summit",
-    "title": "Xi, Putin meet ahead of Trump's arrival in China for historic trilateral summit"
-   },
-   {
-    "name": "NPR World",
-    "url": "https://www.npr.org/2026/11/17/nx-s1-6042448/trump-to-meet-chinese-leader-xi-jinping-and-russias-vladimir-putin-for-joint-summit",
-    "title": "Trump to meet Chinese leader Xi Jinping and Russia's Vladimir Putin for joint summit"
-   }
-  ],
-  "published": "2026-11-18T02:23:24+00:00",
-  "added": "2026-11-18T08:02:34.207614+00:00",
-  "hidden": false,
-  "image": "data/img/44ed6596ae39.jpg"
  }
 ]
