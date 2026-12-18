@@ -1,5 +1,250 @@
 [
  {
+  "id": "13121e0b9fdd",
+  "headline": "Mauritius and UK set roadmap for Chagos islands amid US opposition",
+  "summary": "Al Jazeera reports Mauritius and the UK have agreed on a Chagos islands roadmap, but US opposition has delayed a deal to return the territory and lease back the base.",
+  "body": [
+   "Al Jazeera English reports that the Mauritian prime minister said Mauritius and the United Kingdom have reached an agreement on a roadmap concerning the Chagos islands. The plan outlines steps for future governance and the status of the military installation on the archipelago.",
+   "The report adds that opposition from the United States has stalled a deal that would see the UK return the islands to Mauritius while leasing the military base back to the UK, leaving the arrangement unresolved."
+  ],
+  "headline_bn": "মরিশাস ও যুক্তরাজ্য চাগোস দ্বীপের রোডম্যাপে সম্মত, যুক্তরাষ্ট্রের বিরোধে চুক্তি বিলম্বিত",
+  "summary_bn": "আল জাজিরা রিপোর্ট করেছে, মরিশাস ও যুক্তরাজ্য চাগোস দ্বীপের রোডম্যাপে সম্মত হয়েছে, তবে যুক্তরাষ্ট্রের বিরোধে দ্বীপ ফেরত ও সামরিক ঘাঁটি লিজে চুক্তি বিলম্বিত হয়েছে।",
+  "body_bn": [
+   "আল জাজিরা ইংলিশের মতে, মরিশাসের প্রধানমন্ত্রী চাগোস দ্বীপের ভবিষ্যৎ নিয়ে যুক্তরাজ্যের সঙ্গে একটি রোডম্যাপে সম্মত হয়েছে। এই চুক্তি দ্বীপের শাসন ও সামরিক ঘাঁটির ব্যবস্থাপনা নিয়ে আলোচনা অন্তর্ভুক্ত করে।",
+   "তবে যুক্তরাষ্ট্রের বিরোধের কারণে, যুক্তরাজ্যকে দ্বীপগুলো মরিশাসে ফেরত দেওয়া এবং সামরিক ঘাঁটি লিজে নেওয়ার চুক্তি এখনো সম্পন্ন হয়নি।"
+  ],
+  "image_prompt": "Illustration of tropical islands with a military base silhouette, diplomatic papers and map, no people, flags, logos or text",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
+  "source_title": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
+    "title": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM"
+   }
+  ],
+  "published": "2026-12-18T18:50:52+00:00",
+  "added": "2026-12-18T19:06:59.378976+00:00",
+  "hidden": false,
+  "image": "data/img/13121e0b9fdd.jpg"
+ },
+ {
+  "id": "eb137fd8d0cb",
+  "headline": "Protesters Gather Outside Israeli Embassy in Kathmandu After Troops Killed",
+  "summary": "Demonstrators assembled at Israel's Kathmandu embassy following an artillery strike that killed four Nepalese soldiers, according to Al Jazeera English.",
+  "body": [
+   "Protesters gathered outside the Israeli embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops, Al Jazeera English reported. The demonstration reflected public anger over the loss of life and was directed at the diplomatic mission of Israel in the Nepalese capital.",
+   "The crowd remained outside the embassy, voicing condemnation of the strike, while no further details about the incident were provided at the time."
+  ],
+  "headline_bn": "কাঠমান্ডুতে ইসরায়েল দূতাবাসের সামনে প্রতিবাদকারীরা জমায়েত",
+  "summary_bn": "একটি আর্টিলারি আক্রমণে চারজন নেপালি সৈনিকের মৃত্যুতে ইসরায়েল দূতাবাসের সামনে demonstrators সমবেত হয়েছে, আল জাজিরা ইংরেজি রিপোর্ট করেছে।",
+  "body_bn": [
+   "কাঠমান্ডুতে ইসরায়েল দূতাবাসের সামনে প্রতিবাদকারীরা একত্রিত হয়েছে, আল জাজিরা ইংরেজি জানায় যে ইসরায়েলি আর্টিলারি আক্রমণে চারজন নেপালি সৈনিক নিহত হয়েছেন।",
+   "প্রদর্শনকারীরা ইসরায়েল সরকারের প্রতি নিন্দা জানিয়ে দূতাবাসের বাইরে সমাবেশ করেছে, যদিও ঘটনাস্থলে অতিরিক্ত তথ্য পাওয়া যায়নি।"
+  ],
+  "image_prompt": "A crowd of protesters gathered outside a diplomatic building in a city, with banners and police presence",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
+  "source_title": "Protesters rally outside Israeli Embassy in Kathmandu",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
+    "title": "Protesters rally outside Israeli Embassy in Kathmandu"
+   }
+  ],
+  "published": "2026-12-18T18:46:43+00:00",
+  "added": "2026-12-18T19:07:07.248967+00:00",
+  "hidden": false
+ },
+ {
+  "id": "f6aed84f341b",
+  "headline": "US envoy says Washington will aid, not control Iraq's disarmament plan",
+  "summary": "In an Al Jazeera English interview, US special envoy Tom Barrack said the United States aims to encourage, assist and guide Iraq's disarmament, not to dominate it.",
+  "body": [
+   "US special envoy to Iraq and Syria Tom Barrack told Al Jazeera English that Washington's policy on Iraq's disarmament plan is to provide encouragement, assistance and a guiding role.",
+   "He emphasized that the United States does not intend to control the Iraqi government in this process, seeking instead to support Iraq's own efforts."
+  ],
+  "headline_bn": "ইরাকের নিষস্ত্রীকরণ পরিকল্পনায় মার্কিন প্রতিনিধি বললেন, যুক্তরাষ্ট্র সহায়তা করবে, নিয়ন্ত্রণ করবে না",
+  "summary_bn": "Al Jazeera English-এ টম ব্যারাকের সঙ্গে সাক্ষাৎকারে তিনি বললেন, যুক্তরাষ্ট্র ইরাকের নিষস্ত্রীকরণে উৎসাহ, সহায়তা ও নির্দেশনা দেবে, নিয়ন্ত্রণ নয়।",
+  "body_bn": [
+   "ইরাক ও সিরিয়ার যুক্তরাষ্ট্রের বিশেষ প্রতিনিধি টম ব্যারাক Al Jazeera English-কে জানান, ইরাকের নিষস্ত্রীকরণ পরিকল্পনা নিয়ে ওয়াশিংটন উৎসাহ, সহায়তা এবং পথপ্রদর্শনের ভূমিকা নিতে চায়।",
+   "তিনি জোর দিয়ে বললেন, এই প্রক্রিয়ায় যুক্তরাষ্ট্র ইরাকি সরকারকে নিয়ন্ত্রণ করতে চায় না, বরং ইরাকের নিজস্ব প্রচেষ্টাকে সমর্থন করতে চায়।"
+  ],
+  "image_prompt": "Illustration of a diplomatic meeting over a map of Iraq showing disarmament symbols, neutral tones, no faces, flags or logos",
+  "category": "Politics",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss",
+  "source_title": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss",
+    "title": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera"
+   }
+  ],
+  "published": "2026-12-18T18:45:27+00:00",
+  "added": "2026-12-18T19:07:15.845141+00:00",
+  "hidden": false
+ },
+ {
+  "id": "95e3e9b94f1f",
+  "headline": "Israeli military to stay in Gaza for extended period, says Eisenkot",
+  "summary": "Israel's new government plans to keep troops in Gaza until the destruction of Hamas is achieved, Al Jazeera reports.",
+  "body": [
+   "According to Al Jazeera English, Israeli Defence Minister Yoav Eisenkot said the new government intends to keep its forces in the war‑torn Gaza enclave for a very long time.",
+   "The continued deployment is tied to meeting objectives, including the destruction of Hamas, before any withdrawal is considered."
+  ],
+  "headline_bn": "ইসরায়েলি সেনাবাহিনী গাজায় দীর্ঘ সময় থাকবে, আইসেনকট বলেন",
+  "summary_bn": "আল জাজিরা রিপোর্ট করেছে, নতুন ইসরায়েলি সরকার হামাস ধ্বংস না হওয়া পর্যন্ত গাজায় সৈন্য রাখবে।",
+  "body_bn": [
+   "আল জাজিরা ইংলিশের মতে, ইসরায়েলি প্রতিরক্ষা মন্ত্রী ইয়োয়েল আইসেনকট বলেছেন, নতুন সরকার গাজা অঞ্চলে তাদের সেনাবাহিনীকে দীর্ঘ সময় ধরে রাখবে।",
+   "এটি গাজা অঞ্চলে হামাসের সম্পূর্ণ ধ্বংস পর্যন্ত চালিয়ে যাওয়ার লক্ষ্যকে নির্দেশ করে।"
+  ],
+  "image_prompt": "Illustration of military tanks and soldiers stationed in a devastated urban landscape, representing a prolonged occupation.",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
+  "source_title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
+    "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot"
+   }
+  ],
+  "published": "2026-12-18T18:23:18+00:00",
+  "added": "2026-12-18T19:07:23.414314+00:00",
+  "hidden": false
+ },
+ {
+  "id": "f9e23de6c214",
+  "headline": "Stars Favor PSL Over IPL, Says Wasim Akram",
+  "summary": "Wasim Akram says cricketers once saw many matches as a dream, but now the volume causes fatigue.",
+  "body": [
+   "According to Prothom Alo, a shift is occurring among cricket stars who now prefer the Pakistan Super League (PSL) to the Indian Premier League (IPL).",
+   "Wasim Akram explained that while a surplus of matches used to be a dream for players, the current abundance is being described as fatigue by many.",
+   "The observation highlights a growing reassessment of workload among professional cricketers."
+  ],
+  "headline_bn": "তারকাদের পিএসএল পছন্দ, ওয়াসিম আকরাম ব্যাখ্যা",
+  "summary_bn": "ওয়াসিম আকরাম বলছেন, একসময় বেশি ম্যাচ স্বপ্ন ছিল, এখন তা ক্লান্তি সৃষ্টি করছে।",
+  "body_bn": [
+   "প্রথম আলো অনুযায়ী, ক্রিকেট তারকাদের মধ্যে পিএসএল (পাকিস্তান সুপার লিগ) এখন আইপিএলের (ইন্ডিয়ান প্রিমিয়ার লিগ) চেয়ে বেশি পছন্দের হয়ে উঠেছে।",
+   "ওয়াসিম আকরাম ব্যাখ্যা করেছেন যে একসময় বেশি ম্যাচ খেলা স্বপ্নের মতো ছিল, কিন্তু এখন সেই বেশি ম্যাচ অনেকের কাছে ক্লান্তির কারণ হয়ে দাঁড়িয়েছে।",
+   "এই মন্তব্য পেশাদার ক্রিকেটারদের কাজের চাপ পুনর্মূল্যায়নের দিকে ইঙ্গিত করে।"
+  ],
+  "image_prompt": "cricket stadium at dusk with blurred players, stadium lights, empty stands, no faces or logos",
+  "category": "Sports",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/sports/cricket/a1d2jxuro8",
+  "source_title": "আইপিএলের চেয়ে পিএসএল কেন পছন্দ হচ্ছে তারকাদের, ওয়াসিম আকরামের ব্যাখ্যা",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/sports/cricket/a1d2jxuro8",
+    "title": "আইপিএলের চেয়ে পিএসএল কেন পছন্দ হচ্ছে তারকাদের, ওয়াসিম আকরামের ব্যাখ্যা"
+   }
+  ],
+  "published": "2026-12-18T18:10:30+00:00",
+  "added": "2026-12-18T19:07:30.556605+00:00",
+  "hidden": false
+ },
+ {
+  "id": "bcabfddf8c4e",
+  "headline": "US Senate Passes Farm Bill, Sends to President Trump",
+  "summary": "Al Jazeera English reports the Senate approved the farm bill, ending gridlock and securing safety nets for farmers.",
+  "body": [
+   "According to Al Jazeera English, the United States Senate has passed the farm bill, moving it to President Donald Trump for his signature.",
+   "The legislation ends years of gridlock in Congress, preserving existing agricultural safety nets and creating new opportunities for American farmers, the outlet said.",
+   "The farm bill, a comprehensive agricultural policy package, has been a focal point of legislative negotiations for several years, and its approval resolves the prolonged stalemate that had delayed its enactment. Stakeholders anticipate that the renewed support will bolster production and rural economies."
+  ],
+  "headline_bn": "সেনেট ফার্ম বিল পাশ করেছে, ট্রাম্পের স্বাক্ষরের অপেক্ষায়",
+  "summary_bn": "আল জাজিরা ইংলিশের মতে, সেনেটের ফার্ম বিলের অনুমোদন গ্রিডলক শেষ করে কৃষকদের নিরাপত্তা জাল ও নতুন সুযোগ নিশ্চিত করে।",
+  "body_bn": [
+   "আল জাজিরা ইংলিশের মতে, যুক্তরাষ্ট্রের সেনেট ফার্ম বিল পাশ করেছে এবং এটি প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের স্বাক্ষরের জন্য পাঠানো হয়েছে।",
+   "বিলটি কংগ্রেসে বছরের পর বছর চলা গ্রিডলক শেষ করে, বিদ্যমান কৃষি নিরাপত্তা জাল বজায় রাখে এবং আমেরিকান কৃষকদের জন্য নতুন সুযোগ সৃষ্টি করে, সূত্রটি জানায়।",
+   "ফার্ম বিল, একটি বিস্তৃত কৃষি নীতি প্যাকেজ, বহু বছর ধরে আইনগত আলোচনার কেন্দ্রে ছিল, এবং এর অনুমোদন দীর্ঘস্থায়ী অচলাবস্থাকে সমাধান করে যা এর কার্যকর হওয়া বিলম্বিত করেছিল। স্টেকহোল্ডাররা আশা করেন যে পুনর্নবীকৃত সহায়তা উৎপাদন ও গ্রামীণ অর্থনীতিকে শক্তিশালী করবে।"
+  ],
+  "image_prompt": "illustration of a US farm landscape with crops and a legislative document",
+  "category": "Politics",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
+  "source_title": "US farm bill passes Senate, heads to Trump for signature",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
+    "title": "US farm bill passes Senate, heads to Trump for signature"
+   }
+  ],
+  "published": "2026-12-18T17:58:07+00:00",
+  "added": "2026-12-18T19:07:40.257288+00:00",
+  "hidden": false
+ },
+ {
+  "id": "57fbdff60da2",
+  "headline": "Criminals Dismember Young Man in Khulna After Prior Double Murder",
+  "summary": "According to Prothom Alo, the perpetrators also killed two women with knives earlier, bringing the district’s death toll to 88 this year.",
+  "body": [
+   "Police in Khulna reported that a group of criminals severed both ankles and both wrists of a young man in the city, according to Prothom Alo. The brutal act follows a series of violent incidents that have shaken the region.",
+   "The same group is said to have broken into a house in Paikgachha on Thursday night, killing two women with sharp weapons. Authorities note that, across Khulna metropolitan and district, 88 people have lost their lives in various incidents so far this year."
+  ],
+  "headline_bn": "খুলনায় দুজনকে হত্যা করে অপরাধীরা যুবকের গোড়ালি ও কবজি বিচ্ছিন্ন করেছে",
+  "summary_bn": "প্রথম আলো অনুযায়ী, অপরাধীরা পূর্বে দুই নারীকে ধারালো অস্ত্র দিয়ে হত্যা করে, এ বছর খুলনা জেলায় মোট ৮৮ জনের মৃত্যু হয়েছে।",
+  "body_bn": [
+   "খুলনা পুলিশের মতে, অপরাধী একটি যুবকের দুই পায়ের গোড়ালি ও দুই হাতের কবজি বিচ্ছিন্ন করেছে, প্রথম আলো রিপোর্ট করেছে। এই নৃশংসতা অঞ্চলের সাম্প্রতিক হিংসাত্মক ঘটনার ধারাবাহিকতা।",
+   "অপরাধীরা গত বৃহস্পতিবার রাতে খুলনার পাইকগাছা এলাকায় একটি বাড়িতে প্রবেশ করে দুই নারিকে ধারালো অস্ত্র দিয়ে কুপিয়ে হত্যা করেছে। কর্তৃপক্ষ জানায়, এই বছর খুলনা মহানগর ও জেলায় বিভিন্ন ঘটনার ফলে মোট ৮৮ জনের মৃত্যু হয়েছে।"
+  ],
+  "image_prompt": "dimly lit urban street with police tape, broken window and scattered evidence, no faces or logos",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/district/2aanugcv9a",
+  "source_title": "খুলনায় যুবকের দুই পায়ের গোড়ালি ও দুই হাতের কবজি বিচ্ছিন্ন করল দুর্বৃত্তরা",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/district/2aanugcv9a",
+    "title": "খুলনায় যুবকের দুই পায়ের গোড়ালি ও দুই হাতের কবজি বিচ্ছিন্ন করল দুর্বৃত্তরা"
+   }
+  ],
+  "published": "2026-12-18T17:46:33+00:00",
+  "added": "2026-12-18T19:07:49.704184+00:00",
+  "hidden": false
+ },
+ {
+  "id": "66a7553b0b7e",
+  "headline": "Two killed in clash over house proximity in Kotakol-Bhatpara, Lohagara",
+  "summary": "A dispute over dominance in two villages of Kotakol Union led to a fatal confrontation, Prothom Alo reports.",
+  "body": [
+   "Prothom Alo reported that a violent confrontation occurred in the villages of Kotakol and Bhatpara, located in the Kotakol Union of Lohagara Upazila. The clash erupted when one party entered the vicinity of the opposing side’s house, a move that sparked the fighting.",
+   "The dispute, described as a struggle for local dominance, resulted in two fatalities. Local authorities have been alerted, and the incident underscores ongoing tensions between the two groups in the area."
+  ],
+  "headline_bn": "নড়াইলে বাড়ির পাশে যাওয়াকে কেন্দ্র করে সংঘর্ষে দুইজন নিহত",
+  "summary_bn": "প্রতিপক্ষের বাড়ির কাছাকাছি যাওয়া নিয়ে দুই গ্রামে সংঘর্ষে দুইজন প্রাণ হারিয়েছেন, প্রোথোম আলো রিপোর্ট করেছে।",
+  "body_bn": [
+   "প্রোথোম আলো জানিয়েছে যে লোহাগড়া উপজেলার কোটাকোল ইউনিয়নের কোটাকোল-ভাটপাড়া দুই গ্রামে সংঘর্ষ ঘটেছে। এক পক্ষের সদস্য যখন প্রতিপক্ষের বাড়ির পাশে গিয়েছিলেন, তখনই ময়দানটি উত্তেজনায় ভরে ওঠে।",
+   "এই সংঘর্ষটি এলাকার আধিপত্যের জন্য চলমান বিরোধের অংশ হিসেবে বিবেচিত হচ্ছে এবং এতে দুইজনের মৃত্যু হয়েছে। স্থানীয় কর্তৃপক্ষ ঘটনাস্থলে পৌঁছেছে এবং পরিস্থিতি নিয়ন্ত্রণে কাজ করছে।"
+  ],
+  "image_prompt": "Illustration of a rural village street with two groups confronting each other, smoke and debris, no identifiable faces, generic setting",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/district/vgu6jp8s39",
+  "source_title": "নড়াইলে প্রতিপক্ষের বাড়ির পাশে যাওয়াকে কেন্দ্র করে সংঘর্ষ, নিহত ২",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/district/vgu6jp8s39",
+    "title": "নড়াইলে প্রতিপক্ষের বাড়ির পাশে যাওয়াকে কেন্দ্র করে সংঘর্ষ, নিহত ২"
+   }
+  ],
+  "published": "2026-12-18T17:40:28+00:00",
+  "added": "2026-12-18T19:07:58.005046+00:00",
+  "hidden": false
+ },
+ {
   "id": "53a55744fd88",
   "headline": "EU Opens Final Accession Talks with Ukraine and Moldova",
   "summary": "France 24 reports the EU has opened the remaining accession negotiation areas for Ukraine and Moldova, moving Kyiv closer to membership despite delays.",
@@ -18353,259 +18598,5 @@
   "published": "2026-11-19T10:43:58+00:00",
   "added": "2026-11-19T13:39:10.564200+00:00",
   "hidden": false
- },
- {
-  "id": "429db1c8f118",
-  "headline": "Beluga whales filter feed with baleen plates, not teeth",
-  "summary": "Prothom Alo reports beluga whales lack teeth and use baleen plates to filter seawater for small fish, krill and plankton.",
-  "body": [
-   "Beluga whales do not have teeth in their mouths. Instead, they possess a unique filter structure known as a baleen plate, according to Prothom Alo. The baleen plate works like a sieve, allowing the animal to strain seawater and capture tiny prey. By filtering the water, the whales feed on small fish, krill and plankton that pass through the plates. This feeding method distinguishes beluga whales from toothed marine mammals and highlights their adaptation to a plankton-rich environment."
-  ],
-  "headline_bn": "বেলিন তিমি দাঁত না, ছাঁকনি দিয়ে শিকার",
-  "summary_bn": "প্রথম আলো জানায় বেলিন তিমির দাঁত নেই, ছাঁকনি দিয়ে সামুদ্রিক পানি ছেঁকে ছোট মাছ, ক্রিল ও প্ল্যাঙ্কটন খায়।",
-  "body_bn": [
-   "বেলিন তিমির মুখে দাঁত থাকে না। এর বদলে থাকে চিরুনির মতো বিশেষ একধরনের ছাঁকনি, যাকে বেলিন প্লেট বলা হয়, প্রথম আলো রিপোর্ট করেছে। এই প্লেট দিয়ে সামুদ্রিক পানি ছেঁকে ছোট মাছ, ক্রিল ও প্ল্যাঙ্কটন শোষণ করা হয়। ছাঁকনি ব্যবহার করে শিকার করার এই পদ্ধতি বেলিন তিমিকে অন্যান্য দাঁতযুক্ত সামুদ্রিক স্তন্যপায়ী থেকে আলাদা করে এবং প্ল্যাঙ্কটন সমৃদ্ধ পরিবেশে তাদের অভিযোজনকে প্রকাশ করে।"
-  ],
-  "image_prompt": "Illustration of a beluga whale swimming with water flowing through its baleen plates, showing small fish and plankton being filtered",
-  "category": "Science",
-  "source": "Prothom Alo",
-  "source_url": "https://www.kishoralo.com/feature/wolaeapok0",
-  "source_title": "ডলফিনের সঙ্গে তিমির যে সম্পর্ক আছে",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.kishoralo.com/feature/wolaeapok0",
-    "title": "ডলফিনের সঙ্গে তিমির যে সম্পর্ক আছে"
-   }
-  ],
-  "published": "2026-11-19T04:00:00+00:00",
-  "added": "2026-11-19T04:21:14.779904+00:00",
-  "hidden": false
- },
- {
-  "id": "51e5f6f159c2",
-  "headline": "Cyclone Akvan approaches Odisha, triggers cloudy skies and rain across Bangladesh",
-  "summary": "Bangladesh sees cloudy skies, intermittent rain and rough seas as Cyclone Akvan moves toward Odisha, prompting ports to display signal 3.",
-  "body": [
-   "Cyclone Akvan, a strong tropical system, is moving toward the Indian state of Odisha, according to Prothom Alo. The storm has already affected Bangladesh, where the sky is overcast and showers are expected to occur intermittently across most regions.",
-   "The cyclone is also stirring up the Bay of Bengal, creating rough sea conditions. In response, authorities have instructed all seaports in Bangladesh to raise a level‑3 local warning signal. The advisory aims to enhance safety for maritime operations as the weather system progresses."
-  ],
-  "headline_bn": "সাইক্লোন আকভান ওডিশার দিকে এগিয়ে, বাংলাদেশে মেঘলা আকাশ ও বৃষ্টির পূর্বাভাস",
-  "summary_bn": "সাইক্লোনের প্রভাবে বাংলাদেশে মেঘলা আকাশ, ছিটা বৃষ্টি ও উত্তাল সাগর, বন্দরগুলোকে ৩ নম্বর সতর্ক সংকেত দেখাতে বলা হয়েছে।",
-  "body_bn": [
-   "প্রোথোম আলো জানায়, শক্তিশালী ঘূর্ণিঝড় আকভান ওডিশার দিকে এগিয়ে চলেছে। ঘূর্ণিঝড়ের প্রভাবে বাংলাদেশে আকাশ মেঘলা হয়েছে এবং দেশের বেশিরভাগ অঞ্চলে থেমে থেমে বৃষ্টি হতে পারে।",
-   "বায়ু সাগরকে উত্তাল করে তুলেছে, ফলে সমুদ্রের পরিস্থিতি খারাপ। এ অবস্থায় দেশের সমুদ্রবন্দরগুলোকে স্থানীয় ৩ নম্বর সতর্ক সংকেত দেখাতে নির্দেশ দেওয়া হয়েছে, যাতে নৌচালনা নিরাপদ থাকে।"
-  ],
-  "image_prompt": "Illustration of a tropical cyclone over the Bay of Bengal with cloudy skies and rough sea, showing warning signal 3 at a generic port",
-  "category": "Environment",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/environment/ykf5ydakut",
-  "source_title": "প্রবল ঘূর্ণিঝড় ‘আকভান’ ওডিশার দিকে এগোচ্ছে, দেশজুড়ে মেঘলা আকাশ–বৃষ্টি, বন্দরে সতর্কসংকেত",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/environment/ykf5ydakut",
-    "title": "প্রবল ঘূর্ণিঝড় ‘আকভান’ ওডিশার দিকে এগোচ্ছে, দেশজুড়ে মেঘলা আকাশ–বৃষ্টি, বন্দরে সতর্কসংকেত"
-   }
-  ],
-  "published": "2026-11-19T03:59:03+00:00",
-  "added": "2026-11-19T04:21:22.826667+00:00",
-  "hidden": false
- },
- {
-  "id": "01b661b82e8d",
-  "headline": "Miami Court Convicts US-Haitian Pastor Over 2021 Haitian President Assassination",
-  "summary": "Al Jazeera English reports a Miami court convicted US-Haitian pastor Christian Emmanuel Sanon for the 2021 killing of President Moise, whom prosecutors say he aimed to replace.",
-  "body": [
-   "According to Al Jazeera English, a Miami court convicted Christian Emmanuel Sanon, a US‑Haitian pastor, for involvement in the 2021 assassination of then‑President Moise. Prosecutors alleged Sanon sought to replace the Haitian leader after the killing.",
-   "Prosecutors argued that Sanon’s motive was to assume the presidency, and the verdict underscores concerns about political violence linked to figures in the Haitian diaspora."
-  ],
-  "headline_bn": "মিয়ামি আদালত ২০২১ সালের হাইতি রাষ্ট্রপতি হত্যার মামলায় মার্কিন-হাইতিয়ান পাস্টরকে দোষী সাব্যস্ত করেছে",
-  "summary_bn": "আল জাজিরা ইংরেজি রিপোর্ট করেছে, মিয়ামি আদালত ক্রিশ্চিয়ান এমমানুয়েল স্যাননকে ২০২১ সালের রাষ্ট্রপতি মোইসের হত্যার জন্য দোষী সাব্যস্ত করেছে, যাকে তিনি বদলাতে চেয়েছিলেন বলে প্রসিকিউশন দাবি করেছে।",
-  "body_bn": [
-   "আল জাজিরা ইংরেজি অনুসারে, মিয়ামি আদালত ক্রিশ্চিয়ান এমমানুয়েল স্যাননকে, একজন মার্কিন-হাইতিয়ান পাস্টর, ২০২১ সালে তখনকার রাষ্ট্রপতি মোইসের হত্যার সঙ্গে যুক্ত হওয়ার জন্য দোষী সাব্যস্ত করেছে। প্রসিকিউশন দাবি করেছে স্যানন মৃত্যুর পর রাষ্ট্রপদ দখল করতে চেয়েছিলেন।",
-   "প্রসিকিউশনের মতে স্যাননের লক্ষ্য ছিল রাষ্ট্রপদে অধিষ্ঠিত হওয়া, এবং এই রায় হাইতি ডায়াস্পোরার সঙ্গে যুক্ত ব্যক্তিদের দ্বারা রাজনৈতিক সহিংসতার উদ্বেগকে তুলে ধরে।"
-  ],
-  "image_prompt": "A courtroom scene with a gavel, legal books and a scale of justice, no faces, flags, logos or text",
-  "category": "Politics",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/19/miami-court-convicts-us-haitian-pastor-over-2021-assassination-of-president?traffic_source=rss",
-  "source_title": "Miami court convicts US-Haitian pastor over 2021 assassination of president",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/19/miami-court-convicts-us-haitian-pastor-over-2021-assassination-of-president?traffic_source=rss",
-    "title": "Miami court convicts US-Haitian pastor over 2021 assassination of president"
-   }
-  ],
-  "published": "2026-11-19T03:58:10+00:00",
-  "added": "2026-11-19T04:21:31.552387+00:00",
-  "hidden": false
- },
- {
-  "id": "d7661845ae20",
-  "headline": "Three Burned in Residential Fire in Dhaka's Kathaulbagan, Hospitalized",
-  "summary": "A fire, suspected to have started from a gas cylinder leak, injured three people who were taken to hospital, reports Prothom Alo.",
-  "body": [
-   "A fire broke out in a residential building in Kathaulbagan, a neighbourhood of the capital, on [date not given]. According to Prothom Alo, three occupants were rescued from the blaze and transferred to a hospital for treatment. Officials suspect that the fire may have originated from a leaking gas cylinder, though investigations are ongoing. Emergency services responded to the incident and extinguished the flames. The condition of the injured persons has not been detailed, and no further casualties have been reported."
-  ],
-  "headline_bn": "ঢাকার কাঁঠালবাগানে আগুনে তিনজন দগ্ধ, হাসপাতালে পাঠানো",
-  "summary_bn": "প্রথম আলো অনুযায়ী গ্যাস সিলিন্ডার লিকেজের সম্ভাবনা নিয়ে আগুনে তিনজন আহত হয়ে হাসপাতালে ভর্তি হয়েছেন।",
-  "body_bn": [
-   "ঢাকার কাঁঠালবাগানে একটি আবাসিক ভবনে আগুন লেগে তিনজন বাসিন্দা দগ্ধ হয়ে হাসপাতালে ভর্তি হয়েছেন। প্রথম আলো অনুযায়ী, দগ্ধ ব্যক্তিদের উদ্ধার করে জরুরি সেবা দল হাসপাতালে পাঠিয়েছে। আগুনের মূল কারণ গ্যাস সিলিন্ডার লিকেজের সম্ভাবনা রয়েছে বলে অনুমান করা হচ্ছে, তবে তদন্ত চলমান। দমকল কর্মীরা দ্রুত ঘটনাস্থলে পৌঁছে অগ্নি নিভিয়ে নিয়েছে। আহতদের স্বাস্থ্যের অবস্থা সম্পর্কে বিস্তারিত জানানো হয়নি এবং অতিরিক্ত কোনো ক্ষতি রিপোর্ট করা হয়নি।"
-  ],
-  "image_prompt": "A residential building engulfed in flames with smoke, fire trucks and firefighters working, no visible faces or logos",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/capital/408uo489e1",
-  "source_title": "রাজধানীর কাঁঠালবাগানে আবাসিক ভবনে আগুন, তিনজন দগ্ধ",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/capital/408uo489e1",
-    "title": "রাজধানীর কাঁঠালবাগানে আবাসিক ভবনে আগুন, তিনজন দগ্ধ"
-   }
-  ],
-  "published": "2026-11-19T03:52:54+00:00",
-  "added": "2026-11-19T04:21:40.418930+00:00",
-  "hidden": false
- },
- {
-  "id": "4aff804730a2",
-  "headline": "Crimean Bridge attacked again amid upcoming Putin‑Trump‑Xi summit in China",
-  "summary": "The Russian‑installed governor of Crimea says the bridge was hit again as Putin readies a meeting with Trump and Xi in China.",
-  "body": [
-   "According to DW, the Crimean Bridge was attacked again, a claim made by the Russian‑installed governor of Crimea. The official announced the new incident but did not provide further specifics about the nature of the attack or any resulting damage.",
-   "The governor noted that the strike occurred as Russian President Vladimir Putin is preparing to sit down with former U.S. President Donald Trump and Chinese President Xi Jinping for joint talks in China. The timing of the attack underscores the heightened geopolitical focus on the region during the upcoming summit."
-  ],
-  "headline_bn": "চক্রবর্তী সেতুতে আবার হামলা, পুতিন‑ট্রাম্প‑শি শীর্ষ বৈঠকের প্রস্তুতি চলেছে",
-  "summary_bn": "ক্রিমিয়ার রাশিয়ান-নিয়ুক্ত শাসক ডিডব্লিউ অনুসারে সেতুতে আবার আঘাত, পুতিন চীনায় ট্রাম্প ও শির সঙ্গে বৈঠকের প্রস্তুতি নিচ্ছেন।",
-  "body_bn": [
-   "ডিডব্লিউ অনুযায়ী, ক্রিমিয়ার রাশিয়ান-নিয়ুক্ত শাসক বলছেন চক্রবর্তী সেতুতে আবার হামলা হয়েছে। তিনি অতিরিক্ত কোনো তথ্য বা ক্ষতির উল্লেখ করেননি।",
-   "শাসক জানান এই আক্রমণ ঘটে যখন রাশিয়ার প্রেসিডেন্ট ভ্লাদিমির পুতিন চীনায় ডোনাল্ড ট্রাম্প এবং শি জিনপিংয়ের সঙ্গে যৌথ বৈঠকের প্রস্তুতি নিচ্ছেন। আক্রমণের সময়সূচি আসন্ন শীর্ষ বৈঠকের প্রেক্ষাপটে অঞ্চলের কূটনৈতিক গুরুত্বকে তুলে ধরে।"
-  ],
-  "image_prompt": "Illustration of a bridge under attack with smoke, set against a coastal background, no people or flags",
-  "category": "World",
-  "source": "DW",
-  "source_url": "https://www.dw.com/en/crimean-bridge-has-been-attacked-again-russian-official-says/a-79986700?maca=en-rss-en-all-1573-rdf",
-  "source_title": "Crimean Bridge has been attacked again, Russian official says",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/crimean-bridge-has-been-attacked-again-russian-official-says/a-79986700?maca=en-rss-en-all-1573-rdf",
-    "title": "Crimean Bridge has been attacked again, Russian official says"
-   }
-  ],
-  "published": "2026-11-19T03:43:00+00:00",
-  "added": "2026-11-19T04:21:51.565201+00:00",
-  "hidden": false
- },
- {
-  "id": "69430d4ad939",
-  "headline": "Bollywood's Whitening Trend Overshadowed by Dusky Star Simon Ashley's Rise",
-  "summary": "While Bollywood actors pursue skin whitening, Prothom Alo notes that dusky actress Simon Ashley of Brijerton shines on her own terms.",
-  "body": [
-   "Bollywood celebrities are reported to be engaged in a competition to lighten their skin, seeking a whiter appearance, according to Prothom Alo. The outlet highlights the ongoing focus on skin whitening within the industry.",
-   "In contrast, Prothom Alo points out that dusky beauty Simon Ashley, a star of Brijerton, is gaining attention for her own radiant presence, standing out without conforming to the whitening trend."
-  ],
-  "headline_bn": "বলৌডি সাদা হওয়ার প্রতিযোগিতা, তবে ডাস্কি তারকা সিমন অ্যাশলির উজ্জ্বলতা আলাদা",
-  "summary_bn": "প্রথম আলো জানায়, বলিউডের স্কিন হোয়াইটেনিং প্রবণতার মধ্যে ডাস্কি ব্রিজারটন তারকা সিমন অ্যাশলি নিজের আলোর ঝলকে উঁচুতে।",
-  "body_bn": [
-   "প্রথম আলোতে বলা হয়েছে, বলিউডের তারকারা সাদা চেহারার জন্য স্কিন হোয়াইটেনিং করে প্রতিযোগিতায় মত্ত।",
-   "এর বিপরীতে, একই সূত্রে উল্লেখ করা হয়েছে যে ডাস্কি বিউটি ব্রিজারটন তারকা সিমন অ্যাশলি নিজের আলোয় ঝলমল করে উঠছেন, সাদা হওয়ার প্রবণতার বাইরে।"
-  ],
-  "image_prompt": "illustration of a film set with spotlights highlighting actors of varied skin tones, emphasizing contrast between whitening trend and natural glow",
-  "category": "Culture",
-  "source": "Prothom Alo",
-  "source_url": "https://www.haal.fashion/celeb/look/8biosohid1",
-  "source_title": "বলিউড নায়িকাদের সাদা হওয়ার প্রতিযোগিতার মাঝে আপন আলোয় ঝলমল করে উঠলেন এই 'ডাস্কি বিউটি'",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.haal.fashion/celeb/look/8biosohid1",
-    "title": "বলিউড নায়িকাদের সাদা হওয়ার প্রতিযোগিতার মাঝে আপন আলোয় ঝলমল করে উঠলেন এই 'ডাস্কি বিউটি'"
-   }
-  ],
-  "published": "2026-11-19T03:30:30+00:00",
-  "added": "2026-11-19T04:22:36.954873+00:00",
-  "hidden": false
- },
- {
-  "id": "3295cab8832b",
-  "headline": "US, China and Russia leaders to convene in Shenzhen for historic trilateral summit",
-  "summary": "Trump, Xi and Putin will meet in Shenzhen during the APEC summit, a first‑ever three‑way dialogue aimed at safeguarding world peace.",
-  "body": [
-   "According to Al Jazeera English, the presidents of the United States, China and Russia are scheduled to hold talks in Shenzhen. The meeting, described as historic, will take place on the sidelines of the APEC summit.",
-   "France 24 notes that the gathering, featuring Donald Trump, Xi Jinping and Vladimir Putin, is the first trilateral summit of its kind and is presented by Beijing as an effort to safeguard world peace. Observers have expressed concern that the talks could lead to a division of global influence into separate spheres."
-  ],
-  "headline_bn": "শেনঝেনে যুক্তরাষ্ট্র, চীন ও রাশিয়ার নেতাদের ঐতিহাসিক ত্রিপাক্ষিক শীর্ষসভা",
-  "summary_bn": "ট্রাম্প, শি এবং পুতিন শেনঝেনে এপেক শীর্ষকোণে প্রথমবারের মতো বৈঠক করে বিশ্ব শান্তি রক্ষার লক্ষ্যে।",
-  "body_bn": [
-   "আল জাজিরা ইংরেজি অনুযায়ী, যুক্তরাষ্ট্র, চীন এবং রাশিয়ার নেতারা শেনঝেনে আলোচনা করবেন। এপেক শীর্ষকোণের পাশে এই বৈঠককে ঐতিহাসিক বলা হচ্ছে।",
-   "ফ্রান্স ২৪ জানিয়েছে, ডোনাল্ড ট্রাম্প, শি জিনপিং এবং ভ্লাদিমির পুতিনের অংশগ্রহণে এই প্রথম ত্রিপাক্ষিক সভা \"বিশ্ব শান্তি রক্ষা\" হিসেবে বেইজিং উপস্থাপন করেছে। বিশ্লেষকরা উদ্বেগ প্রকাশ করেছেন যে এটি বিশ্বকে প্রভাবের ক্ষেত্রগুলোতে ভাগ করতে পারে।"
-  ],
-  "image_prompt": "Illustration of three symbolic leader silhouettes gathered around a globe in a conference setting",
-  "category": "World",
-  "source": "Al Jazeera English, France 24",
-  "source_url": "https://www.aljazeera.com/news/liveblog/2026/11/19/apec-live-trump-xi-and-putin-to-meet-in-historic-three-way-china-summit?traffic_source=rss",
-  "source_title": "APEC Live: Trump, Xi and Putin to meet at historic trilateral China summit",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/11/19/apec-live-trump-xi-and-putin-to-meet-in-historic-three-way-china-summit?traffic_source=rss",
-    "title": "APEC Live: Trump, Xi and Putin to meet at historic trilateral China summit"
-   },
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/asia-pacific/20261119-xi-trump-putin-talks-live-china-us-russia-leaders-hold-landmark-three-way-meeting",
-    "title": "Xi-Trump-Putin talks live: China, US and Russia leaders to hold landmark three-way meeting"
-   }
-  ],
-  "published": "2026-11-19T03:30:26+00:00",
-  "added": "2026-11-19T04:21:07.584757+00:00",
-  "hidden": false
- },
- {
-  "id": "83f222c106fa",
-  "headline": "Xi greets Trump and Putin at APEC ahead of historic trilateral summit",
-  "summary": "Leaders of the US, Russia and China will meet for a first‑ever three‑way summit in China during the APEC meeting.",
-  "body": [
-   "Chinese President Xi Jinping greeted U.S. President Donald Trump and Russian President Vladimir Putin at the APEC summit, according to Al Jazeera English.",
-   "President Trump is scheduled to meet both leaders on Thursday in what NPR World describes as a historic joint meeting.",
-   "DW reports that the three‑way summit, the first ever held in China, is set for today, with live coverage planned."
-  ],
-  "headline_bn": "এপেক শীর্ষ সম্মেলনে শি ট্রাম্প ও পুতিনকে স্বাগত জানালেন",
-  "summary_bn": "যুক্তরাষ্ট্র, রাশিয়া ও চীনের নেতারা চীনে প্রথম ত্রিপক্ষীয় শীর্ষ সম্মেলনের জন্য মিলিত হবেন।",
-  "body_bn": [
-   "আল জাজিরা ইংরেজি অনুযায়ী, এপেক শীর্ষ সম্মেলনে চীনের প্রেসিডেন্ট শি জিনপিং যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প এবং রাশিয়ার প্রেসিডেন্ট ভ্লাদিমির পুতিনকে স্বাগত জানিয়েছেন।",
-   "এনপিআর ওয়ার্ল্ডের মতে, প্রেসিডেন্ট ট্রাম্প বৃহস্পতিবার উভয় নেতার সঙ্গে ঐতিহাসিক যৌথ বৈঠকের জন্য নির্ধারিত আছেন।",
-   "ডিডাব্লিউ জানিয়েছে, চীনে প্রথমবারের মতো অনুষ্ঠিত হতে যাচ্ছে ত্রিপক্ষীয় শীর্ষ সম্মেলন, যা আজ অনুষ্ঠিত হবে এবং সরাসরি সম্প্রচার হবে।"
-  ],
-  "image_prompt": "Illustration of three national flags on a conference table with microphones, representing a historic trilateral summit, no faces or logos",
-  "category": "World",
-  "source": "Al Jazeera English, NPR World, DW",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/19/chinas-xi-greets-putin-and-trump-at-apec-before-historic-summit?traffic_source=rss",
-  "source_title": "China’s Xi greets Putin and Trump at APEC before historic summit",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/19/chinas-xi-greets-putin-and-trump-at-apec-before-historic-summit?traffic_source=rss",
-    "title": "China’s Xi greets Putin and Trump at APEC before historic summit"
-   },
-   {
-    "name": "NPR World",
-    "url": "https://www.npr.org/2026/11/18/nx-s1-6027645/trump-to-meet-with-russias-putin-and-chinas-xi-for-historic-joint-meeting",
-    "title": "Trump to meet with Russia's Putin and China's Xi for historic joint meeting"
-   },
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/apec-summit-xi-trump-and-putin-to-hold-first-ever-trilateral-in-china/live-79964719?maca=en-rss-en-all-1573-rdf",
-    "title": "APEC summit: Xi, Trump and Putin to hold first-ever trilateral in China"
-   }
-  ],
-  "published": "2026-11-19T03:01:27+00:00",
-  "added": "2026-11-19T04:20:59.384306+00:00",
-  "hidden": false,
-  "image": "data/img/83f222c106fa.jpg"
  }
 ]
