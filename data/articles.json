@@ -1,5 +1,244 @@
 [
  {
+  "id": "53a55744fd88",
+  "headline": "EU Opens Final Accession Talks with Ukraine and Moldova",
+  "summary": "France 24 reports the EU has opened the remaining accession negotiation areas for Ukraine and Moldova, moving Kyiv closer to membership despite delays.",
+  "body": [
+   "The move is seen as bringing Kyiv closer to achieving its long‑standing objective of EU membership, even as the overall enlargement process continues to encounter delays that have been attributed to Hungary's position and the broader challenges posed by the war."
+  ],
+  "headline_bn": "ইইউ ইউক্রেন ও মলদোভার সঙ্গে চূড়ান্ত সংযোজন আলোচনার দরজা খুলে দিল",
+  "summary_bn": "ফ্রান্স ২৪ জানায়, ইইউ ইউক্রেন ও মলদোভার জন্য বাকি সংযোজন আলোচনার ধাপ খুলে দিয়েছে, হাঙ্গেরি ও যুদ্ধজনিত বিলম্ব সত্ত্বেও কিয়েভকে নিকটবর্তী করেছে।",
+  "body_bn": [
+   "এই পদক্ষেপটি কিয়েভকে তার দীর্ঘস্থায়ী ইইউ সদস্যপদ লক্ষ্যের দিকে আরও নিকটবর্তী করছে, যদিও সম্প্রসারণ প্রক্রিয়া হাঙ্গেরির অবস্থান এবং যুদ্ধের বিস্তৃত চ্যালেঞ্জের কারণে বিলম্বের মুখোমুখি হচ্ছে।"
+  ],
+  "image_prompt": "Illustration showing EU symbols alongside stylized maps of Ukraine and Moldova with negotiation documents, no people, faces, flags, logos or text",
+  "category": "World",
+  "source": "France 24",
+  "source_url": "https://www.france24.com/en/europe/20261218-shared-success-ukraine-moldova-reach-milestone-in-eu-accession-bids",
+  "source_title": "'Shared success': Ukraine, Moldova reach milestone in EU accession bids",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/europe/20261218-shared-success-ukraine-moldova-reach-milestone-in-eu-accession-bids",
+    "title": "'Shared success': Ukraine, Moldova reach milestone in EU accession bids"
+   }
+  ],
+  "published": "2026-12-18T13:58:32+00:00",
+  "added": "2026-12-18T14:14:00.250440+00:00",
+  "hidden": false,
+  "image": "data/img/53a55744fd88.jpg"
+ },
+ {
+  "id": "180977002261",
+  "headline": "Beauty collapses on sidewalk with decayed hands, taken to hospital",
+  "summary": "A beauty was found on a sidewalk with rotting hands and later admitted to a hospital, reports Prothom Alo.",
+  "body": [
+   "Prothom Alo reported that a beauty was discovered on a sidewalk with hands showing signs of decay. The individual was unable to rise and required assistance.",
+   "Emergency services responded and transported the person to a nearby hospital for medical treatment."
+  ],
+  "headline_bn": "পচন ধরা হাত নিয়ে ফুটপাতে পড়ে থাকা বিউটি হাসপাতালে ভর্তি",
+  "summary_bn": "প্রথম আলো জানায়, পচন ধরা হাত নিয়ে ফুটপাতে পড়ে থাকা বিউটি শেষমেশ হাসপাতালে ভর্তি হয়েছেন।",
+  "body_bn": [
+   "প্রথম আলো জানিয়েছে, পচন ধরা হাত নিয়ে একটি বিউটি ফুটপাতে পাওয়া গিয়েছেন। তিনি উঠে দাঁড়াতে পারেননি এবং সাহায্য প্রয়োজন হয়েছিল।",
+   "জরুরি সেবা দ্রুত পৌঁছে ব্যক্তিটিকে নিকটস্থ হাসপাতালে নিয়ে গিয়ে চিকিৎসা প্রদান করা হয়েছে।"
+  ],
+  "image_prompt": "sidewalk scene with a person lying down, medical staff attending, hospital entrance visible, no faces or logos",
+  "category": "Health",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/video/bangladesh/8w8l0v7bb0",
+  "source_title": "পচন ধরা হাত নিয়ে ফুটপাতে পড়ে ছিলেন বিউটি, অবশেষে ঠাঁই হলো হাসপাতালে",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/video/bangladesh/8w8l0v7bb0",
+    "title": "পচন ধরা হাত নিয়ে ফুটপাতে পড়ে ছিলেন বিউটি, অবশেষে ঠাঁই হলো হাসপাতালে"
+   }
+  ],
+  "published": "2026-12-18T13:57:43+00:00",
+  "added": "2026-12-18T14:14:07.583815+00:00",
+  "hidden": false
+ },
+ {
+  "id": "60c52cc807d6",
+  "headline": "Investigation after eight tons of government textbooks seized at Gazipur paper mill",
+  "summary": "Gazipur district officials formed a probe and ordered a report within 72 hours after recovering about eight tons of textbooks from a factory.",
+  "body": [
+   "The Gazipur District Administration has set up an investigation committee following the recovery of roughly eight tonnes of government-issued school textbooks from a paper manufacturing plant in Shreepur, Gazipur.",
+   "The committee has been instructed to submit its findings within 72 hours, according to a statement from the district administration.",
+   "Authorities have not disclosed the source of the textbooks or the circumstances that led to their presence at the facility.",
+   "The swift formation of the committee reflects the administration's concern over potential misuse of educational materials."
+  ],
+  "headline_bn": "গাজীপুরের কাগজ কারখানায় আট টন সরকারি পাঠ্যবই উদ্ধার; তদন্ত কমিটি গঠন",
+  "summary_bn": "গাজীপুর জেলা প্রশাসন আট টন পাঠ্যবই উদ্ধারের পর ৭২ ঘণ্টার মধ্যে প্রতিবেদন চাওয়া তদন্ত কমিটি গঠন করেছে।",
+  "body_bn": [
+   "গাজীপুরের শ্রীপুরে অবস্থিত কাগজ তৈরির কারখানা থেকে প্রায় আট টন সরকারি পাঠ্যবই উদ্ধার হওয়ায় গাজীপুর জেলা প্রশাসন একটি তদন্ত কমিটি গঠন করেছে।",
+   "কমিটিকে ৭২ ঘণ্টার মধ্যে তার প্রতিবেদন জমা দিতে নির্দেশ দেওয়া হয়েছে, জেলা প্রশাসনের বিবৃতি অনুযায়ী।",
+   "এ পর্যন্ত পাঠ্যবইয়ের উৎস বা কীভাবে সেগুলো কারখানায় পৌঁছায় তা সম্পর্কে কোনো তথ্য প্রকাশ করা হয়নি।",
+   "দ্রুত তদন্ত কমিটি গঠন করা প্রশাসনের শিক্ষামূলক সামগ্রীর সম্ভাব্য অপব্যবহার রোধের ইচ্ছা প্রকাশ করে।"
+  ],
+  "image_prompt": "illustration of a paper mill interior with stacks of textbooks and investigators reviewing documents",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/district/zzj0mqkf3k",
+  "source_title": "গাজীপুরে কাগজ তৈরির কারখানায় সরকারি পাঠ্যবই, তদন্ত কমিটিকে ৭২ ঘণ্টার মধ্যে প্রতিবেদন জমার নির্দেশ",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/district/zzj0mqkf3k",
+    "title": "গাজীপুরে কাগজ তৈরির কারখানায় সরকারি পাঠ্যবই, তদন্ত কমিটিকে ৭২ ঘণ্টার মধ্যে প্রতিবেদন জমার নির্দেশ"
+   }
+  ],
+  "published": "2026-12-18T13:50:42+00:00",
+  "added": "2026-12-18T14:14:16.998444+00:00",
+  "hidden": false
+ },
+ {
+  "id": "03ef7c31ae7c",
+  "headline": "Israel strike on Syrian peacekeepers disputed by Damascus",
+  "summary": "Syria rejects claims the Israeli attack on peacekeepers was accidental, citing numerous recent Israeli incursions, Al Jazeera reports.",
+  "body": [
+   "Al Jazeera English reports that Israel carried out a strike that hit peacekeepers in Syria, prompting an investigation into the incident.",
+   "Syrian authorities have dismissed the description of the strike as a mistake, pointing to hundreds of recent Israeli incursions into Syrian territory as evidence of intent rather than error."
+  ],
+  "headline_bn": "ইসরায়েলি হামলা সিরিয়ার শান্তিকর্মীদের ওপর, সিরিয়া অস্বীকার করে ভুল দাবি",
+  "summary_bn": "সিরিয়া দাবি করে, ইসরায়েলি আক্রমণটি ভুল নয়; সাম্প্রতিক শত শত ইসরায়েলি আক্রমণ এ বিষয়কে সমর্থন করে, আল জাজিরা জানায়।",
+  "body_bn": [
+   "আল জাজিরা ইংলিশের মতে, ইসরায়েল সিরিয়ার মধ্যে শান্তিকর্মীদের লক্ষ্য করে একটি আক্রমণ চালায়, যা তদন্তের বিষয়বস্তু।",
+   "সিরিয়ার কর্তৃপক্ষ এই আক্রমণকে ভুল বলে বিবেচনা করার দাবিকে প্রত্যাখ্যান করে, এবং উল্লেখ করে সাম্প্রতিক সময়ে শত শত ইসরায়েলি আক্রমণ ঘটেছে, যা ইচ্ছাকৃত কার্যকলাপের ইঙ্গিত দেয়।"
+  ],
+  "image_prompt": "Illustration of military aircraft flying over a desert with abstract peace symbols and conflict icons",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
+  "source_title": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
+    "title": "Israel strike on peacekeepers in Syria: What the investigation shows so far"
+   }
+  ],
+  "published": "2026-12-18T13:45:57+00:00",
+  "added": "2026-12-18T14:14:24.713046+00:00",
+  "hidden": false
+ },
+ {
+  "id": "839fbbfb0516",
+  "headline": "Concert Clip Ignites Social Media Debate, Returns to Spotlight After a Year",
+  "summary": "A brief concert video sparked widespread online discussion, and a year later the topic resurfaced, prompting renewed conversation.",
+  "body": [
+   "Prothom Alo reported that a few seconds of footage from a concert quickly spread on social media, where it generated a torrent of comments and debate. The clip’s brevity did not prevent it from becoming a focal point of online discourse, with users sharing and reacting to the content extensively. Approximately twelve months after the initial surge, the same footage was referenced again, reviving interest and sparking fresh conversation across platforms. The renewed attention underscores how short visual moments can sustain public interest over time."
+  ],
+  "headline_bn": "কনসার্টের ছোট ভিডিও সামাজিক মিডিয়ায় বিতর্কে, এক বছর পর আবার আলোচনায়",
+  "summary_bn": "কয়েক সেকেন্ডের কনসার্ট ক্লিপ তীব্র অনলাইন আলোচনা উস্কে দিল, এক বছর পর বিষয়টি পুনরায় উঠে এলে নতুন গুঞ্জন সৃষ্টি হল।",
+  "body_bn": [
+   "প্রথম আলো জানায়, একটি কনসার্টের কয়েক সেকেন্ডের ভিডিও সামাজিক মিডিয়ায় দ্রুত ছড়িয়ে পড়ে এবং বিশাল মন্তব্য ও বিতর্কের জন্ম দেয়। ভিডিওটির সংক্ষিপ্ততা সত্ত্বেও এটি অনলাইন আলোচনার কেন্দ্রবিন্দুতে পরিণত হয়, ব্যবহারকারীরা বিষয়টি শেয়ার ও প্রতিক্রিয়া জানায়। প্রায় এক বছর পরে একই ক্লিপ আবার উল্লেখিত হয়, যা নতুন আলোচনার স্রোত সৃষ্টি করে। এই পুনরাবৃত্তি দেখায় কীভাবে সংক্ষিপ্ত দৃশ্যগুলো দীর্ঘ সময়ের জন্য জনসাধারণের মনোযোগ বজায় রাখতে পারে।"
+  ],
+  "image_prompt": "illustration of a concert stage with abstract social media icons swirling around, no faces, flags or text",
+  "category": "Culture",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/entertainment/bollywood/7i9ax2hdp1",
+  "source_title": "চুম্বন–বিতর্ক থেকে বিচ্ছদের গুঞ্জন, কে এই তারা",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/entertainment/bollywood/7i9ax2hdp1",
+    "title": "চুম্বন–বিতর্ক থেকে বিচ্ছদের গুঞ্জন, কে এই তারা"
+   }
+  ],
+  "published": "2026-12-18T13:45:00+00:00",
+  "added": "2026-12-18T14:14:32.254634+00:00",
+  "hidden": false
+ },
+ {
+  "id": "7071ff601f0b",
+  "headline": "Trump says he has nothing to hide after Congress overturns veto on Epstein file bill",
+  "summary": "Republican lawmakers voted to repeal the veto, turning the bill into law, Trump declared no concealment.",
+  "body": [
+   "Both chambers of the U.S. Congress saw a majority of Republican legislators vote to overturn President Donald Trump's veto of a bill concerning the Epstein files, according to Prothom Alo. The vote transformed the measure into law.",
+   "Following the reversal, Trump stated that he has nothing to hide, reiterating his position on the legislation."
+  ],
+  "headline_bn": "ট্রাম্প বললেন, ‘লুকানোর কিছু নেই’ এপস্টিন ফাইল বিলের ভেটো বাতিলের পর",
+  "summary_bn": "প্রজাতন্ত্রের আইনপ্রণেতারা ভেটো বাতিল করে বিলকে আইন করে, ট্রাম্প এ কথা পুনর্ব্যক্ত করেছেন।",
+  "body_bn": [
+   "প্রোথোম আলোর মতে, কংগ্রেসের উভয় কক্ষে রিপাবলিকান পার্টির বহু আইনপ্রণেতা ট্রাম্পের এপস্টিন ফাইল‑সংক্রান্ত বিলের ভেটো বাতিলের পক্ষে ভোট দেন, ফলে বিলটি আইনগতভাবে কার্যকর হয়।",
+   "ভেটো বাতিলের পর ট্রাম্প বলেন, ‘আমার লুকানোর কিছু নেই’, তার অবস্থান পুনরায় প্রকাশ করে।"
+  ],
+  "image_prompt": "illustration of a legislative chamber with voting hands, generic US Congress setting, no faces, flags, logos or text",
+  "category": "Politics",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/world/usa/zinuujc2mo",
+  "source_title": "এপস্টিন ফাইল–সংক্রান্ত বিলের ভেটো বাতিলের পর ট্রাম্প বললেন, ‘আমার লুকানোর কিছু নেই’",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/world/usa/zinuujc2mo",
+    "title": "এপস্টিন ফাইল–সংক্রান্ত বিলের ভেটো বাতিলের পর ট্রাম্প বললেন, ‘আমার লুকানোর কিছু নেই’"
+   }
+  ],
+  "published": "2026-12-18T13:40:44+00:00",
+  "added": "2026-12-18T14:14:39.786554+00:00",
+  "hidden": false
+ },
+ {
+  "id": "8760d7e9a126",
+  "headline": "Iran Demands Compensation from Five Arab Nations, Warns Against Backing US Naval Blockade",
+  "summary": "Iran says five Arab states must pay for war damages and threatens action against any nation aiding a US naval blockade.",
+  "body": [
+   "Iran has announced that it is seeking compensation from five Arab countries for damages incurred during the war. The demand, reported by Al Jazeera English, comes as Tehran also issued a warning that it will take action against any nation that supports the United States' naval blockade of Iranian ports. The statement underscores Tehran's readiness to confront external pressure and its intention to hold neighboring states financially responsible for the conflict's impact. No further details on the compensation amounts or the specific Arab countries were provided."
+  ],
+  "headline_bn": "ইরান পাঁচটি আরব দেশের কাছ থেকে ক্ষতিপূরণ দাবি, যুক্তরাষ্ট্রের নৌবাহিনীর অবরোধ সমর্থনকারীকে সতর্ক করেছে",
+  "summary_bn": "ইরান পাঁচটি আরব দেশকে যুদ্ধের ক্ষতিপূরণ দিতে বলছে এবং যুক্তরাষ্ট্রের নৌবাহিনীর অবরোধে সহায়তা করা কোনো দেশের বিরুদ্ধে পদক্ষেপ নেবে বলে সতর্ক করেছে।",
+  "body_bn": [
+   "ইরান ঘোষণা করেছে যে যুদ্ধের সময় সৃষ্ট ক্ষতির জন্য পাঁচটি আরব দেশকে ক্ষতিপূরণ চাচ্ছে। আল জাজিরা ইংরেজি অনুযায়ী, তেহরান একই সঙ্গে যুক্তরাষ্ট্রের নৌবাহিনীর ইরানি বন্দরগুলোর অবরোধকে সমর্থন করা কোনো দেশের বিরুদ্ধে পদক্ষেপ নেওয়ার সতর্কতা দিয়েছে। এই বিবৃতি তেহরানের বহিরাগত চাপের মুখে প্রতিক্রিয়া জানাতে এবং পার্শ্ববর্তী রাষ্ট্রগুলোকে সংঘাতের প্রভাবের জন্য আর্থিকভাবে দায়ী করতে চাওয়ার ইচ্ছা প্রকাশ করে। ক্ষতিপূরণের পরিমাণ বা নির্দিষ্ট আরব দেশগুলোর সম্পর্কে অতিরিক্ত কোনো তথ্য প্রদান করা হয়নি।"
+  ],
+  "image_prompt": "Illustration of diplomatic table with maps of Middle East, ships and oil barrels, symbolizing compensation demand and naval blockade",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
+  "source_title": "Why Iran is demanding compensation from five Arab countries over Iran war",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
+    "title": "Why Iran is demanding compensation from five Arab countries over Iran war"
+   }
+  ],
+  "published": "2026-12-18T13:38:16+00:00",
+  "added": "2026-12-18T14:14:49.075507+00:00",
+  "hidden": false
+ },
+ {
+  "id": "55fe8ebdae68",
+  "headline": "Impeachment of VP Sara Duterte shakes 2028 Philippine presidential race",
+  "summary": "DW reports that Sara Duterte's impeachment has disrupted the 2028 race, yet the Dutertismo movement persists.",
+  "body": [
+   "According to DW, the impeachment of Philippine Vice President Sara Duterte has upended the nation’s 2028 presidential race.",
+   "The outlet adds that despite her ouster, the political movement dubbed “Dutertismo,” inspired by her family, remains far from over."
+  ],
+  "headline_bn": "সারা দুত্তেরের অপসারণে ২০২৮ ফিলিপাইন প্রেসিডেন্ট নির্বাচনে অস্থিরতা",
+  "summary_bn": "DW জানিয়েছে, সারা দুত্তেরের বাদপদে ২০২৮ সালের নির্বাচনে বিঘ্ন ঘটলেও দুত্তেরবাদের আন্দোলন অব্যাহত রয়েছে।",
+  "body_bn": [
+   "DW অনুযায়ী, ফিলিপাইনের উপ-রাষ্ট্রপতি সারা দুত্তেরের অপসারণে ২০২৮ সালের প্রেসিডেন্ট নির্বাচনে বিশৃঙ্খলা সৃষ্টি হয়েছে।",
+   "সংবাদদাতা উল্লেখ করেছেন, তার পদচ্যুতি সত্ত্বেও, তার পরিবার দ্বারা অনুপ্রাণিত \"দুত্তেরবাদ\" নামের রাজনৈতিক আন্দোলন এখনও চালু রয়েছে।"
+  ],
+  "image_prompt": "illustration of a courtroom with documents, a gavel and symbolic scales representing impeachment, no faces, flags, logos or text",
+  "category": "Politics",
+  "source": "DW",
+  "source_url": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-all-1573-rdf",
+  "source_title": "What Sara Duterte's ouster means for Philippine politics",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-all-1573-rdf",
+    "title": "What Sara Duterte's ouster means for Philippine politics"
+   }
+  ],
+  "published": "2026-12-18T13:35:00+00:00",
+  "added": "2026-12-18T14:14:57.296908+00:00",
+  "hidden": false
+ },
+ {
   "id": "8f083db9e789",
   "headline": "Pakistan alleges Indian and Afghan backing of Baloch insurgents, evidence disputed",
   "summary": "Islamabad cites foreign interference but the proof for Indian and Afghan support remains unclear, according to Al Jazeera English.",
@@ -18368,248 +18607,5 @@
   "added": "2026-11-19T04:20:59.384306+00:00",
   "hidden": false,
   "image": "data/img/83f222c106fa.jpg"
- },
- {
-  "id": "aee112598660",
-  "headline": "US Treasury imposes new sanctions on Hezbollah over charity front allegations",
-  "summary": "The US Treasury says Hezbollah exploits charitable groups to raise funds, prompting fresh sanctions.",
-  "body": [
-   "The United States Treasury announced new sanctions targeting the Iran‑backed militant group Hezbollah. According to the Treasury, the organization has been using charitable organisations as fronts to raise money.",
-   "The sanctions are part of a broader effort by Washington to increase pressure on Hezbollah, which the US says receives support from Iran. The Treasury’s statement underscores the role of illicit fundraising in sustaining the group’s activities, and follows earlier measures aimed at cutting the group’s financial networks."
-  ],
-  "headline_bn": "ইউএস ট্রেজারি হিজবুল্লাহকে নতুন নিষেধাজ্ঞা আরোপ, দাতব্য সংস্থাকে ফ্রন্ট হিসেবে ব্যবহার",
-  "summary_bn": "ইউএস ট্রেজারি হিজবুল্লাহ দাতব্য সংস্থাকে তহবিল সংগ্রহের ফ্রন্ট হিসেবে ব্যবহার করার অভিযোগে নতুন নিষেধাজ্ঞা আরোপ করেছে।",
-  "body_bn": [
-   "মার্কিন যুক্তরাষ্ট্রের ট্রেজারি হিজবুল্লাহ, ইরান‑সমর্থিত সশস্ত্র গোষ্ঠী, উপর নতুন নিষেধাজ্ঞা আরোপের ঘোষণা দিয়েছে। ট্রেজারির মতে, এই সংগঠন দাতব্য সংস্থাগুলোকে তহবিল সংগ্রহের ফ্রন্ট হিসেবে ব্যবহার করছে।",
-   "এই নিষেধাজ্ঞা ওয়াশিংটনকে হিজবুল্লাহয়ের উপর চাপ বাড়ানোর বিস্তৃত প্রচেষ্টার অংশ, যেখানে যুক্তরাষ্ট্র দাবি করে যে গোষ্ঠীটি ইরান থেকে সমর্থন পায়। ট্রেজারির বিবৃতি গোষ্ঠীর কার্যক্রম বজায় রাখতে অবৈধ তহবিল সংগ্রহের ভূমিকা তুলে ধরে এবং পূর্বে গোষ্ঠীর আর্থিক নেটওয়ার্ক ভাঙার জন্য নেওয়া পদক্ষেপগুলোর ধারাবাহিকতা নির্দেশ করে।"
-  ],
-  "image_prompt": "A stylized government building with stacks of documents and a red stamp labeled 'Sanctions', abstract, no faces or logos",
-  "category": "Politics",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/18/us-steps-up-pressure-on-iran-backed-hezbollah-with-new-sanctions?traffic_source=rss",
-  "source_title": "US steps up pressure on Iran-backed Hezbollah with new sanctions",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/18/us-steps-up-pressure-on-iran-backed-hezbollah-with-new-sanctions?traffic_source=rss",
-    "title": "US steps up pressure on Iran-backed Hezbollah with new sanctions"
-   }
-  ],
-  "published": "2026-11-18T22:56:19+00:00",
-  "added": "2026-11-18T23:27:50.421377+00:00",
-  "hidden": false,
-  "image": "data/img/aee112598660.jpg"
- },
- {
-  "id": "ea611939aa53",
-  "headline": "Prohibited to Invent New Names for Allah, Says Prothom Alo",
-  "summary": "Only the names authorized by Allah and the Prophet may be used, the outlet reports.",
-  "body": [
-   "Prothom Alo reports that creating self‑made names for Allah is not permitted. The publication states that individuals cannot devise their own names for the deity.",
-   "The report adds that only the names that Allah and his messenger have permitted are considered valid for addressing Him."
-  ],
-  "headline_bn": "আল্লাহর নতুন নাম তৈরি নিষিদ্ধ, প্রথম আলোতে",
-  "summary_bn": "আল্লাহ ও রাসুলের অনুমোদিত নামই বৈধ, সংবাদটি জানায়",
-  "body_bn": [
-   "প্রথম আলোতে জানানো হয়েছে যে আল্লাহর জন্য নিজস্ব নাম তৈরি করা নিষিদ্ধ। প্রকাশনা উল্লেখ করেছে যে মানুষ আল্লাহর জন্য নিজের তৈরি নাম ব্যবহার করতে পারে না।",
-   "সংবাদে বলা হয়েছে যে আল্লাহ ও তাঁর রাসুলের অনুমোদিত নামই আল্লাহকে ডাকার বৈধ উপায়।"
-  ],
-  "image_prompt": "Illustration of a sacred text with Arabic calligraphy, neutral background, no people",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/religion/islam/wd27vqcljb",
-  "source_title": "আল্লাহকে কোন কোন নামে ডাকা নিষেধ",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/religion/islam/wd27vqcljb",
-    "title": "আল্লাহকে কোন কোন নামে ডাকা নিষেধ"
-   }
-  ],
-  "published": "2026-11-18T22:30:00+00:00",
-  "added": "2026-11-18T23:27:57.482219+00:00",
-  "hidden": false
- },
- {
-  "id": "170e9cf5765c",
-  "headline": "Iraq Sentences Six French Nationals to Life for ISIL Membership",
-  "summary": "Al Jazeera English reports that six French citizens received life terms after trials that began in September for a group transferred from Syria.",
-  "body": [
-   "Iraq's courts have handed life imprisonment to six French nationals convicted of joining the Islamic State group, Al Jazeera English reported.",
-   "The verdict follows trials that started in September involving 47 French citizens who were transferred from Syria to Iraq last year."
-  ],
-  "headline_bn": "ইরাক শি-সদস্য ফরাসি নাগরিকদেরকে আজীবন কারাদণ্ডে দণ্ডিত করেছে",
-  "summary_bn": "আল জাজিরা ইংরেজি জানায়, সেপ্টেম্বর থেকে শুরু হওয়া ট্রায়ালে সিরিয়া থেকে স্থানান্তরিত ৪৭ ফরাসি নাগরিকের মধ্যে ছয়জনকে আজীবন কারাদণ্ড দেওয়া হয়েছে।",
-  "body_bn": [
-   "ইরাকের আদালত ইসলামিক স্টেটের সঙ্গে যুক্ত হওয়ার অভিযোগে ছয়জন ফরাসি নাগরিককে আজীবন কারাদণ্ডে দণ্ডিত করেছে, আল জাজিরা ইংরেজি রিপোর্ট করেছে।",
-   "এই রায়টি সেপ্টেম্বর মাসে শুরু হওয়া ট্রায়ালের পর এসেছে, যেখানে গত বছর সিরিয়া থেকে ইরাকে স্থানান্তরিত ৪৭ ফরাসি নাগরিকের মামলায় শুনানি চালানো হয়েছিল।"
-  ],
-  "image_prompt": "Illustration of a courtroom with scales of justice and a map highlighting Iraq and France, representing legal proceedings against militants",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/18/iraq-sentences-six-french-nationals-to-life-in-prison-for-joining-isil?traffic_source=rss",
-  "source_title": "Iraq sentences six French nationals to life in prison for joining ISIL",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/18/iraq-sentences-six-french-nationals-to-life-in-prison-for-joining-isil?traffic_source=rss",
-    "title": "Iraq sentences six French nationals to life in prison for joining ISIL"
-   }
-  ],
-  "published": "2026-11-18T21:53:17+00:00",
-  "added": "2026-11-18T23:28:05.756398+00:00",
-  "hidden": false
- },
- {
-  "id": "9a49f85a2fc3",
-  "headline": "US Lawmakers Propose $25 Minimum Wage, End Tipped Pay System",
-  "summary": "A proposal to raise the U.S. minimum wage to $25 and eliminate tipped wages gains backing as 78% of voters view it as a key election issue.",
-  "body": [
-   "US legislators are advancing a bill that would raise the federal minimum wage to $25 per hour and abolish the separate tipped wage structure.",
-   "Public opinion appears to favor the move, with 78 percent of voters describing a higher minimum wage as an important issue in recent elections, according to Al Jazeera English."
-  ],
-  "headline_bn": "যুক্তরাষ্ট্রের আইনপ্রণেতারা প্রস্তাবিত $২৫ ন্যূনতম মজুরি, টিপড পে ব্যবস্থা শেষ",
-  "summary_bn": "মজুরি বৃদ্ধি ও টিপড পে বাতিলের প্রস্তাবকে ৭৮% ভোটার গুরুত্বপূর্ণ নির্বাচনী বিষয় বলে সমর্থন করছেন।",
-  "body_bn": [
-   "যুক্তরাষ্ট্রের আইনপ্রণেতারা একটি বিল উপস্থাপন করছেন, যা ফেডারেল ন্যূনতম মজুরি $২৫ প্রতি ঘণ্টা বাড়াবে এবং টিপড বেতনের পৃথক ব্যবস্থা বাতিল করবে।",
-   "জনমত এই পরিবর্তনের পক্ষে, কারণ ৭৮ শতাংশ ভোটার সাম্প্রতিক নির্বাচনে উচ্চতর ন্যূনতম মজুরি গুরুত্বপূর্ণ বিষয় হিসেবে উল্লেখ করেছেন, Al Jazeera English রিপোর্ট করেছে।"
-  ],
-  "image_prompt": "illustration of a US Capitol building with a rising wage chart and a crossed-out tip icon",
-  "category": "Politics",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/economy/2026/11/18/us-lawmakers-push-to-raise-minimum-wage-to-25-end-tipped-pay-system?traffic_source=rss",
-  "source_title": "US lawmakers push to raise minimum wage to $25, end tipped pay system",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/economy/2026/11/18/us-lawmakers-push-to-raise-minimum-wage-to-25-end-tipped-pay-system?traffic_source=rss",
-    "title": "US lawmakers push to raise minimum wage to $25, end tipped pay system"
-   }
-  ],
-  "published": "2026-11-18T21:24:19+00:00",
-  "added": "2026-11-18T23:28:13.171912+00:00",
-  "hidden": false
- },
- {
-  "id": "9753931be40c",
-  "headline": "Senegal President Cuts Ties with Former PM; Nigeria States Eye Own Police",
-  "summary": "France 24 reports Bassirou Diomaye Faye removed from Senegal's ruling party, all Nigerian states favor separate police forces, and conflict‑driven funding cuts threaten children's education in Africa.",
-  "body": [
-   "According to France 24, the political split between Senegal's president and his former prime minister and mentor became official tonight as Bassirou Diomaye Faye was excluded from the ruling party.",
-   "The same report notes that every state in Nigeria has expressed willingness to pursue the creation of its own police force.",
-   "It also highlights that across parts of the continent, ongoing conflict and a decline in funding are placing severe pressure on children's learning."
-  ],
-  "headline_bn": "সেনেগালে প্রেসিডেন্ট প্রাক্তন প্রধানমন্ত্রী থেকে বিচ্ছিন্ন; নাইজেরিয়ার সব রাজ্য নিজের পুলিশ চায়",
-  "summary_bn": "France 24 জানিয়েছে, বাসিরু ডায়োমায়ে ফায়ে সেনেগালের ruling party থেকে বাদ, নাইজেরিয়ার সব রাজ্য নিজস্ব পুলিশ চায়, আর সংঘাত ও তহবিল কমে আফ্রিকায় শিশুর শিক্ষা বিপন্ন",
-  "body_bn": [
-   "France 24 অনুযায়ী, সেনেগালের প্রেসিডেন্ট এবং তার প্রাক্তন প্রধানমন্ত্রী ও পরামর্শদাতা মধ্যে রাজনৈতিক বিচ্ছেদ আজ রাতে আনুষ্ঠানিকভাবে নিশ্চিত হয়েছে, যেখানে বাসিরু ডায়োমায়ে ফায়ে ruling party থেকে বাদ পড়েছেন।",
-   "একই প্রতিবেদনে উল্লেখ করা হয়েছে যে, নাইজেরিয়ার সব রাজ্যই নিজেদের পুলিশ বাহিনী গঠনের ইচ্ছা প্রকাশ করেছে।",
-   "এছাড়া, মহাদেশের কিছু অঞ্চলে চলমান সংঘাত এবং তহবিলের হ্রাস শিশুর শিক্ষার ওপর বিশাল চাপ সৃষ্টি করছে।"
-  ],
-  "image_prompt": "A symbolic illustration showing a divided political figure, police badges, and children with books under a cloudy sky",
-  "category": "World",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/bassirou-diomaye-faye-excluded-from-senegal-s-ruling-party",
-  "source_title": "Bassirou Diomaye Faye excluded from Senegal's ruling party",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/bassirou-diomaye-faye-excluded-from-senegal-s-ruling-party",
-    "title": "Bassirou Diomaye Faye excluded from Senegal's ruling party"
-   }
-  ],
-  "published": "2026-11-18T21:21:28+00:00",
-  "added": "2026-11-18T23:28:23.332770+00:00",
-  "hidden": false
- },
- {
-  "id": "e48ba57fcb4e",
-  "headline": "Floodwaters Turn Streets and Parking Lots into Rivers in Davie, Florida",
-  "summary": "Al Jazeera English reports floodwaters have submerged streets and parking areas in Davie, creating hazardous conditions for drivers.",
-  "body": [
-   "Floodwaters have turned streets and parking lots in Davie, Florida, into river-like channels, submerging vehicles and creating dangerous driving conditions, according to Al Jazeera English.",
-   "The sudden inundation left drivers navigating through water‑filled roads and parking areas, facing heightened risk of accidents and vehicle damage as the floodwaters continue to rise.",
-   "Authorities are monitoring the situation and urging motorists to avoid the affected zones until water levels recede, though no further details were provided."
-  ],
-  "headline_bn": "ফ্লোরিডার ডেভিতে বন্যা জলে রাস্তায় গাড়ি ও পার্কিং লট ডুবে গেছে",
-  "summary_bn": "আল জাজিরা ইংলিশ জানায়, ডেভিতে বন্যা জলে রাস্তা ও পার্কিং এলাকা ডুবে গিয়ে চালকদের জন্য বিপজ্জনক পরিস্থিতি তৈরি হয়েছে।",
-  "body_bn": [
-   "ফ্লোরিডার ডেভি শহরে বন্যা জলে রাস্তাগুলো ও পার্কিং লটগুলো নদীর মতো হয়ে গেছে, গাড়িগুলো ডুবে গিয়ে চালকদের জন্য ঝুঁকিপূর্ণ পরিস্থিতি তৈরি করেছে, আল জাজিরা ইংলিশ রিপোর্ট করেছে।",
-   "অচেনা বন্যা জলের কারণে চালকরা পানিতে ভেজা রাস্তায় ও পার্কিং এলাকায় গাড়ি চালাতে বাধ্য হয়েছে, যা দুর্ঘটনা ও গাড়ির ক্ষতির ঝুঁকি বাড়িয়ে দিয়েছে।",
-   "অধিক তথ্য না দিয়ে, কর্তৃপক্ষ পরিস্থিতি পর্যবেক্ষণ করছে এবং পানির স্তর কমে না আসা পর্যন্ত চালকদের প্রভাবিত এলাকায় যাওয়া থেকে বিরত থাকার পরামর্শ দিচ্ছে।"
-  ],
-  "image_prompt": "Flooded city street with cars partially submerged in water, no people, no flags or logos",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/18/aje-onl-nf_floodwaters-submerge-cars-in-florida-181126?traffic_source=rss",
-  "source_title": "Floodwaters submerge cars and parking lots in Florida town",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/18/aje-onl-nf_floodwaters-submerge-cars-in-florida-181126?traffic_source=rss",
-    "title": "Floodwaters submerge cars and parking lots in Florida town"
-   }
-  ],
-  "published": "2026-11-18T21:08:04+00:00",
-  "added": "2026-11-18T23:28:31.656426+00:00",
-  "hidden": false
- },
- {
-  "id": "fbabfb5e4f90",
-  "headline": "Former Education Minister Nurul Islam Nahid Arrested in Uttara Raid",
-  "summary": "Police detained former education minister Nurul Islam Nahid during a pre‑dawn raid on his Uttara residence on Wednesday.",
-  "body": [
-   "Police in Bangladesh arrested former education minister Nurul Islam Nahid on Wednesday in a pre‑dawn operation. According to Prothom Alo, officers entered a house in the Uttara area of the capital around 2:20 a.m. and took him into custody. The raid was part of a police investigation, though the outlet did not specify the charges. Nahid, who previously served as education minister, was detained without public comment from authorities. The arrest adds to ongoing scrutiny of former officials in the country."
-  ],
-  "headline_bn": "সাবেক শিক্ষামন্ত্রী নুরুল ইসলাম নাহিদকে পুলিশের গৃহযাত্রায় গ্রেফতার",
-  "summary_bn": "বুধবার রাত ২:২০ টায় উত্তরা বাড়িতে গৃহযাত্রা করে পুলিশ নুরুল ইসলাম নাহিদকে গ্রেফতার করেছে।",
-  "body_bn": [
-   "বাংলাদেশের পুলিশ বুধবার রাত প্রায় ২:২০ টায় রাজধানীর উত্তরা এলাকায় গৃহযাত্রা চালিয়ে সাবেক শিক্ষামন্ত্রী নুরুল ইসলাম নাহিদকে গ্রেফতার করেছে। প্রথাম আলো অনুযায়ী, কর্মকর্তারা বাড়িতে প্রবেশ করে তাকে আটক করেছে। গ্রেফতারের কারণ বা অভিযোগ সম্পর্কে কোনো তথ্য প্রকাশ করা হয়নি। নাহিদ পূর্বে শিক্ষামন্ত্রীর দায়িত্বে ছিলেন এবং এখন তিনি আইনগত প্রক্রিয়ার অধীন। এই পদক্ষেপটি দেশের প্রাক্তন কর্মকর্তাদের ওপর চলমান তদন্তের অংশ হিসেবে দেখা হচ্ছে। পুলিশের মতে, হেফাজতে নেওয়ার পর নাহিদকে প্রশ্ন করা হয়েছে, তবে কোনো আনুষ্ঠানিক অভিযোগ এখনো জানানো হয়নি। এই ঘটনা দেশের রাজনৈতিক পরিবেশে নতুন উত্তেজনা সৃষ্টি করেছে।"
-  ],
-  "image_prompt": "police conducting a night-time raid on a house, with officers and vehicles, no faces",
-  "category": "Politics",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/27l8njjfeg",
-  "source_title": "সাবেক শিক্ষামন্ত্রী নুরুল ইসলাম নাহিদকে আটক করেছে পুলিশ",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/27l8njjfeg",
-    "title": "সাবেক শিক্ষামন্ত্রী নুরুল ইসলাম নাহিদকে আটক করেছে পুলিশ"
-   }
-  ],
-  "published": "2026-11-18T21:04:03+00:00",
-  "added": "2026-11-18T23:28:41.803050+00:00",
-  "hidden": false
- },
- {
-  "id": "6ccc664f8996",
-  "headline": "US Defence Secretary announces joint training and intelligence pact with Venezuela",
-  "summary": "During a visit, US Defence Secretary Pete Hegseth said the new agreement will involve joint training and intelligence sharing with Venezuela's military.",
-  "body": [
-   "US Defence Secretary Pete Hegseth announced on a recent trip that the United States and Venezuela have reached a military partnership agreement. According to Al Jazeera English, the deal will cover joint training activities and the exchange of intelligence between the two armed forces.",
-   "The arrangement aims to enhance cooperation and operational readiness for both sides, though details of the implementation were not disclosed. The announcement marks a notable development in bilateral security relations. Observers note that the pact could influence regional security dynamics."
-  ],
-  "headline_bn": "মার্কিন প্রতিরক্ষা সচিব ভেনেজুয়েলার সাথে যৌথ প্রশিক্ষণ ও গোয়েন্দা শেয়ারিং চুক্তি ঘোষণা",
-  "summary_bn": "একটি সফরের সময় মার্কিন প্রতিরক্ষা সচিব পিট হেগসেথ বললেন নতুন চুক্তিতে ভেনেজুয়েলার সামরিক বাহিনীর সঙ্গে যৌথ প্রশিক্ষণ ও গোয়েন্দা তথ্য ভাগাভাগি থাকবে।",
-  "body_bn": [
-   "মার্কিন প্রতিরক্ষা সচিব পিট হেগসেথ সম্প্রতি ভেনেজুয়েলা সফরে যুক্তরাষ্ট্র ও ভেনেজুয়েলার মধ্যে সামরিক অংশীদারিত্ব চুক্তি স্বাক্ষরিত হয়েছে বলে জানিয়েছেন। আল জাজিরা ইংলিশের মতে, এই চুক্তিতে উভয় দেশের সেনাবাহিনীর যৌথ প্রশিক্ষণ এবং গোয়েন্দা তথ্যের আদানপ্রদান অন্তর্ভুক্ত থাকবে।",
-   "এই ব্যবস্থা উভয় পক্ষের সহযোগিতা ও কার্যকর প্রস্তুতি বাড়ানোর লক্ষ্য রাখে, তবে বাস্তবায়নের বিশদ এখনও প্রকাশিত হয়নি। পর্যবেক্ষকরা উল্লেখ করেন যে, এই চুক্তি অঞ্চলীয় নিরাপত্তা গতিশীলতায় প্রভাব ফেলতে পারে।"
-  ],
-  "image_prompt": "illustration of two military forces training together and exchanging intelligence, abstract symbols, no faces, flags, logos",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/18/us-defence-secretary-announces-military-partnership-on-trip-to-venezuela?traffic_source=rss",
-  "source_title": "US Defence Secretary Hegseth reveals military partnership on Venezuela trip",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/18/us-defence-secretary-announces-military-partnership-on-trip-to-venezuela?traffic_source=rss",
-    "title": "US Defence Secretary Hegseth reveals military partnership on Venezuela trip"
-   }
-  ],
-  "published": "2026-11-18T21:01:05+00:00",
-  "added": "2026-11-18T23:28:51.291361+00:00",
-  "hidden": false
  }
 ]
