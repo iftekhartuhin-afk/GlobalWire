@@ -1,5 +1,246 @@
 [
  {
+  "id": "b117f0a8e69f",
+  "headline": "Explosion and fire at Lagos NIPCO gas station injures three, damages cars",
+  "summary": "According to Al Jazeera English, the blast on Saturday injured three people and destroyed several vehicles at the NIPCO station in Lagos.",
+  "body": [
+   "An explosion and subsequent fire erupted at the NIPCO gas station in Lagos on Saturday. The blast caused injuries to three individuals and resulted in damage to several cars parked nearby. The fire spread quickly, affecting the vehicles surrounding the station.",
+   "The incident was reported by Al Jazeera English, which confirmed the number of injured persons and the destruction of vehicles but offered no further details on the cause or the response. The report did not specify the extent of the damage beyond the vehicles."
+  ],
+  "headline_bn": "লাগোসের NIPCO গ্যাস স্টেশনে বিস্ফোরণ ও অগ্নিকাণ্ডে তিনজন আহত, গাড়ি ক্ষতিগ্রস্ত",
+  "summary_bn": "Al Jazeera English অনুযায়ী, শনিবারের বিস্ফোরণে তিনজন আহত এবং লাগোসের NIPCO স্টেশনে বেশ কয়েকটি গাড়ি ধ্বংস হয়েছে।",
+  "body_bn": [
+   "লাগোসের NIPCO গ্যাস স্টেশনে শনিবার একটি বিস্ফোরণ ও পরবর্তী অগ্নিকাণ্ড ঘটেছে। এই বিস্ফোরণে তিনজন ব্যক্তি আহত হয়েছেন এবং কাছাকাছি পার্ক করা বেশ কয়েকটি গাড়ি ক্ষতিগ্রস্ত হয়েছে। অগ্নি দ্রুত ছড়িয়ে গিয়ে স্টেশনের আশেপাশের গাড়িগুলিকেও প্রভাবিত করেছে।",
+   "Al Jazeera English এই ঘটনাটি রিপোর্ট করেছে, যেখানে আহত ব্যক্তির সংখ্যা এবং গাড়ির ধ্বংসের তথ্য উল্লেখ করা হয়েছে, তবে কারণ বা প্রতিক্রিয়া সম্পর্কে অতিরিক্ত কোনো বিবরণ দেয়া হয়নি। প্রতিবেদনে গাড়ির বাইরে ক্ষতির পরিমাণ নির্দিষ্ট করা হয়নি।"
+  ],
+  "image_prompt": "Illustration of a gas station explosion with flames and damaged cars, no people, flags, logos, or text",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
+  "source_title": "Gas station explosion injures several and destroys cars in Nigeria",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
+    "title": "Gas station explosion injures several and destroys cars in Nigeria"
+   }
+  ],
+  "published": "2026-12-19T17:22:24+00:00",
+  "added": "2026-12-19T17:45:12.504002+00:00",
+  "hidden": false,
+  "image": "data/img/b117f0a8e69f.jpg"
+ },
+ {
+  "id": "82eec8b8e662",
+  "headline": "Saudi-led airstrikes target Sanaa, hitting gas facilities, Houthi media says",
+  "summary": "Houthi media reports Saudi-led forces bombed several sites in Yemen’s capital, including gas installations.",
+  "body": [
+   "Al Jazeera English reported that Houthi media said Saudi-led airstrikes struck multiple locations in Yemen’s capital, Sanaa. The attacks included gas facilities, according to the statements released by the Houthi information outlets.",
+   "The strikes mark a continuation of the conflict’s impact on civilian infrastructure in the city, with the targeting of energy sites raising concerns about disruptions to essential services."
+  ],
+  "headline_bn": "সৌদি-নেতৃত্বাধীন বোমা হামলা সানায়া শহরে, গ্যাস সুবিধা লক্ষ্যবস্তু, হুথি মিডিয়া জানায়",
+  "summary_bn": "হুথি মিডিয়া অনুযায়ী, সৌদি-নেতৃত্বাধীন বাহিনী ইয়েমেনের রাজধানী সানায়ায় গ্যাস স্থাপনাসহ কয়েকটি স্থানে বোমা ফেলেছে।",
+  "body_bn": [
+   "আল জাজিরা ইংলিশের প্রতিবেদনে হুথি মিডিয়া জানিয়েছে যে, সৌদি-নেতৃত্বাধীন বোমা হামলা ইয়েমেনের রাজধানী সানায়ার বিভিন্ন স্থানে, গ্যাস সুবিধাসহ, আঘাত হানা হয়েছে।",
+   "এই হামলা শহরের নাগরিক অবকাঠামোর ওপর প্রভাব বাড়িয়ে তুলছে, এবং শক্তি সুবিধাগুলোর লক্ষ্যবস্তু হওয়ায় মৌলিক সেবার ব্যাঘাতে উদ্বেগ বাড়ছে।"
+  ],
+  "image_prompt": "illustration of a Middle Eastern city skyline with smoke and distant explosions, showing damaged infrastructure",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+  "source_title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+    "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations"
+   }
+  ],
+  "published": "2026-12-19T17:19:35+00:00",
+  "added": "2026-12-19T17:46:02.140591+00:00",
+  "hidden": false
+ },
+ {
+  "id": "781ee3590977",
+  "headline": "Psychologist Dacher Keltner Finds Everyday Wonder Reduces Stress and Boosts Altruism",
+  "summary": "Research says nature, human greatness or group events can spark wonder, lowering self‑focus, stress signs and increasing willingness to help others.",
+  "body": [
+   "According to Prothom Alo, US psychologist Dacher Keltner has studied how everyday experiences of wonder affect mental well‑being. His research indicates that encountering awe in nature, observing human greatness, or participating in collective events can trigger a sense of wonder.",
+   "The study finds that such moments reduce self‑focused thinking, lower visible signs of stress and increase the desire to help others, suggesting a simple pathway to improve personal and social health. According to the outlet, the decrease in self‑focus also lessens mental‑stress symptoms."
+  ],
+  "headline_bn": "মনোবিজ্ঞানী ড্যাচার কেল্টনারের গবেষণায় দৈনন্দিন জীবনে বিস্ময় কমায় চাপ, বাড়ায় সহায়তা",
+  "summary_bn": "প্রকৃতি, মানব মহত্ত্ব বা সমাবেশে বিস্ময় খুঁজে পেলে আত্মকেন্দ্রিকতা কমে, মানসিক চাপের লক্ষণ হ্রাস পায় এবং অন্যকে সাহায্য করার ইচ্ছা বাড়ে।",
+  "body_bn": [
+   "প্রোথোম আলোর মতে, যুক্তরাষ্ট্রের মনোবিজ্ঞানী ড্যাচার কেল্টনার দৈনন্দিন জীবনে বিস্ময় কীভাবে মানসিক স্বাস্থ্যে প্রভাব ফেলে তা গবেষণা করেছেন। তার গবেষণায় দেখা যায় যে প্রকৃতিতে বিস্ময় অনুভব করা, মানব মহত্ত্ব দেখা বা সমাবেশে অংশ নেওয়া মানুষকে বিস্ময়ের অনুভূতি দেয়।",
+   "এই মুহূর্তগুলো আত্মকেন্দ্রিক চিন্তা কমায়, মানসিক চাপের লক্ষণ হ্রাস করে এবং অন্যকে সাহায্য করার ইচ্ছা বাড়ায়। প্রোথোম আলোর মতে, আত্মকেন্দ্রিকতা হ্রাস মানসিক চাপের উপসর্গও কমায়।"
+  ],
+  "image_prompt": "A peaceful natural landscape with silhouettes of people gathered, evoking awe and calm, symbolizing reduced stress and increased altruism",
+  "category": "Health",
+  "source": "Prothom Alo",
+  "source_url": "https://www.bondhushava.com/monobondu/lotulg0bls",
+  "source_title": "কীভাবে প্রতিদিনের জীবনে ম্যাজিক খুঁজে নেবেন",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.bondhushava.com/monobondu/lotulg0bls",
+    "title": "কীভাবে প্রতিদিনের জীবনে ম্যাজিক খুঁজে নেবেন"
+   }
+  ],
+  "published": "2026-12-19T17:14:04+00:00",
+  "added": "2026-12-19T17:46:10.067444+00:00",
+  "hidden": false
+ },
+ {
+  "id": "faed7b02b5a5",
+  "headline": "15 million taka recovered from Shahjalal shrine’s degg and danboxes",
+  "summary": "Three degg and six danboxes were opened on Saturday, with counting completed by evening, Prothom Alo reports.",
+  "body": [
+   "On Saturday at approximately 10 a.m., staff at the Shahjalal (R.) shrine began opening three degg and six danboxes, which varied in size, as part of a routine accounting.",
+   "The opening and counting of the containers proceeded throughout the day, and officials recorded the amounts as each box was examined, with the tallying work finishing around 6 p.m.",
+   "The final count disclosed a total of 1.5 crore taka stored in the degg and danboxes, according to a report by Prothom Alo."
+  ],
+  "headline_bn": "শাহজালাল মাজারের ডেগ ও দানবাক্সে ১.৫ কোটি টাকা পাওয়া গিয়েছে",
+  "summary_bn": "শুক্রবার সকাল ১০টায় ডেগ ও দানবাক্স খুলে সন্ধ্যা ৬টায় মোট টাকা গণনা করা হয়েছে, প্রথম আলো জানিয়েছে।",
+  "body_bn": [
+   "শুক্রবার প্রায় সকাল ১০টায় শাহজালাল (রহ.) মাজারের কর্মীরা তিনটি ডেগ ও ছয়টি বিভিন্ন আকারের দানবাক্স খুলতে শুরু করেন, যা নিয়মিত হিসাবের অংশ।",
+   "ডেগ ও দানবাক্সের বিষয়বস্তু পর্যালোচনা ও টাকা গণনা দিনভর চলতে থাকে, এবং সন্ধ্যা ৬টায় কাজ শেষ হয়। কর্মকর্তারা প্রতিটি বাক্স পরীক্ষা করার সময় পরিমাণ রেকর্ড করেন।",
+   "গণনা শেষে মোট ১ কোটি ৫ লাখ টাকা পাওয়া যায়, যা প্রথম আলোর প্রতিবেদনে উল্লেখ করা হয়েছে।"
+  ],
+  "image_prompt": "Illustration of a shrine interior with traditional metal containers being opened and cash being counted, no people or logos",
+  "category": "Culture",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/district/pjswfncsjq",
+  "source_title": "শাহজালাল (রহ.)–এর মাজারের ডেগ ও দানবাক্সে এবার পাওয়া গেছে ১ কোটি ৫ লাখ টাকা",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/district/pjswfncsjq",
+    "title": "শাহজালাল (রহ.)–এর মাজারের ডেগ ও দানবাক্সে এবার পাওয়া গেছে ১ কোটি ৫ লাখ টাকা"
+   }
+  ],
+  "published": "2026-12-19T17:10:00+00:00",
+  "added": "2026-12-19T17:46:17.727053+00:00",
+  "hidden": false
+ },
+ {
+  "id": "2c342813c0a5",
+  "headline": "Bangladesh Border Guard Boosts Patrols and Drone Surveillance at Meherpur Border",
+  "summary": "Border Guard Bangladesh has stepped up patrols and drone monitoring at the Meherpur border to curb illegal crossings.",
+  "body": [
+   "Prothom Alo reports that the Border Guard Bangladesh (BGB) has intensified security operations along the Meherpur border. The agency has deployed additional ground patrols and introduced drone surveillance to monitor movements across the frontier. These steps are aimed at deterring and preventing illegal infiltration into Bangladesh. The heightened presence of BGB personnel and the use of aerial monitoring reflect a focused effort to strengthen border control in the region. Officials said the enhanced measures will improve real‑time detection and response capabilities. The initiative follows concerns over cross‑border activity in the area."
+  ],
+  "headline_bn": "মেহেরপুর সীমান্তে বর্ডার গার্ডের টহল ও ড্রোন নজরদারি বাড়ানো",
+  "summary_bn": "বর্ডার গার্ড বাংলাদেশ মেহেরপুর সীমান্তে অবৈধ অনুপ্রবেশ রোধে টহল ও ড্রোন পর্যবেক্ষণ বাড়িয়েছে।",
+  "body_bn": [
+   "প্রথম আলো অনুযায়ী, বর্ডার গার্ড বাংলাদেশ (বিজিবি) মেহেরপুর সীমান্তে নিরাপত্তা ব্যবস্থা শক্তিশালী করেছে। এজেন্সি অতিরিক্ত টহল চালু করেছে এবং ড্রোনের মাধ্যমে সীমান্তে চলাচল পর্যবেক্ষণ করছে। এই পদক্ষেপগুলো অবৈধ অনুপ্রবেশ রোধ ও দমন করার লক্ষ্যে নেওয়া হয়েছে। বাড়তি টহল ও বায়ু নজরদারি সীমান্ত নিয়ন্ত্রণে রিয়েল‑টাইম সনাক্তকরণ ও দ্রুত প্রতিক্রিয়া সক্ষমতা বাড়াবে বলে কর্মকর্তারা জানিয়েছেন। এই উদ্যোগটি অঞ্চলে ক্রমবর্ধমান সীমান্তগত উদ্বেগের প্রতিক্রিয়া হিসেবে গৃহীত হয়েছে। এটি দেশের সীমান্ত নিরাপত্তা নীতি জোরদার করার বৃহত্তর পরিকল্পনার অংশ। সংশ্লিষ্ট কর্তৃপক্ষ ভবিষ্যতে আরও প্রযুক্তি-ভিত্তিক পর্যবেক্ষণ ব্যবস্থা যোগ করার সম্ভাবনা প্রকাশ করেছে।"
+  ],
+  "image_prompt": "illustration of border patrol vehicles and drones monitoring a rural frontier landscape",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/district/3lw2gqxsi6",
+  "source_title": "অনুপ্রবেশ ঠেকাতে মেহেরপুর সীমান্তে বেড়েছে বিজিবির টহল, ড্রোনে চলছে নজরদারি",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/district/3lw2gqxsi6",
+    "title": "অনুপ্রবেশ ঠেকাতে মেহেরপুর সীমান্তে বেড়েছে বিজিবির টহল, ড্রোনে চলছে নজরদারি"
+   }
+  ],
+  "published": "2026-12-19T17:02:43+00:00",
+  "added": "2026-12-19T17:46:26.812828+00:00",
+  "hidden": false
+ },
+ {
+  "id": "96e954b502ad",
+  "headline": "Doctors and police push for ban on private New Year fireworks in Germany",
+  "summary": "German doctors and police cite a Swiss firecracker ban referendum to demand a prohibition on private New Year’s Eve fireworks, despite opposition from some citizens and the pyrotechnics industry.",
+  "body": [
+   "Doctors and police in Germany are urging authorities to ban private fireworks displays on New Year's Eve, referencing a recent Swiss referendum that approved a firecracker ban.",
+   "The call reflects concerns about safety and public health, according to DW. However, a segment of the German public and the national pyrotechnics industry association have voiced strong resistance to any prohibition.",
+   "The debate highlights differing views on tradition versus safety as the holiday approaches."
+  ],
+  "headline_bn": "ডাক্তার ও পুলিশ জার্মানিতে নববর্ষের আতশবাজি নিষেধের দাবি",
+  "summary_bn": "সুইজারল্যান্ডের ফায়ারক্র্যাকার নিষেধের রেফারেন্ডামকে উল্লেখ করে জার্মান ডাক্তার ও পুলিশ ব্যক্তিগত নববর্ষের আতশবাজি নিষেধের আহ্বান জানিয়েছেন, যদিও কিছু নাগরিক ও পাইটো-ইন্ডাস্ট্রি বিরোধিতা করছে।",
+  "body_bn": [
+   "ডাক্তার ও পুলিশ জার্মানিতে ব্যক্তিগত নববর্ষের আতশবাজি নিষেধের জন্য দাবি তুলেছেন, সাম্প্রতিক সুইস রেফারেন্ডাম যেখানে ফায়ারক্র্যাকার নিষেধ করা হয়েছে, তা উল্লেখ করে।",
+   "DW অনুযায়ী, নিরাপত্তা ও জনস্বাস্থ্যের উদ্বেগের ভিত্তিতে এই আহ্বান করা হয়েছে, তবে জার্মানির কিছু নাগরিক ও পাইটোইন্ডাস্ট্রি সমিতি কোনো নিষেধের বিরোধে দৃঢ় অবস্থান নিয়েছে।",
+   "এই বিতর্ক ঐতিহ্য ও নিরাপত্তার মধ্যে পারস্পরিক মতবিরোধকে প্রকাশ করে, যখন নববর্ষের উৎসবের দিন নিকটবর্তী।"
+  ],
+  "image_prompt": "City skyline at night with fireworks, police badge and medical cross icons, indicating safety concerns, no faces or logos",
+  "category": "World",
+  "source": "DW",
+  "source_url": "https://www.dw.com/en/doctors-police-urge-ban-on-new-year-s-eve-fireworks-in-germany/a-80262401?maca=en-rss-en-all-1573-rdf",
+  "source_title": "Doctors, police urge ban on New Year's Eve fireworks in Germany",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/doctors-police-urge-ban-on-new-year-s-eve-fireworks-in-germany/a-80262401?maca=en-rss-en-all-1573-rdf",
+    "title": "Doctors, police urge ban on New Year's Eve fireworks in Germany"
+   }
+  ],
+  "published": "2026-12-19T16:54:00+00:00",
+  "added": "2026-12-19T17:46:34.327456+00:00",
+  "hidden": false
+ },
+ {
+  "id": "818aa074dfbb",
+  "headline": "Woman Appeals to Government and Home Minister to Return Missing Husband",
+  "summary": "A woman named Zulekha has urged authorities to return her husband after waiting 16 days for his phone call.",
+  "body": [
+   "A woman named Zulekha has made an appeal to the government and the Home Minister to safely return her husband, according to a report by Prothom Alo. She stated that 16 days have passed while she continues to wait for a single phone call from him.",
+   "Expressing her situation, Zulekha said her sole demand to the authorities is the return of her husband for the sake of their three children and herself. She emphasized that she is asking for nothing else from the administration."
+  ],
+  "headline_bn": "স্বামীকে ফিরে পেতে সরকার ও স্বরাষ্ট্রমন্ত্রীর কাছে স্ত্রীর আকুতি",
+  "summary_bn": "১৬ দিন ধরে স্বামীর একটি ফোনকলের অপেক্ষায় থাকা জুলেখা নামের এক নারী তাঁর স্বামীকে ফিরিয়ে দেওয়ার দাবি জানিয়েছেন।",
+  "body_bn": [
+   "প্রথম আলোর প্রতিবেদন অনুযায়ী, ১৬ দিন ধরে স্বামীর একটি ফোনকলের অপেক্ষায় দিন কাটাচ্ছেন জুলেখা নামের এক নারী। তিনি তাঁর স্বামীকে ফিরে পেতে সরকার এবং স্বরাষ্ট্রমন্ত্রীর কাছে সরাসরি দাবি জানিয়েছেন।",
+   "জুলেখা উল্লেখ করেন, তাঁর নিজের এবং তাঁদের তিন সন্তানের জন্য স্বামীকে ফিরিয়ে দেওয়াই প্রশাসনের কাছে তাঁর একমাত্র চাওয়া। তিনি জানান, এর বাইরে কর্তৃপক্ষের কাছে তাঁর আর কোনো দাবি নেই।"
+  ],
+  "image_prompt": "A lone telephone resting on a wooden table beside an open window with soft dramatic light casting long shadows in an empty room.",
+  "category": "Politics",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/district/eu472ylksg",
+  "source_title": "‘১৬ দিন হয়ে গেল, তাঁর একটা ফোনকলের অপেক্ষায় আছি’",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/district/eu472ylksg",
+    "title": "‘১৬ দিন হয়ে গেল, তাঁর একটা ফোনকলের অপেক্ষায় আছি’"
+   }
+  ],
+  "published": "2026-12-19T16:49:50+00:00",
+  "added": "2026-12-19T17:47:23.636928+00:00",
+  "hidden": false
+ },
+ {
+  "id": "5b07212f4aed",
+  "headline": "Sudan conflict shows no sign of peace as humanitarian crisis deepens",
+  "summary": "The war in Sudan remains far from a peace deal, with the humanitarian situation worsening as foreign actors back opposing sides, DW reports.",
+  "body": [
+   "According to DW, the war in Sudan shows no progress toward a peace agreement. The humanitarian situation continues to deteriorate, and foreign actors are extending their damaging involvement by supporting one side or the other in the conflict. The ongoing violence keeps the crisis the world’s largest humanitarian emergency."
+  ],
+  "headline_bn": "সুদানের সংঘাত শান্তি চুক্তি থেকে দূরে, মানবিক সংকট বাড়ছে",
+  "summary_bn": "DW রিপোর্টে, সুদানের যুদ্ধ এখনও শান্তি চুক্তি থেকে দূরে, মানবিক অবস্থা খারাপ হচ্ছে এবং বিদেশি পক্ষগুলো দুই পাশে সমর্থন দিচ্ছে।",
+  "body_bn": [
+   "DW অনুসারে, সুদানের যুদ্ধ এখনও কোনো শান্তি চুক্তির দিকে অগ্রসর হয়নি। মানবিক অবস্থা অবনতি হচ্ছে, এবং বিদেশি অভিনেতারা দুই পাশে সমর্থন দিয়ে ক্ষতিকর ভূমিকা বাড়িয়ে দিচ্ছেন। চলমান সংঘাত বিশ্বে সর্ববৃহৎ মানবিক সংকট বজায় রেখেছে।"
+  ],
+  "image_prompt": "illustration of war‑torn Sudan landscape with displaced families, aid trucks and foreign military equipment, no faces or logos",
+  "category": "World",
+  "source": "DW",
+  "source_url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-all-1573-rdf",
+  "source_title": "Sudan war still world's largest humanitarian crisis",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-all-1573-rdf",
+    "title": "Sudan war still world's largest humanitarian crisis"
+   }
+  ],
+  "published": "2026-12-19T16:49:00+00:00",
+  "added": "2026-12-19T17:47:30.417358+00:00",
+  "hidden": false
+ },
+ {
   "id": "3981b26ee23c",
   "headline": "Crime and Social Tensions Rise Despite Laws, Says Prothom Alo",
   "summary": "Prothom Alo notes that every state has its own penal code and police, yet crime, political conflict and intolerance are not abating.",
@@ -18370,251 +18611,6 @@
   ],
   "published": "2026-11-20T21:50:22+00:00",
   "added": "2026-11-21T00:29:48.786476+00:00",
-  "hidden": false
- },
- {
-  "id": "b9a3083bba60",
-  "headline": "Ukraine attacks Kerch Bridge amid rising Russia‑Europe tensions",
-  "summary": "Ukraine used domestically produced weapons and communications tech to strike the Kerch Bridge, while a Putin ally warned Europe is unnecessary.",
-  "body": [
-   "According to Al Jazeera English, Ukrainian forces carried out a strike on the Kerch Bridge that links the Russian mainland with Crimea. The attack was conducted with weapons and communications equipment that Ukraine says are produced domestically. The Kerch Bridge is a key supply route for Russian forces in Crimea.",
-   "The incident comes as tensions between Russia and European nations intensify. In a related statement, a close associate of President Vladimir Putin declared that “no one needs Europe,” underscoring the diplomatic strain surrounding the conflict."
-  ],
-  "headline_bn": "ইউক্রেনের কেরচ সেতু আক্রমণ, রাশিয়া-ইউরোপের উত্তেজনা বাড়ছে",
-  "summary_bn": "ইউক্রেন নিজস্ব অস্ত্র ও যোগাযোগ প্রযুক্তি ব্যবহার করে কেরচ সেতুতে আঘাত হানেছে, যখন পুতিনের মিত্র ইউরোপের প্রয়োজনীয়তা প্রশ্নবিদ্ধ করেছেন।",
-  "body_bn": [
-   "আল জাজিরা ইংলিশের মতে, ইউক্রেনীয় বাহিনী রাশিয়ার মূল ভূখণ্ড ও ক্রিমিয়াকে সংযুক্ত করা কেরচ সেতুতে আক্রমণ চালায়। আক্রমণটি দেশীয়ভাবে উৎপাদিত অস্ত্র ও যোগাযোগ সরঞ্জাম ব্যবহার করে করা হয়েছে। কেরচ সেতু ক্রিমিয়ায় রাশিয়ান সেনাবাহিনীর জন্য একটি গুরুত্বপূর্ণ সরবরাহ রুট।",
-   "এই ঘটনা রাশিয়া ও ইউরোপীয় দেশগুলোর মধ্যে বাড়তে থাকা উত্তেজনার প্রেক্ষাপটে ঘটেছে। পুতিনের ঘনিষ্ঠ সহযোগী এক বিবৃতিতে ইউরোপের প্রয়োজনীয়তা নেই বলে মন্তব্য করে, সংঘাতের কূটনৈতিক চাপ বাড়িয়ে তুলেছে।"
-  ],
-  "image_prompt": "illustration of a strategic bridge over water with smoke and missile silhouettes, abstract conflict scene",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/20/ukraine-strikes-kerch-bridge-as-putin-ally-declares-no-one-needs?traffic_source=rss",
-  "source_title": "Ukraine strikes Kerch Bridge as Putin ally declares ‘no one needs Europe’",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/20/ukraine-strikes-kerch-bridge-as-putin-ally-declares-no-one-needs?traffic_source=rss",
-    "title": "Ukraine strikes Kerch Bridge as Putin ally declares ‘no one needs Europe’"
-   }
-  ],
-  "published": "2026-11-20T18:37:35+00:00",
-  "added": "2026-11-20T18:54:35.735759+00:00",
-  "hidden": false,
-  "image": "data/img/b9a3083bba60.jpg"
- },
- {
-  "id": "7f86a885add3",
-  "headline": "Prothom Alo Highlights Moral Conduct as Path to Eternal Life",
-  "summary": "Prothom Alo says treating others well, avoiding harm, controlling anger and protecting rights are seen as worship that sustains believers beyond death.",
-  "body": [
-   "Prothom Alo reports that certain behaviours are described as a noble form of worship that can preserve a believer's existence after death.",
-   "The outlet lists treating people well, refraining from causing pain, controlling anger and defending others' rights as the key elements of this practice.",
-   "These actions are presented as interconnected duties that together constitute a threefold safeguard for the faithful, ensuring spiritual continuity beyond mortal life."
-  ],
-  "headline_bn": "প্রথম আলো তুলে ধরেছে নৈতিক আচরণকে চিরন্তন জীবনের পথ",
-  "summary_bn": "প্রথম আলো মতে, অন্যকে ভালোভাবে আচরণ, কষ্ট না দেওয়া, রাগ নিয়ন্ত্রণ এবং অধিকার রক্ষা করা হল এমন উপাসনা যা মৃত্যুর পর মুমিনকে বাঁচায়।",
-  "body_bn": [
-   "প্রথম আলো জানায় যে, কিছু নৈতিক কাজকে মহান উপাসনা হিসেবে বিবেচনা করা হয়, যা মুমিনের মৃত্যুর পরের অস্তিত্ব রক্ষা করতে পারে।",
-   "আলোচনায় উল্লেখ করা হয়েছে, মানুষকে ভালোভাবে আচরণ করা, কষ্ট না দেওয়া, রাগ নিয়ন্ত্রণ করা এবং অন্যের অধিকার রক্ষা করা এই উপাসনার মূল উপাদান।",
-   "এই চারটি কাজকে একত্রে তিনগুণ রক্ষা হিসেবে বর্ণনা করা হয়েছে, যা বিশ্বাসীর আত্মিক ধারাবাহিকতা নিশ্চিত করে।"
-  ],
-  "image_prompt": "Illustration of people helping each other, showing kindness, calmness, and protection of rights, symbolic of moral conduct",
-  "category": "Culture",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/religion/islam/6mb72k2pj6",
-  "source_title": "মৃত্যুর পরও যে ৩ গুণ মুমিনকে বাঁচিয়ে রাখে",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/religion/islam/6mb72k2pj6",
-    "title": "মৃত্যুর পরও যে ৩ গুণ মুমিনকে বাঁচিয়ে রাখে"
-   }
-  ],
-  "published": "2026-11-20T18:21:13+00:00",
-  "added": "2026-11-20T18:54:44.071460+00:00",
-  "hidden": false
- },
- {
-  "id": "f69e2ac0bf79",
-  "headline": "Football Journey Spans Six Continents, Ends in Tahiti",
-  "summary": "A player traveled from Brazil, crossing continents by plane without contracts, reaching Tahiti after playing on six continents.",
-  "body": [
-   "According to Prothom Alo, a footballer set out from Brazil and proceeded to travel from one nation to another, seeking to play the sport on each of the six inhabited continents. The journey involved boarding aircraft at times without any formal contract or club agreement, underscoring a spontaneous approach to the tour.",
-   "The expedition reached its conclusion in Tahiti, where the final match took place amid notable drama at the last stop, marking the end of the six‑continent football quest."
-  ],
-  "headline_bn": "ব্রাজিল থেকে তাহিতি: ছয় মহাদেশে ফুটবলের সফর শেষ",
-  "summary_bn": "একজন খেলোয়াড় চুক্তি ছাড়া বিমান ভ্রমণ করে ছয় মহাদেশে খেলে শেষ গন্তব্যে তাহিতিতে পৌঁছেছেন।",
-  "body_bn": [
-   "প্রথাম আলোর মতে, একটি ফুটবলার ব্রাজিল থেকে শুরু করে এক দেশ থেকে আরেক দেশে ভ্রমণ করেন, ছয়টি মহাদেশে ফুটবল খেলার লক্ষ্য নিয়ে। সফরের সময় কখনো চুক্তি ছাড়া বিমানে চড়া হয়, যা এই ট্যুরকে স্বতঃস্ফূর্ত করে তুলেছে।",
-   "শেষ গন্তব্যে তাহিতিতে পৌঁছে শেষ ম্যাচটি নাটকীয় পরিবেশে অনুষ্ঠিত হয়, যা ছয় মহাদেশের ফুটবলের যাত্রার সমাপ্তি চিহ্নিত করে।"
-  ],
-  "image_prompt": "illustration of a football traveling across continents on a plane, ending at a tropical island",
-  "category": "Sports",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/sports/football/4flcj6297v",
-  "source_title": "ব্রাজিল থেকে তাহিতি—ফুটবল খেললেন ছয় মহাদেশে, শেষ গন্তব্যে যত নাটক",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/sports/football/4flcj6297v",
-    "title": "ব্রাজিল থেকে তাহিতি—ফুটবল খেললেন ছয় মহাদেশে, শেষ গন্তব্যে যত নাটক"
-   }
-  ],
-  "published": "2026-11-20T18:01:00+00:00",
-  "added": "2026-11-20T18:54:53.326604+00:00",
-  "hidden": false
- },
- {
-  "id": "9850fda4b50d",
-  "headline": "Zohran Mamdani proposes closing Rikers Island by 2032, replacing it with four smaller facilities",
-  "summary": "According to Al Jazeera English, the plan aims to shut Rikers Island and substitute it with four smaller jails, lowering the inmate population.",
-  "body": [
-   "Al Jazeera English reported that New York City Council member Zohran Mamdani unveiled a proposal to close the Rikers Island jail complex by 2032. The initiative calls for the demolition of the existing facility and its replacement with four smaller jails located elsewhere in the city.",
-   "The stated goal of the plan is to reduce the overall number of people held in custody, reflecting a shift toward a more distributed correctional system."
-  ],
-  "headline_bn": "ঝোরা মমদানি ২০৩২ সালে রাইকার্স দ্বীপের জেল বন্ধের প্রস্তাব দিলেন, চারটি ছোট জেল দিয়ে প্রতিস্থাপন",
-  "summary_bn": "Al Jazeera English অনুযায়ী, পরিকল্পনায় রাইকার্স দ্বীপ বন্ধ করে চারটি ছোট জেল গড়ে তোলা এবং বন্দীর সংখ্যা কমানো লক্ষ্য।",
-  "body_bn": [
-   "Al Jazeera English জানিয়েছে যে নিউ ইয়র্ক সিটি কাউন্সিলের সদস্য ঝোরা মমদানি ২০৩২ সালের মধ্যে রাইকার্স দ্বীপের জেল কমপ্লেক্স বন্ধের প্রস্তাব উপস্থাপন করেছেন। এই উদ্যোগে বিদ্যমান সুবিধা ধ্বংস করে শহরের অন্যান্য স্থানে চারটি ছোট জেল গড়ে তোলার কথা বলা হয়েছে।",
-   "পরিকল্পনার মূল উদ্দেশ্য হল আটক থাকা মানুষের মোট সংখ্যা কমিয়ে একটি আরও বিচ্ছিন্ন সংশোধন ব্যবস্থা গড়ে তোলা।"
-  ],
-  "image_prompt": "Illustration of a prison complex with a map showing a large facility being replaced by several smaller buildings, symbolizing reform",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/20/mamdani-unveils-plan-to-close-new-yorks-rikers-island-by-2032?traffic_source=rss",
-  "source_title": "Zohran Mamdani unveils plan to close New York’s Rikers Island jail by 2032",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/20/mamdani-unveils-plan-to-close-new-yorks-rikers-island-by-2032?traffic_source=rss",
-    "title": "Zohran Mamdani unveils plan to close New York’s Rikers Island jail by 2032"
-   }
-  ],
-  "published": "2026-11-20T17:54:55+00:00",
-  "added": "2026-11-20T18:55:00.924445+00:00",
-  "hidden": false
- },
- {
-  "id": "16c3296f5565",
-  "headline": "COP31 in Antalya Faces Delays as Climate Science Attacks Rise",
-  "summary": "DW reports that attacks on climate science and disinformation are threatening to postpone key measures as COP31 concludes in Antalya.",
-  "body": [
-   "DW reports that at the UN climate summit COP31 in Antalya, attacks on climate science and the spread of disinformation are creating a risk of delaying essential measures. The conference is nearing its end, raising concerns about the impact on reaching an agreement.",
-   "As the talks draw to a close, the combination of scientific criticism and misinformation is seen as a hurdle that could affect the final outcomes of the negotiations."
-  ],
-  "headline_bn": "অ্যান্টালিয়ায় COP31-এ জলবায়ু বিজ্ঞান আক্রমণ ও ভুল তথ্যের ফলে পদক্ষেপে বিলম্বের ঝুঁকি",
-  "summary_bn": "DW অনুযায়ী, জলবায়ু বিজ্ঞান আক্রমণ ও ভুল তথ্য COP31 শেষের দিকে গুরুত্বপূর্ণ পদক্ষেপে বিলম্ব ঘটাতে পারে।",
-  "body_bn": [
-   "DW জানিয়েছে, তুরস্কের অ্যান্টালিয়ায় অনুষ্ঠিত COP31-এ জলবায়ু বিজ্ঞানকে লক্ষ্য করে আক্রমণ এবং ভুল তথ্যের প্রচার মূল পদক্ষেপগুলোর বাস্তবায়নে বিলম্বের সম্ভাবনা তৈরি করছে।",
-   "সংযুক্ত জাতিসংঘের জলবায়ু আলোচনাগুলি সমাপ্তির দিকে এগিয়ে যাওয়ায়, এই পরিস্থিতি চুক্তি অর্জনের প্রচেষ্টাকে কীভাবে প্রভাবিত করবে তা নিয়ে উদ্বেগ বাড়ছে।"
-  ],
-  "image_prompt": "Illustration of a climate conference hall with scientific charts and abstract misinformation symbols, no faces or logos",
-  "category": "World",
-  "source": "DW",
-  "source_url": "https://www.dw.com/en/at-cop31-conflict-over-climate-science-slows-action-on-global-warming/a-80004894?maca=en-rss-en-all-1573-rdf",
-  "source_title": "At COP31, conflict over climate science slows action on global warming",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/at-cop31-conflict-over-climate-science-slows-action-on-global-warming/a-80004894?maca=en-rss-en-all-1573-rdf",
-    "title": "At COP31, conflict over climate science slows action on global warming"
-   }
-  ],
-  "published": "2026-11-20T17:46:00+00:00",
-  "added": "2026-11-20T18:55:08.218547+00:00",
-  "hidden": false
- },
- {
-  "id": "907a25d3e693",
-  "headline": "Anthropic shares plunge as US tech sell‑off persists after mega IPO",
-  "summary": "US tech stocks fell as Anthropic’s post‑IPO share price dropped, dimming hopes that the large offering would revive a struggling AI sector.",
-  "body": [
-   "According to Al Jazeera English, US technology shares kept sliding as artificial‑intelligence startup Anthropic saw its stock tumble following a highly anticipated initial public offering. The decline added to a broader sell‑off across the sector.",
-   "The IPO had been viewed as a potential boost for an industry trying to regain momentum after recent setbacks. The sharp fall in Anthropic’s price indicates continued market caution about the sector’s recovery prospects."
-  ],
-  "headline_bn": "অ্যান্থ্রোপিকের শেয়ার পতন, মার্কিন টেক সেল‑অফ চলমান",
-  "summary_bn": "মার্কিন টেক শেয়ার হ্রাস পেয়েছে, অ্যান্থ্রোপিকের আইপিও পর শেয়ার দাম পড়ে, যা দুর্বল এআই শিল্পকে পুনরুজ্জীবিত করার আশা কমিয়েছে।",
-  "body_bn": [
-   "আল জাজিরা ইংলিশের রিপোর্ট অনুযায়ী, যুক্তরাষ্ট্রের প্রযুক্তি শেয়ারগুলো অব্যাহতভাবে হ্রাস পেয়েছে, যখন কৃত্রিম বুদ্ধিমত্তা স্টার্টআপ অ্যান্থ্রোপিকের প্রাথমিক পাবলিক অফারিংয়ের (আইপিও) পর শেয়ার দাম গড়িয়ে পড়ে। এই পতন পুরো সেক্টরের বিক্রয়কে তীব্র করে।",
-   "এই আইপিওকে শিল্পের পুনরুজ্জীবনের সম্ভাব্য উত্তেজনা হিসেবে দেখা হয়েছিল, যা সাম্প্রতিক সময়ে স্থবিরতা থেকে বেরিয়ে আসার চেষ্টা করছিল। শেয়ার মূল্যের তীব্র পতন বাজারের এই সেক্টরের পুনরুদ্ধার নিয়ে অবিশ্বাসকে প্রকাশ করে।"
-  ],
-  "image_prompt": "stock market chart with sharp decline, generic AI robot icon, US tech symbols, no faces, flags, logos, or text",
-  "category": "Technology",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/economy/2026/11/20/us-tech-sell-off-continues-as-anthropic-tumbles-after-mega-ipo?traffic_source=rss",
-  "source_title": "US tech sell-off continues as Anthropic tumbles after mega IPO",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/economy/2026/11/20/us-tech-sell-off-continues-as-anthropic-tumbles-after-mega-ipo?traffic_source=rss",
-    "title": "US tech sell-off continues as Anthropic tumbles after mega IPO"
-   }
-  ],
-  "published": "2026-11-20T17:44:18+00:00",
-  "added": "2026-11-20T18:55:16.585952+00:00",
-  "hidden": false
- },
- {
-  "id": "88252eac90ac",
-  "headline": "German youth protest for education, climate action and cost of living",
-  "summary": "Thousands of German youths marched demanding better education, climate policies and affordable living, saying they will continue protests until changes occur.",
-  "body": [
-   "Across multiple German cities, thousands of young people gathered in public squares and streets, demanding reforms in the school system, stronger measures to combat climate change and lower living costs.",
-   "The demonstrators said they are not being taken seriously by policymakers and pledged to continue protests until tangible changes are achieved, DW reported.",
-   "The scale of the demonstrations underscores growing frustration among German youth over perceived inaction on education, climate and cost of living. Participants called for immediate policy responses."
-  ],
-  "headline_bn": "জার্মানিতে শিক্ষার, জলবায়ু ও জীবনের খরচের জন্য তরুণদের প্রতিবাদ",
-  "summary_bn": "হাজার হাজার জার্মান তরুণ উন্নত শিক্ষা, জলবায়ু নীতি এবং সাশ্রয়ী জীবনের দাবিতে রাস্তায় নেমে আসেন, পরিবর্তন না হওয়া পর্যন্ত প্রতিবাদ চালিয়ে যাবেন।",
-  "body_bn": [
-   "বহু জার্মান শহরে, হাজার হাজার তরুণ জনসাধারণের চত্বরে ও রাস্তায় সমবেত হয়ে স্কুল ব্যবস্থা সংস্কার, জলবায়ু পরিবর্তনের মোকাবিলায় শক্তিশালী পদক্ষেপ এবং কম জীবনের খরচের দাবি জানায়।",
-   "প্রদর্শকরা বলছেন তারা নীতিনির্ধারকদের দ্বারা যথাযথভাবে শোনা হচ্ছে না এবং ডব্লিউএর রিপোর্ট অনুযায়ী স্পষ্ট পরিবর্তন না হওয়া পর্যন্ত প্রতিবাদ চালিয়ে যাওয়ার প্রতিশ্রুতি দিয়েছেন।",
-   "প্রতিবাদের বিশাল পরিসর শিক্ষার, জলবায়ু ও জীবনের খরচ সংক্রান্ত সমস্যায় জার্মান তরুণদের বাড়তে থাকা হতাশা প্রকাশ করে। অংশগ্রহণকারীরা তাৎক্ষণিক নীতি সমাধানের আহ্বান জানিয়েছেন।"
-  ],
-  "image_prompt": "A crowd of diverse youths holding protest signs for education, climate action and affordable living on a city street",
-  "category": "World",
-  "source": "DW",
-  "source_url": "https://www.dw.com/en/germany-news-kids-take-to-streets-over-school-climate-and-costs/live-79998529?maca=en-rss-en-all-1573-rdf",
-  "source_title": "Germany news: Kids take to streets over school, climate and costs",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/germany-news-kids-take-to-streets-over-school-climate-and-costs/live-79998529?maca=en-rss-en-all-1573-rdf",
-    "title": "Germany news: Kids take to streets over school, climate and costs"
-   }
-  ],
-  "published": "2026-11-20T17:43:00+00:00",
-  "added": "2026-11-20T18:55:26.688533+00:00",
-  "hidden": false
- },
- {
-  "id": "a07bde556e3c",
-  "headline": "Cincinnati Zoo’s Beloved Hippo Fiona Dies at Age Nine After Swallowing Knitted Hat",
-  "summary": "Fiona, the Cincinnati Zoo hippo who became an internet sensation, died at nine after ingesting a stray knitted hat, France 24 reports.",
-  "body": [
-   "Fiona, the hippo at Cincinnati Zoo, died at the age of nine after swallowing a knitted hat that fell into her enclosure, according to France 24. The incident occurred at the zoo in Cincinnati, United States, and the animal’s death has been confirmed by zoo officials.",
-   "Born prematurely and weighing just 13 kg, Fiona captured the attention of millions worldwide, becoming an internet sensation during her life. Her early vulnerability and later popularity made her a beloved figure among zoo visitors and online audiences alike."
-  ],
-  "headline_bn": "সিনসিনাটি চিড়িয়াখানার প্রিয় হিপো ফিওনা, গিলেছিল বুনো টুপি, ৯ বছর বয়সে মারা গেছেন",
-  "summary_bn": "ফ্রান্স ২৪ জানিয়েছে, ইন্টারনেটের জনপ্রিয় হিপো ফিওনা গিলেছিল একটি বুনো টুপি এবং ৯ বছর বয়সে মারা গেছেন।",
-  "body_bn": [
-   "সিনসিনাটি চিড়িয়াখানার হিপো ফিওনা গিলেছিল একটি বুনো টুপি, যা তার ঘরে পড়ে গিয়ে তার মৃত্যুর কারণ হয়, ফ্রান্স ২৪ রিপোর্ট করেছে। ঘটনাটি যুক্তরাষ্ট্রের সিনসিনাটি শহরের চিড়িয়াখানায় ঘটেছে এবং প্রাণীর মৃত্যু নিশ্চিত করা হয়েছে।",
-   "প্রিম্যাচারলি জন্ম নেওয়া এবং মাত্র ১৩ কেজি ওজনের ফিওনা তার জীবনে লক্ষ লক্ষ মানুষের মন জয় করেছে, অনলাইনে তার জনপ্রিয়তা বাড়িয়ে তুলেছে। তার শৈশবের দুর্বলতা এবং পরবর্তী জনপ্রিয়তা তাকে দর্শক ও অনলাইন দর্শকদের প্রিয় করে তুলেছে।"
-  ],
-  "image_prompt": "illustration of a hippo in a zoo enclosure with a knitted hat nearby",
-  "category": "World",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/video/20261120-%F0%9F%A6%9B-usa-fiona-cincinnati-zoo-s-famous-hippo-has-died",
-  "source_title": "🦛 USA: Fiona, Cincinnati Zoo’s famous hippo, has died",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/video/20261120-%F0%9F%A6%9B-usa-fiona-cincinnati-zoo-s-famous-hippo-has-died",
-    "title": "🦛 USA: Fiona, Cincinnati Zoo’s famous hippo, has died"
-   }
-  ],
-  "published": "2026-11-20T17:35:32+00:00",
-  "added": "2026-11-20T18:55:35.127337+00:00",
   "hidden": false
  }
 ]
