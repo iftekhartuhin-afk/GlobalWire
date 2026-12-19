@@ -1,5 +1,256 @@
 [
  {
+  "id": "f98b98a2c593",
+  "headline": "UN Security Council to Meet Monday to Appoint Interim Leader",
+  "summary": "Members of the UN Security Council will convene on Monday to formalise the selection of a caretaker leader for the organization.",
+  "body": [
+   "The United Nations is preparing to install a caretaker leader as its top official steps down. According to Al Jazeera English, members of the UN Security Council are scheduled to meet on Monday to formalise their choice for the interim head. The meeting will determine who will assume the temporary responsibilities while a permanent successor is selected. The decision follows the organization's protocol for ensuring continuity of leadership during transition periods. The council's deliberations are expected to be brief, focusing solely on the procedural aspects of the appointment."
+  ],
+  "headline_bn": "ইউএন সিকিউরিটি কাউন্সিল সোমবার অস্থায়ী নেতার নির্বাচন চূড়ান্ত করবে",
+  "summary_bn": "সদস্যরা সোমবার একত্রিত হয়ে অস্থায়ী নেতার নির্বাচন চূড়ান্ত করবে, যা সংস্থার নেতৃত্বের ধারাবাহিকতা নিশ্চিত করবে।",
+  "body_bn": [
+   "জাতিসংঘ তার শীর্ষ কর্মকর্তা পদত্যাগের পর অস্থায়ী নেতার নিয়োগের প্রস্তুতি নিচ্ছে। আল জাজিরা ইংরেজি অনুযায়ী, ইউএন সিকিউরিটি কাউন্সিলের সদস্যরা সোমবার একত্রিত হয়ে অস্থায়ী প্রধানের নির্বাচন চূড়ান্ত করবে। এই বৈঠকে অস্থায়ী দায়িত্ব গ্রহণের জন্য কে নির্বাচিত হবে তা নির্ধারিত হবে, যখন স্থায়ী উত্তরাধিকারী নির্বাচন হবে। সিদ্ধান্তটি সংস্থার নেতৃত্বের ধারাবাহিকতা নিশ্চিত করার প্রোটোকল অনুসরণ করে। কাউন্সিলের আলোচনা সংক্ষিপ্ত হওয়ার প্রত্যাশা করা হচ্ছে, যা নিয়োগের প্রক্রিয়াগত দিকগুলোর ওপর কেন্দ্রীভূত হবে।"
+  ],
+  "image_prompt": "Illustration of a conference table with empty chairs and a UN emblem silhouette, symbolizing a diplomatic meeting",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
+  "source_title": "UN set for caretaker leader: Here’s what we know",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
+    "title": "UN set for caretaker leader: Here’s what we know"
+   }
+  ],
+  "published": "2026-12-19T23:11:19+00:00",
+  "added": "2026-12-19T23:38:15.005810+00:00",
+  "hidden": false,
+  "image": "data/img/f98b98a2c593.jpg"
+ },
+ {
+  "id": "400c5bc88330",
+  "headline": "NPR Highlights AP Correspondent's Rare On-Ground Reporting from Sudan's Darfur",
+  "summary": "NPR’s Felix Contreras discusses Sam Mednick’s recent on‑site coverage of Darfur’s civil war.",
+  "body": [
+   "NPR World reported that Felix Contreras interviewed AP correspondent Sam Mednick about her recent reporting from Sudan’s Darfur region, where a civil war continues.",
+   "The discussion highlighted the rarity of on‑the‑ground journalism in the area, underscoring the challenges faced by reporters covering the conflict."
+  ],
+  "headline_bn": "NPR তুলে ধরেছে AP প্রতিবেদকের দুরফুরের বিরল মাঠের রিপোর্টিং",
+  "summary_bn": "NPR-র ফিলিক্স কন্ট্রেরাস সাম মেডনিকের দুরফুরের সাম্প্রতিক যুদ্ধ কভারেজ নিয়ে আলোচনা করেছেন।",
+  "body_bn": [
+   "NPR ওয়ার্ল্ড জানিয়েছে যে ফিলিক্স কন্ট্রেরাস এপি correspondent সাম মেডনিকের সঙ্গে তার দুরফুর, সুদান অঞ্চলে সাম্প্রতিক রিপোর্টিং নিয়ে কথা বলেছেন, যেখানে গৃহযুদ্ধ চলছে।",
+   "আলোচনায় উল্লেখ করা হয়েছে যে এই অঞ্চলে মাঠে সাংবাদিকতা করা অত্যন্ত বিরল, যা সংঘাত কভারেজে সাংবাদিকদের মুখোমুখি চ্যালেঞ্জগুলোকে তুলে ধরে।"
+  ],
+  "image_prompt": "illustration of a journalist with notebook and camera in a desert landscape, representing conflict reporting",
+  "category": "World",
+  "source": "NPR World",
+  "source_url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
+  "source_title": "Rare reporting from inside Sudan's Darfur region amid civil war",
+  "sources": [
+   {
+    "name": "NPR World",
+    "url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
+    "title": "Rare reporting from inside Sudan's Darfur region amid civil war"
+   }
+  ],
+  "published": "2026-12-19T22:27:10+00:00",
+  "added": "2026-12-19T23:38:23.022203+00:00",
+  "hidden": false
+ },
+ {
+  "id": "abcfbfc47b84",
+  "headline": "Arsenal and Manchester United set for Premier League clash as United face relegation doubts",
+  "summary": "Al Jazeera English notes United could sit bottom at Christmas, but Arsenal's manager says they will avoid relegation.",
+  "body": [
+   "Al Jazeera English reports that Arsenal will meet Manchester United in an upcoming Premier League match, with line‑ups and predictions discussed ahead of the game. The coverage highlights the significance of the fixture for both clubs as they prepare for the encounter.",
+   "The outlet adds that Manchester United could find themselves at the bottom of the EPL table by Christmas, yet Arsenal’s manager has stated that his rivals will not be relegated, underscoring confidence despite the league position."
+  ],
+  "headline_bn": "আর্সেনাল ও ম্যানচেস্টার ইউনাইটেডের প্রিমিয়ার লিগ মুখোমুখি, ইউনাইটেডের অবনতি সন্দেহ",
+  "summary_bn": "Al Jazeera English জানায় ইউনাইটেড ক্রিসমাসে টেবিলের নিচে থাকতে পারে, তবে আর্সেনালের ম্যানেজার বলছেন তারা অবনতি থেকে রক্ষা পাবে।",
+  "body_bn": [
+   "Al Jazeera English জানিয়েছে যে আর্সেনাল ও ম্যানচেস্টার ইউনাইটেড শীঘ্রই প্রিমিয়ার লিগে মুখোমুখি হবে, যেখানে দলীয় গঠন ও পূর্বাভাস নিয়ে আলোচনা হয়েছে। এই ম্যাচটি উভয় ক্লাবের জন্য গুরুত্বপূর্ণ বলে তুলে ধরা হয়েছে।",
+   "সংবাদ সূত্রে উল্লেখ করা হয়েছে যে ম্যানচেস্টার ইউনাইটেড ক্রিসমাসে টেবিলের নিচে থাকতে পারে, তবুও আর্সেনালের ম্যানেজার বলেছেন যে তার প্রতিদ্বন্দ্বীরা অবনতি থেকে রক্ষা পাবে, যা তাদের আত্মবিশ্বাস প্রকাশ করে।"
+  ],
+  "image_prompt": "illustration of a football stadium with two teams' kits on the field, generic crowd, no faces, logos",
+  "category": "Sports",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+  "source_title": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+    "title": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups"
+   }
+  ],
+  "published": "2026-12-19T22:11:36+00:00",
+  "added": "2026-12-19T23:38:30.069319+00:00",
+  "hidden": false
+ },
+ {
+  "id": "edd9c559bac1",
+  "headline": "Bangladeshi security forces kill five, injure 61 during pro‑Hasina protests",
+  "summary": "Security forces killed five and wounded 61 supporters of former leader Sheikh Hasina, Al Jazeera English reports.",
+  "body": [
+   "Bangladeshi security forces confronted a pro‑Sheikh Hasina demonstration, a gathering of supporters of the ousted former prime minister, leading to a violent clash in the country.",
+   "Al Jazeera English reported that the confrontation resulted in five deaths and 61 injuries among the protesters. In total, the death toll reached five, while sixty‑one individuals were wounded.",
+   "The casualty figures were conveyed by the news outlet as part of its coverage of the clash. No further details were released regarding the circumstances of the deaths."
+  ],
+  "headline_bn": "বাংলাদেশি নিরাপত্তা বাহিনী প্রো‑হাসিনা প্রতিবাদে পাঁচজনের মৃত্যু, ৬১ জনের আঘাত",
+  "summary_bn": "আল জাজিরা ইংলিশের মতে, নিরাপত্তা বাহিনী শীখ হাসিনার সমর্থকদের মধ্যে পাঁচজনকে হত্যা করে এবং ৬১জনকে আঘাত করে।",
+  "body_bn": [
+   "বাংলাদেশি নিরাপত্তা বাহিনী শীখ হাসিনার সমর্থকদের একটি প্রতিবাদে হস্তক্ষেপ করে, যা দেশ থেকে বহিষ্কৃত প্রাক্তন প্রধানমন্ত্রীকে সমর্থনকারী একটি সমাবেশ ছিল, ফলে সহিংস সংঘর্ষে রূপ নেয়।",
+   "আল জাজিরা ইংলিশের মতে, এই সংঘর্ষে পাঁচজনের মৃত্যু এবং ৬১জনের আঘাত হয়। মোট মৃত্যুর সংখ্যা পাঁচ, আর ষাট‑একজন আহত।",
+   "খবরদাতার মতে, এই তথ্যগুলো প্রতিবাদের সময়ের কভারেজের অংশ হিসেবে প্রকাশিত হয়েছে। মৃত্যুর কারণ সম্পর্কে অতিরিক্ত কোনো তথ্য প্রকাশ করা হয়নি।"
+  ],
+  "image_prompt": "A generic illustration of a protest crowd facing security forces with barriers and smoke, no identifiable people or symbols",
+  "category": "Politics",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+  "source_title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+    "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests"
+   }
+  ],
+  "published": "2026-12-19T22:00:39+00:00",
+  "added": "2026-12-19T23:38:39.912773+00:00",
+  "hidden": false
+ },
+ {
+  "id": "cd4735b93542",
+  "headline": "Chile halts Anglo American's Los Bronces copper mine for ten days after contamination",
+  "summary": "Chile suspended the Los Bronces copper mine for ten days after a spill polluted a river near Santiago, triggering charges and a criminal probe.",
+  "body": [
+   "Chile's environmental authority has ordered a ten‑day suspension of operations at Anglo American's Los Bronces copper mine after a spill polluted a river near the capital, Santiago.",
+   "The contamination triggered regulatory charges and opened a criminal investigation, reflecting the government's enforcement of environmental standards against mining-related pollution.",
+   "The temporary halt aims to allow authorities to assess the environmental impact and ensure compliance before the mine resumes production.",
+   "Anglo American faces scrutiny as the incident highlights the potential risks of copper extraction to water resources in Chile."
+  ],
+  "headline_bn": "চিলি থামিয়েছে অ্যানগো আমেরিকানের লস ব্রঙ্কেস তামা খনি দশ দিনের জন্য, দূষণ ঘটার পর",
+  "summary_bn": "চিলি লস ব্রঙ্কেস তামা খনি দশ দিনের জন্য বন্ধ করেছে, সান্তিয়াগোর কাছের নদীতে ছড়িয়ে পড়া দূষণের পর, যা নিয়ে আরোপিত হয়েছে অভিযোগ ও ফৌজদারি তদন্ত।",
+  "body_bn": [
+   "চিলির পরিবেশ সংস্থা অ্যানগো আমেরিকানের লস ব্রঙ্কেস তামা খনিতে দশ দিনের কার্যক্রম বন্ধের আদেশ দিয়েছে, সান্তিয়াগো শহরের নিকটবর্তী নদীতে দূষণ ঘটার পর।",
+   "এই দূষণজনিত ঘটনা নিয়ন্ত্রক অভিযোগের দিকে নিয়ে গিয়েছে এবং একটি ফৌজদারি তদন্ত শুরু হয়েছে, যা খনির পরিবেশগত মানদণ্ডের লঙ্ঘন নির্দেশ করে।",
+   "অস্থায়ী বন্ধের উদ্দেশ্য হল কর্তৃপক্ষকে পরিবেশগত প্রভাব মূল্যায়ন করার এবং খনি পুনরায় চালু হওয়ার আগে মানদণ্ড মেনে চলা নিশ্চিত করার সুযোগ প্রদান করা।",
+   "অ্যানগো আমেরিকান এই ঘটনার মাধ্যমে তামা উত্তোলনের সময় জলের সম্পদে সম্ভাব্য ঝুঁকি সম্পর্কে বাড়তি নজরদারির মুখে পড়েছে।"
+  ],
+  "image_prompt": "illustration of a copper mine with polluted river water, industrial site, environmental signs, no people",
+  "category": "Environment",
+  "source": "DW",
+  "source_url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
+  "source_title": "Chile suspends Anglo American copper mine after pollution spill",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
+    "title": "Chile suspends Anglo American copper mine after pollution spill"
+   }
+  ],
+  "published": "2026-12-19T21:30:00+00:00",
+  "added": "2026-12-19T23:39:26.456417+00:00",
+  "hidden": false
+ },
+ {
+  "id": "6dbb46a53589",
+  "headline": "Nigeria suffers second national grid collapse in 48 hours, widespread blackout",
+  "summary": "A second grid failure within two days has plunged much of Nigeria into darkness, while Sudan faces a deepening food crisis and thousands of nomadic Arabs arrive from Niger.",
+  "body": [
+   "France 24 reported that Nigeria experienced a second national grid collapse within 48 hours, leaving much of the country without power tonight.",
+   "The outlet added that war and drought are pushing Sudan deeper into a food crisis, putting millions at risk of famine.",
+   "France 24 also noted that thousands of nomadic Arabs forced to flee Niger are now arriving in Nigeria."
+  ],
+  "headline_bn": "নাইজেরিয়া দু'দিনে দ্বিতীয়বার জাতীয় গ্রিড ধসে, ব্যাপক বিদ্যুৎ বিচ্ছিন্নতা",
+  "summary_bn": "দুই দিনের মধ্যে দ্বিতীয় গ্রিড ব্যর্থতা নাইজেরিয়াকে অন্ধকারে ফেলেছে, সুদান খাদ্য সংকটে ডুবে এবং নাইজার থেকে হাজারো আরব শরণার্থী দেশে প্রবেশ করেছে।",
+  "body_bn": [
+   "ফ্রান্স ২৪ জানিয়েছে, নাইজেরিয়ায় আজ রাতের সংস্করণে দ্বিতীয় জাতীয় গ্রিড ধসে, মাত্র ৪৮ ঘণ্টার মধ্যে আবার অন্ধকারে ফেলা হয়েছে, ফলে দেশের অধিকাংশ অংশ বিদ্যুৎহীন অবস্থায় রয়েছে।",
+   "ফ্রান্স ২৪ অনুসারে, যুদ্ধ ও খরার কারণে সুদানে খাদ্য সংকট গভীরতর হয়ে মিলিয়ন মানুষকে দুর্ভিক্ষের ঝুঁকিতে ফেলেছে।",
+   "ফ্রান্স ২৪ রিপোর্টে উল্লেখ করা হয়েছে, নাইজার থেকে পালিয়ে আসা হাজারো আরব যাযাবর সম্প্রতি নাইজেরিয়ায় পৌঁছেছে।"
+  ],
+  "image_prompt": "illustration of a dark city skyline with no lights, power lines, and distant silhouettes of people carrying belongings, generic scene of electricity outage",
+  "category": "World",
+  "source": "France 24",
+  "source_url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
+  "source_title": "Nigeria faces widespread electricity outage",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
+    "title": "Nigeria faces widespread electricity outage"
+   }
+  ],
+  "published": "2026-12-19T21:17:44+00:00",
+  "added": "2026-12-19T23:39:33.639897+00:00",
+  "hidden": false
+ },
+ {
+  "id": "b5963100d97b",
+  "headline": "Three Survivors Rescued After US Strike on Pacific Vessel",
+  "summary": "Al Jazeera English reports that three people were rescued following a US military strike on a boat suspected of drug trafficking in Pacific waters.",
+  "body": [
+   "According to Al Jazeera English, three individuals were rescued after the United States military carried out a strike on a vessel in Pacific waters. The boat had been identified by authorities as being allegedly linked to drug trafficking.",
+   "Rescue personnel retrieved the three survivors from the damaged vessel and ensured their safety. The incident underscores the ongoing efforts by U.S. forces to target maritime drug trafficking operations in the region.",
+   "Al Jazeera English did not provide additional information about the identities of the survivors or the exact location of the strike."
+  ],
+  "headline_bn": "প্যাসিফিকের নৌকায় মার্কিন হামলার পর তিনজন বেঁচে গেছেন",
+  "summary_bn": "আল জাজিরা ইংলিশের মতে, ড্রাগ ট্রাফিকিং সন্দেহে মার্কিন সামরিকের আক্রমণের পর তিনজনকে উদ্ধার করা হয়েছে।",
+  "body_bn": [
+   "আল জাজিরা ইংলিশের মতে, প্যাসিফিকের জলে মার্কিন সামরিকের একটি আক্রমণের পর তিনজন ব্যক্তি উদ্ধার করা হয়েছে। সংশ্লিষ্ট নৌকাটি কর্তৃপক্ষের মতে ড্রাগ ট্রাফিকিংয়ের সঙ্গে যুক্ত বলে সন্দেহ করা হয়।",
+   "উদ্ধার কর্মীরা ক্ষতিগ্রস্ত নৌকা থেকে তিনজন বেঁচে থাকা ব্যক্তিকে উদ্ধার করে নিরাপদে নিয়ে গেছেন। এই ঘটনা অঞ্চলে সামুদ্রিক মাদক পাচার বিরোধী চলমান প্রচেষ্টাকে তুলে ধরে।",
+   "আল জাজিরা ইংলিশ অতিরিক্ত কোনো তথ্য প্রকাশ করেনি, যেমন বেঁচে থাকা ব্যক্তিদের পরিচয় বা আক্রমণের সঠিক স্থান।"
+  ],
+  "image_prompt": "A rescue boat pulling survivors from a damaged vessel in open Pacific waters, generic illustration, no faces or logos",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+  "source_title": "Three survivors rescued after US boat strike in Pacific",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+    "title": "Three survivors rescued after US boat strike in Pacific"
+   }
+  ],
+  "published": "2026-12-19T21:10:29+00:00",
+  "added": "2026-12-19T23:39:42.143491+00:00",
+  "hidden": false
+ },
+ {
+  "id": "1dc4d457724d",
+  "headline": "Cuban President Warns of ‘Hell on Earth’ If Attacked Amid US Tensions",
+  "summary": "President Miguel Diaz‑Canel said Cuba does not seek war with the United States but will defend itself, warning of catastrophic consequences if attacked.",
+  "body": [
+   "Cuban President Miguel Diaz‑Canel told reporters that Havana is not looking for a military confrontation with the United States. He emphasized that Cuba’s policy remains focused on peace and diplomatic engagement.",
+   "However, he warned that any attack on Cuba would unleash what he described as ‘hell on earth,’ underscoring the island’s readiness to defend itself against aggression. The remarks come as diplomatic tensions between the two countries have risen in recent weeks.",
+   "The president’s stark warning highlights the escalating strain in US‑Cuba relations, which have recently intensified over policy disputes and diplomatic friction."
+  ],
+  "headline_bn": "কিউবার প্রেসিডেন্ট আক্রমণ হলে ‘পৃথিবীর নরক’ হবে বলে সতর্ক",
+  "summary_bn": "মিগুয়েল দিয়াজ‑ক্যানেল বলেছেন কিউবা যুক্তরাষ্ট্রের সঙ্গে যুদ্ধ চাইছে না, তবে আক্রমণ হলে ধ্বংসাত্মক পরিণতি হবে।",
+  "body_bn": [
+   "কিউবার প্রেসিডেন্ট মিগুয়েল দিয়াজ‑ক্যানেল জানিয়েছেন হাভানা যুক্তরাষ্ট্রের সঙ্গে সামরিক সংঘর্ষ চাইছে না। তিনি জোর দিয়ে বলেছেন কিউবার নীতি শান্তি ও কূটনৈতিক সম্পৃক্ততার দিকে মনোযোগী।",
+   "তবে তিনি সতর্ক করেছেন যে কিউবার ওপর কোনো আক্রমণ ঘটলে তিনি ‘পৃথিবীর নরক’ উন্মোচন হবে বলে বর্ণনা করেছেন, যা দেশের আত্মরক্ষার প্রস্তুতি তুলে ধরে। এই মন্তব্যগুলি সাম্প্রতিক সপ্তাহে দুই দেশের মধ্যে বাড়তি উত্তেজনার পরিপ্রেক্ষিতে এসেছে।",
+   "প্রেসিডেন্টের এই সতর্কতা যুক্তরাষ্ট্র‑কিউবা সম্পর্কের বাড়ন্ত টানাপোড়েনকে প্রকাশ করে, যা নীতিগত বিরোধ ও কূটনৈতিক ঘর্ষণ বাড়ার ফলে উদ্ভূত হয়েছে।"
+  ],
+  "image_prompt": "illustration of stormy sky over a map of Cuba and the United States, symbolizing rising tension",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+  "source_title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+    "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise"
+   }
+  ],
+  "published": "2026-12-19T20:56:48+00:00",
+  "added": "2026-12-19T23:39:49.997889+00:00",
+  "hidden": false
+ },
+ {
   "id": "3946919c35a4",
   "headline": "Houthis claim attacks on Saudi power stations, call for port evacuations",
   "summary": "Houthi-run media says they hit Saudi power facilities and urges port evacuations, accusing Saudi Arabia of deadly strikes on Yemen's capital amid escalating fighting.",
@@ -18354,255 +18605,5 @@
   "published": "2026-11-21T14:58:00+00:00",
   "added": "2026-11-21T15:46:05.781153+00:00",
   "hidden": false
- },
- {
-  "id": "ecdeb85fd175",
-  "headline": "Emergency responders in Ukraine struck by second attack after initial Russian strike",
-  "summary": "Video released by Al Jazeera English shows Ukrainian emergency crews arriving at a Russian strike site and then being hit by a follow‑up strike.",
-  "body": [
-   "A video released by Al Jazeera English shows emergency personnel moving toward the aftermath of a Russian attack in Ukraine. The footage captures the responders as they approach the damaged area, preparing to assist victims and assess the damage.",
-   "Before they can complete their work, a second explosion occurs, striking the responders themselves. The double‑tap strike, in which a follow‑up attack targets those arriving at the initial scene, is evident in the recording. The incident highlights the dangers faced by rescue teams operating in conflict zones."
-  ],
-  "headline_bn": "ইউক্রেনে জরুরি কর্মীরা রাশিয়ান আক্রমণের পর দ্বিতীয় হামলায় আক্রান্ত",
-  "summary_bn": "আল জাজিরা ইংরেজি প্রকাশিত ভিডিওতে দেখা যায় ইউক্রেনীয় জরুরি দল প্রথম রাশিয়ান আক্রমণের পর আবার একটি আক্রমণে আঘাতপ্রাপ্ত হয়েছে।",
-  "body_bn": [
-   "আল জাজিরা ইংরেজি প্রকাশিত একটি ভিডিওতে ইউক্রেনে রাশিয়ান আক্রমণের পর জরুরি কর্মীরা ধ্বংসাবশেষের দিকে অগ্রসর হচ্ছেন দেখা যায়। ভিডিওতে তারা ক্ষতিগ্রস্ত এলাকায় পৌঁছে সাহায্য ও ক্ষতি নির্ণয়ের প্রস্তুতি নিচ্ছেন।",
-   "তারা কাজ শেষ করার আগে আরেকটি বিস্ফোরণ ঘটে, যা জরুরি কর্মীদের লক্ষ্যবস্তু করে। এই দ্বিগুণ আক্রমণ, যেখানে প্রাথমিক আক্রমণের পর পুনরায় আক্রমণ করে উপস্থিত সাহায্যকারী দলকে লক্ষ্য করা হয়, ভিডিওতে স্পষ্ট দেখা যায়। ঘটনাটি সংঘর্ষপূর্ণ অঞ্চলে উদ্ধারকর্মীর মুখোমুখি ঝুঁকি তুলে ধরে।"
-  ],
-  "image_prompt": "illustration of emergency responders in a war zone with smoke and explosions, no faces or logos",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/21/emergency-crews-in-ukraine-hit-by-a-double-tap-strike?traffic_source=rss",
-  "source_title": "Emergency crews in Ukraine hit by a double-tap strike",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/21/emergency-crews-in-ukraine-hit-by-a-double-tap-strike?traffic_source=rss",
-    "title": "Emergency crews in Ukraine hit by a double-tap strike"
-   }
-  ],
-  "published": "2026-11-21T07:12:03+00:00",
-  "added": "2026-11-21T07:32:58.810034+00:00",
-  "hidden": false
- },
- {
-  "id": "6cf08d352f88",
-  "headline": "Jen Sen Huang Seizes Assets Worth 6 Lakh Crore, Equal to Two-Thirds of Bangladesh Budget",
-  "summary": "According to Prothom Alo, the seizure amounts to roughly two-thirds of Bangladesh’s national budget.",
-  "body": [
-   "Jen Sen Huang seized assets valued at six lakh crore following a scandal, according to a report by Prothom Alo. The amount seized is described as a massive sum in the context of the country’s finances.",
-   "Prothom Alo notes that the seized assets are comparable to about two‑thirds of Bangladesh’s overall budget, highlighting the scale of the loss relative to national fiscal resources."
-  ],
-  "headline_bn": "জেন সেন হুয়াং ৬ লাখ কোটি টাকার সম্পদ খোঁয়ালেন, যা বাংলাদেশের বাজেটের দুই-তৃতীয়াংশের সমান",
-  "summary_bn": "প্রথম আলো অনুযায়ী, এই সম্পদ খোঁয়ালার পরিমাণ বাংলাদেশী বাজেটের প্রায় দুই-তৃতীয়াংশের সমান।",
-  "body_bn": [
-   "কেলেঙ্কারির পর জেন সেন হুয়াং ৬ লাখ কোটি টাকার সম্পদ খোঁয়ালেন, প্রথম আলোর প্রতিবেদনে উল্লেখ করা হয়েছে। এই পরিমাণটি দেশের আর্থিক প্রেক্ষাপটে বিশাল বলে বিবেচিত হয়।",
-   "প্রথম আলোর তথ্য অনুযায়ী, খোঁয়ানো সম্পদটি বাংলাদেশ সরকারের মোট বাজেটের প্রায় দুই-তৃতীয়াংশের সমান, যা জাতীয় আর্থিক সম্পদের তুলনায় বড় ক্ষতি নির্দেশ করে।"
-  ],
-  "image_prompt": "illustration of large stacks of money and financial documents, abstract scene, no faces, flags or logos",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/business/world-business/0oqw2tpd2z",
-  "source_title": "কেলেঙ্কারির পর জেনসেন হুয়াং ৬ লাখ কোটি টাকার সম্পদ খোয়ালেন",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/business/world-business/0oqw2tpd2z",
-    "title": "কেলেঙ্কারির পর জেনসেন হুয়াং ৬ লাখ কোটি টাকার সম্পদ খোয়ালেন"
-   }
-  ],
-  "published": "2026-11-21T07:11:20+00:00",
-  "added": "2026-11-21T07:33:06.158281+00:00",
-  "hidden": false
- },
- {
-  "id": "1f858df13808",
-  "headline": "Man convicted of arson in 2025 Los Angeles Palisades wildfire",
-  "summary": "A 30‑year‑old was found guilty of starting the 2025 Palisades fire, one of Los Angeles’s deadliest wildfires, after a retrial, DW reports.",
-  "body": [
-   "A 30‑year‑old man has been convicted of arson for the deadly 2025 Palisades fire in Los Angeles, an incident that ranks among the most destructive wildfires in the city’s history.",
-   "The conviction was handed down after the case was retried, according to DW.",
-   "The Palisades fire caused multiple fatalities and extensive damage, underscoring the severity of arson‑related incidents in urban wildland zones.",
-   "The outcome reflects the judicial system’s response to arson cases involving large‑scale wildfires.",
-   "The fire remains one of the deadliest incidents in Los Angeles’ recent history."
-  ],
-  "headline_bn": "লস এঞ্জেলেসের ২০২৫ প্যালিসেডস অগ্নিকাণ্ডে দাহক অপরাধে দোষী সাব্যস্ত",
-  "summary_bn": "DW অনুযায়ী, ৩০‑বছরের এক ব্যক্তি ২০২৫ প্যালিসেডস অগ্নিকাণ্ডের দাহক অপরাধে দোষী সাব্যস্ত, যা লস এঞ্জেলেসের সবচেয়ে ধ্বংসাত্মক অগ্নিকাণ্ডের মধ্যে একটি।",
-  "body_bn": [
-   "৩০‑বছরের এক ব্যক্তি লস এঞ্জেলেসে ২০২৫ প্যালিসেডস অগ্নিকাণ্ডের দাহক অপরাধে দোষী সাব্যস্ত হয়েছেন, যা শহরের ইতিহাসের অন্যতম ধ্বংসাত্মক অগ্নিকাণ্ড হিসেবে বিবেচিত।",
-   "এই দোষী সাব্যস্তি ঘটেছে মামলাটি পুনঃবিচার হওয়ার পর, DW জানিয়েছে।",
-   "প্যালিসেডস অগ্নিকাণ্ডে বহু প্রাণহানি ও ব্যাপক ক্ষতি হয়েছে, যা নগর ও বনাঞ্চল সংযুক্ত এলাকায় দাহক অপরাধের গুরুতর প্রভাবকে তুলে ধরে।",
-   "এই রায় বড় আকারের অগ্নিকাণ্ডে দাহক অপরাধের মোকাবেলায় বিচারিক ব্যবস্থার প্রতিক্রিয়া প্রকাশ করে।",
-   "অগ্নিকাণ্ডটি লস এঞ্জেলেসের সাম্প্রতিক ইতিহাসে সবচেয়ে প্রাণঘাতী ঘটনার একটি হিসেবে রয়ে গেছে।"
-  ],
-  "image_prompt": "illustration of a forest fire with thick smoke and flames, Los Angeles skyline in background, no people, logos or text",
-  "category": "World",
-  "source": "DW",
-  "source_url": "https://www.dw.com/en/man-convicted-of-arson-over-deadly-2025-palisades-fire-in-los-angeles/a-80007933?maca=en-rss-en-all-1573-rdf",
-  "source_title": "Man convicted of arson over deadly 2025 Palisades fire in Los Angeles",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/man-convicted-of-arson-over-deadly-2025-palisades-fire-in-los-angeles/a-80007933?maca=en-rss-en-all-1573-rdf",
-    "title": "Man convicted of arson over deadly 2025 Palisades fire in Los Angeles"
-   }
-  ],
-  "published": "2026-11-21T07:10:00+00:00",
-  "added": "2026-11-21T07:33:17.474483+00:00",
-  "hidden": false
- },
- {
-  "id": "25e287884892",
-  "headline": "Three US citizens among four convicted in Honduras sex‑trafficking case",
-  "summary": "According to Al Jazeera English, four people, including three US citizens, were convicted in Honduras for recruiting women into a sex‑trafficking ring and face up to ten years in prison.",
-  "body": [
-   "According to Al Jazeera English, four individuals were found guilty in Honduras of operating a sex‑trafficking ring that recruited women, with three of the convicted being US citizens. The court sentenced the defendants to up to ten years in prison for their roles in the scheme.",
-   "The report notes that the convictions reflect a crackdown on transnational trafficking networks and that each defendant faces a maximum ten‑year term under Honduran law."
-  ],
-  "headline_bn": "হন্ডুরাসে যৌন পাচার মামলায় চারজন দোষী, তাতে তিনজন মার্কিন নাগরিক",
-  "summary_bn": "আল জাজিরা ইংলিশের মতে, হন্ডুরাসে চারজনকে দোষী সাব্যস্ত করা হয়েছে, তাতে তিনজন মার্কিন নাগরিক অন্তর্ভুক্ত, যারা নারীদের যৌন পাচার রিংয়ে নিয়োগের জন্য দোষী এবং সর্বোচ্চ দশ বছর কারাদণ্ডের মুখোমুখি।",
-  "body_bn": [
-   "আল জাজিরা ইংলিশের রিপোর্টে জানা যায়, হন্ডুরাসে একটি যৌন পাচার রিংয়ের জন্য চারজন দোষী সাব্যস্ত হয়েছে, যার মধ্যে তিনজন মার্কিন নাগরিক।",
-   "প্রতিবেদন অনুযায়ী, অভিযুক্তরা নারীদের রিংয়ে নিয়োগের অভিযোগে দোষী সাব্যস্ত এবং সর্বোচ্চ দশ বছর পর্যন্ত কারাদণ্ডের শাস্তি পেতে পারে।"
-  ],
-  "image_prompt": "illustration of a courtroom scene with legal documents and a map of Honduras, no faces or logos",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/21/three-us-citizens-among-4-convicted-in-honduras-over-sex-trafficking-case?traffic_source=rss",
-  "source_title": "Three US citizens among 4 convicted in Honduras over sex-trafficking case",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/21/three-us-citizens-among-4-convicted-in-honduras-over-sex-trafficking-case?traffic_source=rss",
-    "title": "Three US citizens among 4 convicted in Honduras over sex-trafficking case"
-   }
-  ],
-  "published": "2026-11-21T07:07:59+00:00",
-  "added": "2026-11-21T07:33:26.771004+00:00",
-  "hidden": false
- },
- {
-  "id": "d3ae8b6abe06",
-  "headline": "US Agriculture Department and FBI Systems Breached in Recent Cyberattacks",
-  "summary": "Hackers accessed the networks of two federal agencies, reported amid a wave of nationwide tech disruptions.",
-  "body": [
-   "According to France 24, hackers succeeded in breaching the computer systems of the United States Department of Agriculture and the Federal Bureau of Investigation. The intrusion was reported by U.S. media as part of a broader series of significant technology disruptions that have affected the country in recent weeks.",
-   "The incidents underscore growing concerns about the security of critical government infrastructure, as the attacks occurred amid a wave of major technological failures nationwide, raising questions about the resilience of federal networks against sophisticated cyber threats."
-  ],
-  "headline_bn": "যুক্তরাষ্ট্রের কৃষি বিভাগ ও এফবিআই-তে সাইবার আক্রমণ",
-  "summary_bn": "হ্যাকাররা দুটি ফেডারেল সংস্থার নেটওয়ার্কে প্রবেশ করেছে, দেশের প্রযুক্তি ব্যাঘাতের ধারার মধ্যে।",
-  "body_bn": [
-   "ফ্রান্স ২৪ অনুযায়ী, হ্যাকাররা যুক্তরাষ্ট্রের কৃষি বিভাগের এবং ফেডারেল ব্যুরো অফ ইনভেস্টিগেশনের কম্পিউটার সিস্টেমে প্রবেশ করেছে। এই আক্রমণটি যুক্তরাষ্ট্রের মিডিয়া রিপোর্ট করেছে, যা সাম্প্রতিক সপ্তাহে দেশের ব্যাপক প্রযুক্তি ব্যাঘাতের ধারার অংশ।",
-   "এই ঘটনা সরকারী গুরুত্বপূর্ণ অবকাঠামোর নিরাপত্তা নিয়ে উদ্বেগ বাড়িয়ে তুলেছে, কারণ আক্রমণগুলো দেশের ব্যাপক প্রযুক্তিগত ব্যর্থতার ধারার মধ্যে ঘটেছে, যা ফেডারেল নেটওয়ার্কের উন্নত সাইবার হুমকির মোকাবিলার সক্ষমতা প্রশ্নবিদ্ধ করে।"
-  ],
-  "image_prompt": "generic illustration of a computer network under cyber attack, with abstract code streams and warning symbols, no faces or logos",
-  "category": "Technology",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/americas/20261121-us-agriculture-department-fbi-hit-by-cyberattacks-media-report",
-  "source_title": "US Agriculture Department and FBI hit by cyberattacks, media report",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/americas/20261121-us-agriculture-department-fbi-hit-by-cyberattacks-media-report",
-    "title": "US Agriculture Department and FBI hit by cyberattacks, media report"
-   }
-  ],
-  "published": "2026-11-21T07:01:04+00:00",
-  "added": "2026-11-21T07:33:35.755579+00:00",
-  "hidden": false
- },
- {
-  "id": "f5a5c915f6b8",
-  "headline": "Lokesh Rahul scores century for India in Wellington Test against New Zealand",
-  "summary": "Rahul's hundred on day three helped India post a strong total in the Wellington test.",
-  "body": [
-   "India's opening batsman Lokesh Rahul reached a personal milestone on the third day of the Wellington Test, scoring a century against New Zealand, Prothom Alo reported. The innings came as India built a solid total, strengthening their position in the match. Rahul's hundred marked a notable achievement for the visiting side in the overseas conditions. The performance adds to India's recent successes in the series and underscores the importance of top-order contributions in Test cricket. Team captain emphasized the need to maintain momentum, while the opposition prepared to respond."
-  ],
-  "headline_bn": "লকেশ রাহুলের সেঞ্চুরি, ভারতের জন্য ওয়েলিংটন টেস্টে নতুন রেকর্ড",
-  "summary_bn": "তৃতীয় দিনে রাহুলের শতক নিউজিল্যান্ডের বিপক্ষে ভারতের শক্তিশালী স্কোরে সহায়তা করেছে।",
-  "body_bn": [
-   "ভারতের ওপেনার লকেশ রাহুল ওয়েলিংটন টেস্টের তৃতীয় দিনে নিউজিল্যান্ডের বিপক্ষে সেঞ্চুরি করে ব্যক্তিগত মাইলফলক অর্জন করেন, প্রথাম আলো জানিয়েছে। এই ইনিংসের মাধ্যমে ভারত শক্তিশালী স্কোর তৈরি করে ম্যাচে নিজেদের অবস্থান দৃঢ় করে। রাহুলের শতক বিদেশি পিচে দলের জন্য গুরুত্বপূর্ণ সাফল্য হিসেবে বিবেচিত হয়েছে। দলের ক্যাপ্টেন ধারাবাহিকতা বজায় রাখার গুরুত্ব তুলে ধরেছেন, আর প্রতিপক্ষ উত্তর দেওয়ার প্রস্তুতি নিচ্ছে।"
-  ],
-  "image_prompt": "A cricket stadium scene showing a batsman playing a test match under stadium lights, with empty stands, no faces or logos",
-  "category": "Sports",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/sports/cricket/nkpc7groig",
-  "source_title": "চার ‘সেনা’ দেশেই সেঞ্চুরি, ওয়েলিংটনে ইতিহাস গড়লেন রাহুল",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/sports/cricket/nkpc7groig",
-    "title": "চার ‘সেনা’ দেশেই সেঞ্চুরি, ওয়েলিংটনে ইতিহাস গড়লেন রাহুল"
-   }
-  ],
-  "published": "2026-11-21T07:00:27+00:00",
-  "added": "2026-11-21T07:33:44.077640+00:00",
-  "hidden": false
- },
- {
-  "id": "160299f137ef",
-  "headline": "Train collides with minibus in Indonesia, fire spreads along tracks",
-  "summary": "Al Jazeera English footage shows a passenger train pushing a flaming minibus after a collision.",
-  "body": [
-   "A passenger train in Indonesia collided with a minibus, according to Al Jazeera English. The impact set the minibus ablaze and the train continued moving, pushing the burning vehicle along the tracks.",
-   "Video footage released by the outlet shows the train dragging the flaming minibus, highlighting the severity of the crash. The burning minibus remained on the rails as the train moved forward, creating a striking visual of fire along the track. No further details on casualties or cause were provided."
-  ],
-  "headline_bn": "ইন্দোনেশিয়ায় ট্রেনের ধাক্কা মিনি বাসে, জ্বলে উঠা গাড়ি ট্র্যাকে টেনে নেয়",
-  "summary_bn": "আল জাজিরা ইংলিশের ভিডিওতে দেখা যায়, ট্রেন ধাক্কা খেয়ে জ্বলে ওঠা মিনি বাসকে ট্র্যাকে টেনে নিয়ে যাচ্ছে।",
-  "body_bn": [
-   "আল জাজিরা ইংলিশের মতে, ইন্দোনেশিয়ার একটি যাত্রী ট্রেন মিনি বাসের সঙ্গে ধাক্কা খেয়েছে। সংঘর্ষের ফলে বাসটি অগ্নিকাণ্ডে জ্বলে ওঠে এবং ট্রেন চলতে থাকে, জ্বলে থাকা গাড়িটিকে ট্র্যাকে টেনে নিয়ে যায়।",
-   "ভিডিওতে দৃশ্যমান, ট্রেনটি জ্বলে ওঠা মিনি বাসকে কয়েক সেকেন্ডের জন্য টেনে নিয়ে যাচ্ছে। জ্বলে থাকা বাসটি রেলপথে থেকে যায়, ট্রেনের অগ্রগতির সঙ্গে অগ্নি দৃশ্যটি আরও স্পষ্ট হয়। অতিরিক্ত কোনো তথ্য, যেমন আহতের সংখ্যা বা কারণ, প্রকাশিত হয়নি।"
-  ],
-  "image_prompt": "Passenger train on railway tracks pushing a burning minibus, flames and smoke, no people faces",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/21/train-collides-with-minibus-in-indonesia?traffic_source=rss",
-  "source_title": "Train collides with minibus in Indonesia",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/21/train-collides-with-minibus-in-indonesia?traffic_source=rss",
-    "title": "Train collides with minibus in Indonesia"
-   }
-  ],
-  "published": "2026-11-21T06:55:02+00:00",
-  "added": "2026-11-21T07:34:30.787960+00:00",
-  "hidden": false
- },
- {
-  "id": "7c64ff706afc",
-  "headline": "Three Paris police officers sentenced for racist assault on Black music producer",
-  "summary": "A Paris criminal court sentenced three officers to prison for a 2020 beating of Black music producer Michel Zecler, citing racism as an aggravating factor.",
-  "body": [
-   "The Paris criminal court on Friday sentenced three police officers to prison for the 2020 assault on Black music producer Michel Zecler, ruling that racism was an aggravating circumstance, according to Al Jazeera English.",
-   "The beating, captured on video, sparked nationwide outrage and intensified scrutiny of police violence and racism in France, France 24 reported, noting the ruling is rare."
-  ],
-  "headline_bn": "প্যারিসের তিনজন পুলিশকে কৃষ্ণাঙ্গ সঙ্গীতশিল্পীর উপর রেসিস্টিক হামলার জন্য সাজা",
-  "summary_bn": "প্যারিসের ফৌজদারি আদালত ২০২০ সালে কৃষ্ণাঙ্গ সঙ্গীতশিল্পী মিশেল জেকলারকে আক্রমণকারী তিনজন পুলিশকে কারাদণ্ড দিয়েছে, রেসিজমকে বাড়তি দোষ হিসেবে গণ্য করেছে।",
-  "body_bn": [
-   "প্যারিসের ফৌজদারি আদালত শুক্রবার তিনজন পুলিশকে কারাদণ্ড প্রদান করেছে, যারা ২০২০ সালে কৃষ্ণাঙ্গ সঙ্গীতশিল্পী মিশেল জেকলারকে আক্রমণ করেছিল, এবং রেসিজমকে বাড়তি দোষ হিসেবে বিবেচনা করেছে, আল জাজিরা ইংলিশের মতে।",
-   "ভিডিওতে ধরা এই হামলা জাতীয় স্তরে বিস্তৃত নিন্দা উস্কে দিয়েছে এবং ফ্রান্সে পুলিশ হিংসা ও বর্ণবাদ নিয়ে তীব্র আলোচনা বাড়িয়েছে, ফ্রান্স ২৪ের রিপোর্টে উল্লেখ করা হয়েছে, এবং এই রায়টি বিরল।"
-  ],
-  "image_prompt": "illustration of a courtroom with judges, police uniforms, and a gavel, no faces or logos",
-  "category": "World",
-  "source": "Al Jazeera English, France 24",
-  "source_url": "https://www.aljazeera.com/news/2026/11/21/three-french-police-officers-sentenced-over-racist-assault-on-black-man?traffic_source=rss",
-  "source_title": "Three French police officers sentenced over racist assault on Black man",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/21/three-french-police-officers-sentenced-over-racist-assault-on-black-man?traffic_source=rss",
-    "title": "Three French police officers sentenced over racist assault on Black man"
-   },
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/france/20261120-paris-police-officers-sentenced-to-prison-over-2020-beating-of-black-man-michel-zecler",
-    "title": "Paris police officers sentenced to prison over 2020 beating of Black man"
-   }
-  ],
-  "published": "2026-11-21T03:01:24+00:00",
-  "added": "2026-11-21T07:32:49.654420+00:00",
-  "hidden": false,
-  "image": "data/img/7c64ff706afc.jpg"
  }
 ]
