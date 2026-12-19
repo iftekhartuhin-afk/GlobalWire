@@ -1,5 +1,251 @@
 [
  {
+  "id": "98aaa4efce2b",
+  "headline": "Two inmates escape from Belgium's Mons prison by cutting bars",
+  "summary": "Two prisoners broke out of Mons prison in Belgium after cutting through their cell bars, according to Al Jazeera English.",
+  "body": [
+   "Two prisoners escaped from Mons prison in Belgium after cutting through the bars of their cell, Al Jazeera English reported. The escape involved the inmates using tools to breach the metal bars, allowing them to leave the facility. No further details about the method, timing or subsequent police response were provided in the report."
+  ],
+  "headline_bn": "বেলজিয়ামের মন্স কারাগার থেকে দুই বন্দী পালিয়ে গেছেন",
+  "summary_bn": "আল জাজিরা ইংরেজি অনুসারে, দুই বন্দী সেল বার কেটে মন্স কারাগার থেকে পালিয়ে গেছেন।",
+  "body_bn": [
+   "আল জাজিরা ইংরেজি জানায়, বেলজিয়ামের মন্স কারাগার থেকে দুই বন্দী সেল বার কেটে পালিয়ে গেছেন। বন্দীরা ধাতব বার ভেঙে কারাগার ত্যাগ করেছেন। প্রতিবেদনে আরও কোনো তথ্য, সময়সীমা বা পুলিশী পদক্ষেপ উল্লেখ করা হয়নি।"
+  ],
+  "image_prompt": "illustration of a prison with broken cell bars and an empty cell, night setting",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
+  "source_title": "Belgian inmates stage prison break worthy of cinema",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
+    "title": "Belgian inmates stage prison break worthy of cinema"
+   }
+  ],
+  "published": "2026-12-19T01:34:42+00:00",
+  "added": "2026-12-19T01:49:26.367159+00:00",
+  "hidden": false
+ },
+ {
+  "id": "f6040f33bd98",
+  "headline": "One Year After Attack, No Trial Yet as Government-Backed Mobs Aid Terrorists",
+  "summary": "Prothom Alo reports that a year after the assault, the accused remain untried while government-linked groups labeled as ‘pressure groups’ are being used by terrorists.",
+  "body": [
+   "According to Prothom Alo, a year has passed since a major attack yet the perpetrators have not been brought to trial. The delay in judicial proceedings persists despite public expectations.",
+   "The outlet notes that across the country successive mobs have received shelter from a segment of the government that previously described them as a “pressure group”. This support, it says, has turned those groups into tools for terrorists.",
+   "The lack of accountability and the alleged collusion have drawn criticism, highlighting challenges in addressing terrorism."
+  ],
+  "headline_bn": "এক বছর পরও মামলার দেরি, সরকার-সমর্থিত গোষ্ঠী সন্ত্রাসীদের হাতিয়ার",
+  "summary_bn": "প্রথম আলো জানায়, হামলার এক বছর পার হলেও অভিযুক্তদের বিচার হয়নি; সরকারকে ‘প্রেশার গ্রুপ’ বলে চিহ্নিত গোষ্ঠী সন্ত্রাসীদের কাজে লিপ্ত।",
+  "body_bn": [
+   "প্রথম আলো অনুসারে, একটি বড় হামলার এক বছর পার হওয়া সত্ত্বেও অভিযুক্তদের এখনও বিচার করা হয়নি। বিচার প্রক্রিয়ার বিলম্ব জনসাধারণের প্রত্যাশার বিপরীতে চলতে থাকে।",
+   "সংবাদদাতা উল্লেখ করেন, দেশজুড়ে একের পর এক দলকে সরকারী অংশের সমর্থন পাওয়া গেছে, যারা পূর্বে তাদেরকে ‘প্রেশার গ্রুপ’ বলে উল্লেখ করেছিল। এই সমর্থন সন্ত্রাসীদের জন্য হাতিয়ার হয়ে উঠেছে।",
+   "বিচারের অভাব এবং সরকারী গোষ্ঠীর সঙ্গে যুক্তি সন্দেহজনক সহযোগিতা সমালোচনার মুখে ফেলেছে, যা সন্ত্রাসবিরোধী প্রচেষ্টায় চ্যালেঞ্জ উন্মোচিত করে।"
+  ],
+  "image_prompt": "illustration of an empty courtroom with a gavel and scattered legal documents, symbolizing delayed justice",
+  "category": "Politics",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/opinion/uzsnjvex4r",
+  "source_title": "এক বছরেও এ হামলার বিচার নেই, কবে হবে",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/opinion/uzsnjvex4r",
+    "title": "এক বছরেও এ হামলার বিচার নেই, কবে হবে"
+   }
+  ],
+  "published": "2026-12-19T01:30:00+00:00",
+  "added": "2026-12-19T01:49:35.871363+00:00",
+  "hidden": false
+ },
+ {
+  "id": "1baa5381a8ac",
+  "headline": "Agents drive multi‑million cricket contracts across national and overseas leagues",
+  "summary": "Agents negotiate central contracts, domestic deals, foreign league terms and personal sponsorships to safeguard cricketers' financial interests, according to Prothom Alo.",
+  "body": [
+   "Agents play a pivotal role in shaping the financial landscape of cricket, handling negotiations for a range of contracts. They are involved in the national team's central agreements, as well as in domestic competitions, overseas leagues and individual sponsorship arrangements.",
+   "According to Prothom Alo, the agents' efforts aim to protect the players' interests across these varied platforms, ensuring that the terms of each deal align with the athletes' career and monetary goals. These negotiations cover both lucrative overseas league contracts and smaller domestic agreements."
+  ],
+  "headline_bn": "এজেন্টরা পরিচালনা করেন ক্রিকেটারদের কোটি টাকার চুক্তি, জাতীয় ও বিদেশি লিগে",
+  "summary_bn": "প্রথম আলো অনুযায়ী, এজেন্টরা জাতীয় দলের চুক্তি, ঘরোয়া ক্রিকেট, বিদেশি লিগ এবং স্পনসরশিপ নিয়ে দরকষাকষি করে খেলোয়াড়দের স্বার্থ রক্ষা করেন।",
+  "body_bn": [
+   "এজেন্টরা ক্রিকেটের আর্থিক দিক গঠনে গুরুত্বপূর্ণ ভূমিকা পালন করেন, বিভিন্ন ধরনের চুক্তি নিয়ে আলোচনা করেন। তারা জাতীয় দলের কেন্দ্রীয় চুক্তি, ঘরোয়া প্রতিযোগিতা, বিদেশি লিগ এবং ব্যক্তিগত স্পনসরশিপে যুক্ত থাকেন।",
+   "প্রথম আলো জানায়, এজেন্টদের কাজ হল খেলোয়াড়দের স্বার্থ রক্ষা করা, যাতে প্রতিটি চুক্তির শর্ত তাদের ক্যারিয়ার ও আর্থিক লক্ষ্য পূরণ করে। এই আলোচনায় বিদেশি লিগের বড় চুক্তি ও ঘরোয়া ছোট চুক্তি উভয়ই অন্তর্ভুক্ত থাকে।"
+  ],
+  "image_prompt": "Illustration of cricket contract papers and a silhouette of an agent and player discussing terms, generic office setting, no faces",
+  "category": "Sports",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/sports/cricket/oh0te8t1k7",
+  "source_title": "ক্রিকেটারদের কোটি টাকার চুক্তির পেছনে থাকেন যাঁরা, তাঁরা আসলে কতটা ক্ষমতাবান",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/sports/cricket/oh0te8t1k7",
+    "title": "ক্রিকেটারদের কোটি টাকার চুক্তির পেছনে থাকেন যাঁরা, তাঁরা আসলে কতটা ক্ষমতাবান"
+   }
+  ],
+  "published": "2026-12-19T01:30:00+00:00",
+  "added": "2026-12-19T01:49:43.431329+00:00",
+  "hidden": false
+ },
+ {
+  "id": "2fed64932d46",
+  "headline": "Mudslide in Peru's Huancavelica kills 21, 11 still missing",
+  "summary": "A mud and rock torrent in Huancavelica, Peru, has claimed 21 lives while rescue teams continue to search for 11 missing people, according to Al Jazeera English.",
+  "body": [
+   "A mudslide and rock flow swept through the highland province of Huancavelica in the Peruvian Andes, killing 21 people, Al Jazeera English reported. The disaster struck after heavy rains triggered the torrent, sending mud and debris down steep slopes.",
+   "Rescue teams are still on the scene, searching for 11 individuals who remain unaccounted for. Officials continue to coordinate efforts to locate the missing and provide assistance to affected communities."
+  ],
+  "headline_bn": "পেরুর হুয়ানকাভেলিকায় মাটির স্লাইডে ২১ জনের মৃত্যু, ১১ জন এখনও অনুপস্থিত",
+  "summary_bn": "আল জাজিরা ইংলিশের মতে, পেরুর হুয়ানকাভেলিকায় মাটি ও পাথরের স্রোতে ২১ জনের মৃত্যু হয়েছে এবং ১১ জনের সন্ধান চলছে।",
+  "body_bn": [
+   "পেরুর আন্দেসের হুয়ানকাভেলিকা প্রদেশে মাটি ও পাথরের স্লাইড ঘটিয়ে ২১ জনের মৃত্যু হয়েছে, আল জাজিরা ইংলিশ জানায়। ভারী বৃষ্টিপাতের পর মাটি ও ধ্বংসাবশেষ পাহাড়ি ঢালে নেমে এসে বিপর্যয় ঘটায়।",
+   "রেসকিউ দল এখনও 현장에서 কাজ চালিয়ে যাচ্ছে, অনুপস্থিত ১১ জনের সন্ধান চলছে। কর্মকর্তারা হারিয়ে যাওয়া ব্যক্তিদের খুঁজে বের করতে এবং প্রভাবিত সম্প্রদায়কে সহায়তা দিতে সমন্বয় বজায় রাখছে।"
+  ],
+  "image_prompt": "Mountainous landscape with mud and rock landslide, rescue teams searching with equipment",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
+  "source_title": "Death toll from mudslide in Peruvian Andes rises to 21",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
+    "title": "Death toll from mudslide in Peruvian Andes rises to 21"
+   }
+  ],
+  "published": "2026-12-19T01:08:07+00:00",
+  "added": "2026-12-19T01:49:50.164646+00:00",
+  "hidden": false
+ },
+ {
+  "id": "e0b05119c600",
+  "headline": "Prothom Alo suggests six tasty, nutritious home-made snacks for winter afternoons",
+  "summary": "The outlet recommends swapping fried foods for six flavorful, healthful snacks that can be prepared at home during winter evenings.",
+  "body": [
+   "Prothom Alo reports that during winter afternoons readers can replace fried items with six home‑prepared snacks that are both tasty and nutritious.",
+   "The article emphasizes that these snacks offer good flavor while delivering rich nutritional benefits, encouraging healthier eating habits."
+  ],
+  "headline_bn": "প্রথম আলো শীতের বিকেলে ছয়টি সুস্বাদু ও পুষ্টিকর ঘরোয়া নাস্তার পরামর্শ দেয়",
+  "summary_bn": "প্রথম আলো সুপারিশ করেছে তেলভাজা খাবারের বদলে ঘরে তৈরি ছয়টি স্বাদবর্ধক ও স্বাস্থ্যকর নাস্তা, যা শীতের বিকেলে উপভোগ্য।",
+  "body_bn": [
+   "প্রথম আলো জানিয়েছে যে শীতের বিকেলে তেলভাজা খাবারের পরিবর্তে ঘরে তৈরি করা যায় ছয়টি স্বাদযুক্ত ও পুষ্টিকর নাস্তা।",
+   "এই নাস্তা গুলো স্বাদের দিক থেকে সন্তোষজনক এবং পুষ্টিগুণে সমৃদ্ধ, যা স্বাস্থ্যকর খাবারের দিকে উৎসাহিত করে।"
+  ],
+  "image_prompt": "A winter-themed table with six assorted homemade snacks, colorful, steaming, no people, no logos, no text",
+  "category": "Health",
+  "source": "Prothom Alo",
+  "source_url": "https://www.haal.fashion/lifestyle/well-being/2idf52j32p",
+  "source_title": "শীতের বিকেলে মুখরোচক ও স্বাস্থ্যকর ছয় নাস্তা",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.haal.fashion/lifestyle/well-being/2idf52j32p",
+    "title": "শীতের বিকেলে মুখরোচক ও স্বাস্থ্যকর ছয় নাস্তা"
+   }
+  ],
+  "published": "2026-12-19T01:00:00+00:00",
+  "added": "2026-12-19T01:49:57.150477+00:00",
+  "hidden": false
+ },
+ {
+  "id": "8ba4574783a7",
+  "headline": "Habib Wahid and Arfin Rumi Perform Together for First Time in Uttara",
+  "summary": "At a Uttara stage, singer Arfin Rumi called Habib Wahid his guru as they shared the stage for the first time, reports Prothom Alo.",
+  "body": [
+   "In Uttara, a stage hosted a joint performance by singer‑songwriter Habib Wahid and vocalist Arfin Rumi, marking their first appearance together.",
+   "During the event, Rumi referred to Wahid as his guru, acknowledging the senior artist's influence on his own musical journey, according to Prothom Alo."
+  ],
+  "headline_bn": "উত্তরায় হাবিব ও আরফিন রুমির প্রথম যৌথ পারফরম্যান্স",
+  "summary_bn": "উত্তরায় মঞ্চে আরফিন রুমি হাবিবকে তাঁর গুরু বলে স্বীকার করে দুজনের প্রথম একসাথে গানের অনুষ্ঠান, প্রথম আলো রিপোর্ট করেছে।",
+  "body_bn": [
+   "উত্তরায় একটি মঞ্চে গায়ক-গীতিকার হাবিব ওয়াহিদ এবং গায়িকা আরফিন রুমি একসাথে পারফর্ম করেন, যা তাদের প্রথম যৌথ উপস্থিতি।",
+   "অনুষ্ঠানের সময় রুমি হাবিবকে তাঁর গুরু হিসেবে উল্লেখ করেন, তার সঙ্গীত যাত্রায় হাবিবের প্রভাবকে স্বীকার করে, প্রথম আলো জানায়।"
+  ],
+  "image_prompt": "Illustration of a music stage with microphones and instruments, no people faces, generic concert setting",
+  "category": "Culture",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/entertainment/song/35btpy5zow",
+  "source_title": "রুমির গুরু, হাবিবের আপত্তি",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/entertainment/song/35btpy5zow",
+    "title": "রুমির গুরু, হাবিবের আপত্তি"
+   }
+  ],
+  "published": "2026-12-19T01:00:00+00:00",
+  "added": "2026-12-19T01:50:03.803459+00:00",
+  "hidden": false
+ },
+ {
+  "id": "d55555420e98",
+  "headline": "Trump threatens troop withdrawal in talks with South Korean leader",
+  "summary": "In a meeting, President Trump said he may pull U.S. forces from South Korea, Al Jazeera English reports.",
+  "body": [
+   "President Donald Trump warned that the United States could withdraw its troops stationed in South Korea during a meeting with the South Korean leader, Al Jazeera English reported. The comment was delivered as part of the bilateral dialogue and suggests a possible change in the U.S. military presence in the region.",
+   "The statement, made without providing a specific timeline, underscores the president's willingness to reconsider the deployment of American forces in South Korea, according to the outlet. The report did not indicate any immediate plans for action."
+  ],
+  "headline_bn": "ট্রাম্প দক্ষিণ কোরিয়ার নেতার সঙ্গে সাক্ষাতে সৈন্য প্রত্যাহারের হুমকি দেন",
+  "summary_bn": "আল জাজিরা ইংরেজি অনুযায়ী, ট্রাম্প দক্ষিণ কোরিয়ায় মার্কিন সেনা প্রত্যাহারের সম্ভাবনা উল্লেখ করেন।",
+  "body_bn": [
+   "দক্ষিণ কোরিয়ার নেতার সঙ্গে একটি বৈঠকে যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প মার্কিন সেনা প্রত্যাহারের সম্ভাবনা সম্পর্কে সতর্কতা জানান, আল জাজিরা ইংরেজি রিপোর্ট করেছে। মন্তব্যটি দ্বিপাক্ষিক সংলাপের অংশ হিসেবে প্রকাশিত হয়েছে এবং অঞ্চলে মার্কিন সামরিক উপস্থিতিতে সম্ভাব্য পরিবর্তনের ইঙ্গিত দেয়।",
+   "নির্দিষ্ট সময়সূচি না দিয়ে করা এই বিবৃতি প্রেসিডেন্টের মার্কিন সেনাবাহিনী দক্ষিণ কোরিয়ায় পুনর্বিবেচনার ইচ্ছা প্রকাশ করে, সূত্র অনুযায়ী। প্রতিবেদনে কোনো তাত্ক্ষণিক পদক্ষেপের পরিকল্পনা উল্লেখ করা হয়নি।"
+  ],
+  "image_prompt": "Illustration of a diplomatic meeting with silhouettes of leaders and military symbols, representing a discussion about troop deployment",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+  "source_title": "Trump threatens to pull US troops in meeting with South Korean leader",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+    "title": "Trump threatens to pull US troops in meeting with South Korean leader"
+   }
+  ],
+  "published": "2026-12-19T00:52:41+00:00",
+  "added": "2026-12-19T01:50:51.536236+00:00",
+  "hidden": false
+ },
+ {
+  "id": "9dbb9afc3c90",
+  "headline": "UK Prime Minister proposes elected Senate to replace House of Lords",
+  "summary": "Prime Minister Andy Burnham's ten-year plan to replace the unelected House of Lords with an elected Senate draws criticism and a rare royal statement.",
+  "body": [
+   "Prime Minister Andy Burnham has announced a ten‑year plan to replace the United Kingdom’s 700‑year‑old House of Lords with an elected body called the Senate of the Nations and Regions. NPR World reported the proposal aims to create a fully elected upper chamber, while France 24 noted that Burnham defended the move as a necessary reform of one of the country’s oldest institutions.",
+   "Buckingham Palace issued a rare statement saying the monarchy will safeguard the Lords during the transition, according to France 24. The Conservative Party described the plan as an ill‑thought distraction from pressing national issues. France 24 also reported that its correspondent Gavin Lee discussed the proposal with Don Foster, Baron Foster of Bath."
+  ],
+  "headline_bn": "ব্রিটেনের প্রধানমন্ত্রী প্রস্তাবিত সেনেটের মাধ্যমে হাউস অব লর্ডসের বদলি",
+  "summary_bn": "প্রধানমন্ত্রী অ্যান্ডি বার্নহাম ১০ বছরের পরিকল্পনায় অ-নির্বাচিত হাউস অব লর্ডসের পরিবর্তে নির্বাচিত সেনেট গঠনের দাবি জানিয়েছেন, যা সমালোচনা ও রাজপরিবারের বিরল মন্তব্যের মুখে।",
+  "body_bn": [
+   "প্রধানমন্ত্রী অ্যান্ডি বার্নহাম যুক্তরাজ্যের ৭০০ বছরের পুরনো হাউস অব লর্ডসকে 'সেনেট অব দ্য নেশনস অ্যান্ড রিজিয়ন্স' নামে নির্বাচিত উচ্চসভা দিয়ে বদলানোর জন্য দশ বছরের পরিকল্পনা ঘোষণা করেছেন। NPR ওয়ার্ল্ড জানিয়েছে যে এই প্রস্তাবের লক্ষ্য সম্পূর্ণ নির্বাচিত উপসভার গঠন, আর ফ্রান্স ২৪ উল্লেখ করেছে বার্নহাম এই সংস্কারকে দেশের অন্যতম পুরনো প্রতিষ্ঠানকে আধুনিকায়নের প্রয়োজনীয় পদক্ষেপ হিসেবে রক্ষা করেছেন।",
+   "ফ্রান্স ২৪ অনুসারে বাকিংহাম প্যালেস বিরল বিবৃতি দিয়ে জানিয়েছে যে রাজার পরিবার পরিবর্তনের সময় লর্ডসকে সুরক্ষিত রাখবে। কনসারভেটিভ পার্টি এই পরিকল্পনাকে জাতীয় সমস্যাগুলোর থেকে মনোযোগ সরিয়ে নেওয়া অপ্রয়োজনীয় ব্যাঘাত বলে সমালোচনা করেছে। ফ্রান্স ২৪ আরও জানিয়েছে যে তার প্রতিবেদক গ্যাভিন লি ডন ফস্টার, বারন ফস্টার অব বাথের সঙ্গে এই প্রস্তাব নিয়ে আলোচনা করেছেন।"
+  ],
+  "image_prompt": "Historic parliamentary chamber with empty seats beside a modern senate hall, symbolizing transition, no people, flags, logos or text",
+  "category": "Politics",
+  "source": "France 24, NPR World",
+  "source_url": "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate",
+  "source_title": "UK PM wants to replace the unelected chamber with an elected Senate",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate",
+    "title": "UK PM wants to replace the unelected chamber with an elected Senate"
+   },
+   {
+    "name": "NPR World",
+    "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+    "title": "Britain's prime minister proposes abolishing the unelected House of Lords"
+   }
+  ],
+  "published": "2026-12-18T23:00:36+00:00",
+  "added": "2026-12-19T01:49:20.068485+00:00",
+  "hidden": false,
+  "image": "data/img/9dbb9afc3c90.jpg"
+ },
+ {
   "id": "06e7d3c2ef45",
   "headline": "US sanctions target Cuba's finance, manufacturing, energy as GDP collapses",
   "summary": "Al Jazeera English reports that Cuba's GDP has collapsed while the United States imposes sanctions on its financial services, manufacturing and energy sectors.",
@@ -18362,245 +18608,6 @@
   ],
   "published": "2026-11-20T01:10:06+00:00",
   "added": "2026-11-20T02:46:13.437019+00:00",
-  "hidden": false
- },
- {
-  "id": "b89806bc3d78",
-  "headline": "At least 34 suspected gang members killed in Haiti police raid on Martissant",
-  "summary": "Police say the raid in Martissant, a key route out of Port‑au‑Prince, left at least 34 suspected gang members dead.",
-  "body": [
-   "Police in Haiti announced that a raid in the Martissant district resulted in the deaths of at least 34 individuals they identified as gang members. The operation focused on an area that has been under gang control since 2021 and lies on a major exit route from the capital, Port‑au‑Prince.",
-   "According to Al Jazeera English, authorities said the raid was intended to disrupt the gangs’ hold on the strategic corridor. The high casualty figure underscores the intensity of the security effort in a city plagued by violence."
-  ],
-  "headline_bn": "হাইতি পুলিশের রেইডে মার্টিসাঁতে কমপক্ষে ৩৪ সন্দেহভাজন গ্যাং সদস্য নিহত",
-  "summary_bn": "মার্টিসাঁতে গ্যাং নিয়ন্ত্রিত মূল রুটে পরিচালিত রেইডে কমপক্ষে ৩৪ সন্দেহভাজন গ্যাং সদস্যের মৃত্যু হয়েছে।",
-  "body_bn": [
-   "হাইতি পুলিশ জানিয়েছে যে মার্টিসাঁ অঞ্চলকে লক্ষ্য করে পরিচালিত রেইডে কমপক্ষে ৩৪ সন্দেহভাজন গ্যাং সদস্য নিহত হয়েছে। এই এলাকা ২০২১ সাল থেকে গ্যাংয়ের নিয়ন্ত্রণে রয়েছে এবং পোর্ট‑অ‑প্রিন্সের প্রধান রওনা পথের মধ্যে পড়ে।",
-   "Al Jazeera English অনুযায়ী, কর্তৃপক্ষ গ্যাংয়ের কৌশলগত করিডোরে নিয়ন্ত্রণ ভাঙার জন্য রেইডটি পরিচালনা করেছে। উচ্চ সংখ্যক প্রাণহানি শহরের চলমান সহিংসতার মোকাবেলায় নিরাপত্তা অভিযানকে কতটা তীব্র করে তুলছে তা প্রকাশ করে।"
-  ],
-  "image_prompt": "illustration of police vehicles and officers conducting a raid on an urban street in Haiti, with scattered debris, no faces or logos",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/19/haiti-police-say-at-least-34-suspected-gang-members-killed-in-raid?traffic_source=rss",
-  "source_title": "Haiti police say at least 34 suspected gang members killed in raid",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/19/haiti-police-say-at-least-34-suspected-gang-members-killed-in-raid?traffic_source=rss",
-    "title": "Haiti police say at least 34 suspected gang members killed in raid"
-   }
-  ],
-  "published": "2026-11-19T21:39:39+00:00",
-  "added": "2026-11-19T21:55:04.483806+00:00",
-  "hidden": false,
-  "image": "data/img/b89806bc3d78.jpg"
- },
- {
-  "id": "47cd5f1547e7",
-  "headline": "US Appeals Court Allows Trump Administration to End TPS for Venezuelans",
-  "summary": "An appeals court blocked a lower‑court order, permitting the administration to lift temporary protected status for Venezuelan migrants.",
-  "body": [
-   "The US Court of Appeals for the relevant circuit issued a ruling that prevents a lower‑court decision from taking effect. The lower‑court order would have stopped the Trump administration from ending the Temporary Protected Status (TPS) program for Venezuelan nationals.",
-   "By allowing the appeals court clears the way for the removal of deportation protections that have been in place for Venezuelan migrants. The decision was reported by Al Jazeera English. The ruling thus lets President Donald Trump end the TPS protections for Venezuelans."
-  ],
-  "headline_bn": "মার্কিন আপিল কোর্ট ভেনেজুয়েলীয়দের জন্য টিপিএস সমাপ্তি অনুমোদন করেছে",
-  "summary_bn": "একটি আপিল কোর্ট নিম্ন আদালতের আদেশ রোধ করে, ভেনেজুয়েলীয় অভিবাসীদের জন্য অস্থায়ী সুরক্ষা (টিপিএস) বাতিলের অনুমতি দেয়।",
-  "body_bn": [
-   "যুক্তরাষ্ট্রের আপিল কোর্ট সংশ্লিষ্ট সার্কিটে একটি রায় জারি করেছে, যা নিম্ন আদালতের সিদ্ধান্ত কার্যকর হওয়া রোধ করে। সেই নিম্ন আদালতের আদেশ ভেনেজুয়েলীয় নাগরিকদের জন্য টিপিএস প্রোগ্রাম শেষ করার চেষ্টা করা ট্রাম্প প্রশাসনকে বাধা দিত।",
-   "এই রায়ের মাধ্যমে প্রশাসনকে টিপিএস সুরক্ষা বাতিল করে ভেনেজুয়েলীয়দের ডিপোর্টেশন থেকে রক্ষা না করার অনুমতি দেয়। রায়টি আল জাজিরা ইংলিশের রিপোর্ট অনুযায়ী জানানো হয়েছে। ফলে প্রেসিডেন্ট ডোনাল্ড ট্রাম্প টিপিএস সুরক্ষা শেষ করতে পারবেন।"
-  ],
-  "image_prompt": "Illustration of a courtroom with a gavel, legal documents and a map of Venezuela in the background",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/19/us-appeals-court-lets-trump-end-tps-deportation-protections-for-venezuelans?traffic_source=rss",
-  "source_title": "US appeals court lets Trump end TPS deportation protections for Venezuelans",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/19/us-appeals-court-lets-trump-end-tps-deportation-protections-for-venezuelans?traffic_source=rss",
-    "title": "US appeals court lets Trump end TPS deportation protections for Venezuelans"
-   }
-  ],
-  "published": "2026-11-19T21:11:45+00:00",
-  "added": "2026-11-19T21:55:13.663581+00:00",
-  "hidden": false
- },
- {
-  "id": "ab08836df09a",
-  "headline": "Ten dead and dozens injured after bus hits LPG tanker in Pakistan",
-  "summary": "A passenger bus collided with a liquefied petroleum gas tanker, killing ten and wounding at least 27.",
-  "body": [
-   "A crash involving a passenger bus and an LPG tanker in Pakistan resulted in ten fatalities, according to Al Jazeera English. The collision left at least 27 people injured and required emergency response teams to attend the scene. Authorities are reported to be investigating the cause of the accident, while medical facilities are treating the injured. The incident highlights the risks associated with transporting hazardous materials alongside regular traffic."
-  ],
-  "headline_bn": "পাকিস্তানে বাসের সাথে গ্যাস ট্যাঙ্কার ধাক্কায় দশজনের মৃত্যু",
-  "summary_bn": "একটি যাত্রী বাস লিকুইফাইড পেট্রোলিয়াম গ্যাস ট্যাঙ্কারের সাথে ধাক্কা খেয়ে দশজনের মৃত্যু এবং কমপক্ষে ২৭ জনের আঘাত।",
-  "body_bn": [
-   "আল জাজিরা ইংলিশের মতে, পাকিস্তানে একটি যাত্রী বাস ও এলপিজি ট্যাঙ্কারের ধাক্কায় দশজনের মৃত্যু হয়েছে। এই সংঘর্ষে কমপক্ষে ২৭ জন আহত হয়েছে এবং জরুরি সেবা দলকে ঘটনাস্থলে পাঠানো হয়েছে। কর্তৃপক্ষ দুর্ঘটনার কারণ তদন্ত করছে, আর চিকিৎসা প্রতিষ্ঠানগুলো আহতদের সেবা প্রদান করছে। এই ঘটনা সাধারণ ট্রাফিকের সঙ্গে বিপজ্জনক পদার্থ পরিবহনের ঝুঁকি তুলে ধরছে।"
-  ],
-  "image_prompt": "Illustration of a passenger bus colliding with an LPG tanker on a road, smoke and debris, no faces or logos",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/19/ten-killed-in-pakistan-as-bus-crashes-into-gas-tanker?traffic_source=rss",
-  "source_title": "Ten killed in Pakistan as bus crashes into gas tanker",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/19/ten-killed-in-pakistan-as-bus-crashes-into-gas-tanker?traffic_source=rss",
-    "title": "Ten killed in Pakistan as bus crashes into gas tanker"
-   }
-  ],
-  "published": "2026-11-19T21:09:24+00:00",
-  "added": "2026-11-19T21:55:20.723310+00:00",
-  "hidden": false
- },
- {
-  "id": "4f79f6612746",
-  "headline": "AI's real-time impact on cybersecurity highlighted by recent outages, says expert",
-  "summary": "Dr. R. David Edelman says recent network outages demonstrate AI's immediate influence on cybersecurity as firms rush to patch vulnerable, aging systems.",
-  "body": [
-   "France 24's Monte Francis interviewed Dr. R. David Edelman, a senior fellow at the Brookings Institution and former director for cybersecurity on the National Security Council under the Obama administration, about the latest wave of network outages.",
-   "Edelman said the outages illustrate AI's real‑time effect on cybersecurity, noting that most incidents are linked to companies and institutions racing to patch systems identified as vulnerable, often relying on aging digital infrastructure."
-  ],
-  "headline_bn": "এআই কীভাবে সাইবারসিকিউরিটিকে প্রভাবিত করছে, সাম্প্রতিক নেটওয়ার্ক বন্ধের মাধ্যমে প্রকাশিত",
-  "summary_bn": "ড. আর. ডেভিড এডেলম্যান বলেছেন, সাম্প্রতিক নেটওয়ার্ক বন্ধগুলো এআইয়ের তাত্ক্ষণিক প্রভাব দেখায়, যখন প্রতিষ্ঠানগুলো দুর্বল, পুরনো সিস্টেম দ্রুত প্যাচ করছে।",
-  "body_bn": [
-   "France 24-র প্রতিবেদনে ড. আর. ডেভিড এডেলম্যান, ব্রুকিংসের সিনিয়র ফেলো এবং ওবামা প্রশাসনের সময় ন্যাশনাল সিকিউরিটি কাউন্সিলের সাইবারসিকিউরিটি পরিচালক, সাম্প্রতিক নেটওয়ার্ক বন্ধের প্রবণতা নিয়ে কথা বলেছেন।",
-   "তিনি উল্লেখ করেছেন যে এই বন্ধগুলো এআই সাইবারসিকিউরিটিতে কীভাবে রিয়েল‑টাইম প্রভাব ফেলছে তা দেখায়, এবং অধিকাংশ ঘটনার পেছনে কারণ হল প্রতিষ্ঠানগুলো দুর্বল ও পুরনো সিস্টেম দ্রুত প্যাচ করার চেষ্টা করছে।"
-  ],
-  "image_prompt": "illustration of a digital network grid with AI icons and warning symbols, depicting cyber attacks and system patches",
-  "category": "Technology",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/we-re-seeing-in-real-time-the-effects-that-ai-is-going-to-have-on-cybersecurity-expert-says",
-  "source_title": "'We're seeing in real time the effects that AI is going to have on cybersecurity', expert says",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/we-re-seeing-in-real-time-the-effects-that-ai-is-going-to-have-on-cybersecurity-expert-says",
-    "title": "'We're seeing in real time the effects that AI is going to have on cybersecurity', expert says"
-   }
-  ],
-  "published": "2026-11-19T21:06:12+00:00",
-  "added": "2026-11-19T21:55:29.361857+00:00",
-  "hidden": false
- },
- {
-  "id": "e2e08ed6393d",
-  "headline": "Three arrested at Anthropic IPO protest outside Nasdaq",
-  "summary": "Police detained three demonstrators as AI firm Anthropic launched its record-breaking IPO on the New York Stock Exchange.",
-  "body": [
-   "Three demonstrators were taken into custody by police during a protest outside the Nasdaq building in New York as the artificial‑intelligence company Anthropic completed a record‑breaking initial public offering. The arrests occurred while the company’s shares were being listed on the New York Stock Exchange, marking its debut on the market. Authorities intervened as the crowd gathered to voice opposition to the IPO, resulting in the detention of the three individuals. Police said the detentions were made to maintain public order during the high‑profile event."
-  ],
-  "headline_bn": "নাসডাকের বাইরে অ্যান্থ্রপিক আইপিও প্রতিবাদে তিনজন গ্রেপ্তার",
-  "summary_bn": "এআই কোম্পানি অ্যান্থ্রপিকের রেকর্ড‑ব্রেকিং আইপিও উদ্বোধনের সময় নিউইয়র্কে নাসডাকের সামনে তিনজন প্রতিবাদকারীকে পুলিশ গ্রেপ্তার করেছে।",
-  "body_bn": [
-   "নিউইয়র্কে নাসডাকের সামনে অ্যান্থ্রপিকের রেকর্ড‑ব্রেকিং আইপিও উদ্বোধনের সময় পুলিশ তিনজন প্রতিবাদকারীকে গ্রেপ্তার করেছে। কোম্পানির শেয়ার নিউইয়র্ক স্টক এক্সচেঞ্জে তালিকাভুক্ত হওয়ার সঙ্গে সঙ্গে প্রতিবাদী দল জমায়েত হয়, যা জনসাধারণের শৃঙ্খলা রক্ষার জন্য হস্তক্ষেপের দিকে নিয়ে যায়। ফলস্বরূপ, তিনজনকে আটক করা হয়। পুলিশ জানায়, উচ্চপ্রোফাইল এই ইভেন্টের সময় শৃঙ্খলা বজায় রাখতে গ্রেপ্তার করা প্রয়োজনীয় ছিল।"
-  ],
-  "image_prompt": "Illustration of a crowd protest with police officers and a stock exchange building, no identifiable faces or logos.",
-  "category": "Business",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/19/three-arrested-during-anthropic-ipo-protest-outside-nasdaq?traffic_source=rss",
-  "source_title": "Three arrested during Anthropic IPO protest outside Nasdaq",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/19/three-arrested-during-anthropic-ipo-protest-outside-nasdaq?traffic_source=rss",
-    "title": "Three arrested during Anthropic IPO protest outside Nasdaq"
-   }
-  ],
-  "published": "2026-11-19T20:59:20+00:00",
-  "added": "2026-11-19T21:55:38.205411+00:00",
-  "hidden": false
- },
- {
-  "id": "934c30345a5f",
-  "headline": "Israel launches first major ground offensive in central Gaza",
-  "summary": "Al Jazeera English reports Israel has begun a large‑scale ground assault in central Gaza, moving beyond the previously held Yellow Line.",
-  "body": [
-   "Israel has launched its first major ground offensive in central Gaza, Al Jazeera English reports. The operation sees Israeli troops advancing beyond the ‘Yellow Line’, the boundary the military has previously controlled in the enclave.",
-   "The push beyond the Yellow Line marks a new phase in the conflict, as it is the first large‑scale ground assault in the central area of Gaza since hostilities intensified.",
-   "The offensive is focused on the central sector of Gaza, where Israeli forces aim to expand control beyond positions held along the Yellow Line."
-  ],
-  "headline_bn": "ইসরায়েল গাজা কেন্দ্রে প্রথম বড় মাটির আক্রমণ শুরু করেছে",
-  "summary_bn": "আল জাজিরা ইংরেজি জানায়, ইসরায়েল গাজার কেন্দ্রীয় অংশে বড় মাটির আক্রমণ চালু করে, পূর্বে নিয়ন্ত্রিত ‘ইয়েলো লাইন’ অতিক্রম করেছে।",
-  "body_bn": [
-   "আল জাজিরা ইংরেজি অনুযায়ী, ইসরায়েল গাজা কেন্দ্রে প্রথম বড় মাটির আক্রমণ শুরু করেছে। এই অভিযান ইসরায়েলি সৈন্যদের ‘ইয়েলো লাইন’ অতিক্রম করে, যা পূর্বে সামরিক নিয়ন্ত্রণে ছিল।",
-   "‘ইয়েলো লাইন’ অতিক্রম করা এই পদক্ষেপটি সংঘাতের একটি নতুন পর্যায় নির্দেশ করে, কারণ এটি গাজার কেন্দ্রীয় অংশে প্রথম বৃহৎ মাটির আক্রমণ।",
-   "এই আক্রমণ গাজার কেন্দ্রীয় সেক্টরে কেন্দ্রীভূত, যেখানে ইসরায়েলি বাহিনী পূর্বে ‘ইয়েলো লাইন’ ধরে রাখা অবস্থান থেকে নিয়ন্ত্রণ বিস্তারের লক্ষ্য রাখে।"
-  ],
-  "image_prompt": "Illustration of tanks and soldiers advancing through a desert city landscape, representing a ground offensive, without faces, flags, logos, or text",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/19/jerusalem-daily-israel-launches-ground-offensive-in-gaza-2?traffic_source=rss",
-  "source_title": "Jerusalem Daily: Israel launches ground offensive in Gaza",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/19/jerusalem-daily-israel-launches-ground-offensive-in-gaza-2?traffic_source=rss",
-    "title": "Jerusalem Daily: Israel launches ground offensive in Gaza"
-   }
-  ],
-  "published": "2026-11-19T20:58:41+00:00",
-  "added": "2026-11-19T21:55:46.992995+00:00",
-  "hidden": false
- },
- {
-  "id": "6fc37f02efc1",
-  "headline": "ICJ Declares Myanmar Guilty of Rohingya Genocide",
-  "summary": "The International Court of Justice ruled that Myanmar committed genocide against the Rohingya, Al Jazeera reports.",
-  "body": [
-   "The International Court of Justice issued a judgment that Myanmar bears responsibility for genocide against the Rohingya population, according to Al Jazeera English. The ruling marks a formal legal finding that the state’s actions meet the definition of genocide under international law.",
-   "The decision underscores the international community’s demand for accountability and may pave the way for further legal or diplomatic measures aimed at addressing the atrocities suffered by the Rohingya."
-  ],
-  "headline_bn": "আইসিজে মিয়ানমারকে রোহিঙ্গা গনহত্যার দায়ী ঘোষণা করেছে",
-  "summary_bn": "আন্তর্জাতিক ন্যায়ালয় রোহিঙ্গা গনহত্যা সম্পর্কে মিয়ানমারকে দোষী সাব্যস্ত করেছে, আল জাজিরা জানায়।",
-  "body_bn": [
-   "আন্তর্জাতিক ন্যায়ালয় (আইসিজে) মিয়ানমারকে রোহিঙ্গা জনগণের বিরুদ্ধে গনহত্যা করার দায়ে দোষী সাব্যস্ত করেছে, আল জাজিরা ইংরেজি প্রতিবেদনে জানায়। এই রায় আন্তর্জাতিক আইনের অধীনে গনহত্যার সংজ্ঞা পূরণ করে এমন রাষ্ট্রের কাজকে আনুষ্ঠানিকভাবে স্বীকার করে।",
-   "এই সিদ্ধান্ত আন্তর্জাতিক সম্প্রদায়ের দায়িত্বশীলতা দাবি এবং রোহিঙ্গা জনগণের ওপর সংঘটিত নির্যাতনের মোকাবেলায় অতিরিক্ত আইনি বা কূটনৈতিক পদক্ষেপের পথ প্রশস্ত করতে পারে।"
-  ],
-  "image_prompt": "courtroom with judges, legal documents and a map of Myanmar, no faces, no flags, no logos",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/19/rohingya-genocide-survivor-perpetrators-will-have-to-face?traffic_source=rss",
-  "source_title": "Rohingya genocide survivor: ‘perpetrators will have to face consequences’",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/19/rohingya-genocide-survivor-perpetrators-will-have-to-face?traffic_source=rss",
-    "title": "Rohingya genocide survivor: ‘perpetrators will have to face consequences’"
-   }
-  ],
-  "published": "2026-11-19T20:58:38+00:00",
-  "added": "2026-11-19T21:55:54.053288+00:00",
-  "hidden": false
- },
- {
-  "id": "75dba4993476",
-  "headline": "Myanmar convicted of genocide over Rohingya killings by ICJ",
-  "summary": "The International Court of Justice ruled that Myanmar is guilty of genocide for the Rohingya killings, marking the first time a state has been held accountable for genocide.",
-  "body": [
-   "The International Court of Justice issued a landmark judgment, finding Myanmar responsible for genocide in connection with the mass killings of Rohingya Muslims. The ruling represents the first instance in which the court has formally declared a state guilty of genocide.",
-   "The decision follows a case brought by Bangladesh and other parties, and underscores the international community’s legal response to the atrocities. The court’s judgment may lead to further measures to ensure accountability and protect the Rohingya population. Implementation of the ruling will depend on future actions by the United Nations and member states."
-  ],
-  "headline_bn": "মিয়ানমারকে রোহিঙ্গা নিধনের জন্য জেনোসাইডে দোষী সাব্যস্ত করা হয়েছে",
-  "summary_bn": "আন্তর্জাতিক ন্যায়ালয় মিয়ানমারকে রোহিঙ্গা নিধনের জন্য জেনোসাইডে দোষী ঘোষণা করেছে, যা প্রথমবারের মতো কোনো রাষ্ট্রের বিরুদ্ধে জেনোসাইডের দায় স্বীকার করা।",
-  "body_bn": [
-   "আন্তর্জাতিক ন্যায়ালয় রায়ে মিয়ানমারকে রোহিঙ্গা মুসলিমদের ব্যাপক হত্যাকাণ্ডের জন্য জেনোসাইডে দোষী সাব্যস্ত করেছে। এই রায়টি প্রথমবারের মতো কোনো রাষ্ট্রকে জেনোসাইডের দায়ে আনুষ্ঠানিকভাবে দোষী ঘোষণা করে।",
-   "এই মামলা বাংলাদেশ ও অন্যান্য পক্ষের দ্বারা দায়ের করা হয়েছিল এবং আন্তর্জাতিক সম্প্রদায়ের আইনি প্রতিক্রিয়াকে তুলে ধরে। ন্যায়ালয়ের রায় ভবিষ্যতে জাতিসংঘ ও সদস্য রাষ্ট্রগুলোর পদক্ষেপের মাধ্যমে রোহিঙ্গা জনগণের সুরক্ষা ও দায়বদ্ধতা নিশ্চিত করতে পারে।"
-  ],
-  "image_prompt": "Illustration of an international courtroom with judges' bench and legal documents, symbolizing a genocide judgment, no people faces, flags, or logos",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/uw24cwv5t5",
-  "source_title": "রোহিঙ্গা নিধনের ঘটনায় জেনোসাইডে দোষী সাব্যস্ত মিয়ানমার",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/uw24cwv5t5",
-    "title": "রোহিঙ্গা নিধনের ঘটনায় জেনোসাইডে দোষী সাব্যস্ত মিয়ানমার"
-   }
-  ],
-  "published": "2026-11-19T20:54:13+00:00",
-  "added": "2026-11-19T21:56:03.495662+00:00",
   "hidden": false
  }
 ]
