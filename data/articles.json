@@ -1,5 +1,248 @@
 [
  {
+  "id": "9d6180e3c1dd",
+  "headline": "Arsenal defeat Manchester United 3-2, sending United to 20th in Premier League",
+  "summary": "Arsenal's 3-2 win over Manchester United drops United to 20th place in the English Premier League.",
+  "body": [
+   "According to Prothom Alo, Arsenal beat Manchester United 3-2 in an English Premier League match, moving Arsenal to the top of the points table while United fell to the 20th position.",
+   "The defeat places United at the bottom of the league, intensifying their relegation concerns."
+  ],
+  "headline_bn": "আর্সেনাল ৩-২ গোলে ম্যানচেস্টার ইউনাইটেডকে পরাজিত করে, ইউনাইটেড ২০তম স্থানে নেমে গেল",
+  "summary_bn": "আর্সেনালের জয়ে ম্যানচেস্টার ইউনাইটেড ২০তম স্থানে নেমে এসেছে",
+  "body_bn": [
+   "প্রথম আলো অনুসারে, আর্সেনাল ম্যানচেস্টার ইউনাইটেডকে ৩-২ গোলে পরাজিত করেছে, যা আর্সেনালকে পয়েন্ট তালিকায় শীর্ষে নিয়ে এসেছে।",
+   "এই পরাজয় ইউনাইটেডকে ইংলিশ প্রিমিয়ার লিগের ২০তম স্থানে নামিয়ে দিয়েছে, যা তাদের অবনতি ঝুঁকি বাড়িয়ে তুলেছে।"
+  ],
+  "image_prompt": "A generic football stadium scene with players in action and a scoreboard displaying a 3-2 result, no faces, flags, logos or text",
+  "category": "Sports",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/sports/football/mtz2ll2mel",
+  "source_title": "বড়দিনের আগে ম্যানচেস্টার ইউনাইটেডকে ২০–এ নামিয়ে দিল আর্সেনাল",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/sports/football/mtz2ll2mel",
+    "title": "বড়দিনের আগে ম্যানচেস্টার ইউনাইটেডকে ২০–এ নামিয়ে দিল আর্সেনাল"
+   }
+  ],
+  "published": "2026-12-20T18:38:10+00:00",
+  "added": "2026-12-20T18:59:35.594218+00:00",
+  "hidden": false,
+  "image": "data/img/9d6180e3c1dd.jpg"
+ },
+ {
+  "id": "37399e5f9fd4",
+  "headline": "Over 60 Palestinians detained in Israeli West Bank raids amid settler attacks",
+  "summary": "Israeli forces arrested more than 60 Palestinians in the occupied West Bank as a series of settler attacks prompted a French condemnation of terror acts.",
+  "body": [
+   "Al Jazeera English reported that Israeli security forces carried out raids in the occupied West Bank, detaining more than 60 Palestinians during the operations. The arrests were part of a broader security effort in the area.",
+   "The detentions occurred alongside a series of attacks by Israeli settlers that were reported across the territory. The French condemnation was issued as the attacks unfolded, describing the incidents as acts of terror."
+  ],
+  "headline_bn": "ওয়েস্ট ব্যাংকে ইসরায়েলি দখলে ৬০টিরও বেশি ফিলিস্তিনি গ্রেফতার",
+  "summary_bn": "ইসরায়েলি নিরাপত্তা বাহিনীর অভিযান ও বসতি স্থাপনকারীদের আক্রমণের সঙ্গে ফ্রান্সের সন্ত্রাসী কাজের নিন্দা।",
+  "body_bn": [
+   "আল জাজিরা ইংরেজি জানিয়েছে যে ইসরায়েলি নিরাপত্তা বাহিনী ওয়েস্ট ব্যাংকের দখলকৃত এলাকায় অভিযান চালিয়ে ৬০টিরও বেশি ফিলিস্তিনিকে গ্রেফতার করেছে। এই গ্রেফতারের লক্ষ্য ছিল নিরাপত্তা ব্যবস্থা শক্তিশালী করা।",
+   "এই গ্রেফতারের সময় অঞ্চলজুড়ে ইসরায়েলি বসতি স্থাপনকারীদের একাধিক আক্রমণ ঘটেছে। ফরাসি সরকার এই আক্রমণগুলোকে সন্ত্রাসী কাজ বলে নিন্দা জানিয়ে প্রতিক্রিয়া জানিয়েছে।"
+  ],
+  "image_prompt": "illustration of West Bank landscape with police vehicles and protest signs, no faces, flags, logos, or text",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+  "source_title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+    "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank"
+   }
+  ],
+  "published": "2026-12-20T18:37:44+00:00",
+  "added": "2026-12-20T18:59:43.875836+00:00",
+  "hidden": false
+ },
+ {
+  "id": "e557c029c0ba",
+  "headline": "Arsenal's 3-2 win drops Manchester United to bottom of Premier League",
+  "summary": "Arsenal beat Manchester United 3-2, moving six points clear at the top while United fall to the table's bottom.",
+  "body": [
+   "Arsenal secured a 3-2 victory over Manchester United, according to Al Jazeera English. The win extended Arsenal's lead at the top of the Premier League to six points.",
+   "The defeat placed Manchester United at the bottom of the league table, highlighting a stark contrast between the two clubs' positions. Arsenal's position at the top contrasts sharply with United's placement at the bottom.",
+   "The six-point gap gives Arsenal a cushion as the season progresses, while United will need to improve to avoid further decline."
+  ],
+  "headline_bn": "আর্সেনাল ৩-২ জয়ে ম্যানচেস্টার ইউনাইটেডকে প্রিমিয়ার লিগের তলায় নামিয়ে দিল",
+  "summary_bn": "আর্সেনাল ম্যানচেস্টার ইউনাইটেডকে ৩-২ দিয়ে পরাজিত করে শীর্ষে ছয় পয়েন্টের সুবিধা পেয়েছে, আর ইউনাইটেড টেবিলের তলায় নেমে এসেছে।",
+  "body_bn": [
+   "আল জাজিরা ইংলিশের মতে, আর্সেনাল ম্যানচেস্টার ইউনাইটেডের বিরুদ্ধে ৩-২ স্কোরে জয় অর্জন করেছে। এই জয় আর্সেনালের শীর্ষে ছয় পয়েন্টের সুবিধা বাড়িয়ে দিয়েছে।",
+   "এই পরাজয় ম্যানচেস্টার ইউনাইটেডকে লিগের টেবিলের তলায় নামিয়ে দিয়েছে, যা দুই দলের অবস্থানের মধ্যে তীব্র পার্থক্য প্রকাশ করে। আর্সেনালের শীর্ষে অবস্থান ম্যানচেস্টার ইউনাইটেডের তলায় অবস্থানের বিপরীত দৃষ্টান্ত তৈরি করেছে।",
+   "ছয় পয়েন্টের পার্থক্য আর্সেনালকে সিজনের অগ্রগতিতে একটি বাফার দেয়, আর ইউনাইটেডকে আরও উন্নতি করতে হবে যাতে আরও পতন রোধ করা যায়।"
+  ],
+  "image_prompt": "A football stadium interior with a scoreboard showing a close match, crowds in the stands, no identifiable logos or faces",
+  "category": "Sports",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
+  "source_title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
+    "title": "Manchester United go bottom of Premier League table after defeat to Arsenal"
+   }
+  ],
+  "published": "2026-12-20T18:33:17+00:00",
+  "added": "2026-12-20T18:59:51.878984+00:00",
+  "hidden": false
+ },
+ {
+  "id": "848450ad5b6c",
+  "headline": "Israeli protests against new government swell, 7,000 block Ayalon highway",
+  "summary": "Over 7,000 demonstrators halted traffic on Tel Aviv's Ayalon highway, intensifying opposition to the Eisenkot administration, Al Jazeera reports.",
+  "body": [
+   "Protests against Israel's newly formed Eisenkot government have intensified, according to Al Jazeera English. The latest demonstration saw more than 7,000 participants block the Ayalon highway in Tel Aviv, disrupting traffic.",
+   "The large turnout reflects growing public dissent toward the coalition, as reported by the news outlet."
+  ],
+  "headline_bn": "ইসরায়েলি সরকারবিরোধী প্রতিবাদে ৭,০০০ জনেরও বেশি টেলআভিভের আয়ালন হাইওয়ে বন্ধ",
+  "summary_bn": "আল জাজিরা ইংরেজি জানায়, নতুন ইসেনকোট সরকারের বিরুদ্ধে ৭,০০০ের বেশি demonstrators আয়ালন হাইওয়ে বন্ধ করেছে।",
+  "body_bn": [
+   "ইসরায়েলে নতুন ইসেনকোট সরকারের বিরুদ্ধে প্রতিবাদ তীব্রতর হয়েছে, আল জাজিরা ইংরেজি রিপোর্ট করেছে। সর্বশেষ প্রতিবাদে টেলআভিভের আয়ালন হাইওয়ে ৭,০০০েরও বেশি demonstrators বন্ধ করে দিয়েছে।",
+   "এই বৃহৎ অংশগ্রহণ নতুন সরকারে জনমতের বিরোধিতা প্রকাশ করে, যা সংবাদমাধ্যমের তথ্য অনুযায়ী দেখা গেছে।"
+  ],
+  "image_prompt": "illustration of a massive crowd of protesters blocking a highway, with traffic cones and signs, no faces, logos, or text",
+  "category": "Politics",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+  "source_title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+    "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify"
+   }
+  ],
+  "published": "2026-12-20T18:25:29+00:00",
+  "added": "2026-12-20T18:59:59.216444+00:00",
+  "hidden": false
+ },
+ {
+  "id": "cae8a8d7ae01",
+  "headline": "Actress Mahia Mahi Returns to Bangladesh After Years Abroad",
+  "summary": "Prothom Alo reports the film star spent extended periods in the United States and India before coming back two months ago.",
+  "body": [
+   "Mahia Mahi, a Bangladeshi film actress, has reappeared in local media after a prolonged absence. According to Prothom Alo, she spent several years living in the United States and India.",
+   "The actress returned to Bangladesh about two months ago, prompting renewed public interest. Her recent visibility follows speculation about her whereabouts."
+  ],
+  "headline_bn": "অভিনেত্রী মাহিয়া মাহি ফিরে এলেন, দীর্ঘ সময় বিদেশে কাটিয়েছেন",
+  "summary_bn": "প্রথম আলো জানায়, তিনি যুক্তরাষ্ট্র ও ভারতে বহু বছর কাটিয়ে দুই মাস আগে দেশে ফিরে এসেছেন।",
+  "body_bn": [
+   "মাহিয়া মাহি, একজন বাংলাদেশি চলচ্চিত্র অভিনেত্রী, দীর্ঘ সময়ের অনুপস্থিতির পর স্থানীয় মিডিয়ায় পুনরায় দেখা দিয়েছেন। প্রথম আলো অনুযায়ী, তিনি যুক্তরাষ্ট্র ও ভারতে বহু বছর কাটিয়েছেন।",
+   "অভিনেত্রীটি প্রায় দুই মাস আগে দেশে ফিরে আসার ফলে জনসাধারণের আগ্রহ পুনরুজ্জীবিত হয়েছে। তার সাম্প্রতিক দৃশ্যমানতা তার অবস্থান নিয়ে গৃহীত অনুমানগুলোর পরিপ্রেক্ষিতে এসেছে।"
+  ],
+  "image_prompt": "illustration of a film actress silhouette standing before a world map highlighting Bangladesh, United States, and India, with travel icons",
+  "category": "Culture",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/entertainment/dhallywood/ts5rfcq8ro",
+  "source_title": "মাহিয়া মাহি এত দিন তাহলে কোথায় ছিলেন",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/entertainment/dhallywood/ts5rfcq8ro",
+    "title": "মাহিয়া মাহি এত দিন তাহলে কোথায় ছিলেন"
+   }
+  ],
+  "published": "2026-12-20T18:06:24+00:00",
+  "added": "2026-12-20T19:00:05.722556+00:00",
+  "hidden": false
+ },
+ {
+  "id": "edc75d46da8f",
+  "headline": "US Senate approves bipartisan FISA renewal, sends to Trump",
+  "summary": "The Senate passed a bipartisan deal to extend U.S. spy powers under the Foreign Intelligence Surveillance Act, moving the measure to President Trump's desk.",
+  "body": [
+   "The United States Senate approved a bipartisan compromise to renew the Foreign Intelligence Surveillance Act, extending the nation’s spy powers. The vote came after heated debates over privacy and national security concerns.",
+   "The renewed authority now heads to President Donald Trump’s desk for final approval, completing the legislative process."
+  ],
+  "headline_bn": "সেনেট ফিসা নবায়ন অনুমোদন, ট্রাম্পের ডেস্কে পাঠাল",
+  "summary_bn": "দ্বিপাক্ষিক চুক্তি অনুযায়ী যুক্তরাষ্ট্রের গোপনীয়তা ও নিরাপত্তা আইন ফিসা সম্প্রসারিত হয়েছে, প্রেসিডেন্টের অনুমোদনের অপেক্ষায়।",
+  "body_bn": [
+   "যুক্তরাষ্ট্রের সেনেট ফোরেন ইন্টেলিজেন্স সারভেইল্যান্স অ্যাক্ট (FISA) এর নবায়ন অনুমোদন করেছে, যা গোয়েন্দা ক্ষমতা বাড়াবে। এই দ্বিপাক্ষিক সমঝোতা গোপনীয়তা ও জাতীয় নিরাপত্তা নিয়ে তীব্র বিতর্কের পর গৃহীত হয়েছে।",
+   "বৈধতা পেয়ে আইনটি এখন প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের ডেস্কে পাঠানো হয়েছে, যা শেষ অনুমোদনের জন্য অপেক্ষা করছে।"
+  ],
+  "image_prompt": "Illustration of the US Capitol with legislative documents and a surveillance radar motif",
+  "category": "Politics",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+  "source_title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+    "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk"
+   }
+  ],
+  "published": "2026-12-20T17:55:17+00:00",
+  "added": "2026-12-20T19:00:12.310560+00:00",
+  "hidden": false
+ },
+ {
+  "id": "77cc1c0f8169",
+  "headline": "Drone Strikes on Sudanese Displacement Camp Leave Dozens Dead",
+  "summary": "জাতিসংঘের তথ্যমতে, নিয়ালার কাছে একটি বাস্তুচ্যুত শিবিরে ড্রোন হামলায় শিশুসহ বহু মানুষ প্রাণ হারিয়েছে।",
+  "body": [
+   "Dozens of individuals, comprising multiple children, lost their lives in drone strikes targeting a displacement shelter situated close to the city of Nyala in Sudan, as announced by the United Nations on Sunday, according to France 24.",
+   "Nyala serves as the administrative center for South Darfur state and remains under the authority of the Rapid Support Forces, a paramilitary organization. The locality has experienced continuous aerial drone strikes attributed to the military."
+  ],
+  "headline_bn": "সুদানের বাস্তুচ্যুত শিবির ড্রোন হামলায় বহু হতাহত, জানাল জাতিসংঘ",
+  "summary_bn": "",
+  "body_bn": [
+   "ফ্রান্স ২৪-এর তথ্য অনুযায়ী, রোববার জাতিসংঘ জানিয়েছে যে সুদানের নিয়াল শহরের নিকটবর্তী একটি বাস্তুচ্যুত শিবিরে ড্রোন হামলায় শিশুসহ বহু লোক নিহত হয়েছে।",
+   "দক্ষিণ দারফুর প্রদেশের রাজধানী নিয়াল বর্তমানে আধাসামরিক বাহিনী র্যাপিড সাপোর্ট ফোর্সেসের নিয়ন্ত্রণে রয়েছে এবং অঞ্চলটি সেনাবাহিনীর পক্ষ থেকে বারবার ড্রোন হামলার শিকার হয়ে আসছে।"
+  ],
+  "image_prompt": "A desolate displacement camp landscape under a tense sky, remote area, neutral generic setting, no people or text",
+  "category": "World",
+  "source": "France 24",
+  "source_url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
+  "source_title": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
+    "title": "Drone strikes kill dozens in Sudan displacement camp, UN says"
+   }
+  ],
+  "published": "2026-12-20T17:53:47+00:00",
+  "added": "2026-12-20T19:00:50.544312+00:00",
+  "hidden": false
+ },
+ {
+  "id": "ca9ca133c451",
+  "headline": "Visitors Say Survival Possible After Any Destruction at First Light Exhibition",
+  "summary": "At the inaugural light show, attendees expressed that staying alive enables overcoming any devastation.",
+  "body": [
+   "Prothom Alo reported that visitors at the first light exhibition said that as long as a person remains alive, they can endure any destruction and stand up again.",
+   "The statement was made by attendees during the event, highlighting a belief in resilience and the capacity to recover after severe damage."
+  ],
+  "headline_bn": "প্রথম আলোর প্রদর্শনীতে দর্শনার্থীরা বললেন: প্রাণ থাকলে যেকোনো ধ্বংসযজ্ঞ পার করা সম্ভব",
+  "summary_bn": "প্রদর্শনীতে অংশগ্রহণকারীরা জীবনের গুরুত্ব ও পুনরুদ্ধারের সক্ষমতা তুলে ধরেছেন।",
+  "body_bn": [
+   "প্রথম আলোর প্রদর্শনীতে দর্শনার্থীরা বলছেন, প্রাণ থাকলে যেকোনো ধ্বংসযজ্ঞ পেরিয়ে আবার দাঁড়ানো সম্ভব, এটি প্রথম আলোর প্রদর্শনীতে প্রকাশিত হয়েছে।",
+   "প্রতিবেদন অনুযায়ী, অংশগ্রহণকারীরা এই বক্তব্য দিয়ে কঠিন পরিস্থিতি পার করার আত্মবিশ্বাস প্রকাশ করেছেন।"
+  ],
+  "image_prompt": "abstract light exhibition with beams and audience silhouettes, no faces, flags, logos or text",
+  "category": "Culture",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/video/bangladesh/mftf1850ir",
+  "source_title": "প্রাণ থাকলে যেকোনো ধ্বংসযজ্ঞ পেরিয়েও ঘুরে দাঁড়ানো সম্ভব: প্রথম আলোর প্রদর্শনীতে দর্শনার্থীরা",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/video/bangladesh/mftf1850ir",
+    "title": "প্রাণ থাকলে যেকোনো ধ্বংসযজ্ঞ পেরিয়েও ঘুরে দাঁড়ানো সম্ভব: প্রথম আলোর প্রদর্শনীতে দর্শনার্থীরা"
+   }
+  ],
+  "published": "2026-12-20T17:46:55+00:00",
+  "added": "2026-12-20T19:00:56.962668+00:00",
+  "hidden": false
+ },
+ {
   "id": "d8292eef8d25",
   "headline": "Police Arrest Two Suspects Including Sonet in Barisal Pir’s Ashram, Seize Explosives",
   "summary": "Police in Babuganj, Barisal detained two individuals, among them a sonet, after finding three petrol bombs and two cocktail explosives in a pir’s ashram, reports Prothom Alo.",
@@ -18385,252 +18628,5 @@
   "added": "2026-11-22T16:30:20.274455+00:00",
   "hidden": false,
   "image": "data/img/ddec652e2cd9.jpg"
- },
- {
-  "id": "95a2031145c3",
-  "headline": "Houthi missile and drone strikes challenge Saudi Arabia's military dominance",
-  "summary": "Prothom Alo reports that Yemen's Houthi forces have repeatedly hit Saudi Arabia with missiles and drones, undermining the kingdom's status as the region's strongest military power.",
-  "body": [
-   "Saudi Arabia is regarded as the most powerful military force in the Middle East, according to Prothom Alo.",
-   "The outlet notes that Yemen's Houthi rebels have launched successive missile and drone attacks that have embarrassed Saudi Arabia, challenging its regional dominance."
-  ],
-  "headline_bn": "হুতিদের ক্ষেপণাস্ত্র ও ড্রোন আক্রমণ সৌদি আরবের সামরিক আধিপত্যকে চ্যালেঞ্জ",
-  "summary_bn": "প্রথম আলো জানায়, ইয়েমেনের হুতি বাহিনী ধারাবাহিকভাবে সৌদি আরবকে ক্ষেপণাস্ত্র ও ড্রোনে আঘাত করে, দেশের সামরিক শীর্ষস্থানকে ক্ষুণ্ন করেছে।",
-  "body_bn": [
-   "সৌদি আরবকে মধ্যপ্রাচ্যের সর্বশক্তিশালী সামরিক শক্তি হিসেবে বিবেচনা করা হয়, প্রথম আলো অনুসারে।",
-   "আউটলেট উল্লেখ করে যে, ইয়েমেনের হুতি গোষ্ঠী ধারাবাহিক ক্ষেপণাস্ত্র ও ড্রোন আক্রমণ চালিয়ে সৌদি আরবকে নাজেহাল করেছে, যা তার আঞ্চলিক আধিপত্যকে চ্যালেঞ্জ করে।"
-  ],
-  "image_prompt": "illustration of missiles and drones flying over a desert, with outlines of Saudi Arabia and Yemen",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/world/middle-east/btk6ilvidy",
-  "source_title": "সৌদি আরবকে কাঁপিয়ে দেওয়া হুতিদের যুদ্ধ চলে কোন গোপন অর্থের জোরে",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/world/middle-east/btk6ilvidy",
-    "title": "সৌদি আরবকে কাঁপিয়ে দেওয়া হুতিদের যুদ্ধ চলে কোন গোপন অর্থের জোরে"
-   }
-  ],
-  "published": "2026-11-22T08:17:06+00:00",
-  "added": "2026-11-22T08:26:33.735223+00:00",
-  "hidden": false,
-  "image": "data/img/95a2031145c3.jpg"
- },
- {
-  "id": "0ac1bb001de8",
-  "headline": "Balearic Rose Known for Its Clustered Small Flowers",
-  "summary": "Prothom Alo notes the Balearic rose’s distinctive clustered blooms, each small flower typically bearing five petals.",
-  "body": [
-   "According to Prothom Alo, the Balearic rose is distinguished by its clustered arrangement of blossoms. The plant produces numerous small flowers that grow together in tight groups.",
-   "Each individual bloom is modest in size, features a simple shape and generally has five petals, making the variety notable among rose cultivars."
-  ],
-  "headline_bn": "ব্যালেরিনা রোজের গুচ্ছবদ্ধ ছোট ফুলের বৈশিষ্ট্য",
-  "summary_bn": "প্রথম আলো জানায়, ব্যালেরিনা রোজের গুচ্ছবদ্ধ ফুলে প্রতিটি ছোট পাপড়িতে সাধারণত পাঁচটি পাপড়ি থাকে।",
-  "body_bn": [
-   "প্রথম আলো অনুসারে, ব্যালেরিনা রোজের সবচেয়ে আকর্ষণীয় বৈশিষ্ট্য হল এর গুচ্ছবদ্ধ ফুলের বিন্যাস। গাছটি একসঙ্গে গুচ্ছ হিসেবে ছোট ছোট ফুল উৎপন্ন করে।",
-   "প্রতিটি ফুল আকারে ছোট, সরল গড়নের এবং সাধারণত পাঁচটি পাপড়ি থাকে, যা এই রোজের প্রজাতিকে বিশেষ করে তুলেছে।"
-  ],
-  "image_prompt": "illustration of a rose bush with clustered small pink flowers, each flower with five petals, no faces or text",
-  "category": "Science",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/environment/gfal8zp4p0",
-  "source_title": "গুচ্ছবদ্ধ গোলাপি ফুলের মায়া",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/environment/gfal8zp4p0",
-    "title": "গুচ্ছবদ্ধ গোলাপি ফুলের মায়া"
-   }
-  ],
-  "published": "2026-11-22T08:14:16+00:00",
-  "added": "2026-11-22T08:26:41.432898+00:00",
-  "hidden": false
- },
- {
-  "id": "2c6a6ddb3592",
-  "headline": "Gukesh to defend world chess title against Sindarov in Geneva",
-  "summary": "India’s Gukesh will face Uzbekistan’s Sindarov in a 14‑game World Chess Championship match starting November 22 in Geneva, per Al Jazeera English.",
-  "body": [
-   "India’s Gukesh, the youngest ever world chess champion, will defend his title against Uzbekistan’s Sindarov in Geneva. The match is scheduled to begin on November 22 and can extend to up to 14 games, according to Al Jazeera English.",
-   "The encounter marks the youngest World Chess Championship in history, with both players set to compete in a series of games that could determine the champion through a maximum of fourteen rounds."
-  ],
-  "headline_bn": "গুকেশ জেনেভায় সিনদারভের বিরুদ্ধে বিশ্ব চেস শিরোপা রক্ষা করবেন",
-  "summary_bn": "আল জাজিরা ইংলিশের মতে, ভারতের গুকেশ ২২ নভেম্বর জেনেভায় উজবেকিস্তানের সিনদারভের সঙ্গে সর্বোচ্চ ১৪ গেমে বিশ্ব চেস চ্যাম্পিয়নশিপে মুখোমুখি হবেন।",
-  "body_bn": [
-   "গুকেশ, যিনি সর্বকালের সর্বনিম্ন বয়সে বিশ্ব চেস শিরোপা অর্জন করেছেন, উজবেকিস্তানের সিনদারভের বিরুদ্ধে জেনেভায় অনুষ্ঠিত হতে যাওয়া ম্যাচে তার শিরোপা রক্ষা করবেন।",
-   "ম্যাচটি ১৪টি গেম পর্যন্ত চলবে এবং ২২ নভেম্বর থেকে শুরু হবে, আল জাজিরা ইংলিশের রিপোর্ট অনুসারে।"
-  ],
-  "image_prompt": "Illustration of a chessboard with pieces poised for a championship match in a neutral hall, no people, flags, or logos",
-  "category": "Sports",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/sports/2026/11/22/gukesh-vs-sindarov-the-youngest-world-chess-championship-in-history?traffic_source=rss",
-  "source_title": "Gukesh vs Sindarov: The youngest World Chess Championship in history",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/sports/2026/11/22/gukesh-vs-sindarov-the-youngest-world-chess-championship-in-history?traffic_source=rss",
-    "title": "Gukesh vs Sindarov: The youngest World Chess Championship in history"
-   }
-  ],
-  "published": "2026-11-22T08:11:40+00:00",
-  "added": "2026-11-22T08:26:49.182573+00:00",
-  "hidden": false
- },
- {
-  "id": "575631fdf43e",
-  "headline": "IG Metall urges car and shipyard workers to strike as Germany's president heads to Africa",
-  "summary": "IG Metall calls for a 24‑hour strike by car and shipyard workers amid a pay dispute, while the German president departs for Africa, DW reports.",
-  "body": [
-   "Germany's biggest single union, IG Metall, has called on car and shipyard workers to stage a 24‑hour strike as part of a pay row, DW reported. The union said the strike is intended to pressure employers in the automotive and shipbuilding sectors to reach a settlement on wages. It urged workers to participate nationwide.",
-   "At the same time, Germany's president is setting off on a trip to Africa, DW added. The travel comes as the strike call is announced in the coming days."
-  ],
-  "headline_bn": "IG Metall গাড়ি ও জাহাজ নির্মাণ কর্মীদের ধর্মঘটের আহ্বান, প্রেসিডেন্ট আফ্রিকা সফরে",
-  "summary_bn": "DW অনুসারে, IG Metall বেতন বিতর্কের কারণে গাড়ি ও জাহাজ নির্মাণ কর্মীদের ২৪ ঘণ্টার ধর্মঘটের আহ্বান জানিয়েছে, আর জার্মান প্রেসিডেন্ট আফ্রিকা সফরে যাচ্ছেন।",
-  "body_bn": [
-   "জার্মানির সর্ববৃহৎ একক ইউনিয়ন IG Metall বেতন বিতর্কের অংশ হিসেবে গাড়ি ও জাহাজ নির্মাণ কর্মীদের ২৪‑ঘণ্টার ধর্মঘটের আহ্বান জানিয়েছে, DW রিপোর্ট করেছে। ইউনিয়ন বলেছে, এই ধর্মঘটের লক্ষ্য হল স্বয়ংচালিত ও জাহাজ নির্মাণ খাতের নিয়োগকর্তাদের বেতন সমঝোতা অর্জনে চাপ দেওয়া। এটি সারা দেশে কর্মীদের অংশগ্রহণের জন্য আহ্বান জানিয়েছে।",
-   "একই সময়ে, জার্মানির প্রেসিডেন্ট আফ্রিকা সফরে রওনা হচ্ছেন, DW যোগ করেছে। এই ভ্রমণটি ধর্মঘটের আহ্বানের সঙ্গে সমসাময়িকভাবে ঘোষিত হয়েছে।"
-  ],
-  "image_prompt": "generic illustration of car factory and shipyard with workers holding clocks, symbolizing a 24‑hour strike",
-  "category": "World",
-  "source": "DW",
-  "source_url": "https://www.dw.com/en/germany-news-ig-metall-union-calls-for-new-24-hour-strike/live-80008430?maca=en-rss-en-all-1573-rdf",
-  "source_title": "Germany news: IG Metall union calls for new 24-hour strike",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/germany-news-ig-metall-union-calls-for-new-24-hour-strike/live-80008430?maca=en-rss-en-all-1573-rdf",
-    "title": "Germany news: IG Metall union calls for new 24-hour strike"
-   }
-  ],
-  "published": "2026-11-22T08:07:00+00:00",
-  "added": "2026-11-22T08:26:59.055879+00:00",
-  "hidden": false
- },
- {
-  "id": "332a4928b481",
-  "headline": "Rahul Gandhi backs stronger ties with Israel, citing national interest",
-  "summary": "Speaking on X, Rahul Gandhi said India's foreign policy should prioritize national interest, supporting a firm relationship with Israel, Prothom Alo reported.",
-  "body": [
-   "Rahul Gandhi expressed his view on India's foreign policy in a post on the social media platform X, as reported by Prothom Alo. He argued that the policy should be guided by the country's own interests.",
-   "In that context, he said India should maintain a strong relationship with Israel, indicating his support for closer ties between the two nations.",
-   "The comment came as Gandhi faced criticism from Sharika, according to the same report."
-  ],
-  "headline_bn": "রাহুল গান্ধী ইসরায়েলের সঙ্গে দৃঢ় সম্পর্কের পক্ষে, দেশের স্বার্থকে অগ্রাধিকার দেবেন",
-  "summary_bn": "এক্স-এ রাহুল গান্ধী বললেন, ভারতের পররাষ্ট্রনীতি দেশের স্বার্থে ভিত্তিক হওয়া উচিত, ইসরায়েলের সঙ্গে দৃঢ় সম্পর্ক বজায় রাখতে তিনি সমর্থন জানান, প্রথম আলো প্রতিবেদনে।",
-  "body_bn": [
-   "প্রথম আলোর প্রতিবেদনে রাহুল গান্ধী এক্স-এ ভারতের পররাষ্ট্রনীতি সম্পর্কে তার মতামত প্রকাশ করেছেন। তিনি বলেন, নীতি দেশের স্বার্থের ওপর ভিত্তি করে গঠিত হওয়া উচিত।",
-   "এইসঙ্গে তিনি ইসরায়েলের সঙ্গে দৃঢ় সম্পর্ক বজায় রাখার পক্ষে মত প্রকাশ করেন, যা দুই দেশের মধ্যে ঘনিষ্ঠতা বৃদ্ধির ইঙ্গিত দেয়।",
-   "এই মন্তব্যটি শরিকা সমালোচনার মুখে রাহুল গান্ধীর কাছ থেকে এসেছে, যা একই প্রতিবেদনে উল্লেখ করা হয়েছে।"
-  ],
-  "image_prompt": "Illustration of diplomatic dialogue showing India and Israel symbols, abstract map and handshake, no faces or logos",
-  "category": "Politics",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/world/india/1ggjago156",
-  "source_title": "ইসরায়েল নিয়ে মন্তব্য, শরিকি সমালোচনার মুখে রাহুল গান্ধী",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/world/india/1ggjago156",
-    "title": "ইসরায়েল নিয়ে মন্তব্য, শরিকি সমালোচনার মুখে রাহুল গান্ধী"
-   }
-  ],
-  "published": "2026-11-22T08:01:03+00:00",
-  "added": "2026-11-22T08:27:06.930994+00:00",
-  "hidden": false
- },
- {
-  "id": "065cfb352638",
-  "headline": "Bangladesh to Convert Dhaka-Chittagong Highway into 233‑km Expressway",
-  "summary": "The government plans a 233‑km controlled‑access expressway with 65 km elevated, aiming to cut travel time to three hours, Prothom Alo reports.",
-  "body": [
-   "The government announced plans to transform the Dhaka‑Chittagong highway into a controlled‑access expressway covering 233 km, according to Prothom Alo.",
-   "The selected design includes a 65‑km elevated section, with the remaining stretch built at ground level.",
-   "Described as a project costing several hundred billion taka, it is expected to reduce travel time between the two cities to about three hours."
-  ],
-  "headline_bn": "ঢাকা‑চট্টগ্রাম মহাসড়ককে ২৩৩ কিমি এক্সপ্রেসওয়ে রূপান্তর",
-  "summary_bn": "সরকার ২৩৩ কিলোমিটার নিয়ন্ত্রিত এক্সপ্রেসওয়ে তৈরি করবে, ৬৫ কিমি উড়ালপথসহ, যাত্রা মাত্র তিন ঘণ্টা হবে, প্রোথোম আলো জানায়।",
-  "body_bn": [
-   "প্রোথোম আলোর মতে, সরকার ঢাকা‑চট্টগ্রাম মহাসড়ককে ২৩৩ কিলোমিটার দীর্ঘ নিয়ন্ত্রিত এক্সপ্রেসওয়ে রূপে রূপান্তর করার পরিকল্পনা করেছে।",
-   "নির্বাচিত নকশা অনুযায়ী, মোট পথের ৬৫ কিলোমিটার উড়ালপথে নির্মাণ হবে, বাকি অংশ মাটির ওপর নির্মিত হবে।",
-   "কয়েকশো কোটি টাকার ব্যয় বলে উল্লেখিত এই প্রকল্পটি দুই শহরের মধ্যে যাত্রা সময়কে প্রায় তিন ঘণ্টায় কমিয়ে আনবে।"
-  ],
-  "image_prompt": "illustration of a modern elevated highway and ground‑level road stretching through a landscape, no people, flags, logos or text",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/n805fg7bab",
-  "source_title": "ঢাকা-চট্টগ্রাম যাতায়াত মাত্র তিন ঘণ্টায়, আসছে সোয়া লাখ কোটি টাকার এক্সপ্রেসওয়ে",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/n805fg7bab",
-    "title": "ঢাকা-চট্টগ্রাম যাতায়াত মাত্র তিন ঘণ্টায়, আসছে সোয়া লাখ কোটি টাকার এক্সপ্রেসওয়ে"
-   }
-  ],
-  "published": "2026-11-22T08:00:02+00:00",
-  "added": "2026-11-22T08:27:14.627700+00:00",
-  "hidden": false
- },
- {
-  "id": "ae7e0466c75b",
-  "headline": "Chittagong’s Historic Lal Dighi Endures Amid Urban Rush",
-  "summary": "Prothom Alo reports the ancient water tank remains a reminder of the city’s past.",
-  "body": [
-   "The ancient water reservoir known as Lal Dighi continues to stand in the bustling city of Chittagong despite rapid urban development. According to Prothom Alo, the tank once supplied water to the city’s residents.",
-   "Today the site is surrounded by layers of historical memory, reflecting the heritage of the area as noted by the outlet."
-  ],
-  "headline_bn": "চট্টগ্রামের ঐতিহাসিক লালদীঘি নগরীর গর্জনে টিকে",
-  "summary_bn": "প্রথম আলো জানায়, প্রাচীন জলাধারটি শহরের অতীতের স্মারক রয়ে গেছে।",
-  "body_bn": [
-   "চট্টগ্রাম নগরের ব্যস্ততার মাঝেও প্রাচীন লালদীঘি এখনও টিকে আছে। প্রথম আলো অনুসারে, এই জলাধার এক সময় শহরের মানুষের পানির চাহিদা মেটাতো।",
-   "আজ এই স্থানটি ইতিহাসের নানা স্মৃতিতে ঘেরা, যা এলাকার ঐতিহ্যের প্রতীক হিসেবে বিবেচিত।"
-  ],
-  "image_prompt": "illustration of a historic water tank surrounded by modern city buildings, no people, neutral colors",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/photo/bangladesh/25vcjk0tlq",
-  "source_title": "ঐতিহ্যের লালদীঘিতে অবহেলার ছাপ",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/photo/bangladesh/25vcjk0tlq",
-    "title": "ঐতিহ্যের লালদীঘিতে অবহেলার ছাপ"
-   }
-  ],
-  "published": "2026-11-22T08:00:00+00:00",
-  "added": "2026-11-22T08:27:27.556631+00:00",
-  "hidden": false
- },
- {
-  "id": "4bd1bf6c7ec7",
-  "headline": "Dashcam footage shows missile hitting residential area in Lviv, Ukraine",
-  "summary": "A dashcam recorded a missile impact in a Lviv neighbourhood, according to Al Jazeera English.",
-  "body": [
-   "A dashcam video captured the moment a missile struck a residential neighbourhood in Lviv, a city in western Ukraine. The recording shows the projectile approaching, detonating and sending debris into surrounding buildings and streets.",
-   "Al Jazeera English reported the footage, noting that the visual evidence underscores the risk of missile attacks reaching civilian areas in the ongoing conflict.",
-   "Local authorities have not released casualty figures, but the video illustrates the immediate danger to residents when such strikes occur in densely populated districts."
-  ],
-  "headline_bn": "ড্যাশক্যাম রেকর্ড করেছে লভিভে গৃহবসতিতে রাশিয়ান ক্ষেপণাস্ত্রের আঘাত",
-  "summary_bn": "আল জাজিরা ইংরেজি অনুযায়ী ড্যাশক্যাম লভিভের একটি পাড়া-এ ক্ষেপণাস্ত্রের আঘাতের ভিডিও ধারণ করেছে।",
-  "body_bn": [
-   "একটি ড্যাশক্যাম ভিডিও লভিভের, পশ্চিম ইউক্রেনের একটি শহরে, গৃহবসতিতে ক্ষেপণাস্ত্রের আঘাতের মুহূর্তটি ধারণ করেছে। রেকর্ডিংয়ে প্রকল্পটি এগিয়ে আসা, বিস্ফোরণ এবং আশেপাশের ভবন ও রাস্তায় ধ্বংসাবশেষ ছড়িয়ে পড়া দেখা যায়।",
-   "আল জাজিরা ইংরেজি এই ফুটেজটি রিপোর্ট করেছে, উল্লেখ করে যে ভিজ্যুয়াল প্রমাণটি চলমান সংঘর্ষে বেসামরিক এলাকায় ক্ষেপণাস্ত্রের আক্রমণের ঝুঁকি তুলে ধরছে।",
-   "স্থানীয় কর্তৃপক্ষ এখনও প্রাণহানি সম্পর্কে তথ্য প্রকাশ করেনি, তবে ভিডিওটি ঘনবসতিপূর্ণ পাড়ায় এমন আক্রমণ ঘটলে বাসিন্দাদের তাত্ক্ষণিক বিপদকে স্পষ্টভাবে দেখায়।"
-  ],
-  "image_prompt": "illustration of a missile impact in a residential neighborhood, showing smoke and debris, no people, no flags, no logos",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/22/dashcam-captures-russian-missile-strike-on-lviv-ukraine?traffic_source=rss",
-  "source_title": "Dashcam captures Russian missile strike on Lviv, Ukraine",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/22/dashcam-captures-russian-missile-strike-on-lviv-ukraine?traffic_source=rss",
-    "title": "Dashcam captures Russian missile strike on Lviv, Ukraine"
-   }
-  ],
-  "published": "2026-11-22T07:59:29+00:00",
-  "added": "2026-11-22T08:27:36.379260+00:00",
-  "hidden": false
  }
 ]
