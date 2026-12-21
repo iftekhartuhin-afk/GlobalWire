@@ -1,5 +1,248 @@
 [
  {
+  "id": "4f3dc132205f",
+  "headline": "New Bangladeshi TV Drama ‘Meherin’ Premieres, Starring Kazi Nawshaba Ahmed",
+  "summary": "The series began airing yesterday on Bangladesh television, featuring actress Kazi Nawshaba Ahmed in the lead role.",
+  "body": [
+   "Bangladesh television launched a new drama series titled “Meherin” yesterday, according to Prothom Alo. The show marks the debut of the program on the national broadcast schedule.",
+   "Actress Kazi Nawshaba Ahmed is cast in the titular role, bringing her presence to the series from its first episode."
+  ],
+  "headline_bn": "নতুন টিভি ধারাবাহিক ‘মেহরীন’ প্রিমিয়ার, কাজী নওশাবা আহমেদ প্রধান ভূমিকায়",
+  "summary_bn": "ধারাবিকটি গতকাল বাংলাদেশ টেলিভিশনে শুরু হয়েছে, প্রধান চরিত্রে কাজী নওশাবা আহমেদ.",
+  "body_bn": [
+   "প্রথম আলো অনুযায়ী, বাংলাদেশ টেলিভিশনে নতুন নাট্য ধারাবাহিক ‘মেহরীন’ গতকাল থেকে সম্প্রচার শুরু হয়েছে। এই প্রোগ্রামটি জাতীয় সম্প্রচারের সূচিতে প্রথমবারের মতো উপস্থিত হয়েছে।",
+   "শিরোনাম ভূমিকায় কাজী নওশাবা আহমেদ অভিনয় করছেন, যিনি ধারাবিকের প্রথম পর্ব থেকে দর্শকের সামনে উপস্থিত হচ্ছেন।"
+  ],
+  "image_prompt": "Illustration of a television studio set with cameras, lights and a script, representing a Bangladeshi drama production",
+  "category": "Culture",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/entertainment/tv/8wlzq6ifmo",
+  "source_title": "মেহরীন যেন নওশাবার মতোই",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/entertainment/tv/8wlzq6ifmo",
+    "title": "মেহরীন যেন নওশাবার মতোই"
+   }
+  ],
+  "published": "2026-12-21T01:00:00+00:00",
+  "added": "2026-12-21T01:24:33.109964+00:00",
+  "hidden": false,
+  "image": "data/img/4f3dc132205f.jpg"
+ },
+ {
+  "id": "03ff89c4aab0",
+  "headline": "Hezbollah leader claims 10,000 dead, 30,000 injured in under two years",
+  "summary": "Hezbollah chief Naim Qassem says Israel's actions have killed 10,000 and wounded at least 30,000 people in less than two years, Al Jazeera reports.",
+  "body": [
+   "Hezbollah chief Naim Qassem told Al Jazeera English that Israel's military actions have resulted in the deaths of 10,000 people and injured at least 30,000 others over a period of less than two years. The figures were presented as part of the group's assessment of the conflict's human toll.",
+   "The statement underscores the scale of casualties reported by Hezbollah, highlighting the prolonged nature of the hostilities and the impact on civilian populations, according to the outlet."
+  ],
+  "headline_bn": "হেজবোল্লাহ নেতা দাবি ১০,০০০ মৃত, ৩০,০০০ আহত দুই বছরের কম সময়ে",
+  "summary_bn": "আল জাজিরা অনুযায়ী, হেজবোল্লাহ প্রধান নায়েম কাসেম বলেছেন ইসরায়েলি কার্যক্রমে দুই বছরের কম সময়ে ১০,০০০ মানুষ মারা গেছে এবং কমপক্ষে ৩০,০০০ আহত হয়েছে।",
+  "body_bn": [
+   "হেজবোল্লাহ প্রধান নায়েম কাসেম আল জাজিরা ইংলিশকে জানিয়েছেন যে ইসরায়েলি সামরিক কার্যক্রমে দুই বছরের কম সময়ে ১০,০০০ মানুষ নিহত এবং কমপক্ষে ৩০,০০০ মানুষ আহত হয়েছে।",
+   "এই বিবৃতি হেজবোল্লাহ কর্তৃক সংঘাতের মানবিক ক্ষতির পরিমাণ তুলে ধরছে, যা দীর্ঘস্থায়ী লড়াই এবং বেসামরিক জনগণের উপর প্রভাবকে নির্দেশ করে, সূত্র অনুযায়ী।"
+  ],
+  "image_prompt": "illustration of war aftermath with destroyed buildings and scattered debris, no people, flags, logos or text",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+  "source_title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+    "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel"
+   }
+  ],
+  "published": "2026-12-21T00:51:23+00:00",
+  "added": "2026-12-21T01:24:45.476328+00:00",
+  "hidden": false
+ },
+ {
+  "id": "8123446599a4",
+  "headline": "Cyberattack disrupts Libya's government websites",
+  "summary": "Al Jazeera English reports the attack has taken Libyan government sites offline while investigators assess the breach.",
+  "body": [
+   "A cyberattack has struck the digital infrastructure of Libya’s government, causing its official websites to go offline and interrupting the provision of online services, Al Jazeera English reported. The breach appears to have targeted the country’s servers, leading to a noticeable disruption for users attempting to access governmental portals.",
+   "Technical teams have been mobilised to investigate the incident, but the origin of the attack and the full extent of its impact remain unclear, according to Al Jazeera English. Officials have not released details on the perpetrators or the specific damage, and the ongoing inquiry aims to determine how the breach occurred and what measures are needed to restore normal operations."
+  ],
+  "headline_bn": "লিবিয়ার সরকারি ওয়েবসাইটে সাইবার আক্রমণ, সেবা ব্যাহত",
+  "summary_bn": "আল জাজিরা ইংরেজি জানায়, সাইবার আক্রমণের ফলে লিবিয়ার সরকারি সাইটগুলো বন্ধ, তদন্ত চলমান",
+  "body_bn": [
+   "আল জাজিরা ইংরেজি রিপোর্ট করেছে যে লিবিয়ার সরকারী ওয়েবসাইটগুলোতে সাইবার আক্রমণ ঘটেছে, যার ফলে সাইটগুলো বন্ধ হয়ে ব্যবহারকারীদের অনলাইন সেবা ব্যাহত হয়েছে। এই হ্যাকটি দেশের সার্ভারকে লক্ষ্য করে, ফলে সরকারি পোর্টালগুলোতে প্রবেশে সমস্যা দেখা দিয়েছে।",
+   "প্রযুক্তিগত দলগুলো এই ঘটনার তদন্তে নিয়োজিত, তবে আক্রমণের উৎস এবং এর সম্পূর্ণ প্রভাব এখনও অজানা, আল জাজিরা ইংরেজি অনুযায়ী। কর্মকর্তারা আক্রমণকারী বা সৃষ্ট ক্ষতির বিস্তারিত প্রকাশ করেননি; চলমান তদন্তে আক্রমণের পদ্ধতি ও পুনরুদ্ধার পরিকল্পনা নির্ধারণের চেষ্টা করা হচ্ছে।"
+  ],
+  "image_prompt": "illustration of a cyberattack on government computer servers, with code streams and disrupted website icons, no faces or logos",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+  "source_title": "Cyberattack targets Libya’s government websites, disrupts services",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+    "title": "Cyberattack targets Libya’s government websites, disrupts services"
+   }
+  ],
+  "published": "2026-12-21T00:37:47+00:00",
+  "added": "2026-12-21T01:24:53.698231+00:00",
+  "hidden": false
+ },
+ {
+  "id": "8f0188f9f9be",
+  "headline": "Gunmen open fire in western Colombia, killing several and wounding seven",
+  "summary": "Gunmen's attack in western Colombia leaves multiple dead and seven injured, amid rising violence since President Abelardo de la Espriella took office.",
+  "body": [
+   "Gunmen opened fire in western Colombia, killing several people and wounding seven others, according to DW. The attack occurred in an unspecified location and left the community in shock. Seven others were injured in the assault.",
+   "The shooting adds to a wave of violence that has affected President Abelardo de la Espriella since he took office in August, DW reported. The surge in violence has been a defining challenge for the new president's tenure. The incident highlights the ongoing instability."
+  ],
+  "headline_bn": "পশ্চিমে কলম্বিয়ায় গুলিবিদ্ধে বহু নিহত, সাতজন আহত",
+  "summary_bn": "পশ্চিমে কলম্বিয়ায় গুলিবিদ্ধে বহু মানুষ মারা যায় এবং সাতজন আহত, প্রেসিডেন্ট এবেলার্ডো দে লা এসপ্রিয়েলা দায়িত্ব গ্রহণের পর বাড়তে থাকা সহিংসতার মধ্যে।",
+  "body_bn": [
+   "পশ্চিমে কলম্বিয়ায় গুলিবিদ্ধে গুলিবাজরা গুলি চালিয়ে বহু মানুষকে হত্যা করে এবং সাতজনকে আহত করে, DW জানায়। ঘটনাটি অনির্দিষ্ট স্থানে ঘটেছে এবং স্থানীয় জনগণকে শক করে তুলেছে। সাতজন অন্য ব্যক্তি আঘাতপ্রাপ্ত হয়েছে।",
+   "প্রেসিডেন্ট এবেলার্ডো দে লা এসপ্রিয়েলা আগস্টে দায়িত্ব গ্রহণের পর থেকে বাড়তে থাকা সহিংসতার তরঙ্গের মধ্যে এই গুলিবিদ্ধ ঘটনার একটি অংশ, DW রিপোর্ট করেছে। সহিংসতার এই বৃদ্ধি নতুন সরকারের জন্য একটি গুরুত্বপূর্ণ চ্যালেঞ্জ হয়ে দাঁড়িয়েছে। ঘটনাটি চলমান অস্থিরতা প্রকাশ করে।"
+  ],
+  "image_prompt": "illustration of gunfire in a Colombian town with smoke and shattered windows",
+  "category": "World",
+  "source": "DW",
+  "source_url": "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf",
+  "source_title": "Gunmen kill several in shooting as Colombia sees surge in violence",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf",
+    "title": "Gunmen kill several in shooting as Colombia sees surge in violence"
+   }
+  ],
+  "published": "2026-12-21T00:21:00+00:00",
+  "added": "2026-12-21T01:25:02.455338+00:00",
+  "hidden": false
+ },
+ {
+  "id": "3ebbc269a099",
+  "headline": "Mahamid Arab families flee Niger for Nigeria, cite forced displacement",
+  "summary": "Families sheltering in northeastern Nigeria say they had to abandon homes and livelihoods in Niger.",
+  "body": [
+   "Mahamid Arab families are leaving Niger and seeking refuge in northeastern Nigeria, according to Al Jazeera English. The families say they were forced to abandon their homes and livelihoods in Niger.",
+   "Now sheltering in camps, the displaced families describe the departure as involuntary, highlighting the humanitarian impact of the forced displacement. Without their previous sources of income, the families face immediate economic hardship.",
+   "The accounts underscore the challenges faced by displaced populations in the region, as families grapple with loss of shelter and means of support."
+  ],
+  "headline_bn": "মাহামিদ আরব পরিবারগুলো নাইজার থেকে নাইজেরিয়ায় পালিয়ে, বাড়ি ও জীবিকা ত্যাগের দাবি",
+  "summary_bn": "উত্তর-পূর্ব নাইজেরিয়ায় আশ্রয় নেওয়া পরিবারগুলো বলছে, তারা নাইজার থেকে বাড়ি ও জীবিকা ছেড়ে যেতে বাধ্য হয়েছে।",
+  "body_bn": [
+   "মাহামিদ আরব পরিবারগুলো নাইজার ত্যাগ করে উত্তর-পূর্ব নাইজেরিয়ায় আশ্রয় নিচ্ছে, আল জাজিরা ইংলিশের রিপোর্ট অনুযায়ী। পরিবারগুলো বলছে, তারা নাইজারে তাদের বাড়ি ও জীবিকা ছেড়ে যেতে বাধ্য হয়েছে।",
+   "এখন শিবিরে থাকা এই স্থানচ্যুত পরিবারগুলো তাদের প্রস্থানকে স্বেচ্ছা নয় বলে বর্ণনা করছে, এবং জোর দিয়ে বলছে যে জোরপূর্বক স্থানচ্যুতি মানবিক প্রভাব ফেলেছে। পূর্বের আয়ের উৎস ছাড়া, পরিবারগুলো তাত্ক্ষণিক আর্থিক কঠিন অবস্থার মুখোমুখি।",
+   "এই বর্ণনা অঞ্চলটির স্থানচ্যুত জনগণের মুখোমুখি চ্যালেঞ্জগুলোকে তুলে ধরে, যেখানে পরিবারগুলো ছাদের ও সমর্থনের ক্ষতি নিয়ে সংগ্রাম করছে।"
+  ],
+  "image_prompt": "illustration of a refugee camp with tents and families carrying belongings, set in a desert border region, no faces or logos",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
+  "source_title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
+    "title": "Why Mahamid Arabs are fleeing Niger for Nigeria"
+   }
+  ],
+  "published": "2026-12-21T00:10:26+00:00",
+  "added": "2026-12-21T01:25:10.785188+00:00",
+  "hidden": false
+ },
+ {
+  "id": "31721115eaa4",
+  "headline": "Iran's Top Diplomat Defies US Sanctions as Tankers Catch Fire in Hormuz",
+  "summary": "Iran will not yield to American sanctions, its chief diplomat stated amid reports of two more tankers catching fire in the Strait of Hormuz.",
+  "body": [
+   "Iranian diplomat Araghchi has declared that Iranians will not kneel despite sanctions imposed by the United States, according to a report by Al Jazeera English.",
+   "The statement from Iran's top diplomat came alongside announcements from Iranian forces regarding incidents at sea. According to the forces, two additional tankers struck mines and caught fire in the Strait of Hormuz."
+  ],
+  "headline_bn": "মার্কিন নিষেধাজ্ঞায় ইরান মাথা নত করবে না: আরাঘচি",
+  "summary_bn": "হরমুজ প্রণালীতে আরও দুটি ট্যাংকারে আগুন লাগার খবরের মধ্যে ইরানের শীর্ষ কূটনীতিক মার্কিন নিষেধাজ্ঞার মুখে মাথা নত না করার প্রত্যয় ব্যক্ত করেছেন।",
+  "body_bn": [
+   "আল জাজিরা ইংরেজির প্রতিবেদন অনুযায়ী, ইরানের শীর্ষ কূটনীতিক আরাঘচি বলেছেন যে মার্কিন নিষেধাজ্ঞা সত্ত্বেও ইরানি জনগণ কখনো মাথা নত করবে না।",
+   "ইরানি এই কূটনীতিকের মন্তব্য এমন সময়ে এলো যখন দেশটির সামরিক বাহিনী হরমুজ প্রণালীর পরিস্থিতি নিয়ে নতুন তথ্য জানিয়েছে। ইরানি বাহিনী জানায়, ওই প্রণালীতে আরও দুটি ট্যাংকার মাইন বিস্ফোরণের কবলে পড়ে আগুন ধরে যায়।"
+  ],
+  "image_prompt": "An oil tanker sailing through a narrow sea strait with smoke visible on the distant horizon, captured in a dramatic cinematic style.",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+  "source_title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+    "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions"
+   }
+  ],
+  "published": "2026-12-21T00:00:00+00:00",
+  "added": "2026-12-21T01:25:56.820844+00:00",
+  "hidden": false
+ },
+ {
+  "id": "fb1d7aad9a8e",
+  "headline": "Students Escape Fire at University Housing Complex in Hama, Syria",
+  "summary": "Videos released by Al Jazeera English show students fleeing a blaze at a university residence in Hama, Syria.",
+  "body": [
+   "According to Al Jazeera English, a fire broke out at a university housing complex in Hama, Syria, prompting a chaotic evacuation of students.",
+   "Video footage captured the narrow escape of the students as they fled the flames, highlighting the immediate danger and the swift response of those on site."
+  ],
+  "headline_bn": "সিরিয়ার হামায় বিশ্ববিদ্যালয় হাউজিং কমপ্লেক্সে অগ্নিকাণ্ডে ছাত্রছাত্রীরা তাড়া পায়",
+  "summary_bn": "আল জাজিরা ইংলিশের ভিডিওতে হামার বিশ্ববিদ্যালয় বাসস্থানে অগ্নিকাণ্ড থেকে ছাত্রদের তাড়াতাড়ি পালানোর দৃশ্য দেখানো হয়েছে।",
+  "body_bn": [
+   "আল জাজিরা ইংলিশের মতে, সিরিয়ার হামায় একটি বিশ্ববিদ্যালয় হাউজিং কমপ্লেক্সে অগ্নিকাণ্ড ঘটেছে, যার ফলে ছাত্রছাত্রীরা তীব্র আতঙ্কে পলায়ন করে।",
+   "ভিডিওতে দেখা যায়, ছাত্ররা সংকীর্ণ পথে অগ্নিকাণ্ড থেকে দ্রুত বেরিয়ে আসছে, যা ঘটনাস্থলের তাত্ক্ষণিক ঝুঁকি এবং তৎপর প্রতিক্রিয়াকে প্রকাশ করে।"
+  ],
+  "image_prompt": "Illustration of a university dormitory building on fire with students evacuating, smoke and flames, no faces or logos",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+  "source_title": "Students narrowly escape university fire in Hama, Syria",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+    "title": "Students narrowly escape university fire in Hama, Syria"
+   }
+  ],
+  "published": "2026-12-20T23:46:22+00:00",
+  "added": "2026-12-21T01:26:03.572753+00:00",
+  "hidden": false
+ },
+ {
+  "id": "e0cde62c8ec0",
+  "headline": "Lebanese Prime Minister Calls for Unity After Shots Fired at Hezbollah Protest in Beirut",
+  "summary": "PM Nawaf Salam urges national unity after gunfire hit Hezbollah supporters in Beirut.",
+  "body": [
+   "Shots were fired at Hezbollah supporters during a protest in Beirut, prompting concern among authorities.",
+   "Prime Minister Nawaf Salam responded by calling for national unity in the wake of the incident."
+  ],
+  "headline_bn": "বেইরুতের হেজবোল্লাহা প্রতিবাদে গুলিবর্ষণ পর লেবাননের প্রধানমন্ত্রী ঐক্য আহ্বান",
+  "summary_bn": "প্রধানমন্ত্রী নওয়াফ সালাম গুলিবর্ষণ পর জাতীয় ঐক্য দাবি করেছেন",
+  "body_bn": [
+   "বেইরুতের হেজবোল্লাহা সমর্থকদের উপর গুলি চালানোর পর ঘটনা ঘটেছে।",
+   "লেবাননের প্রধানমন্ত্রী নওয়াফ সালাম জাতীয় ঐক্য বজায় রাখতে আহ্বান জানিয়েছেন।"
+  ],
+  "image_prompt": "Illustration of a Beirut street with smoke, police barriers and scattered protest signs, no identifiable people",
+  "category": "Politics",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+  "source_title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+    "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest"
+   }
+  ],
+  "published": "2026-12-20T23:32:15+00:00",
+  "added": "2026-12-21T01:26:10.272681+00:00",
+  "hidden": false
+ },
+ {
   "id": "0f833191479c",
   "headline": "Massive Waste Piles Tower Over Hill Along Bayezid‑Faujdarhat Road in Chittagong",
   "summary": "Prothom Alo reports three enormous garbage heaps, higher than the nearby hill, have been created from city waste along the Bayezid‑Faujdarhat link road.",
@@ -18374,257 +18617,6 @@
   ],
   "published": "2026-11-23T00:44:47+00:00",
   "added": "2026-11-23T02:07:49.354870+00:00",
-  "hidden": false
- },
- {
-  "id": "04025bd0905f",
-  "headline": "Thousands protest in Istanbul over closure of critical media outlets",
-  "summary": "Demonstrators gathered to demand press freedom after police raided Sozcu TV, DW reports.",
-  "body": [
-   "Thousands of demonstrators gathered in Istanbul to publicly support press freedom, DW reported, forming a sizable crowd in the city’s streets.",
-   "The rally was organized only days after police conducted a raid on the independent broadcaster Sozcu TV, detaining several senior staff members, an action that prompted the protest against the closure of critical media outlets. The arrested individuals were senior personnel of the station.",
-   "Participants aimed to demonstrate support for press freedom and to oppose the closure of critical media outlets."
-  ],
-  "headline_bn": "ইস্তাম্বুলে হাজারো মানুষ সমালোচনামূলক মিডিয়া বন্ধের বিরোধে প্রতিবাদ",
-  "summary_bn": "ডব্লিউ রিপোর্ট করেছে, পুলিশ সোজচু টিভি-তে হামলা করার পর প্রতিবাদকারীরা প্রেস স্বাধীনতা দাবি করছেন।",
-  "body_bn": [
-   "ডব্লিউ অনুযায়ী, ইস্তাম্বুলে হাজারো প্রতিবাদকারী প্রেস স্বাধীনতা সমর্থনে একত্রিত হয়ে শহরের রাস্তায় বিশাল ভিড় গঠন করেছে।",
-   "এই প্রতিবাদটি কয়েক দিন আগে পুলিশ স্বাধীন সম্প্রচারক সোজচু টিভি-তে হামলা করে এবং কয়েকজন সিনিয়র কর্মচারীকে গ্রেফতার করার পর সংগঠিত হয়। গ্রেফতারকৃত ব্যক্তিরা স্টেশনের উচ্চপদস্থ কর্মী ছিলেন।",
-   "অংশগ্রহণকারীরা প্রেস স্বাধীনতা রক্ষা এবং সমালোচনামূলক মিডিয়া বন্ধের বিরোধে তাদের অবস্থান প্রকাশ করতে চেয়েছেন।"
-  ],
-  "image_prompt": "crowd of protesters holding signs in a city square, with police presence, symbolizing press freedom",
-  "category": "World",
-  "source": "DW",
-  "source_url": "https://www.dw.com/en/turkey-thousands-protest-closure-of-critical-media-outlets/a-80015347?maca=en-rss-en-all-1573-rdf",
-  "source_title": "Turkey: Thousands protest closure of critical media outlets",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/turkey-thousands-protest-closure-of-critical-media-outlets/a-80015347?maca=en-rss-en-all-1573-rdf",
-    "title": "Turkey: Thousands protest closure of critical media outlets"
-   }
-  ],
-  "published": "2026-11-22T21:31:00+00:00",
-  "added": "2026-11-22T21:57:06.534296+00:00",
-  "hidden": false
- },
- {
-  "id": "4bb37d2a2029",
-  "headline": "Israeli Opposition Leader Labels West Bank Settler Arsons as ‘Jewish Terrorism’",
-  "summary": "Gadi Eisenkot condemned recent arson attacks by settlers in the occupied West Bank as Jewish terrorism, prompting a police investigation.",
-  "body": [
-   "On Sunday, Israeli opposition leader Gadi Eisenkot denounced a series of arson attacks on Palestinian villages in the occupied West Bank, describing them as \"Jewish terrorism.\" According to France 24, the attacks occurred nearly a month after an inconclusive election removed Prime Minister Benjamin Netanyahu of his parliamentary majority.",
-   "Israeli police have opened a formal investigation into the incidents, as reported by both France 24 and DW. The condemnation underscores rising tensions in the territory and the political fallout from the recent election.",
-   "The labeling of the attacks as terrorism reflects growing concern over settler violence and its impact on the peace process, officials said."
-  ],
-  "headline_bn": "ইসরায়েলি বিরোধী নেতা গাদি আইসেনকট পশ্চিম তটে ‘ইহুদি সন্ত্রাস’ বলে অভিযুক্ত",
-  "summary_bn": "গাদি আইসেনকট পশ্চিম তটে বসতি স্থাপনকারীদের অগ্নিকাণ্ডকে ইহুদি সন্ত্রাস বলে নিন্দা করে, পুলিশ তদন্ত শুরু করেছে।",
-  "body_bn": [
-   "রবিবার ইসরায়েলি বিরোধী নেতা গাদি আইসেনকট পশ্চিম তটে ফিলিস্তিনি গ্রামগুলোতে বসতি স্থাপনকারীদের অগ্নিকাণ্ডকে \"ইহুদি সন্ত্রাস\" বলে নিন্দা করেন। ফ্রান্স ২৪ অনুযায়ী, এই হামলা প্রায় এক মাস আগে অনুষ্ঠিত অনির্ধারিত নির্বাচনের পর ঘটেছে, যেখানে প্রধানমন্ত্রী বেনজামিন নেটান্যাহু তার পার্লামেন্টারি সংখ্যাগরিষ্ঠতা হারিয়েছিলেন।",
-   "ইসরায়েলি পুলিশ উভয়ই ফ্রান্স ২৪ এবং ডব্লিউ ডি রিপোর্টের মতে ঘটনাগুলোর ওপর আনুষ্ঠানিক তদন্ত শুরু করেছে। এই নিন্দা অঞ্চলের উত্তেজনা এবং সাম্প্রতিক নির্বাচনের রাজনৈতিক প্রভাবকে তুলে ধরছে।",
-   "অগ্নিকাণ্ডকে সন্ত্রাস হিসেবে চিহ্নিত করা বসতি সহিংসতার বৃদ্ধি এবং শান্তি প্রক্রিয়ার ওপর তার প্রভাব সম্পর্কে উদ্বেগের ইঙ্গিত দেয়, কর্মকর্তারা জানিয়েছেন।"
-  ],
-  "image_prompt": "illustration of smoke rising from a village in a desert landscape, with distant hills and a burning structure",
-  "category": "World",
-  "source": "France 24, DW",
-  "source_url": "https://www.france24.com/en/middle-east/20261122-israel-s-eisenkot-slams-jewish-terrorism-after-attacks-by-settlers-in-west-bank",
-  "source_title": "Israel’s Eisenkot slams ‘Jewish terrorism’ after attacks by settlers in West Bank",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/middle-east/20261122-israel-s-eisenkot-slams-jewish-terrorism-after-attacks-by-settlers-in-west-bank",
-    "title": "Israel’s Eisenkot slams ‘Jewish terrorism’ after attacks by settlers in West Bank"
-   },
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/israel-s-eisenkot-condemns-jewish-terrorism-in-west-bank/a-80013861?maca=en-rss-en-all-1573-rdf",
-    "title": "Israel's Eisenkot condemns 'Jewish terrorism' in West Bank"
-   }
-  ],
-  "published": "2026-11-22T21:29:16+00:00",
-  "added": "2026-11-22T21:56:48.422800+00:00",
-  "hidden": false,
-  "image": "data/img/4bb37d2a2029.jpg"
- },
- {
-  "id": "3797ce7f617b",
-  "headline": "KC Current clinches NWSL title as Washington Spirit suffer third straight final loss",
-  "summary": "KC Current won the NWSL championship while Washington Spirit fell to a third consecutive final defeat before a lively home crowd.",
-  "body": [
-   "Al Jazeera English reports that KC Current secured the NWSL championship by defeating Washington Spirit in the final held in Washington, D.C.",
-   "The loss marked the Spirit’s third straight final defeat, despite the support of a rowdy home crowd."
-  ],
-  "headline_bn": "কেএসি কারেন্ট জয়ী, ওয়াশিংটন স্পিরিটের তৃতীয় পরপর ফাইনাল পরাজয়",
-  "summary_bn": "কেএসি কারেন্ট NWSL শিরোপা জিতেছে, আর ওয়াশিংটন স্পিরিট তীব্র ঘরে ভিড়ের মাঝেও তৃতীয় পরপর ফাইনালে পরাজিত হয়েছে।",
-  "body_bn": [
-   "আল জাজিরা ইংলিশের রিপোর্ট অনুযায়ী, কেএসি কারেন্ট ওয়াশিংটন, ডি.সি.-তে অনুষ্ঠিত NWSL ফাইনালে ওয়াশিংটন স্পিরিটকে পরাজিত করে শিরোপা অর্জন করেছে।",
-   "এই পরাজয় স্পিরিটের তৃতীয় পরপর ফাইনাল হারের সূচক, যদিও দলটি ঘরে ভিড়ের উচ্ছ্বাসের মুখোমুখি হয়েছিল।"
-  ],
-  "image_prompt": "illustration of a women's soccer championship match with stadium lights and cheering crowd, no faces or logos",
-  "category": "Sports",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/sports/2026/11/22/heartbreak-in-us-capital-as-washington-spirit-lose-womens-football-final?traffic_source=rss",
-  "source_title": "Heartbreak in US capital as Washington Spirit lose women’s football final",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/sports/2026/11/22/heartbreak-in-us-capital-as-washington-spirit-lose-womens-football-final?traffic_source=rss",
-    "title": "Heartbreak in US capital as Washington Spirit lose women’s football final"
-   }
-  ],
-  "published": "2026-11-22T21:26:12+00:00",
-  "added": "2026-11-22T21:57:14.460558+00:00",
-  "hidden": false
- },
- {
-  "id": "01bd548e8738",
-  "headline": "Fire engulfs six hotels and dozens of shops in Zanzibar's Nungwi",
-  "summary": "A blaze destroyed multiple hotels and shops in the Nungwi tourist area, Al Jazeera English reports.",
-  "body": [
-   "A fire ripped through the Nungwi district of Zanzibar, a well‑known tourist destination, damaging six hotels and dozens of nearby shops, Al Jazeera English said. The blaze spread rapidly across the area, affecting the hospitality and retail establishments that cater to visitors. Local authorities were alerted to the incident, and emergency services responded to contain the fire. The report did not provide information on casualties or the cause of the fire."
-  ],
-  "headline_bn": "জানজিবারের নুংগুইতে ছয়টি হোটেল ও শতাধিক দোকান জ্বলে ধ্বংস",
-  "summary_bn": "আল জাজিরা ইংরেজি জানায় নুংগুই পর্যটন এলাকায় আগুনে হোটেল ও দোকান ধ্বংস হয়েছে।",
-  "body_bn": [
-   "জানজিবারের নুংগুই জেলা, যা জনপ্রিয় পর্যটন গন্তব্য, সেখানে একটি অগ্নিকাণ্ড ঘটেছে, আল জাজিরা ইংরেজি জানায়। এই আগুনে ছয়টি হোটেল এবং সেকড়ে দোকান ধ্বংস হয়েছে। অগ্নি দ্রুত ছড়িয়ে এলাকায় অবস্থিত আতিথেয়তা ও খুচরা ব্যবসাকে প্রভাবিত করেছে। স্থানীয় কর্তৃপক্ষকে ঘটনাটি জানানো হয় এবং জরুরি সেবা আগুন নিয়ন্ত্রণে কাজ করেছে। প্রতিবেদনে কোনো আহত বা অগ্নিকাণ্ডের কারণ উল্লেখ করা হয়নি।"
-  ],
-  "image_prompt": "illustration of a fire engulfing hotels and shops in a coastal tourist district, smoke rising, no people",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/22/fire-breaks-out-at-popular-tourist-hotspot-in-zanzibar?traffic_source=rss",
-  "source_title": "Fire breaks out at popular tourist hotspot in Zanzibar",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/22/fire-breaks-out-at-popular-tourist-hotspot-in-zanzibar?traffic_source=rss",
-    "title": "Fire breaks out at popular tourist hotspot in Zanzibar"
-   }
-  ],
-  "published": "2026-11-22T20:29:01+00:00",
-  "added": "2026-11-22T21:57:22.869022+00:00",
-  "hidden": false
- },
- {
-  "id": "e5a422eec03d",
-  "headline": "Democrat Chuck Hubbard Wins North Carolina Recount, Securing Historic House Majority",
-  "summary": "According to France 24, Democrat Chuck Hubbard's victory over Republican Virginia Foxx in North Carolina gives Democrats at least 258 seats, their best midterm result in decades.",
-  "body": [
-   "According to France 24, Democrat Chuck Hubbard was elected to the U.S. House of Representatives from North Carolina on Sunday after defeating veteran Republican Virginia Foxx, who chairs the House Rules Committee. The recount process confirmed Hubbard's lead, finalizing the result.",
-   "The win brings Democrats to at least 258 seats in the 2026 midterm elections, marking their strongest general‑election performance in decades and securing a historic majority in the chamber. Foxx, who leads the influential House Rules Committee, had been seeking re‑election."
-  ],
-  "headline_bn": "ডেমোক্র্যাট চাক হবার্ড উত্তর ক্যারোলিনায় পুনর্গণনা জিতে ঐতিহাসিক হাউস সংখ্যাগরিষ্ঠতা নিশ্চিত",
-  "summary_bn": "ফ্রান্স ২৪ অনুযায়ী, ডেমোক্র্যাট চাক হবার্ডের উত্তর ক্যারোলিনায় রিপাবলিকান ভর্জিনিয়া ফক্সকে পরাজিত করা ডেমোক্র্যাটদেরকে কমপক্ষে ২৫৮ সিটে নিয়ে এসেছে, যা দশকের সেরা মিডটার্ম ফলাফল।",
-  "body_bn": [
-   "ফ্রান্স ২৪ অনুযায়ী, ডেমোক্র্যাট চাক হবার্ড রবিবার উত্তর ক্যারোলিনার থেকে মার্কিন হাউস অফ রিপ্রেজেন্টেটিভসে নির্বাচিত হয়েছেন, যেখানে তিনি হাউস রুলস কমিটির চেয়ার রিপাবলিকান ভর্জিনিয়া ফক্সকে পরাজিত করেছেন। পুনর্গণনা প্রক্রিয়া হবার্ডের অগ্রগতি নিশ্চিত করে ফলাফল চূড়ান্ত করেছে।",
-   "এই জয় ডেমোক্র্যাটদেরকে ২০২৬ মিডটার্ম নির্বাচনে কমপক্ষে ২৫৮ সিটে নিয়ে যায়, যা দশকের সেরা সাধারণ নির্বাচনী পারফরম্যান্স এবং হাউসে ঐতিহাসিক সংখ্যাগরিষ্ঠতা নিশ্চিত করে। ফক্স, যিনি প্রভাবশালী হাউস রুলস কমিটির নেতৃত্ব দেন, পুনর্নির্বাচনের জন্য প্রচার চালিয়ে যাচ্ছিলেন।"
-  ],
-  "image_prompt": "Illustration of the US Capitol with election ballots and a recount chart, no people or logos",
-  "category": "Politics",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/americas/20261122-democrat-hubbard-wins-north-carolina-recount-clinching-historic-house-majority",
-  "source_title": "Democrat Hubbard wins North Carolina recount, clinching historic House majority",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/americas/20261122-democrat-hubbard-wins-north-carolina-recount-clinching-historic-house-majority",
-    "title": "Democrat Hubbard wins North Carolina recount, clinching historic House majority"
-   }
-  ],
-  "published": "2026-11-22T20:16:42+00:00",
-  "added": "2026-11-22T21:57:34.236318+00:00",
-  "hidden": false
- },
- {
-  "id": "708f9a10cc5b",
-  "headline": "COP31 Climate Summit Stalls as Fossil Fuel Divide Persists",
-  "summary": "Al Jazeera English reports the summit failed to reach an agreement, citing deep divisions over fossil fuels.",
-  "body": [
-   "The COP31 climate summit ended without a consensus, Al Jazeera English reported. Delegates assembled with the aim of negotiating a fresh climate accord, yet they were unable to forge a shared position, and the meeting concluded without any formal agreement.",
-   "According to the outlet, the principal barrier was a deep division among participants concerning fossil fuels. The dispute over the role of fossil fuel energy and related policies was identified as the central point of contention that blocked any agreement."
-  ],
-  "headline_bn": "COP31 জলবায়ু শীর্ষ সম্মেলন জ্বালানি বিভাজনের কারণে অচল",
-  "summary_bn": "Al Jazeera English জানায়, ফসিল জ্বালানির ওপর গভীর মতবিরোধের ফলে সম্মেলন কোনো চুক্তিতে পৌঁছাতে পারেনি।",
-  "body_bn": [
-   "COP31 জলবায়ু শীর্ষ সম্মেলন কোনো ঐকমত্যে পৌঁছাতে পারেনি, Al Jazeera English রিপোর্ট করেছে। দেশগুলো নতুন জলবায়ু চুক্তি নিয়ে আলোচনা করার জন্য একত্রিত হয়েছিল, তবে তারা একটি সমন্বিত অবস্থান গড়ে তুলতে ব্যর্থ হয় এবং সভা কোনো আনুষ্ঠানিক চুক্তি ছাড়াই শেষ হয়।",
-   "মাধ্যমের মতে, প্রধান বাধা ছিল ফসিল জ্বালানির বিষয়ে অংশগ্রহণকারীদের মধ্যে গভীর মতবৈষম্য। ফসিল জ্বালানি ব্যবহার এবং সংশ্লিষ্ট নীতিমালা নিয়ে মতবিরোধকে চুক্তি বাধা দেওয়ার মূল কারণ হিসেবে চিহ্নিত করা হয়েছে।"
-  ],
-  "image_prompt": "Illustration of an international climate summit conference hall with empty chairs and a large globe, highlighting debate over fossil fuels",
-  "category": "Environment",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/inside-story/2026/11/22/why-has-the-cop31-climate-summit-failed-to-reach-agreement?traffic_source=rss",
-  "source_title": "Why has the COP31 climate summit failed to reach agreement?",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/inside-story/2026/11/22/why-has-the-cop31-climate-summit-failed-to-reach-agreement?traffic_source=rss",
-    "title": "Why has the COP31 climate summit failed to reach agreement?"
-   }
-  ],
-  "published": "2026-11-22T20:00:00+00:00",
-  "added": "2026-11-22T21:58:47.595589+00:00",
-  "hidden": false
- },
- {
-  "id": "a37fad3168ce",
-  "headline": "Russian warship struck by suspected Ukrainian drone at Libya's Benghazi base",
-  "summary": "Local officials say a Russian corvette and a cargo vessel were hit by sea drones in separate attacks on Sunday at Benghazi.",
-  "body": [
-   "According to France 24, a Russian navy corvette docked at the Benghazi naval base in eastern Libya was hit on Sunday by a suspected Ukrainian sea drone. Hours later, a cargo ship was also struck by a sea drone in a second attack off Benghazi, officials said. DW reported that a Russian vessel at the same eastern Libyan naval base was hit by a suspected drone strike. The incidents are described as part of the broader Russia‑Ukraine war extending into North Africa. No casualties or damage details were provided."
-  ],
-  "headline_bn": "রাশিয়ান যুদ্ধজাহাজে ইউক্রেনীয় ড্রোনের হামলা, লিবিয়ার বেঙ্গাজি বেসে",
-  "summary_bn": "স্থানীয় কর্মকর্তারা জানিয়েছেন, রবিবার বেঙ্গাজি নৌবেসে রাশিয়ান কোরভেট এবং একটি কার্গো জাহাজ আলাদা আলাদা সি‑ড্রোনে আঘাতপ্রাপ্ত হয়েছে।",
-  "body_bn": [
-   "ফ্রান্স ২৪ অনুসারে, লিবিয়ার পূর্বে অবস্থিত বেঙ্গাজি নৌবেসে ডক করা রাশিয়ান নৌবাহিনীর কোরভেটটি রবিবার সন্দেহজনক ইউক্রেনীয় সি‑ড্রোনের আঘাতে ক্ষতিগ্রস্ত হয়। কয়েক ঘণ্টা পরে, একই অঞ্চলের বাইরে একটি কার্গো জাহাজও সি‑ড্রোনের আক্রমণে আঘাতপ্রাপ্ত হয়। ডি ডব্লিউ জানিয়েছে, একই পূর্ব লিবিয়ান নৌবেসে রাশিয়ান জাহাজটি সন্দেহজনক ড্রোন আক্রমণে হিট হয়েছে। এই ঘটনাগুলি রাশিয়া‑ইউক্রেন যুদ্ধের প্রভাব উত্তর আফ্রিকায় ছড়িয়ে পড়ার অংশ হিসেবে বিবেচিত। কোনো প্রাণহানি বা ক্ষতির বিশদ প্রকাশিত হয়নি।"
-  ],
-  "image_prompt": "Illustration of a naval base at sea with a warship and cargo ship showing damage from a drone, no people, flags or logos",
-  "category": "World",
-  "source": "France 24, DW",
-  "source_url": "https://www.france24.com/en/africa/20261122-russian-warship-hit-by-suspected-ukrainian-drone-at-libya-s-benghazi-naval-base",
-  "source_title": "Russian warship hit by suspected Ukrainian drone at Benghazi naval base, Libyan officials say",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/africa/20261122-russian-warship-hit-by-suspected-ukrainian-drone-at-libya-s-benghazi-naval-base",
-    "title": "Russian warship hit by suspected Ukrainian drone at Benghazi naval base, Libyan officials say"
-   },
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/libya-suspected-drone-attack-hits-russian-ship-in-benghazi/a-80014545?maca=en-rss-en-all-1573-rdf",
-    "title": "Libya: Suspected drone attack hits Russian ship in Benghazi"
-   }
-  ],
-  "published": "2026-11-22T19:41:23+00:00",
-  "added": "2026-11-22T21:56:56.527369+00:00",
-  "hidden": false
- },
- {
-  "id": "456e2621c377",
-  "headline": "India sees emergence of Cockroach Janta Party, signaling shift in politics and media",
-  "summary": "Al Jazeera English reports the new Cockroach Janta Party’s rise points to changing dynamics in Indian politics and journalism.",
-  "body": [
-   "The Cockroach Janta Party, a newly formed political group in India, is attracting attention as it gains visibility across the country. According to Al Jazeera English, the party’s emergence reflects a broader trend of unconventional movements entering the political arena.",
-   "Observers note that the party’s growth may also influence how journalism covers Indian politics, with media outlets adjusting coverage to accommodate emerging actors. The development suggests a potential shift in both political participation and news reporting practices in India."
-  ],
-  "headline_bn": "ভারতে ককরোচ জাঁতা পার্টির উত্থান, রাজনীতি ও মিডিয়ায় পরিবর্তনের ইঙ্গিত",
-  "summary_bn": "Al Jazeera English রিপোর্ট করেছে, ককরোচ জাঁতা পার্টির উত্থান ভারতীয় রাজনীতি ও সাংবাদিকতার পরিবর্তন সূচিত করে।",
-  "body_bn": [
-   "ককরোচ জাঁতা পার্টি, একটি নতুন রাজনৈতিক গোষ্ঠী, ভারতের বিভিন্ন অঞ্চলে দৃষ্টিগোচর হচ্ছে। Al Jazeera English অনুযায়ী, এই পার্টির উদয় অপ্রচলিত আন্দোলনগুলোর রাজনৈতিক মঞ্চে প্রবেশের একটি বৃহত্তর প্রবণতা নির্দেশ করে।",
-   "বিশ্লেষকরা উল্লেখ করছেন, পার্টির বৃদ্ধি ভারতীয় রাজনীতির কাভারেজে সাংবাদিকতার পদ্ধতিগুলোকে প্রভাবিত করতে পারে, ফলে মিডিয়া নতুন খেলোয়াড়দের অন্তর্ভুক্ত করতে পরিবর্তন আনবে। এটি রাজনৈতিক অংশগ্রহণ ও সংবাদ প্রতিবেদন উভয়েরই সম্ভাব্য পরিবর্তনের ইঙ্গিত দেয়।"
-  ],
-  "image_prompt": "illustration of a bustling political rally with abstract symbols and crowds, no faces, flags, logos, or text",
-  "category": "Politics",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/the-listening-post/2026/11/22/cockroaches-dissent-and-a-paradigm-shift-in-india?traffic_source=rss",
-  "source_title": "Cockroaches, dissent and a paradigm shift in India",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/the-listening-post/2026/11/22/cockroaches-dissent-and-a-paradigm-shift-in-india?traffic_source=rss",
-    "title": "Cockroaches, dissent and a paradigm shift in India"
-   }
-  ],
-  "published": "2026-11-22T19:40:12+00:00",
-  "added": "2026-11-22T21:58:55.809629+00:00",
   "hidden": false
  }
 ]
