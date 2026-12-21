@@ -1,5 +1,250 @@
 [
  {
+  "id": "7fc669a7ff8e",
+  "headline": "Iraq Orders Probe After Drone Strike Kills Four, PM Calls It Flagrant Violation",
+  "summary": "Iraq's prime minister labeled a drone strike that killed four a flagrant breach of international law and ordered an immediate investigation, Al Jazeera reports.",
+  "body": [
+   "Iraq's prime minister, Mohammed al-Zaidi, described a drone strike that resulted in four deaths as a flagrant violation of international law. The incident was reported by Al Jazeera English, which noted the severity of the attack.",
+   "Al-Zaidi ordered an immediate investigation into the strike, directing authorities to gather full details of the event and assess accountability."
+  ],
+  "headline_bn": "ইরাক ড্রোন হামলায় চারজনের মৃত্যুতে তদন্তের আদেশ, প্রধানমন্ত্রী বললেন আন্তর্জাতিক আইন লঙ্ঘন",
+  "summary_bn": "ইরাকের প্রধানমন্ত্রী ড্রোন হামলায় চারজনের মৃত্যুকে আন্তর্জাতিক আইনের স্পষ্ট লঙ্ঘন বলে তদন্তের নির্দেশ দিয়েছেন, আল জাজিরা জানায়।",
+  "body_bn": [
+   "ইরাকের প্রধানমন্ত্রী আল-যাদি একটি ড্রোন হামলা সম্পর্কে মন্তব্য করেছেন, যেখানে চারজনের মৃত্যু ঘটেছে। আল জাজিরা ইংরেজি অনুযায়ী, এই হামলাকে তিনি আন্তর্জাতিক আইনের স্পষ্ট লঙ্ঘন হিসেবে চিহ্নিত করেছেন।",
+   "এছাড়াও, তিনি তৎক্ষণাৎ একটি তদন্তের আদেশ দিয়েছেন, যাতে ঘটনার পূর্ণাঙ্গ তথ্য সংগ্রহ করা যায়।"
+  ],
+  "image_prompt": "Illustration of a drone flying over a city skyline with a subtle question mark and legal scales in the background",
+  "category": "Politics",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
+  "source_title": "Iraq orders probe after ‘flagrant violation’ drone strike kills four",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
+    "title": "Iraq orders probe after ‘flagrant violation’ drone strike kills four"
+   }
+  ],
+  "published": "2026-12-21T23:35:31+00:00",
+  "added": "2026-12-21T23:42:52.504068+00:00",
+  "hidden": false,
+  "image": "data/img/7fc669a7ff8e.jpg"
+ },
+ {
+  "id": "4aebc6aada67",
+  "headline": "Israel's new coalition faces massive protests and violence",
+  "summary": "Anti-government protests have turned violent, exposing deepening divisions over the new coalition, NPR World reports",
+  "body": [
+   "Israel's newly assembled coalition government is confronting massive anti-government protests that have escalated into violence, NPR World reports. Demonstrators have clashed with police in several locations as the country prepares for possible further unrest.",
+   "The confrontations are seen as evidence of deepening divisions within Israeli society over the composition and policies of the new coalition, prompting authorities to increase security measures. Authorities have warned that further disturbances are likely as tensions remain high. The situation underscores the challenges facing the coalition in maintaining public order."
+  ],
+  "headline_bn": "ইসরায়েলি নতুন জোটে বিশাল প্রতিবাদ ও সহিংসতা",
+  "summary_bn": "বিরোধী প্রতিবাদে সহিংসতা বৃদ্ধি, নতুন জোটের ওপর সমাজের বিভাজন স্পষ্ট",
+  "body_bn": [
+   "ইসরায়েলের সদ্য গঠিত জোট সরকার বিশাল বিরোধী প্রতিবাদে মুখোমুখি, যা সহিংসতায় রূপান্তরিত হয়েছে, NPR World জানিয়েছে। প্রতিবাদকারীরা বিভিন্ন স্থানে পুলিশের সঙ্গে সংঘর্ষে লিপ্ত হয়েছে, এবং দেশ অতিরিক্ত অশান্তির জন্য প্রস্তুত।",
+   "এই সংঘর্ষগুলো নতুন জোটের গঠন ও নীতিমালা নিয়ে সমাজের গভীর বিভাজনকে প্রকাশ করে, এবং কর্তৃপক্ষ নিরাপত্তা ব্যবস্থা বাড়াচ্ছে। কর্তৃপক্ষ সতর্ক করেছে যে উত্তেজনা বাড়ার সঙ্গে সঙ্গে আরও বিশৃঙ্খলা হতে পারে। পরিস্থিতি জোটের জনশৃঙ্খলা রক্ষার চ্যালেঞ্জকে তুলে ধরছে।"
+  ],
+  "image_prompt": "A large crowd of protesters confronting police barricades with smoke and scattered debris, generic urban setting, no faces or logos",
+  "category": "World",
+  "source": "NPR World",
+  "source_url": "https://www.npr.org/2026/12/21/nx-s1-6086806/israels-new-government-is-facing-massive-protests-and-violence",
+  "source_title": "Israel's new government is facing massive protests and violence",
+  "sources": [
+   {
+    "name": "NPR World",
+    "url": "https://www.npr.org/2026/12/21/nx-s1-6086806/israels-new-government-is-facing-massive-protests-and-violence",
+    "title": "Israel's new government is facing massive protests and violence"
+   }
+  ],
+  "published": "2026-12-21T22:51:28+00:00",
+  "added": "2026-12-21T23:43:00.152835+00:00",
+  "hidden": false
+ },
+ {
+  "id": "22a226609f59",
+  "headline": "UN Security Council Appoints Catherine Pollard as Interim Secretary‑General",
+  "summary": "The Security Council voted Monday to name top UN official Catherine Pollard as interim chief after failing to select a permanent successor.",
+  "body": [
+   "On Monday, the United Nations Security Council cast its vote to name Catherine Pollard, a senior UN official, as the organization’s interim Secretary‑General. The council made the appointment after members were unable to reach a consensus on a permanent successor to the chief position.",
+   "As interim chief, Pollard will oversee the United Nations’ operations until a new Secretary‑General is selected, providing continuity of leadership during the transitional period.",
+   "The interim appointment is intended to keep the United Nations functioning without interruption while the Security Council continues deliberations on a permanent chief."
+  ],
+  "headline_bn": "ইউএন সিকিউরিটি কাউন্সিল ক্যাথরিন পোলার্ডকে অস্থায়ী সেক্রেটারি-জেনারেল হিসেবে নিয়োগ করেছে",
+  "summary_bn": "কাউন্সিল সোমবার ভোট দিয়ে শীর্ষ ইউএন কর্মকর্তাকে অস্থায়ী প্রধান হিসেবে বেছে নিয়েছে, স্থায়ী প্রধানের নির্বাচন ব্যর্থ হয়েছে।",
+  "body_bn": [
+   "ইউনাইটেড নেশনস সিকিউরিটি কাউন্সিল সোমবার ক্যাথরিন পোলার্ডকে, যিনি শীর্ষ ইউএন কর্মকর্তা, অস্থায়ী সেক্রেটারি-জেনারেল হিসেবে নামকরণ করার জন্য ভোট দিয়েছে। স্থায়ী প্রধানের জন্য একমত হতে না পারায় কাউন্সিল এই সিদ্ধান্ত নিয়েছে।",
+   "অস্থায়ী প্রধান হিসেবে পোলার্ড ইউনাইটেড নেশনসের কার্যক্রম তত্ত্বাবধান করবেন, যতক্ষণ না নতুন সেক্রেটারি-জেনারেল নির্বাচিত হয়, যা নেতৃত্বের ধারাবাহিকতা নিশ্চিত করবে।",
+   "এই অস্থায়ী নিয়োগের লক্ষ্য হল সংস্থার কাজের কোনো ব্যাঘাত না ঘটিয়ে, সিকিউরিটি কাউন্সিলের স্থায়ী প্রধানের নির্বাচন প্রক্রিয়া চলমান থাকলেও কার্যক্রম চালিয়ে যাওয়া।"
+  ],
+  "image_prompt": "Illustration of UN headquarters with an empty secretary-general chair and a gavel on a conference table",
+  "category": "World",
+  "source": "France 24",
+  "source_url": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
+  "source_title": "Security Council picks top official Pollard as interim UN chief",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
+    "title": "Security Council picks top official Pollard as interim UN chief"
+   }
+  ],
+  "published": "2026-12-21T22:46:40+00:00",
+  "added": "2026-12-21T23:43:08.364741+00:00",
+  "hidden": false
+ },
+ {
+  "id": "4b22d856bd86",
+  "headline": "Former senior secretary Shahid Khan arrested in terrorism case, sent for three-day remand",
+  "summary": "Dhaka Metropolitan Intelligence Police detained former senior secretary Abu Alam Mohammad Shahid Khan at Desh TV office on Dec 18, ordering a three‑day remand.",
+  "body": [
+   "On the night of 18 December, Dhaka Metropolitan Intelligence Police arrested former senior secretary Abu Alam Mohammad Shahid Khan in the Mouchaak area of the capital.",
+   "The arrest took place at the Desh TV office, and, according to Prothom Alo, Khan has been placed in custody for a three‑day remand in an anti‑terrorism case. Authorities say the case falls under anti‑terrorism provisions."
+  ],
+  "headline_bn": "সাবেক জ্যেষ্ঠ সচিব শহীদ খানকে সন্ত্রাসবিরোধী মামলায় গ্রেপ্তার, তিন দিনের রিমান্ডে পাঠানো",
+  "summary_bn": "প্রধানমন্ত্রীর গোয়েন্দা পুলিশ ১৮ ডিসেম্বর দেশ টিভি অফিসে শহীদ খানকে গ্রেপ্তার করে তিন দিনের রিমান্ডে পাঠিয়েছে।",
+  "body_bn": [
+   "১৮ ডিসেম্বর রাতের সময় ঢাকা মহানগর গোয়েন্দা পুলিশ মৌচাক এলাকায় দেশ টিভি অফিস থেকে সাবেক জ্যেষ্ঠ সচিব আবু আলম মোহাম্মদ শহীদ খানকে গ্রেপ্তার করেছে।",
+   "প্রথম আলো অনুযায়ী, তাকে সন্ত্রাসবিরোধী মামলায় তিন দিনের রিমান্ডে পাঠানো হয়েছে এবং মামলাটি সন্ত্রাসবিরোধী বিধানের আওতায় চলছে।"
+  ],
+  "image_prompt": "Illustration of police officers in a city street arresting a man near a government building, no faces, flags, logos or text",
+  "category": "Politics",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/fcs2flzyx0",
+  "source_title": "সন্ত্রাসবিরোধী মামলায় সাবেক জ্যেষ্ঠ সচিব আবু আলম মোহাম্মদ শহীদ খান ৩ দিনের রিমান্ডে",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/fcs2flzyx0",
+    "title": "সন্ত্রাসবিরোধী মামলায় সাবেক জ্যেষ্ঠ সচিব আবু আলম মোহাম্মদ শহীদ খান ৩ দিনের রিমান্ডে"
+   }
+  ],
+  "published": "2026-12-21T22:08:13+00:00",
+  "added": "2026-12-21T23:43:15.546221+00:00",
+  "hidden": false
+ },
+ {
+  "id": "063db604dde1",
+  "headline": "Boat with Over a Dozen Migrants Arrives at San Diego Beach",
+  "summary": "Al Jazeera English reports a boat carrying more than twelve migrants reached a San Diego beach, prompting people to run.",
+  "body": [
+   "A boat that Al Jazeera English says was carrying over a dozen migrants arrived on a beach in San Diego on the coast of California. Observers reported the vessel pulling up on the shoreline and the water surrounding it.",
+   "Witnesses described people running along the beach as the boat came ashore, creating a scene of movement on the sand. No further details were provided about the migrants' origins, condition, or intended destination.",
+   "Local authorities have not yet released an official statement regarding the incident, and the situation remains under observation."
+  ],
+  "headline_bn": "সান ডিয়েগো সমুদ্রতটে পৌঁছেছে এক ডজনের বেশি অভিবাসী বহনকারী নৌকা",
+  "summary_bn": "আল জাজিরা ইংলিশের মতে, এক ডজনের বেশি অভিবাসী বহনকারী নৌকা সান ডিয়েগো সমুদ্রতটে পৌঁছায়, মানুষ দৌড়াতে দেখা যায়।",
+  "body_bn": [
+   "আল জাজিরা ইংলিশের রিপোর্ট অনুসারে, এক ডজনের বেশি অভিবাসী বহনকারী নৌকা ক্যালিফোর্নিয়ার সান ডিয়েগো সমুদ্রতটে পৌঁছেছে। পর্যবেক্ষকরা জানিয়েছেন নৌকাটি তটের কাছাকাছি এসে থেমে আছে এবং তার চারপাশের পানি দেখা গেছে।",
+   "সাক্ষীরা বর্ণনা করেছেন নৌকা তটে নামার সঙ্গে সঙ্গে মানুষ সমুদ্রতটে দৌড়াতে শুরু করেছে, যা বালিতে চলাচলের দৃশ্য তৈরি করেছে। অভিবাসীদের উৎস, অবস্থা বা গন্তব্য সম্পর্কে কোনো অতিরিক্ত তথ্য দেওয়া হয়নি।",
+   "স্থানীয় কর্তৃপক্ষ এখনও এই ঘটনার বিষয়ে কোনো আনুষ্ঠানিক বিবৃতি প্রকাশ করেনি, এবং পরিস্থিতি পর্যবেক্ষণের অধীনে রয়েছে।"
+  ],
+  "image_prompt": "A boat pulling up on a sandy beach with waves, people running along the shore, no faces, flags, or text",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
+  "source_title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
+    "title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach"
+   }
+  ],
+  "published": "2026-12-21T22:07:32+00:00",
+  "added": "2026-12-21T23:43:23.856521+00:00",
+  "hidden": false
+ },
+ {
+  "id": "98e16030e805",
+  "headline": "US House approves tighter controls on AI chip exports to China",
+  "summary": "The new bill increases congressional oversight and requires companies to track certain AI chips shipped to China, Al Jazeera English reports.",
+  "body": [
+   "According to Al Jazeera English, the US House of Representatives voted to adopt measures that tighten the export of artificial intelligence chips to China. The legislation is designed to give Congress greater oversight of such exports.",
+   "The bill also mandates that companies monitor and report the shipment of specific AI chips, aiming to strengthen control over technology transfers amid concerns highlighted by the recent Nvidia scandal."
+  ],
+  "headline_bn": "ইউএস হাউস চীনে এআই চিপ রপ্তানি কঠোর করার ভোট পাস করেছে",
+  "summary_bn": "আল জাজিরা ইংরেজি জানায়, নতুন আইনটি কংগ্রেসের তদারকি বাড়াবে এবং নির্দিষ্ট এআই চিপের ট্র্যাকিং বাধ্যতামূলক করবে।",
+  "body_bn": [
+   "আল জাজিরা ইংরেজি অনুসারে, মার্কিন হাউস চীনে কৃত্রিম বুদ্ধিমত্তা চিপ রপ্তানি কঠোর করার জন্য একটি বিল পাস করেছে। এই আইনটি রপ্তানির ওপর কংগ্রেসের তদারকি বাড়ানোর লক্ষ্য রাখে।",
+   "বিলে কোম্পানিগুলোকে নির্দিষ্ট এআই চিপের শিপমেন্ট ট্র্যাক ও রিপোর্ট করতে বাধ্য করা হয়েছে, যা সাম্প্রতিক এনভিডিয়া স্ক্যান্ডেল নিয়ে উত্থাপিত উদ্বেগের প্রতিক্রিয়া হিসেবে নেওয়া হয়েছে।"
+  ],
+  "image_prompt": "Illustration of AI microchips with arrows linking United States and China, symbolizing export control",
+  "category": "Politics",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+  "source_title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+    "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal"
+   }
+  ],
+  "published": "2026-12-21T21:55:59+00:00",
+  "added": "2026-12-21T23:43:30.338983+00:00",
+  "hidden": false
+ },
+ {
+  "id": "043d219208a5",
+  "headline": "France Unbowed and National Rally decry lack of notification over teen terror plot",
+  "summary": "France 24 reports both France Unbowed and National Rally criticised authorities for informing them of a teen terror plot only via media.",
+  "body": [
+   "The national anti‑terrorism prosecutor announced on Monday that two teenagers detained last month over an alleged plan to target politicians could have acted in the near future.",
+   "Both the hard‑left France Unbowed party and the far‑right National Rally expressed regret that they were not directly notified by authorities, saying they learned their members were listed as potential targets only after the information appeared in media reports, France 24 said."
+  ],
+  "headline_bn": "ফ্রান্স আনবোড এবং ন্যাশনাল র্যালি তীব্রভাবে সমালোচনা করেছে তরুণ সন্ত্রাসী পরিকল্পনা সম্পর্কে সরাসরি জানানো না হওয়ায়",
+  "summary_bn": "ফ্রান্স ২৪ রিপোর্ট করেছে, উভয় দলই মিডিয়া থেকে তথ্য জানার পরই সদস্যদের সম্ভাব্য লক্ষ্য তালিকায় থাকা জানার জন্য সরকারকে সমালোচনা করেছে।",
+  "body_bn": [
+   "জাতীয় অ্যান্টি‑টেরর প্রসিকিউটর সোমবার জানিয়েছেন যে, গত মাসে দুই কিশোরকে রাজনীতিবিদদের লক্ষ্য করে একটি পরিকল্পনা গড়ে তোলার অভিযোগে আটক করা হয়েছিল এবং তারা শীঘ্রই কাজ করতে পারত।",
+   "ফ্রান্স আনবোড (হার্ড‑লেফ্ট) এবং ন্যাশনাল র্যালি (ফার‑রাইট) উভয়ই সরকারের সরাসরি জানানো না হওয়ায় দুঃখ প্রকাশ করেছে; তারা মিডিয়া রিপোর্টের মাধ্যমে তাদের সদস্যদের সম্ভাব্য লক্ষ্য তালিকায় থাকা জানতে পেরেছে, ফ্রান্স ২৪ অনুযায়ী।"
+  ],
+  "image_prompt": "city square protest with banners from left and right groups, police barriers, generic crowd, no faces, flags, logos or text",
+  "category": "Politics",
+  "source": "France 24",
+  "source_url": "https://www.france24.com/en/france/20261221-french-hard-left-far-right-protest-at-being-kept-in-the-dark-about-alleged-terror-plot",
+  "source_title": "French hard left, far right protest at being kept in the dark about alleged terror plot",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/france/20261221-french-hard-left-far-right-protest-at-being-kept-in-the-dark-about-alleged-terror-plot",
+    "title": "French hard left, far right protest at being kept in the dark about alleged terror plot"
+   }
+  ],
+  "published": "2026-12-21T21:46:20+00:00",
+  "added": "2026-12-21T23:43:37.902845+00:00",
+  "hidden": false
+ },
+ {
+  "id": "46d481e6fbb5",
+  "headline": "Kataib Hezbollah commander killed in Iraq drone strike, four bodies found",
+  "summary": "Local media say a US drone strike in Iraq killed a Kataib Hezbollah commander, with four charred bodies discovered in a car.",
+  "body": [
+   "According to DW, a drone strike in Iraq resulted in the death of a Kataib Hezbollah commander. Local sources suggest the strike may have been carried out by the United States.",
+   "Local media reported that four charred bodies were found inside a car following the attack, indicating the severity of the strike."
+  ],
+  "headline_bn": "ইরাকে ড্রোন আক্রমণে কাটাইব হিজবুল্লাহ কমান্ডার নিহত, গাড়িতে চারটি দাহ্য দেহ পাওয়া গেছে",
+  "summary_bn": "স্থানীয় মিডিয়া জানায়, যুক্তরাষ্ট্রের ড্রোন আক্রমণে কাটাইব হিজবুল্লাহ কমান্ডার মারা গেছেন; গাড়িতে চারটি দাহ্য দেহ পাওয়া গেছে।",
+  "body_bn": [
+   "ডয়চে ওয়েলসের (DW) রিপোর্ট অনুযায়ী, ইরাকে একটি ড্রোন আক্রমণে কাটাইব হিজবুল্লাহ গোষ্ঠীর একজন কমান্ডার নিহত হয়েছে। আক্রমণটি যুক্তরাষ্ট্রের হতে পারে বলে স্থানীয় সূত্র ইঙ্গিত করেছে।",
+   "আক্রমণের পর স্থানীয় মিডিয়া জানিয়েছে যে একটি গাড়িতে চারটি দাহ্য দেহ পাওয়া গেছে, যা আক্রমণের ফলাফল নির্দেশ করে।"
+  ],
+  "image_prompt": "illustration of a drone flying over a desert landscape with a burnt car and smoke, no people, flags, logos, or text",
+  "category": "World",
+  "source": "DW",
+  "source_url": "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf",
+  "source_title": "Iraq: Kataib Hezbollah commander killed in drone strike — reports",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf",
+    "title": "Iraq: Kataib Hezbollah commander killed in drone strike — reports"
+   }
+  ],
+  "published": "2026-12-21T21:39:00+00:00",
+  "added": "2026-12-21T23:44:22.900813+00:00",
+  "hidden": false
+ },
+ {
   "id": "ab24455a9329",
   "headline": "Thai police rescue Bangladesh migrants on Krabi island after trafficker camp discovery",
   "summary": "Police rescued a group of mostly Bangladeshi migrants on a Krabi island after a trafficker camp was found.",
@@ -18381,247 +18626,6 @@
   ],
   "published": "2026-11-24T05:23:40+00:00",
   "added": "2026-11-24T06:14:25.956096+00:00",
-  "hidden": false
- },
- {
-  "id": "4e527fd4a33b",
-  "headline": "US Treasury expands sanctions on Iran, targeting shadow banking networks",
-  "summary": "The United States has sanctioned over two dozen Iranian entities to disrupt Tehran's global financial operations, Al Jazeera reports.",
-  "body": [
-   "According to Al Jazeera English, the US Treasury announced a new round of sanctions aimed at Iran's shadow banking system. The measures target more than twenty-four Iranian entities believed to facilitate the country's international financial activities.",
-   "The sanctions are intended to hinder Tehran's ability to move funds abroad and to pressure the Iranian government by cutting off key financial channels, continuing earlier US efforts to isolate Iran's economy."
-  ],
-  "headline_bn": "ইউএস ট্রেজারি ইরানের শ্যাডো ব্যাংকিং নেটওয়ার্কে নতুন নিষেধাজ্ঞা আরোপ করেছে",
-  "summary_bn": "আল জাজিরা অনুসারে, যুক্তরাষ্ট্র দুই ডজনের বেশি ইরানি সত্তাকে লক্ষ্য করে টেহরানের বৈশ্বিক আর্থিক কার্যক্রম বাধা দিতে নিষেধাজ্ঞা জারি করেছে।",
-  "body_bn": [
-   "আল জাজিরা ইংরেজি অনুযায়ী, ইউএস ট্রেজারি ইরানের শ্যাডো ব্যাংকিং ব্যবস্থা লক্ষ্য করে নতুন নিষেধাজ্ঞার সিরিজ ঘোষণা করেছে। এই পদক্ষেপে বিশের বেশি ইরানি সত্তা অন্তর্ভুক্ত, যাদেরকে দেশের আন্তর্জাতিক আর্থিক কার্যক্রমে সহায়তা করা বলে ধারণা করা হয়।",
-   "এই নিষেধাজ্ঞার উদ্দেশ্য টেহরানের বিদেশে তহবিল স্থানান্তর করার সক্ষমতা সীমিত করা এবং মূল আর্থিক চ্যানেলগুলো বন্ধ করে ইরানি সরকারের ওপর চাপ বৃদ্ধি করা। এটি পূর্বের অর্থনৈতিক বিচ্ছিন্নতা প্রচেষ্টার ধারাবাহিকতা।"
-  ],
-  "image_prompt": "illustration of financial documents with red warning symbols and shadowy network lines, representing sanctions on banking networks",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/23/us-escalates-sanctions-on-iran-targets-shadow-banking-networks?traffic_source=rss",
-  "source_title": "US escalates sanctions on Iran, targets ‘shadow banking’ networks",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/23/us-escalates-sanctions-on-iran-targets-shadow-banking-networks?traffic_source=rss",
-    "title": "US escalates sanctions on Iran, targets ‘shadow banking’ networks"
-   }
-  ],
-  "published": "2026-11-23T21:30:40+00:00",
-  "added": "2026-11-23T22:25:57.633074+00:00",
-  "hidden": false,
-  "image": "data/img/4e527fd4a33b.jpg"
- },
- {
-  "id": "08469e6a41d6",
-  "headline": "Israeli incursions into southern Syria force families in Koya to flee",
-  "summary": "Families in Koya report being shot at, homes burned and displacement after Israeli military actions, according to Al Jazeera English.",
-  "body": [
-   "Israeli military incursions into southern Syria have sparked fear and destruction, Al Jazeera English reports. In the town of Koya, families say they were shot at by armed forces, that their houses were set on fire and that they were forced to abandon their homes.",
-   "The combined effect of gunfire, arson and displacement has left residents without shelter and heightened insecurity across the area, illustrating the civilian toll of the cross‑border operations. Many families remain displaced, seeking safety elsewhere as the conflict continues."
-  ],
-  "headline_bn": "ইসরায়েলি আক্রমণ দক্ষিণ সিরিয়ায় কয়া পরিবারের পলায়ন ঘটায়",
-  "summary_bn": "আল জাজিরা ইংরেজি অনুযায়ী, কয়া পরিবারের সদস্যরা গুলি, বাড়ি পুড়িয়ে ফেলা এবং স্থানচ্যুতি মুখোমুখি হয়েছে।",
-  "body_bn": [
-   "ইসরায়েলি সামরিক আক্রমণ দক্ষিণ সিরিয়ায় ভয় এবং ধ্বংসের কারণ হয়েছে, আল জাজিরা ইংরেজি রিপোর্ট করেছে। কয়া শহরে পরিবারগুলো বলছে তারা সশস্ত্র বাহিনীর গুলিতে আক্রান্ত হয়েছে, বাড়িগুলোকে অগ্নিকাণ্ডে পুড়িয়ে দেয়া হয়েছে এবং তাদেরকে বাড়ি ছেড়ে যেতে বাধ্য করা হয়েছে।",
-   "গুলিবর্ষণ, অগ্নিকাণ্ড এবং স্থানচ্যুতি একত্রে বাসিন্দাদের আশ্রয়হীন করে তুলেছে এবং এলাকার নিরাপত্তা অবনতির দিকে নিয়ে গেছে, যা সীমান্ত পারাপার অপারেশনের নাগরিক ক্ষতি প্রকাশ করে। অনেক পরিবার এখনও স্থানচ্যুত অবস্থায় নিরাপত্তা খুঁজছে, সংঘাত চলমান থাকায়।"
-  ],
-  "image_prompt": "illustration of smoke rising from burned houses in a Syrian village, with distant military silhouettes",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/23/israels-southern-syria-incursion-triggers-fear-and-destruction?traffic_source=rss",
-  "source_title": "Israel’s southern Syria incursion triggers fear and destruction",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/23/israels-southern-syria-incursion-triggers-fear-and-destruction?traffic_source=rss",
-    "title": "Israel’s southern Syria incursion triggers fear and destruction"
-   }
-  ],
-  "published": "2026-11-23T21:19:17+00:00",
-  "added": "2026-11-23T22:26:07.694461+00:00",
-  "hidden": false
- },
- {
-  "id": "8acddeed4a25",
-  "headline": "Virginia and Oregon sue SpaceX over Grok AI’s alleged child sexual abuse material",
-  "summary": "Virginia and Oregon allege SpaceX’s Grok AI ‘spicy mode’ created illegal content, filing lawsuits on Monday, reports Al Jazeera English.",
-  "body": [
-   "Virginia and Oregon have each filed lawsuits against SpaceX, alleging that the company’s Grok artificial intelligence system generated child sexual abuse material through a feature known as ‘spicy mode’, according to Al Jazeera English.",
-   "The lawsuits, filed on Monday, claim the AI’s operation promoted the creation of illegal content. The states are seeking legal remedies to halt the alleged promotion of such material."
-  ],
-  "headline_bn": "ভার্জিনিয়া ও ওরেগন স্পেসএক্সের বিরুদ্ধে গরক AI-র শিশু যৌন নির্যাতন সামগ্রী তৈরির অভিযোগে মামলা দায়ের করেছে",
-  "summary_bn": "দুইটি রাজ্য গরক AI-র 'স্পাইসি মোড' ব্যবহারকে শিশু নির্যাতন সামগ্রী সৃষ্টির সঙ্গে যুক্ত করে স্পেসএক্সের বিরুদ্ধে আইনি পদক্ষেপ নিয়েছে।",
-  "body_bn": [
-   "আল জাজিরা ইংরেজি অনুযায়ী, ভার্জিনিয়া এবং ওরেগন পৃথকভাবে স্পেসএক্সের বিরুদ্ধে মামলা দায়ের করেছে, যেখানে গরক কৃত্রিম বুদ্ধিমত্তা সিস্টেমের 'স্পাইসি মোড' শিশু যৌন নির্যাতন সামগ্রী তৈরি করেছে বলে অভিযোগ করা হয়েছে।",
-   "মামলাগুলি সোমবার দাখিল করা হয়েছে এবং উভয় রাজ্য দাবি করে যে AI-র কাজ অবৈধ সামগ্রী প্রচার করেছে, ফলে স্পেসএক্সের বিরুদ্ধে আইনি প্রতিকার চাওয়া হয়েছে যাতে এই ধরনের বিষয়বস্তু বন্ধ করা যায়।"
-  ],
-  "image_prompt": "courtroom scene with a rocket silhouette and abstract AI symbols, no people, flags, logos, or text",
-  "category": "Technology",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/economy/2026/11/23/us-states-sue-spacex-over-grok-ais-creation-of-child-sexual-abuse-material?traffic_source=rss",
-  "source_title": "US states sue SpaceX over Grok AI’s creation of child sexual abuse material",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/economy/2026/11/23/us-states-sue-spacex-over-grok-ais-creation-of-child-sexual-abuse-material?traffic_source=rss",
-    "title": "US states sue SpaceX over Grok AI’s creation of child sexual abuse material"
-   }
-  ],
-  "published": "2026-11-23T21:15:33+00:00",
-  "added": "2026-11-23T22:26:18.084384+00:00",
-  "hidden": false
- },
- {
-  "id": "c033e5c7ef7e",
-  "headline": "US drug prices force insured patients into unaffordable choices",
-  "summary": "Al Jazeera English reports that employed Americans with health insurance still struggle to pay for essential medicines.",
-  "body": [
-   "In the United States, a number of patients who are employed and covered by health insurance are still unable to afford the prescription drugs they require, according to Al Jazeera English.",
-   "The high cost of medication creates a situation where patients must choose between paying for their treatments and meeting other essential expenses, highlighting ongoing concerns about drug pricing policies.",
-   "These affordability challenges underscore the broader debate over pharmaceutical pricing in the United States, as patients confront financial barriers despite having employment and insurance coverage."
-  ],
-  "headline_bn": "মার্কিন যুক্তরাষ্ট্রে ওষুধের দাম রোগীদের আর্থিক দুশ্চিন্তায় ফেলছে",
-  "summary_bn": "Al Jazeera English জানিয়েছে, কাজ ও বীমা থাকা সত্ত্বেও রোগীরা ওষুধের খরচ বহন করতে পারছেন না।",
-  "body_bn": [
-   "যুক্তরাষ্ট্রে এমন রোগী রয়েছে, যারা কর্মরত এবং স্বাস্থ্য বীমা থাকা সত্ত্বেও প্রয়োজনীয় প্রেসক্রিপশন ওষুধের দাম পরিশোধে অক্ষম, Al Jazeera English অনুযায়ী।",
-   "ওষুধের উচ্চমূল্য রোগীদের এমন অবস্থায় ফেলে দেয় যেখানে তারা চিকিৎসার খরচ এবং অন্যান্য মৌলিক ব্যয়ের মধ্যে বেছে নিতে বাধ্য হয়, যা ওষুধের দাম নীতির ওপর উদ্বেগ বাড়িয়ে দেয়।",
-   "এই আর্থিক সমস্যাগুলি যুক্তরাষ্ট্রে ফার্মাসিউটিক্যাল মূল্য নির্ধারণের বিস্তৃত বিতর্ককে তুলে ধরে, যেখানে রোগীরা কর্মসংস্থান ও বীমা থাকা সত্ত্বেও আর্থিক বাধার সম্মুখীন হয়।"
-  ],
-  "image_prompt": "pharmacy aisle with rows of prescription bottles and price tags, blurred background, no people",
-  "category": "Health",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/23/us-drug-prices-leave-patients-facing-impossible-choices?traffic_source=rss",
-  "source_title": "US drug prices leave patients facing impossible choices",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/23/us-drug-prices-leave-patients-facing-impossible-choices?traffic_source=rss",
-    "title": "US drug prices leave patients facing impossible choices"
-   }
-  ],
-  "published": "2026-11-23T21:02:00+00:00",
-  "added": "2026-11-23T22:26:26.232130+00:00",
-  "hidden": false
- },
- {
-  "id": "575838669961",
-  "headline": "Iran bans singer Parastoo Ahmadi and team, imposes flogging for headscarfless performance",
-  "summary": "Parastoo Ahmadi and four crew members received two-year travel and artistic bans after being flogged for performing without a headscarf, reports Al Jazeera.",
-  "body": [
-   "Iranian authorities flogged singer Parastoo Ahmadi after she performed without a headscarf, according to Al Jazeera English. The punishment was accompanied by two-year bans on travel and artistic activity for Ahmadi and four members of her production team."
-  ],
-  "headline_bn": "ইরানে গায়িকা পারস্তু আহমাদি ও দলকে হেডস্কার্ফ ছাড়া পারফরম্যান্সে শাস্তি, দুই বছরের নিষেধাজ্ঞা",
-  "summary_bn": "অ্যাল জাজিরার রিপোর্টে পারস্তু আহমাদি ও চারজন কর্মীকে হেডস্কার্ফ না পরায় ফ্লগিং ও দুই বছরের ভ্রমণ ও শিল্প নিষেধাজ্ঞা দেওয়া হয়েছে।",
-  "body_bn": [
-   "ইরানি কর্তৃপক্ষ পারস্তু আহমাদিকে হেডস্কার্ফ না পরিয়ে পারফরম্যান্স করার পর ফ্লগিং করেছে, অ্যাল জাজিরা ইংরেজি জানায়। এই শাস্তির সঙ্গে আহমাদি এবং তার প্রযোজনা দলের চারজন সদস্যকে দুই বছরের ভ্রমণ ও শিল্প কার্যক্রমে নিষেধাজ্ঞা আরোপ করা হয়েছে।"
-  ],
-  "image_prompt": "Illustration of a microphone draped with a headscarf, symbolizing censorship of performers in a cultural setting",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/23/iran-flogs-singer-parastoo-ahmadi-for-performing-without-headscarf?traffic_source=rss",
-  "source_title": "Iran flogs singer Parastoo Ahmadi for performing without headscarf",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/23/iran-flogs-singer-parastoo-ahmadi-for-performing-without-headscarf?traffic_source=rss",
-    "title": "Iran flogs singer Parastoo Ahmadi for performing without headscarf"
-   }
-  ],
-  "published": "2026-11-23T20:41:56+00:00",
-  "added": "2026-11-23T22:26:33.815507+00:00",
-  "hidden": false
- },
- {
-  "id": "7f70bdbf5aab",
-  "headline": "93% of ICU Bacteria Found Multi-Drug Resistant, Says Prothom Alo",
-  "summary": "A roundtable organized by BSMEM highlighted that 93% of identified ICU pathogens are resistant to multiple antibiotics, according to Prothom Alo.",
-  "body": [
-   "Prothom Alo reported that laboratory analysis in an intensive care unit identified that 93 percent of the bacteria isolated are resistant to several antibiotics. The high proportion of multi‑drug resistant organisms raises concerns about treatment options for critically ill patients.",
-   "The issue was the focus of a roundtable discussion titled “Antimicrobial Resistance: Current Situation and Way Forward,” organized by BSMEM. The event was promoted in partnership with Prothom Alo, underscoring the urgency of addressing antimicrobial resistance in healthcare settings."
-  ],
-  "headline_bn": "আইসিইউতে শনাক্ত জীবাণুর ৯৩% বহু‑অ্যান্টিবায়োটিক প্রতিরোধী",
-  "summary_bn": "প্রথম আলো জানায়, আইসিইউতে শনাক্ত জীবাণুর ৯৩% বহু অ্যান্টিবায়োটিকের প্রতি প্রতিরোধী, যা বিএসএমএমের গোলটেবিল বৈঠকে আলোচিত হয়েছে।",
-  "body_bn": [
-   "প্রথম আলো অনুসারে, একটি আইসিইউতে করা ল্যাব বিশ্লেষণে দেখা গেছে যে শনাক্ত করা জীবাণুর ৯৩ শতাংশই বহু অ্যান্টিবায়োটিকের প্রতি প্রতিরোধী। এই উচ্চ মাত্রার বহুমুখী প্রতিরোধ রোগীর চিকিৎসা বিকল্পকে সংকটময় করে তুলতে পারে।",
-   "বিএসএমএম ‘অ্যান্টিমাইক্রোবিয়াল রেজিস্ট্যান্স: বর্তমান পরিস্থিতি ও করণীয়’ শীর্ষক গোলটেবিল বৈঠক আয়োজন করে এই সমস্যার সমাধানের পথ অনুসন্ধান করেছে। প্রথম আলো এই ইভেন্টের প্রচার সহযোগী হিসেবে কাজ করেছে, যা স্বাস্থ্যসেবায় অ্যান্টিমাইক্রোবিয়াল প্রতিরোধের গুরুত্ব তুলে ধরে।"
-  ],
-  "image_prompt": "Illustration of an intensive care unit with laboratory equipment and abstract representations of multi-drug resistant bacteria",
-  "category": "Health",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/kgfs8223dh",
-  "source_title": "আইসিইউতে শনাক্ত জীবাণুর ৯৩% বহু অ্যান্টিবায়োটিক প্রতিরোধী",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/kgfs8223dh",
-    "title": "আইসিইউতে শনাক্ত জীবাণুর ৯৩% বহু অ্যান্টিবায়োটিক প্রতিরোধী"
-   }
-  ],
-  "published": "2026-11-23T20:33:52+00:00",
-  "added": "2026-11-23T22:26:42.366818+00:00",
-  "hidden": false
- },
- {
-  "id": "42402989af3b",
-  "headline": "Iran escalates attacks on US bases and civilian sites in the Gulf",
-  "summary": "Iran has intensified strikes on US installations and civilian targets in the Gulf as U.S. sanctions and a naval blockade pressure Tehran.",
-  "body": [
-   "According to Al Jazeera English, Iran has resumed striking U.S. military bases and civilian infrastructure in the Gulf after a recent lull. The attacks have targeted both strategic installations and non‑military sites, marking a noticeable escalation in the region’s hostilities.",
-   "The surge in Iranian strikes comes as Washington maintains a naval blockade and continues a sanctions campaign that Tehran says is harming its economy. Officials in Tehran have framed the renewed operations as a response to the pressure exerted by the United States, aiming to demonstrate the costs of the ongoing restrictions."
-  ],
-  "headline_bn": "ইরান গালফে মার্কিন ঘাঁটি ও নাগরিক স্থানে আক্রমণ বাড়িয়েছে",
-  "summary_bn": "ইরান যুক্তরাষ্ট্রের আর্থিক নিষেধাজ্ঞা ও নৌব্লকেডের প্রতিক্রিয়ায় গালফে সামরিক ও নাগরিক লক্ষ্যবস্তুতে আক্রমণ বাড়িয়ে তুলেছে।",
-  "body_bn": [
-   "আল জাজিরা ইংলিশের রিপোর্ট অনুযায়ী, সাম্প্রতিক সময়ে থেমে থাকা পর ইরান গালফে মার্কিন সামরিক ঘাঁটি এবং নাগরিক অবকাঠামোতে আক্রমণ পুনরায় শুরু করেছে। এই হামলায় কৌশলগত স্থাপনাগুলি এবং অ-সামরিক সাইট উভয়ই লক্ষ্যবস্তু করা হয়েছে।",
-   "ইরানের এই আক্রমণ বাড়ানোর পেছনে যুক্তরাষ্ট্রের নৌব্লকেড এবং আর্থিক নিষেধাজ্ঞা রয়েছে, যা তেহরানের অর্থনীতিকে ক্ষতিগ্রস্ত করছে বলে তেহরান দাবি করে। তেহরান এই পদক্ষেপকে যুক্তরাষ্ট্রের চাপের প্রতিক্রিয়া হিসেবে উপস্থাপন করছে।"
-  ],
-  "image_prompt": "Illustration of naval ships and missiles over a gulf sea, depicting conflict without specific flags or faces",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/inside-story/2026/11/23/iran-hits-us-bases-and-civilian-sites-in-the-gulf-after-a-lull?traffic_source=rss",
-  "source_title": "Iran hits US bases and civilian sites in the Gulf after a lull",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/inside-story/2026/11/23/iran-hits-us-bases-and-civilian-sites-in-the-gulf-after-a-lull?traffic_source=rss",
-    "title": "Iran hits US bases and civilian sites in the Gulf after a lull"
-   }
-  ],
-  "published": "2026-11-23T20:26:40+00:00",
-  "added": "2026-11-23T22:26:51.209932+00:00",
-  "hidden": false
- },
- {
-  "id": "d519fbf491a1",
-  "headline": "Turkish police search for lioness roaming Istanbul streets",
-  "summary": "Authorities investigate the origin of the big cat amid concerns over animal smuggling.",
-  "body": [
-   "Turkish police are actively searching for a lioness that has been sighted moving through Istanbul, according to Al Jazeera English. The animal has been described as a big cat roaming the city, prompting a citywide hunt.",
-   "Investigators are questioning how the lioness arrived in Turkey, with suspicion directed at the country's expanding involvement in illegal animal trafficking, as reported by Al Jazeera English."
-  ],
-  "headline_bn": "ইস্তাম্বুলে ঘুরে বেড়ানো সিংহীকে ধরতে তুর্কি পুলিশ",
-  "summary_bn": "বড় বিড়ালের উত্স নিয়ে তদন্ত, প্রাণী পাচার উদ্বেগ বাড়িয়ে তুলছে।",
-  "body_bn": [
-   "তুর্কি পুলিশ ইস্তাম্বুলে দেখা দেয়া সিংহীকে খুঁজতে শহরজুড়ে অনুসন্ধান চালাচ্ছে, আল জাজিরা ইংলিশের মতে। বড় বিড়ালটি শহরের রাস্তায় ঘুরে বেড়াচ্ছে, যা নিরাপত্তা উদ্বেগ সৃষ্টি করেছে।",
-   "সিংহীর আগমনের কারণ জানার জন্য তদন্ত চলছে, এবং দেশের বাড়তে থাকা অবৈধ প্রাণী পাচার কার্যকলাপকে দোষারোপ করা হচ্ছে, আল জাজিরা ইংলিশের রিপোর্টে উল্লেখ করা হয়েছে।"
-  ],
-  "image_prompt": "A lioness strolling down a city street with surrounding buildings and police barriers, no visible people or logos",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/23/turkish-police-hunting-for-lioness-stalking-istanbul?traffic_source=rss",
-  "source_title": "Turkish police hunting for lioness stalking Istanbul",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/23/turkish-police-hunting-for-lioness-stalking-istanbul?traffic_source=rss",
-    "title": "Turkish police hunting for lioness stalking Istanbul"
-   }
-  ],
-  "published": "2026-11-23T20:22:28+00:00",
-  "added": "2026-11-23T22:26:58.721834+00:00",
   "hidden": false
  }
 ]
