@@ -1,5 +1,255 @@
 [
  {
+  "id": "a0c506acae49",
+  "headline": "Nvidia CEO summoned to US Congress over alleged chip smuggling to China",
+  "summary": "France 24 reports Jensen Huang faced congressional testimony and presidential intervention amid accusations of endangering US security and threatening America’s AI lead.",
+  "body": [
+   "According to France 24, Nvidia chief executive Jensen Huang was called to testify before the United States Congress after allegations that microchips were smuggled to China and that his personal conduct raised security concerns.",
+   "President Donald Trump personally intervened in the matter, underscoring the perceived threat to America’s dominance in artificial intelligence and prompting debate over the nation’s ability to maintain its technological edge over China."
+  ],
+  "headline_bn": "নভিডিয়া সিইওকে চীনকে চিপ চুরির অভিযোগে মার্কিন কংগ্রেসে ডাকা হয়েছে",
+  "summary_bn": "ফ্রান্স ২৪ জানায় জেনসেন হুয়াংকে নিরাপত্তা উদ্বেগের কারণে কংগ্রেসে শোনানো হয়েছে এবং ট্রাম্পের হস্তক্ষেপে মার্কিন এআই আধিপত্যের ঝুঁকি উন্মোচিত হয়েছে।",
+  "body_bn": [
+   "ফ্রান্স ২৪ অনুসারে, নভিডিয়া প্রধান নির্বাহী জেনসেন হুয়াংকে যুক্তরাষ্ট্রের কংগ্রেসে শোনাতে ডাকা হয়েছিল, যেখানে চীনে মাইক্রোচিপ চুরির অভিযোগ এবং তার ব্যক্তিগত সম্পর্কের কারণে জাতীয় নিরাপত্তা ঝুঁকির ইঙ্গিত দেওয়া হয়েছে।",
+   "প্রেসিডেন্ট ডোনাল্ড ট্রাম্প ব্যক্তিগতভাবে এই মামলায় হস্তক্ষেপ করেছেন, যা আমেরিকার কৃত্রিম বুদ্ধিমত্তা ক্ষেত্রে চীনের সঙ্গে প্রতিযোগিতায় পিছিয়ে পড়ার সম্ভাবনা নিয়ে উদ্বেগ বাড়িয়ে তুলেছে।"
+  ],
+  "image_prompt": "Illustration of a courtroom with AI microchips and a map showing the United States and China, no faces or logos",
+  "category": "Technology",
+  "source": "France 24",
+  "source_url": "https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china",
+  "source_title": "How the Nvidia scandal rattled the US in the AI race with China",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china",
+    "title": "How the Nvidia scandal rattled the US in the AI race with China"
+   }
+  ],
+  "published": "2026-12-22T19:25:05+00:00",
+  "added": "2026-12-22T19:30:44.151086+00:00",
+  "hidden": false
+ },
+ {
+  "id": "858f1e261aad",
+  "headline": "Rizvi says Tariq Rahman rejects repressive tactics, upholds rule of law",
+  "summary": "Rizvi claims that under Sheikh Hasina's rule repressive measures like disappearances and crossfire were used, but Tariq Rahman says he follows the rule of law.",
+  "body": [
+   "According to Prothom Alo, political commentator Ruhul Kabir Rizvi alleged that the government led by Sheikh Hasina employed repressive tactics such as enforced disappearances, covert assassinations and cross‑fire incidents to suppress dissent.",
+   "Rizvi emphasized that Tariq Rahman is not aligned with that approach, asserting that Rahman remains committed to the principle of rule of law rather than resorting to such measures.",
+   "The contrast highlighted by Rizvi underscores differing views on governance within the political landscape."
+  ],
+  "headline_bn": "রিজভি বললেন, তারেক রহমান দমনমূলক নীতি প্রত্যাখ্যান, আইনের শাসনে বিশ্বাসী",
+  "summary_bn": "রিজভি উল্লেখ করেছেন, শেখ হাসিনার শাসনে গুম, গুপ্তহত্যা ও ক্রসফায়ার ব্যবহার করা হয়েছে, তবে তারেক রহমান আইনের শাসনে অটল।",
+  "body_bn": [
+   "প্রথম আলোতে প্রকাশিত একটি বিবৃতিতে রুহুল কবির রিজভি দাবি করেছেন, শেখ হাসিনার শাসনামলে গুম, গুপ্তহত্যা এবং ক্রসফায়ারের মতো দমনমূলক নীতি প্রয়োগ করা হয়েছে।",
+   "রিজভি উল্লেখ করেন, তারেক রহমান সেই পথে চলছেন না এবং আইনের শাসনে তার বিশ্বাস প্রকাশ করেছেন।",
+   "এই পার্থক্য রাজনৈতিক দৃশ্যে শাসন পদ্ধতি সংক্রান্ত মতবৈচিত্র্যকে তুলে ধরে।"
+  ],
+  "image_prompt": "Illustration of a courtroom with scales of justice and a broken chain, symbolizing rule of law versus repression",
+  "category": "Politics",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/politics/oozqe5zm4h",
+  "source_title": "গুম-ক্রসফায়ার নয়, আইনের শাসনে বিশ্বাসী তারেক রহমান: রিজভী",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/politics/oozqe5zm4h",
+    "title": "গুম-ক্রসফায়ার নয়, আইনের শাসনে বিশ্বাসী তারেক রহমান: রিজভী"
+   }
+  ],
+  "published": "2026-12-22T18:56:14+00:00",
+  "added": "2026-12-22T19:30:51.594890+00:00",
+  "hidden": false
+ },
+ {
+  "id": "7acdb47628bf",
+  "headline": "Jagannath University student leader beaten after attending finance department event",
+  "summary": "A banned student league leader was tied up and assaulted by rival student activists during a finance department foundation day ceremony, reports Prothom Alo.",
+  "body": [
+   "On Jagannath University, a leader of a banned student organization was present at a ceremony marking the 20‑year anniversary of the finance department’s Foundation Day, according to Prothom Alo.",
+   "While the event was underway, members identified as leaders and workers of another student group entered the venue, detained the banned leader, bound him with rope and physically assaulted him, the outlet reported.",
+   "The incident highlights ongoing tensions between student factions on university campuses, though no further information on injuries or police involvement was provided."
+  ],
+  "headline_bn": "জগন্নাথ বিশ্ববিদ্যালয়ে নিষিদ্ধ ছাত্রলীগের নেতা ফাউন্ডেশন ডে-তে ধরা পড়ে মারধর",
+  "summary_bn": "প্রথম আলো অনুযায়ী, নিষিদ্ধ নেতা ফিন্যান্স বিভাগের ২০ বছর পূর্তি অনুষ্ঠানে উপস্থিত থাকাকালীন ছাত্রদলের কর্মীদের দ্বারা বেঁধে এবং হিংসাত্মকভাবে আক্রমণ করা হয়।",
+  "body_bn": [
+   "প্রথম আলো জানায়, জগন্নাথ বিশ্ববিদ্যালয়ে নিষিদ্ধ ছাত্রলীগের একজন নেতা ফিন্যান্স বিভাগের ২০ বছর পূর্তি উদযাপনকারী ফাউন্ডেশন ডে অনুষ্ঠানে উপস্থিত ছিলেন।",
+   "অনুষ্ঠানের সময় একই ক্যাম্পাসে উপস্থিত অন্য ছাত্রদলের নেতা ও কর্মীরা তাকে ধরতে গিয়ে রশি দিয়ে বেঁধে শারীরিকভাবে আক্রমণ করেন, সংবাদদাতা রিপোর্ট করেছেন।",
+   "এই ঘটনা বিশ্ববিদ্যালয়ের ছাত্র গোষ্ঠীর মধ্যে চলমান উত্তেজনা প্রকাশ করে, তবে আঘাতের মাত্রা বা আইন প্রয়োগের বিষয়ে কোনো অতিরিক্ত তথ্য প্রকাশিত হয়নি।"
+  ],
+  "image_prompt": "University campus illustration showing students in conflict, one tied with rope, symbolic tension, no faces, flags, logos, or text",
+  "category": "Politics",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/22m3mg021n",
+  "source_title": "জগন্নাথ বিশ্ববিদ্যালয়ে নিষিদ্ধ ছাত্রলীগের নেতাকে খুঁটিতে বেঁধে মারধর করে পুলিশে দিলেন ছাত্রদলের নেতা-কর্মীরা",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/22m3mg021n",
+    "title": "জগন্নাথ বিশ্ববিদ্যালয়ে নিষিদ্ধ ছাত্রলীগের নেতাকে খুঁটিতে বেঁধে মারধর করে পুলিশে দিলেন ছাত্রদলের নেতা-কর্মীরা"
+   }
+  ],
+  "published": "2026-12-22T18:53:52+00:00",
+  "added": "2026-12-22T19:30:59.654127+00:00",
+  "hidden": false
+ },
+ {
+  "id": "91eba5df3fc9",
+  "headline": "সার্বিয়ার প্রাক্তন প্রধানমন্ত্রীকে দুর্নীতির অভিযোগে গ্রেপ্তার",
+  "summary": "প্রাক্তন প্রেসিডেন্টও নিজে গ্রেপ্তার হতে পারেন বলে ইঙ্গিত করেছেন, কারণ তার সহকর্মীরা আটক হয়েছে।",
+  "body": [
+   "Serbian former prime minister was arrested on suspicion of corruption, according to Al Jazeera English. The arrest follows a series of detentions of political allies.",
+   "The country's former president has warned that he could also face arrest, citing the recent detentions of his associates. This development raises questions about the scope of the anti‑corruption drive."
+  ],
+  "headline_bn": "সার্বিয়ার প্রাক্তন প্রধানমন্ত্রীকে দুর্নীতির অভিযোগে গ্রেপ্তার",
+  "summary_bn": "প্রাক্তন প্রেসিডেন্টও নিজে গ্রেপ্তার হতে পারেন বলে ইঙ্গিত করেছেন, কারণ তার সহকর্মীরা আটক হয়েছে।",
+  "body_bn": [
+   "আল জাজিরা ইংলিশের মতে, সার্বিয়ার প্রাক্তন প্রধানমন্ত্রীকে দুর্নীতির সন্দেহে গ্রেপ্তার করা হয়েছে। এই গ্রেপ্তারটি রাজনৈতিক সহকর্মীদের ধারাবাহিক আটক করার পরবর্তী পদক্ষেপ।",
+   "দেশের প্রাক্তন প্রেসিডেন্ট উল্লেখ করেছেন যে, তার সহকর্মীরা আটক হওয়ায় তিনি নিজেও গ্রেপ্তার হতে পারেন। এই ঘটনা দেশের দুর্নীতি বিরোধী প্রচেষ্টার ব্যাপ্তি নিয়ে প্রশ্ন তুলছে।"
+  ],
+  "image_prompt": "courthouse with legal documents and a gavel, symbolizing a corruption investigation, no people",
+  "category": "Politics",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss",
+  "source_title": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss",
+    "title": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?"
+   }
+  ],
+  "published": "2026-12-22T18:38:08+00:00",
+  "added": "2026-12-22T19:32:18.057979+00:00",
+  "hidden": false
+ },
+ {
+  "id": "6deaffeea93a",
+  "headline": "Lebanon ex-president Aoun condemns port blast indictment",
+  "summary": "Ex-president Michel Aoun said he is the accuser after a judge sent his case to parliament and officials were arrested over the 2020 blast, DW reports.",
+  "body": [
+   "Ex-president Michel Aoun publicly criticized the indictment related to the 2020 Beirut port explosion, stating \"I am the one who accuses,\" according to DW.",
+   "The comments followed a judicial decision to send Aoun's case to parliament and the arrest of several senior officials as part of the ongoing investigation into the blast that claimed over 2,020 lives."
+  ],
+  "headline_bn": "লেবাননে প্রাক্তন প্রেসিডেন্ট আওন পোর্ট বিস্ফোরণ মামলাকে কঠোরভাবে সমালোচনা",
+  "summary_bn": "প্রাক্তন প্রেসিডেন্ট মিশেল আওন বললেন তিনি অভিযোগকারী, যখন একজন বিচারক তাকে পার্লামেন্টে পাঠালেন এবং ২০২০ সালের বিস্ফোরণে জড়িত কর্মকর্তারা গ্রেফতার হলেন, DW জানায়।",
+  "body_bn": [
+   "প্রাক্তন প্রেসিডেন্ট মিশেল আওন ২০২০ সালের বেইরুট বন্দর বিস্ফোরণ সংক্রান্ত অভিযোগকে কঠোরভাবে সমালোচনা করে \"আমি অভিযোগকারী\" বলে মন্তব্য করেছেন, DW জানায়।",
+   "এই মন্তব্যগুলো এক বিচারকের আওনকে পার্লামেন্টে পাঠানোর সিদ্ধান্ত এবং বিস্ফোরণে জড়িত বেশ কয়েকজন শীর্ষ কর্মকর্তা গ্রেফতারের পর প্রকাশিত হয়, যা ২,২০০ এর বেশি প্রাণহানি ঘটিয়েছিল।"
+  ],
+  "image_prompt": "Illustration of a courtroom with legal documents and a map of Beirut port, symbolizing a blast investigation.",
+  "category": "World",
+  "source": "DW",
+  "source_url": "https://www.dw.com/en/lebanon-ex-president-michel-aoun-slams-port-blast-indictment/a-80280152?maca=en-rss-en-all-1573-rdf",
+  "source_title": "Lebanon: Ex-president Michel Aoun slams port blast indictment",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/lebanon-ex-president-michel-aoun-slams-port-blast-indictment/a-80280152?maca=en-rss-en-all-1573-rdf",
+    "title": "Lebanon: Ex-president Michel Aoun slams port blast indictment"
+   }
+  ],
+  "published": "2026-12-22T18:38:00+00:00",
+  "added": "2026-12-22T19:32:25.807180+00:00",
+  "hidden": false
+ },
+ {
+  "id": "c75bdd3249eb",
+  "headline": "US Red Cross condemns $25 million sale of historic DC headquarters to Trump foundation",
+  "summary": "The Red Cross says the no‑bid $25 million deal with the Trump Presidential Library Foundation is corrupt, according to Al Jazeera English.",
+  "body": [
+   "The US Red Cross has publicly criticized the sale of its historic headquarters in Washington, D.C., describing the transaction as corrupt. The organization says the property, valued at $25 million, is being sold without a competitive bidding process to the Donald J. Trump Presidential Library Foundation, an entity linked to the former president’s family.",
+   "A leading Democrat echoed the Red Cross’s concerns, labeling the no‑bid deal as corrupt. The criticism was reported by Al Jazeera English, which highlighted the controversy surrounding the transfer of the landmark building to the Trump family organization."
+  ],
+  "headline_bn": "ইউএস রেড ক্রসের সমালোচনা, ঐতিহাসিক ডি.সি. সদর দফতর $২৫ মিলিয়নে ট্রাম্প ফাউন্ডেশনে বিক্রি",
+  "summary_bn": "রেড ক্রসের মতে, ট্রাম্প প্রেসিডেন্সিয়াল লাইব্রেরি ফাউন্ডেশনের সঙ্গে কোনো দরদারী ছাড়া করা $২৫ মিলিয়ন চুক্তি দুর্নীতিপূর্ণ, আল জাজিরা ইংলিশ রিপোর্ট করেছে।",
+  "body_bn": [
+   "যুক্তরাষ্ট্রের রেড ক্রস তার ওয়াশিংটন, ডি.সি.-এর ঐতিহাসিক সদর দফতর বিক্রয়কে দুর্নীতিপূর্ণ বলে সমালোচনা করেছে। সংস্থা জানায়, $২৫ মিলিয়ন মূল্যের সম্পত্তি কোনো দরদারী ছাড়া ডোনাল্ড জে. ট্রাম্প প্রেসিডেন্সিয়াল লাইব্রেরি ফাউন্ডেশনে বিক্রি হচ্ছে, যা প্রাক্তন প্রেসিডেন্টের পরিবারের সঙ্গে যুক্ত।",
+   "একজন শীর্ষ ডেমোক্র্যাটও এই নো‑বিড চুক্তিকে দুর্নীতিপূর্ণ বলে সমালোচনা করেছেন। আল জাজিরা ইংলিশের রিপোর্টে ল্যান্ডমার্ক ভবনের এই স্থানান্তর নিয়ে বিতর্ক তুলে ধরা হয়েছে।"
+  ],
+  "image_prompt": "illustration of historic Washington DC building with a sale contract and Red Cross emblem, no people, flags or logos",
+  "category": "Politics",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss",
+  "source_title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss",
+    "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org"
+   }
+  ],
+  "published": "2026-12-22T18:34:17+00:00",
+  "added": "2026-12-22T19:32:33.676635+00:00",
+  "hidden": false
+ },
+ {
+  "id": "08029fd81aaa",
+  "headline": "Macron Calls for Israeli Pullout and Proposes Multinational Force in Lebanon",
+  "summary": "France’s president urges Israel to withdraw from southern Lebanon and backs a new multinational force as UN peacekeepers prepare to leave.",
+  "body": [
+   "France’s President Emmanuel Macron has urged Israel to pull its forces out of southern Lebanon. He also announced plans for a new multinational force to operate in the country, aiming to fill the security gap that may arise as the United Nations peacekeeping mission draws to a close.",
+   "According to Al Jazeera English, Macron pledged French support for Beirut in the coming months, emphasizing the need for a coordinated international response as the UN mission ends. The proposed force would aim to stabilize the border area and assist Lebanese authorities."
+  ],
+  "headline_bn": "ম্যাক্রঁ লেবাননে ইসরায়েলি প্রত্যাহার ও বহুজাতিক বাহিনীর প্রস্তাব দিয়েছেন",
+  "summary_bn": "ফ্রান্সের প্রেসিডেন্ট ইসরায়েলকে দক্ষিণ লেবানন থেকে প্রত্যাহার করতে আহ্বান জানিয়েছেন এবং জাতিসংঘের শান্তি রক্ষী বাহিনীর প্রস্থানকে লক্ষ্য করে নতুন বহুজাতিক বাহিনীর সমর্থন প্রকাশ করেছেন।",
+  "body_bn": [
+   "ফ্রান্সের প্রেসিডেন্ট ইমানুয়েল ম্যাক্রঁ ইসরায়েলকে দক্ষিণ লেবানন থেকে প্রত্যাহার করার আহ্বান জানিয়েছেন। তিনি দেশটির নিরাপত্তা শূন্যতা পূরণের জন্য একটি নতুন বহুজাতিক বাহিনীর পরিকল্পনা প্রকাশ করেছেন, যা জাতিসংঘের শান্তি রক্ষী মিশনের সমাপ্তির পর গৃহীত হবে।",
+   "আল জাজিরা ইংলিশের রিপোর্ট অনুযায়ী, ম্যাক্রঁ বেইরুটকে আসন্ন মাসগুলোতে ফরাসি সমর্থন নিশ্চিত করেছেন এবং জাতিসংঘের মিশন শেষ হওয়ায় সমন্বিত আন্তর্জাতিক প্রতিক্রিয়ার প্রয়োজনীয়তা তুলে ধরেছেন। প্রস্তাবিত বহুজাতিক বাহিনী সীমান্ত অঞ্চল স্থিতিশীল করতে এবং লেবানন কর্তৃপক্ষকে সহায়তা করতে কাজ করবে।"
+  ],
+  "image_prompt": "illustration of diplomatic discussion with maps of Lebanon, showing multinational force concept and UN peacekeeping withdrawal",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
+  "source_title": "France’s Macron proposes new multinational force in Lebanon",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
+    "title": "France’s Macron proposes new multinational force in Lebanon"
+   }
+  ],
+  "published": "2026-12-22T18:29:48+00:00",
+  "added": "2026-12-22T19:32:41.745949+00:00",
+  "hidden": false
+ },
+ {
+  "id": "59fb3cfea0ce",
+  "headline": "Six doctors sentenced to up to 10 years for Maradona's death",
+  "summary": "Argentina's court convicted six members of the football legend's medical team of negligent homicide, handing down prison terms of up to a decade.",
+  "body": [
+   "A Buenos Aires court found six members of Diego Maradona's medical team guilty of negligent homicide, issuing prison sentences that can reach ten years, reports DW. The court determined that the physicians' negligence contributed to the fatal event, and sentences range from several years to the maximum ten-year term.",
+   "Maradona, the Argentine football icon, died of cardiac arrest at his home near Buenos Aires in November 2020. The convictions were also reported by Al Jazeera English. The case has drawn international media attention."
+  ],
+  "headline_bn": "মারাডোনার মৃত্যুর জন্য ছয় ডাক্তারের শাস্তি দশ বছর পর্যন্ত",
+  "summary_bn": "আর্জেন্টিনার আদালত ছয়জন চিকিৎসককে অবহেলাজনিত হত্যার অভিযোগে দোষী সাব্যস্ত করে সর্বোচ্চ দশ বছরের কারাদণ্ড দেয়।",
+  "body_bn": [
+   "বুয়েনস আয়ার্সের আদালত ডিয়েগো মারাডোনার চিকিৎসা দলের ছয়জন সদস্যকে অবহেলাজনিত হত্যার দায়ে দোষী সাব্যস্ত করে, সর্বোচ্চ দশ বছর পর্যন্ত কারাদণ্ড দেয়, ডিডব্লিউ রিপোর্ট করেছে। আদালত নির্ধারণ করেছে যে ডাক্তারদের অবহেলা মৃত্যুর ঘটনার কারণ হয়েছে, এবং শাস্তি কয়েক বছর থেকে সর্বোচ্চ দশ বছর পর্যন্ত হতে পারে।",
+   "মারাডোনা, আর্জেন্টিনার ফুটবলের আইকন, নভেম্বর ২০২০-এ বুয়েনস আয়ার্সের কাছের তার বাড়িতে হৃদযন্ত্রের ব্যর্থতায় মারা যান। আল জাজিরা ইংলিশও এই দণ্ডের খবর জানিয়েছে। এই মামলাটি আন্তর্জাতিক মিডিয়ার দৃষ্টি আকর্ষণ করেছে।"
+  ],
+  "image_prompt": "A courtroom scene with legal documents on a table and a stylized football silhouette, no faces or logos",
+  "category": "World",
+  "source": "DW, Al Jazeera English",
+  "source_url": "https://www.dw.com/en/maradona-death-trial-doctor-sentenced-to-10-years-prison/a-80280952?maca=en-rss-en-all-1573-rdf",
+  "source_title": "Maradona death trial: Doctor sentenced to 10 years prison",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/maradona-death-trial-doctor-sentenced-to-10-years-prison/a-80280952?maca=en-rss-en-all-1573-rdf",
+    "title": "Maradona death trial: Doctor sentenced to 10 years prison"
+   },
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss",
+    "title": "Maradona doctors given prison terms of up to 10 years over his death"
+   }
+  ],
+  "published": "2026-12-22T16:46:00+00:00",
+  "added": "2026-12-22T19:30:36.634252+00:00",
+  "hidden": false,
+  "image": "data/img/59fb3cfea0ce.jpg"
+ },
+ {
   "id": "f11627b892bd",
   "headline": "Radisson Blu Dhaka Water Garden hosts festive buffet for Christmas and New Year",
   "summary": "The hotel offers a buffet, live music and entertainment to mark the holidays.",
@@ -18377,253 +18627,6 @@
   ],
   "published": "2026-11-25T10:12:01+00:00",
   "added": "2026-11-25T10:54:46.218635+00:00",
-  "hidden": false
- },
- {
-  "id": "ecc097be75c1",
-  "headline": "Israel's Eisenkot Gains First Coalition Partner as Yashar Party Signs Pact with Our Home",
-  "summary": "According to Al Jazeera English, the Yashar party has agreed to a coalition pact with Avigdor Lieberman's Our Home party, giving Prime Minister candidate Eisenkot a partner.",
-  "body": [
-   "Israel's Eisenkot has secured his first coalition partner in the effort to form a government, according to Al Jazeera English.",
-   "The Yashar party announced it will sign a coalition agreement with the Our Home party, led by Avigdor Lieberman, providing Eisenkot with a partner in the coalition process."
-  ],
-  "headline_bn": "ইসরায়েলের আইসেনকট প্রথম জোটের অংশীদার পেল, যাশার পার্টি 'আওর হোম' পার্টির সঙ্গে চুক্তি স্বাক্ষর করবে",
-  "summary_bn": "আল জাজিরা ইংরেজি অনুযায়ী, যাশার পার্টি অবিগডর লিবারম্যানের আওর হোম পার্টির সঙ্গে জোটের চুক্তি স্বাক্ষরের সম্মতি দিয়েছে, যা আইসেনকটকে অংশীদার প্রদান করে।",
-  "body_bn": [
-   "ইসরায়েলের আইসেনকট সরকার গঠন করার প্রচেষ্টায় তার প্রথম জোটের অংশীদার নিশ্চিত করেছেন।",
-   "যাশার পার্টি আল জাজিরা ইংরেজি রিপোর্ট অনুযায়ী, অবিগডর লিবারম্যানের নেতৃত্বাধীন আওর হোম পার্টির সঙ্গে একটি জোট চুক্তি স্বাক্ষর করবে বলে জানিয়েছে।"
-  ],
-  "image_prompt": "illustration of a parliamentary building with symbolic handshake silhouettes representing a coalition agreement",
-  "category": "Politics",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/25/israels-eisenkot-secures-first-coalition-partner-in-bid-to-form-government?traffic_source=rss",
-  "source_title": "Israel’s Eisenkot secures first coalition partner in bid to form government",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/25/israels-eisenkot-secures-first-coalition-partner-in-bid-to-form-government?traffic_source=rss",
-    "title": "Israel’s Eisenkot secures first coalition partner in bid to form government"
-   }
-  ],
-  "published": "2026-11-25T01:30:44+00:00",
-  "added": "2026-11-25T01:58:44.007426+00:00",
-  "hidden": false,
-  "image": "data/img/ecc097be75c1.jpg"
- },
- {
-  "id": "a5d555f1551f",
-  "headline": "Iranian authorities whip singer Parastoo Ahmadi 74 times after YouTube concert",
-  "summary": "Al Jazeera English reports the singer was lashed 74 times following a 2024 live YouTube performance.",
-  "body": [
-   "Iranian authorities have physically punished singer Parastoo Ahmadi, whipping her 74 times after she performed a concert that was streamed live on YouTube in 2024, according to Al Jazeera English.",
-   "The report did not provide details about the venue or any official justification for the lashes. No statement from Iranian officials was included, and the article gave no information on possible legal charges.",
-   "The episode underscores ongoing concerns about the treatment of performers in Iran, as highlighted by the Al Jazeera English coverage."
-  ],
-  "headline_bn": "ইরানে গায়িকা পারস্তু আহমদি-কে ইউটিউব কনসার্টের পর ৭৪ বার শার্পি করা হয়েছে",
-  "summary_bn": "আল জাজিরা ইংলিশের মতে গায়িকাকে ২০২৪ সালের ইউটিউব লাইভ পারফরম্যান্সের পর ৭৪ বার শার্পি করা হয়েছে।",
-  "body_bn": [
-   "ইরানি কর্তৃপক্ষ গায়িকা পারস্তু আহমদিকে শার্পি করে শাস্তি দিয়েছেন, যেখানে তিনি ২০২৪ সালে ইউটিউবে সরাসরি সম্প্রচারিত কনসার্টে পারফর্ম করেছিলেন, আল জাজিরা ইংলিশ রিপোর্ট করেছে।",
-   "রিপোর্টে স্থান বা শার্পির আনুষ্ঠানিক কারণ সম্পর্কে কোনো বিশদ উল্লেখ করা হয়নি। ইরানি কর্মকর্তাদের কোনো বিবৃতি অন্তর্ভুক্ত করা হয়নি, এবং সম্ভাব্য আইনি অভিযোগের তথ্যও দেওয়া হয়নি।",
-   "এই ঘটনা ইরানে শিল্পীদের প্রতি আচরণ নিয়ে চলমান উদ্বেগকে তুলে ধরেছে, যা আল জাজিরা ইংলিশের প্রতিবেদন উল্লেখ করেছে।"
-  ],
-  "image_prompt": "generic illustration of a stage with a microphone, a YouTube play symbol, and a symbolic whip, no people faces, flags or text",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/25/iran-whips-singer-parastoo-ahmadi-74-times-over-youtube-concert?traffic_source=rss",
-  "source_title": "Iran whips singer Parastoo Ahmadi 74 times over YouTube concert",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/25/iran-whips-singer-parastoo-ahmadi-74-times-over-youtube-concert?traffic_source=rss",
-    "title": "Iran whips singer Parastoo Ahmadi 74 times over YouTube concert"
-   }
-  ],
-  "published": "2026-11-25T01:21:02+00:00",
-  "added": "2026-11-25T01:58:54.183884+00:00",
-  "hidden": false
- },
- {
-  "id": "769710ef94e2",
-  "headline": "Ukraine requests €115 billion foreign aid for 2027, says President Zelensky",
-  "summary": "Zelensky says Ukraine needs €115 billion next year, with €90 billion already pledged by the EU.",
-  "body": [
-   "Ukraine announced on Tuesday that it will require €115 billion in external financing for 2027 to sustain its economy and continue its war effort against Russia, President Volodymyr Zelensky said, according to France 24.",
-   "He added that about €90 billion of that sum has already been secured through commitments from the European Union."
-  ],
-  "headline_bn": "ইউক্রেন ২০২৭ সালের জন্য €১১৫ বিলিয়ন বিদেশি সহায়তা চেয়েছে, জেলেনস্কি বলেন",
-  "summary_bn": "জেলেনস্কি জানান, ইউক্রেনের পরের বছর €১১৫ বিলিয়ন দরকার, যার মধ্যে €৯০ বিলিয়নইইউ থেকে নিশ্চিত",
-  "body_bn": [
-   "ইউক্রেন মঙ্গলবার জানিয়েছে যে ২০২৭ সালে তার অর্থনীতি বজায় রাখা ও রাশিয়ার বিরুদ্ধে যুদ্ধ চালিয়ে যাওয়ার জন্য €১১৫ বিলিয়ন বহিরাগত তহবিল প্রয়োজন, প্রেসিডেন্ট ভলোদিমির জেলেনস্কি ফ্রান্স ২৪-কে জানান।",
-   "তিনি আরও উল্লেখ করেছেন যে এই পরিমাণের প্রায় €৯০ বিলিয়ন ইতিমধ্যে ইউরোপীয় ইউনিয়নের প্রতিশ্রুতি থেকে নিশ্চিত হয়েছে।"
-  ],
-  "image_prompt": "illustration of Ukraine map with financial symbols and aid icons, no people, flags, logos or text",
-  "category": "World",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/europe/20261125-ukraine-seeks-%E2%82%AC115-billion-in-foreign-aid-for-2027-zelensky-says",
-  "source_title": "Ukraine seeks €115 billion in foreign aid for 2027, Zelensky says",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/europe/20261125-ukraine-seeks-%E2%82%AC115-billion-in-foreign-aid-for-2027-zelensky-says",
-    "title": "Ukraine seeks €115 billion in foreign aid for 2027, Zelensky says"
-   }
-  ],
-  "published": "2026-11-25T01:19:31+00:00",
-  "added": "2026-11-25T01:59:01.051619+00:00",
-  "hidden": false
- },
- {
-  "id": "75d4a6c12ba2",
-  "headline": "US Voters Majority Calls for Immediate End to Iran War, Survey Shows",
-  "summary": "A poll reported by Al Jazeera English finds 55% of Americans, including 80% of Democrats, want the Iran conflict ended immediately.",
-  "body": [
-   "A new survey released this week indicates that a majority of U.S. voters favor an immediate cessation of the war in Iran. The poll shows that 55 percent of respondents overall support ending the conflict without delay.",
-   "Support is especially strong among Democrats, with 80 percent of them indicating a desire for an immediate end. The findings were reported by Al Jazeera English.",
-   "The results highlight public pressure on policymakers to pursue diplomatic solutions rather than continued military engagement, as the conflict persists."
-  ],
-  "headline_bn": "মার্কিন ভোটারদের অধিকাংশই ইরান যুদ্ধের তাৎক্ষণিক সমাপ্তি চান, জরিপ প্রকাশে",
-  "summary_bn": "আল জাজিরা ইংলিশের রিপোর্ট অনুযায়ী, ৫৫% আমেরিকান, যার মধ্যে ৮০% ডেমোক্র্যাট, ইরান সংঘাতের তাৎক্ষণিক সমাপ্তি চান।",
-  "body_bn": [
-   "সপ্তাহের শুরুতে প্রকাশিত একটি নতুন জরিপে দেখা গেছে, অধিকাংশ মার্কিন ভোটার ইরান যুদ্ধের তাৎক্ষণিক সমাপ্তি পছন্দ করছেন। জরিপে মোট ভোটারদের ৫৫ শতাংশই এই সংঘাত অবিলম্বে শেষ করার পক্ষে মত প্রকাশ করেছেন।",
-   "ডেমোক্র্যাটদের মধ্যে সমর্থন বিশেষভাবে বেশি, যেখানে ৮০ শতাংশই তাৎক্ষণিক সমাপ্তি চান। এই ফলাফল আল জাজিরা ইংলিশে রিপোর্ট করা হয়েছে।",
-   "ফলাফলগুলো নীতিনির্ধারকদের উপর জনমত চাপ বাড়িয়ে দেয়, যাতে তারা সামরিক পদক্ষেপের পরিবর্তে কূটনৈতিক সমাধানের দিকে মনোযোগ দেয়, যেহেতু সংঘাত অব্যাহত রয়েছে।"
-  ],
-  "image_prompt": "illustration of a public opinion poll chart showing US voters favoring peace, with generic ballot icons and an outline of Iran, no faces or logos",
-  "category": "Politics",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/25/poll-finds-us-voters-want-government-to-end-iran-war-regardless-of-terms?traffic_source=rss",
-  "source_title": "Poll finds US voters want government to end Iran war regardless of terms",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/25/poll-finds-us-voters-want-government-to-end-iran-war-regardless-of-terms?traffic_source=rss",
-    "title": "Poll finds US voters want government to end Iran war regardless of terms"
-   }
-  ],
-  "published": "2026-11-25T01:14:22+00:00",
-  "added": "2026-11-25T01:59:10.001026+00:00",
-  "hidden": false
- },
- {
-  "id": "9b50671dcb98",
-  "headline": "Reuters links Epstein's interest in Russian teens to his ties with Russia",
-  "summary": "According to Reuters, Epstein's strong attraction to Russian girls sparked his connection with the country.",
-  "body": [
-   "Prothom Alo reported that a Reuters investigation revealed Jeffrey Epstein's intense attraction to Russian teenage girls and young women.",
-   "The investigation suggests that this attraction was the origin of his relationship with Russia, according to the findings."
-  ],
-  "headline_bn": "রয়টার্সের অনুসন্ধানে এপস্টিনের রাশিয়ান কিশোরী-তরুণীদের প্রতি আকর্ষণ ও দেশের সঙ্গে সম্পর্ক",
-  "summary_bn": "রয়টার্সের মতে, রাশিয়ান কিশোরী ও তরুণীদের প্রতি এপস্টিনের তীব্র আকর্ষণ তার দেশের সঙ্গে সংযোগের কারণ হয়েছে।",
-  "body_bn": [
-   "প্রথম আলো জানিয়েছে যে, রয়টার্সের একটি অনুসন্ধানে প্রকাশ পেয়েছে জেফ্রি এপস্টিনের রাশিয়ান কিশোরী ও তরুণীদের প্রতি তীব্র আকর্ষণ।",
-   "এই আকর্ষণই, প্রতিবেদনের মতে, তার রাশিয়ার সঙ্গে সম্পর্কের সূচনা হিসেবে চিহ্নিত হয়েছে।"
-  ],
-  "image_prompt": "illustration of a globe with shadowy teenage figures and investigative documents, no faces or logos",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/world/usa/28um3aekz5",
-  "source_title": "শুধুই কি নারী: জেফরি এপস্টিনের কাছে রাশিয়া কেন এতটা পছন্দের ছিল",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/world/usa/28um3aekz5",
-    "title": "শুধুই কি নারী: জেফরি এপস্টিনের কাছে রাশিয়া কেন এতটা পছন্দের ছিল"
-   }
-  ],
-  "published": "2026-11-25T01:00:00+00:00",
-  "added": "2026-11-25T01:59:23.460456+00:00",
-  "hidden": false
- },
- {
-  "id": "9f1e76dec7ca",
-  "headline": "China to Send Pakistani Astronaut to Space for First Time, BBC Says",
-  "summary": "BBC correspondent Lara Vikar says China will launch a Pakistani citizen into space for the first time, citing two main reasons.",
-  "body": [
-   "China is set to launch a Pakistani astronaut into space, marking the first occasion the nation will send a foreign citizen on a crewed mission. The plan was outlined by BBC China correspondent Lara Vikar, who said the decision is driven by two primary motivations.",
-   "The specific reasons were not disclosed in the report. The development was reported by the Bangladeshi news outlet Prothom Alo. Vikar, who reports on China's space program for the BBC, provided the information. This initiative represents China's inaugural effort to include a non‑Chinese national in its crewed spaceflight program."
-  ],
-  "headline_bn": "চীন প্রথমবারের মতো পাকিস্তানি নভোচারীকে মহাকাশে পাঠাবে, বিবিসি জানায়",
-  "summary_bn": "বিবিসি চীন প্রতিবেদক লারা বিকার জানান, চীন দুটি মূল কারণে পাকিস্তানি নাগরিককে প্রথমবারের মতো মহাকাশে পাঠাবে।",
-  "body_bn": [
-   "চীন একটি পাকিস্তানি নভোচারীকে মহাকাশে পাঠানোর পরিকল্পনা করছে, যা দেশের প্রথমবারের মতো বিদেশি নাগরিককে ক্রু মিশনে অন্তর্ভুক্ত করার পদক্ষেপ। বিবিসি চীন প্রতিবেদক লারা বিকার উল্লেখ করেন, এই সিদ্ধান্তের পেছনে দুটি প্রধান কারণ রয়েছে।",
-   "নির্দিষ্ট কারণগুলো রিপোর্টে প্রকাশ করা হয়নি। এই উন্নয়নটি বাংলাদেশী সংবাদমাধ্যম প্রথাম আলোতে প্রকাশিত হয়েছে। বিকার, যিনি বিবিসির জন্য চীনের মহাকাশ কার্যক্রম কভার করেন, তথ্য প্রদান করেছেন। এই উদ্যোগ চীনকে প্রথমবারের মতো অ-চীনা নাগরিককে তার ক্রু মহাকাশ মিশনে অন্তর্ভুক্ত করার প্রচেষ্টা নির্দেশ করে।"
-  ],
-  "image_prompt": "illustration of a rocket launch with an international flag and a Pakistani astronaut silhouette, space background",
-  "category": "Science",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/world/china/l5mm3uj1a6",
-  "source_title": "চীন কেন পাকিস্তানি নভোচারীকে মহাকাশে পাঠাচ্ছে",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/world/china/l5mm3uj1a6",
-    "title": "চীন কেন পাকিস্তানি নভোচারীকে মহাকাশে পাঠাচ্ছে"
-   }
-  ],
-  "published": "2026-11-25T00:52:16+00:00",
-  "added": "2026-11-25T01:59:34.210624+00:00",
-  "hidden": false
- },
- {
-  "id": "b7670f6d932b",
-  "headline": "Armed Men Seize Hostages Inside Colombian Supermarket",
-  "summary": "কলম্বিয়ার কার্টাগেনায় একটি সুপারমার্কেটে প্রায় বিশ জন মানুষকে জিম্মি করে রেখেছে সশস্ত্র একদল ব্যক্তি।",
-  "body": [
-   "A number of armed individuals have taken roughly 20 people hostage within a supermarket situated in Cartagena, Colombia, according to Al Jazeera English.",
-   "The ongoing situation involves the armed group holding the captives inside the commercial establishment."
-  ],
-  "headline_bn": "কলম্বিয়ার সুপারমার্কেটে বন্দুকধারীদের হাতে জিম্মি অর্ধশতাধিক",
-  "summary_bn": "",
-  "body_bn": [
-   "আল জাজিরা ইংরেজির তথ্য অনুযায়ী, কলম্বিয়ার কার্টাগেনায় একটি সুপারমার্কেটের ভেতর প্রায় ২০ জন মানুষকে জিম্মি করে রেখেছে সশস্ত্র একদল ব্যক্তি।",
-   "এই ঘটনার সাথে জড়িত সশস্ত্র দলটি ওই বাণিজ্যিক প্রতিষ্ঠানে লোকজনকে আটকে রেখেছে।"
-  ],
-  "image_prompt": "A generic exterior view of a supermarket in a South American city with police tape and no people.",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/25/gunmen-hold-dozens-hostage-in-colombia-supermarket?traffic_source=rss",
-  "source_title": "Gunmen hold dozens hostage in Colombia supermarket",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/25/gunmen-hold-dozens-hostage-in-colombia-supermarket?traffic_source=rss",
-    "title": "Gunmen hold dozens hostage in Colombia supermarket"
-   }
-  ],
-  "published": "2026-11-25T00:49:35+00:00",
-  "added": "2026-11-25T02:00:14.558843+00:00",
-  "hidden": false
- },
- {
-  "id": "824425c6be8c",
-  "headline": "Alaska Terminates Voter Records Deal with US Justice Department",
-  "summary": "Alaska ended a voter‑record sharing agreement with the Justice Department after the 2026 midterms, halting a Trump‑linked data collection effort.",
-  "body": [
-   "Alaska has terminated a previously negotiated agreement that would have provided the U.S. Justice Department with access to the state’s voter registration records, the outlet Al Jazeera English reported.",
-   "The move comes after the 2026 midterm elections and is linked to a broader initiative under former President Donald Trump to compile voter rolls from multiple states, prompting concerns about privacy and federal involvement in state election administration.",
-   "State officials said the termination reflects Alaska’s decision to retain control over its electoral data and to avoid further federal scrutiny."
-  ],
-  "headline_bn": "আলাস্কা যুক্তরাষ্ট্রের ন্যায়বিচার বিভাগের সাথে ভোটার রেকর্ড চুক্তি বাতিল করেছে",
-  "summary_bn": "আলাস্কা ২০২৬ সালের মিডটার্মের পর ভোটার রেকর্ড শেয়ারিং চুক্তি শেষ করেছে, ট্রাম্পের ডেটা সংগ্রহ প্রচেষ্টাকে থামিয়ে।",
-  "body_bn": [
-   "আল জাজিরা ইংলিশের প্রতিবেদন অনুযায়ী, আলাস্কা পূর্বে যুক্তরাষ্ট্রের ন্যায়বিচার বিভাগের কাছে ভোটার নিবন্ধনের তথ্য সরবরাহের চুক্তি বাতিল করেছে।",
-   "এই সিদ্ধান্ত ২০২৬ সালের মিডটার্ম নির্বাচনের পর নেওয়া হয়েছে এবং প্রাক্তন প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের অধীনে বহু রাজ্যের ভোটার তালিকা সংগ্রহের প্রচেষ্টার সঙ্গে যুক্ত, যা গোপনীয়তা ও ফেডারেল হস্তক্ষেপের উদ্বেগ বাড়িয়েছে।",
-   "রাজ্য কর্তৃপক্ষ জানিয়েছে যে, চুক্তি বাতিল করা আলাস্কার নির্বাচনী তথ্যের নিয়ন্ত্রণ বজায় রাখা এবং অতিরিক্ত ফেডারেল তদারকি এড়ানোর জন্য নেওয়া হয়েছে।"
-  ],
-  "image_prompt": "Illustration of an Alaskan government building with stacks of voter registration files and a U.S. Justice Department emblem, symbolizing a halted data transfer.",
-  "category": "Politics",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/25/alaska-ends-deal-to-give-voter-records-to-us-justice-department?traffic_source=rss",
-  "source_title": "Alaska ends deal to give voter records to US Justice Department",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/25/alaska-ends-deal-to-give-voter-records-to-us-justice-department?traffic_source=rss",
-    "title": "Alaska ends deal to give voter records to US Justice Department"
-   }
-  ],
-  "published": "2026-11-25T00:28:28+00:00",
-  "added": "2026-11-25T02:00:23.884731+00:00",
   "hidden": false
  }
 ]
