@@ -1,5 +1,247 @@
 [
  {
+  "id": "e4c1552b21ae",
+  "headline": "Israeli Prime Minister Eisenkot meets President Trump at Mar-a-Lago",
+  "summary": "Israeli Prime Minister Gadi Eisenkot arrived at Mar-a-Lago to hold his first meeting with U.S. President Donald Trump, Al Jazeera reports.",
+  "body": [
+   "Israeli Prime Minister Gadi Eisenkot arrived at the Mar-a-Lago estate in Florida to meet U.S. President Donald Trump. According to Al Jazeera English, this is the first face‑to‑face encounter between the two leaders.",
+   "The meeting provides a direct channel for dialogue between Israel and the United States, taking place at the private resort owned by the U.S. president."
+  ],
+  "headline_bn": "ইসরায়েলি প্রধানমন্ত্রী ইসেনকট ট্রাম্পের সঙ্গে মার‑এ‑লাগোতে মিলিত",
+  "summary_bn": "আল জাজিরা অনুসারে, গাদি ইসেনকট মার‑এ‑লাগোতে মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের সঙ্গে প্রথম সাক্ষাৎ করেছেন।",
+  "body_bn": [
+   "ইসরায়েলি প্রধানমন্ত্রী গাদি ইসেনকট ফ্লোরিডার মার‑এ‑লাগো রিসর্টে পৌঁছে মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের সঙ্গে সাক্ষাৎ করেন। আল জাজিরা ইংরেজি অনুযায়ী, এটি দু'নেতার প্রথম সরাসরি সাক্ষাৎ।",
+   "এই বৈঠকটি ইসরায়েল ও যুক্তরাষ্ট্রের মধ্যে সরাসরি সংলাপের সুযোগ প্রদান করে, যা মার্কিন প্রেসিডেন্টের ব্যক্তিগত রিসর্টে অনুষ্ঠিত হয়।"
+  ],
+  "image_prompt": "illustration of two generic political leaders shaking hands at a resort with palm trees, no faces or logos",
+  "category": "Politics",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
+  "source_title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
+    "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump"
+   }
+  ],
+  "published": "2026-12-22T22:55:17+00:00",
+  "added": "2026-12-23T00:02:09.857320+00:00",
+  "hidden": false,
+  "image": "data/img/e4c1552b21ae.jpg"
+ },
+ {
+  "id": "1007da4798cc",
+  "headline": "US clears $12 billion ballistic warning system sale to Saudi Arabia",
+  "summary": "The State Department says the deal supports U.S. foreign policy and national security goals.",
+  "body": [
+   "The United States has approved a proposed sale of a ballistic missile warning system to Saudi Arabia valued at roughly $12 billion, according to Al Jazeera English. The system is intended to detect and track ballistic missile launches, enhancing Saudi Arabia's early‑warning capabilities.",
+   "The State Department stated that the transaction aligns with U.S. foreign policy objectives and contributes to national security interests, indicating continued strategic cooperation between the two nations. The move underscores Washington's intent to strengthen defense ties with Riyadh."
+  ],
+  "headline_bn": "যুক্তরাষ্ট্র স্বীকৃতি দিল ১২ বিলিয়ন ডলারের ব্যালিস্টিক সতর্কতা ব্যবস্থা সৌদি আরবকে",
+  "summary_bn": "রাষ্ট্র বিভাগ বলছে এই চুক্তি মার্কিন বিদেশ নীতি ও জাতীয় নিরাপত্তা লক্ষ্যকে সমর্থন করে।",
+  "body_bn": [
+   "আল জাজিরা ইংলিশের রিপোর্ট অনুযায়ী যুক্তরাষ্ট্র সৌদি আরবকে প্রায় ১২ বিলিয়ন ডলারের ব্যালিস্টিক মিসাইল সতর্কতা ব্যবস্থা বিক্রয় অনুমোদন করেছে। এই ব্যবস্থা মিসাইল উৎক্ষেপণ সনাক্ত ও ট্র্যাক করার জন্য ডিজাইন করা হয়েছে, যা সৌদি আরবের প্রাথমিক সতর্কতা ক্ষমতা বাড়াবে।",
+   "রাষ্ট্র বিভাগ উল্লেখ করেছে যে এই লেনদেন মার্কিন বিদেশ নীতি লক্ষ্য এবং জাতীয় নিরাপত্তা স্বার্থের সঙ্গে সামঞ্জস্যপূর্ণ, যা দুই দেশের কৌশলগত সহযোগিতা জোরদার করে।",
+   "এই পদক্ষেপ ওয়াশিংটনকে রিয়াদের সঙ্গে প্রতিরক্ষা সম্পর্ক শক্তিশালী করার ইচ্ছা প্রকাশ করে।"
+  ],
+  "image_prompt": "illustration of a radar and missile detection system with abstract map of Saudi Arabia and United States",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+  "source_title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+    "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know"
+   }
+  ],
+  "published": "2026-12-22T22:36:31+00:00",
+  "added": "2026-12-23T00:02:17.530249+00:00",
+  "hidden": false
+ },
+ {
+  "id": "d5029883e109",
+  "headline": "Trump meets Israel's new prime minister Eisenkot for first time, DW reports",
+  "summary": "DW says US President Trump has met Israel's newly appointed prime minister Eisenkot for the first time.",
+  "body": [
+   "According to DW, U.S. President Donald Trump met Israel's newly appointed prime minister, Yoav Eisenkot, marking their first encounter since Eisenkot assumed office. It was the first time the two heads of state had met in person.",
+   "The two leaders held discussions during the meeting, though DW did not disclose the specific topics addressed.",
+   "The encounter highlights the initial diplomatic contact between the United States and Israel's new government, as reported by the German news outlet."
+  ],
+  "headline_bn": "ট্রাম্প ইস্রায়েলের নতুন প্রধানমন্ত্রী আইজেনকোটের সঙ্গে প্রথমবার সাক্ষাৎ",
+  "summary_bn": "DW জানায়, যুক্তরাষ্ট্রের প্রেসিডেন্ট ট্রাম্প ইস্রায়েলের নতুন প্রধানমন্ত্রী আইজেনকোটের সঙ্গে প্রথমবার মিলিত হয়েছেন।",
+  "body_bn": [
+   "DW অনুসারে, যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প ইস্রায়েলের নতুন প্রধানমন্ত্রী ইয়োয়াভ আইজেনকোটের সঙ্গে সাক্ষাৎ করেন, যা আইজেনকোটের দায়িত্ব গ্রহণের পর তাদের প্রথম সাক্ষাৎ। এটি দুই দেশের শীর্ষ নেতার প্রথম ব্যক্তিগত মিলন ছিল।",
+   "দুই নেতা আলোচনায় যুক্ত হন, তবে DW আলোচনার বিষয়বস্তু প্রকাশ করেননি।",
+   "এই সাক্ষাৎ ইস্রায়েলের নতুন সরকার এবং যুক্তরাষ্ট্রের মধ্যে প্রাথমিক কূটনৈতিক সংযোগকে তুলে ধরে, যা জার্মান সংবাদমাধ্যমের রিপোর্টে উল্লেখিত।"
+  ],
+  "image_prompt": "Illustration of two world leaders shaking hands in a neutral conference room, no faces or flags",
+  "category": "Politics",
+  "source": "DW",
+  "source_url": "https://www.dw.com/en/us-trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
+  "source_title": "US: Trump meets new Israeli PM Eisenkot for first time",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/us-trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
+    "title": "US: Trump meets new Israeli PM Eisenkot for first time"
+   }
+  ],
+  "published": "2026-12-22T22:22:00+00:00",
+  "added": "2026-12-23T00:02:25.117028+00:00",
+  "hidden": false
+ },
+ {
+  "id": "153ce3662cbf",
+  "headline": "Construction crane collapses onto six‑storey apartment building in Istanbul's Silivri district",
+  "summary": "A crane toppled onto a residential building in Silivri, Istanbul, causing damage.",
+  "body": [
+   "Al Jazeera English reported that a construction crane collapsed onto a six‑storey apartment building in Istanbul’s Silivri district. The crane, which had been operating on a construction site, fell onto the residential structure, striking the building. The impact caused damage to the six‑storey apartment block. The report did not include further details about injuries, the cause of the collapse, or any response actions. The incident occurred in the Silivri district of Istanbul, where the building is situated, locally, according to reports."
+  ],
+  "headline_bn": "ইস্তাম্বুলের সিলিভ্রি জেলায় ছয়তলা অ্যাপার্টমেন্টে ক্রেন পতিত",
+  "summary_bn": "সিলিভ্রি, ইস্তাম্বুলে একটি নির্মাণ ক্রেন একটি আবাসিক ভবনে ধসে পড়ে ক্ষতি করেছে।",
+  "body_bn": [
+   "আল জাজিরা ইংলিশ জানিয়েছে যে ইস্তাম্বুলের সিলিভ্রি জেলায় একটি নির্মাণ ক্রেন ছয়তলা অ্যাপার্টমেন্ট ভবনে ধসে পড়ে। নির্মাণ সাইটে কাজ করা এই ক্রেনটি আবাসিক ভবনের ওপর পড়ে কাঠামোকে আঘাত করে। এই আঘাতে ছয়তলা অ্যাপার্টমেন্ট ব্লকে ক্ষতি হয়েছে। প্রতিবেদনে আঘাতের সংখ্যা, পতনের কারণ বা কোনো প্রতিক্রিয়া সম্পর্কে অতিরিক্ত তথ্য দেওয়া হয়নি। ঘটনাটি সিলিভ্রি জেলায়, ইস্তাম্বুলে ঘটেছে, যেখানে ভবনটি অবস্থিত, স্থানীয়ভাবে, প্রতিবেদনের মতে।"
+  ],
+  "image_prompt": "illustration of a construction crane toppling onto a six‑storey apartment building in an urban district",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
+  "source_title": "Crane falls onto six-storey apartment building in Istanbul",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
+    "title": "Crane falls onto six-storey apartment building in Istanbul"
+   }
+  ],
+  "published": "2026-12-22T22:17:06+00:00",
+  "added": "2026-12-23T00:02:34.292714+00:00",
+  "hidden": false
+ },
+ {
+  "id": "6198be67f685",
+  "headline": "Mexico President condemns death of citizen in US ICE custody",
+  "summary": "President Claudia Sheinbaum called the death of Ricardo Rojas-Morales in ICE custody outrageous, according to Al Jazeera English.",
+  "body": [
+   "Mexico's President Claudia Sheinbaum publicly condemned the death of Ricardo Rojas-Morales, who died while in the custody of U.S. Immigration and Customs Enforcement (ICE).",
+   "She described the incident as \"outrageous,\" Al Jazeera English reported, underscoring Mexico's concern for the treatment of its nationals abroad."
+  ],
+  "headline_bn": "মেক্সিকোর প্রেসিডেন্ট ইউএস আইসিই কাস্টডিতে নাগরিকের মৃত্যুর নিন্দা করেছেন",
+  "summary_bn": "প্রেসিডেন্ট ক্লাউডিয়া শেইনবাম রিকার্ডো রোজাস-মোরালেসের আইসিই কাস্টডিতে মৃত্যুকে ‘অসঙ্গত’ বলে সমালোচনা করেছেন।",
+  "body_bn": [
+   "মেক্সিকোর প্রেসিডেন্ট ক্লাউডিয়া শেইনবাম রিকার্ডো রোজাস-মোরালেসের মৃত্যুর নিন্দা করেছেন, যিনি যুক্তরাষ্ট্রের ইমিগ্রেশন অ্যান্ড কাস্টমস এনফোর্সমেন্ট (আইসিই) কাস্টডিতে মারা গেছেন।",
+   "তিনি ঘটনাটিকে ‘অসঙ্গত’ বলে উল্লেখ করেছেন, আল জাজিরা ইংলিশের প্রতিবেদন অনুসারে, যা মেক্সিকোর নাগরিকদের বিদেশে সুরক্ষার প্রতি উদ্বেগ প্রকাশ করে।"
+  ],
+  "image_prompt": "illustration of a government building and a detention center with scales of justice, representing a diplomatic protest",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
+  "source_title": "Mexico’s president condemns death of another Mexican in US ICE custody",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
+    "title": "Mexico’s president condemns death of another Mexican in US ICE custody"
+   }
+  ],
+  "published": "2026-12-22T22:13:39+00:00",
+  "added": "2026-12-23T00:02:40.971729+00:00",
+  "hidden": false
+ },
+ {
+  "id": "f069c193f24c",
+  "headline": "বেসেল শহরে হামার রোগের প্রাদুর্ভাব, ৭০‑এর বেশি ব্যক্তি কোয়ারেন্টাইন",
+  "summary": "More than 70 people were placed under quarantine in Basel after three measles cases were identified, prompting tracing of over 350 contacts across three countries.",
+  "body": [
+   "More than 70 individuals were placed under quarantine in Basel, a Swiss border city, after health authorities identified three measles cases last week. The quarantine measure aims to contain the outbreak and prevent further transmission.",
+   "Contact tracing efforts have identified over 350 people across Switzerland, France and Germany who may have been exposed. Authorities in the three countries are monitoring the traced individuals and advising vaccination where needed, according to Al Jazeera English."
+  ],
+  "headline_bn": "বেসেল শহরে হামার রোগের প্রাদুর্ভাব, ৭০‑এর বেশি ব্যক্তি কোয়ারেন্টাইন",
+  "summary_bn": "বেসেলে তিনটি হামার কেস শনাক্তের পর ৭০‑এর বেশি মানুষকে কোয়ারেন্টাইন করা হয়েছে, ফলে সুইজারল্যান্ড, ফ্রান্স ও জার্মানিতে ৩৫০‑এর বেশি সংস্পর্শে থাকা ব্যক্তির অনুসরণ করা হয়েছে।",
+  "body_bn": [
+   "বেসেল, সুইজারল্যান্ডের সীমান্তবর্তী শহরে গত সপ্তাহে তিনটি হামার কেস শনাক্তের পর ৭০‑এর বেশি মানুষকে কোয়ারেন্টাইন করা হয়েছে। এই ব্যবস্থা রোগের বিস্তার রোধে এবং অতিরিক্ত সংক্রমণ প্রতিরোধে নেওয়া হয়েছে।",
+   "সুইজারল্যান্ড, ফ্রান্স ও জার্মানিতে মোট ৩৫০‑এর বেশি সম্ভাব্য সংস্পর্শে থাকা ব্যক্তির অনুসরণ করা হয়েছে। তিনটি দেশের স্বাস্থ্য কর্তৃপক্ষ এই ব্যক্তিদের পর্যবেক্ষণ করছে এবং প্রয়োজনীয় হলে টিকাদান সুপারিশ করছে, আল জাজিরা ইংলিশের রিপোর্ট অনুযায়ী।"
+  ],
+  "image_prompt": "Illustration of a city map with highlighted quarantine zones and icons representing disease spread across borders, no faces or logos",
+  "category": "Health",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
+  "source_title": "More than 70 quarantined in Swiss border city after measles outbreak",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
+    "title": "More than 70 quarantined in Swiss border city after measles outbreak"
+   }
+  ],
+  "published": "2026-12-22T22:06:12+00:00",
+  "added": "2026-12-23T00:02:48.122065+00:00",
+  "hidden": false
+ },
+ {
+  "id": "1caea49273c3",
+  "headline": "Ancient Mosaic from Alexander’s Era Discovered in Greece’s Royal Gymnasium",
+  "summary": "Greek Ministry of Culture says a 4th‑century BC stone mosaic was installed on the Royal Gymnasium floor.",
+  "body": [
+   "Greek Ministry of Culture announced Monday that a mosaic composed of thousands of small stone pieces has been placed on the floor of the Royal Gymnasium. The work dates to the mid‑fourth century BC, created during the reign of King Philip II. The ministry highlighted the mosaic’s historical significance. The artifact reflects the artistic patronage under Philip II.",
+   "The discovery adds to the understanding of Hellenic art from the era of Alexander the Great, illustrating the elaborate decorative techniques employed in public buildings of the period."
+  ],
+  "headline_bn": "গ্রিসের রয়্যাল জিমনেসিয়ামে আলেকজান্ডার যুগের মোজাইক আবিষ্কৃত",
+  "summary_bn": "গ্রিক সংস্কৃতি মন্ত্রণালয় জানিয়েছে, চতুর্থ শতাব্দীর মাঝামাঝি সময়ের, হাজার টুকরো পাথরে তৈরি মোজাইক রয়্যাল জিমনেসিয়ামের মেঝেতে বসানো হয়েছে।",
+  "body_bn": [
+   "গ্রিক সংস্কৃতি মন্ত্রণালয় সোমবার জানিয়েছে, হাজার হাজার ছোট পাথরের টুকরা দিয়ে তৈরি একটি মোজাইক রয়্যাল জিমনেসিয়ামের মেঝেতে স্থাপন করা হয়েছে। এই শিল্পকর্মটি খ্রিস্টপূর্ব চতুর্থ শতাব্দীর মাঝামাঝি সময়ে, রাজা ফিলিপ দ্বিতীয়ের শাসনামলে নির্মিত হয়েছিল।",
+   "এই আবিষ্কার আলেকজান্ডার যুগের হেলেনিক শিল্পের বোঝাপড়া বাড়ায়, যা ঐ সময়ের সরকারি ভবনের সজ্জা পদ্ধতি প্রকাশ করে। মন্ত্রণালয় মোজাইকের ঐতিহাসিক গুরুত্বকে তুলে ধরেছে এবং এটি ফিলিপ দ্বিতীয়ের শিল্প পৃষ্ঠপোষকতার প্রতিফলন বলে উল্লেখ করেছে।"
+  ],
+  "image_prompt": "illustration of an ancient stone mosaic floor in a historic Greek building, thousands of small tiles, no people",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/world/europe/hf9lsbwmkh",
+  "source_title": "আলেকজান্ডারের ‘স্বর্গোদ্যানে’ পাওয়া গেল মোজাইক",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/world/europe/hf9lsbwmkh",
+    "title": "আলেকজান্ডারের ‘স্বর্গোদ্যানে’ পাওয়া গেল মোজাইক"
+   }
+  ],
+  "published": "2026-12-22T21:53:49+00:00",
+  "added": "2026-12-23T00:03:33.856366+00:00",
+  "hidden": false
+ },
+ {
+  "id": "44d64a081d4b",
+  "headline": "Nigeria partially closes Niger border as 13,000 Arab nomads cross",
+  "summary": "France 24 reports Nigeria has shut key crossings with Niger after nearly 13,000 Arab nomads entered its territory.",
+  "body": [
+   "According to France 24, Nigeria partially shut key border crossings with neighboring Niger in the evening edition after an influx of almost 13,000 Arab nomads who crossed into Nigerian territory. The closures affect selected points along the frontier, aiming to manage the sudden movement of people.",
+   "The decision highlights regional security concerns as authorities respond to the rapid arrival of nomadic groups, though no further details were provided about the reasons for their flight or the measures planned to address the situation."
+  ],
+  "headline_bn": "নাইজেরিয়া আংশিকভাবে নিজার সীমানা বন্ধ, ১৩,০০০ আরব যাযাবর প্রবেশ",
+  "summary_bn": "ফ্রান্স ২৪ রিপোর্ট করেছে, নিজেরিয়া সীমান্তে প্রায় ১৩,০০০ আরব যাযাবরের প্রবাহের পর প্রধান পারাপার বন্ধ করেছে।",
+  "body_bn": [
+   "ফ্রান্স ২৪ অনুযায়ী, নিজেরিয়া আজ সন্ধ্যায় নিজার সঙ্গে সীমান্তের কিছু প্রধান পারাপার বন্ধ করেছে, কারণ প্রায় ১৩,০০০ আরব যাযাবর দেশের মধ্যে প্রবেশ করেছে। এই বন্ধগুলো সীমান্তের নির্দিষ্ট পয়েন্টে প্রয়োগ করা হয়েছে, যাতে অপ্রত্যাশিত মানুষের চলাচল নিয়ন্ত্রণ করা যায়।",
+   "এই পদক্ষেপটি আঞ্চলিক নিরাপত্তা উদ্বেগকে তুলে ধরে, যদিও যাযাবরদের পলায়নের কারণ বা পরিস্থিতি মোকাবিলার পরিকল্পনা সম্পর্কে অতিরিক্ত কোনো তথ্য প্রকাশিত হয়নি।"
+  ],
+  "image_prompt": "Border checkpoint scene with fences, desert terrain and silhouettes of nomadic caravans, no people faces, flags or text",
+  "category": "World",
+  "source": "France 24",
+  "source_url": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx",
+  "source_title": "Nigeria partially shuts Niger border over refugee influx",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx",
+    "title": "Nigeria partially shuts Niger border over refugee influx"
+   }
+  ],
+  "published": "2026-12-22T21:45:24+00:00",
+  "added": "2026-12-23T00:03:41.632497+00:00",
+  "hidden": false
+ },
+ {
   "id": "a0c506acae49",
   "headline": "Nvidia CEO summoned to US Congress over alleged chip smuggling to China",
   "summary": "France 24 reports Jensen Huang faced congressional testimony and presidential intervention amid accusations of endangering US security and threatening America’s AI lead.",
@@ -18383,250 +18625,5 @@
   "added": "2026-11-25T20:18:15.911200+00:00",
   "hidden": false,
   "image": "data/img/f4d89a9ba152.jpg"
- },
- {
-  "id": "353be2ca0bc0",
-  "headline": "Hack on CIA analysis system reveals unclassified data, reports France 24",
-  "summary": "A recent cyberattack on a CIA analysis platform exposed unclassified information, marking the latest in a wave of attacks on U.S. government agencies and corporations.",
-  "body": [
-   "A recent intrusion into a CIA analysis system has revealed unclassified material, according to France 24, which reported the breach on Tuesday. The hack was identified only days ago, and the exposed data has not been classified as sensitive, but its public disclosure highlights vulnerabilities in the agency’s digital infrastructure.",
-   "The incident follows a series of cyber attacks that have struck U.S. government departments and major corporations in recent weeks, underscoring a broader pattern of targeting critical American digital assets."
-  ],
-  "headline_bn": "সিআইএ বিশ্লেষণ সিস্টেমে হ্যাক, অপ্রকাশিত তথ্য ফাঁস, ফ্রান্স ২৪ রিপোর্ট",
-  "summary_bn": "সিআইএ বিশ্লেষণ প্ল্যাটফর্মে সাম্প্রতিক সাইবার আক্রমণ অপ্রকাশিত তথ্য প্রকাশ করেছে, যা যুক্তরাষ্ট্রের সরকারি সংস্থা ও কর্পোরেশনকে লক্ষ্য করা সাম্প্রতিক আক্রমণের ধারার অংশ।",
-  "body_bn": [
-   "ফ্রান্স ২৪ জানিয়েছে, সিআইএ বিশ্লেষণ সিস্টেমে সম্প্রতি সনাক্ত করা একটি হ্যাক অপ্রকাশিত তথ্য ফাঁস করেছে। হ্যাকটি মঙ্গলবার প্রকাশিত হয় এবং ডেটা সংবেদনশীল না হলেও প্রকাশের মাধ্যমে এজেন্সির ডিজিটাল নিরাপত্তায় দুর্বলতা প্রকাশ পেয়েছে।",
-   "এই ঘটনা সাম্প্রতিক সপ্তাহে যুক্তরাষ্ট্রের সরকারি বিভাগ ও বড় কোম্পানিগুলোকে লক্ষ্য করা একাধিক সাইবার আক্রমণের ধারার অংশ, যা গুরুত্বপূর্ণ ডিজিটাল সম্পদকে ঝুঁকিতে ফেলছে।"
-  ],
-  "image_prompt": "Illustration of a digital network with red warning symbols and scrolling code representing a cyberattack on a government computer system",
-  "category": "Technology",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/americas/20261125-cyberattack-exposes-unclassified-information-from-cia-system-us-media-reports",
-  "source_title": "Cyberattack exposes unclassified information from CIA system, US media reports",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/americas/20261125-cyberattack-exposes-unclassified-information-from-cia-system-us-media-reports",
-    "title": "Cyberattack exposes unclassified information from CIA system, US media reports"
-   }
-  ],
-  "published": "2026-11-25T10:48:10+00:00",
-  "added": "2026-11-25T10:52:36.855125+00:00",
-  "hidden": false
- },
- {
-  "id": "93cead74a150",
-  "headline": "DW fact-check: AI deepfakes and US withdrawal claims circulate before Taiwan local elections",
-  "summary": "DW reports a rise in AI‑generated deepfakes targeting DPP mayoral hopeful Puma Shen and false claims that the United States is abandoning Taiwan ahead of the vote.",
-  "body": [
-   "DW notes that, ahead of Taiwan's local elections, AI‑generated falsehoods have increased against Democratic Progressive Party mayoral candidate Puma Shen.",
-   "The outlet also highlights disinformation circulating online that the United States is pulling back its support for the island."
-  ],
-  "headline_bn": "DW ফ্যাক্ট-চেক: তাইওয়ানের স্থানীয় নির্বাচনের আগে এআই ডিপফেক ও যুক্তরাষ্ট্রের ত্যাগের মিথ্যা ছড়াচ্ছে",
-  "summary_bn": "DW জানায়, পুমা শেনের বিরুদ্ধে এআই ডিপফেক বাড়ছে এবং যুক্তরাষ্ট্রের ত্যাগের মিথ্যা তথ্য ছড়াচ্ছে",
-  "body_bn": [
-   "DW অনুসারে, তাইওয়ানের স্থানীয় নির্বাচনের আগে ডেমোক্র্যাটিক প্রোগ্রেসিভ পার্টির মেয়র প্রার্থী পুমা শেনকে লক্ষ্য করে এআই‑উৎপন্ন ডিপফেকের সংখ্যা বাড়ছে।",
-   "একই সময়ে, যুক্তরাষ্ট্রের তাইওয়ানের প্রতি সমর্থন প্রত্যাহার করার মিথ্যা দাবি সামাজিক মাধ্যমে ছড়িয়ে পড়ছে।"
-  ],
-  "image_prompt": "Illustration showing digital deepfake icons and a stylized map of Taiwan with election symbols, no faces or logos",
-  "category": "Politics",
-  "source": "DW",
-  "source_url": "https://www.dw.com/en/fact-check-deepfakes-and-us-abandons-taiwan-claims-spread-ahead-of-vote/a-80004834?maca=en-rss-en-all-1573-rdf",
-  "source_title": "Fact check: Deepfakes and 'US abandons Taiwan' claims spread ahead of vote",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/fact-check-deepfakes-and-us-abandons-taiwan-claims-spread-ahead-of-vote/a-80004834?maca=en-rss-en-all-1573-rdf",
-    "title": "Fact check: Deepfakes and 'US abandons Taiwan' claims spread ahead of vote"
-   }
-  ],
-  "published": "2026-11-25T10:35:00+00:00",
-  "added": "2026-11-25T10:52:44.513107+00:00",
-  "hidden": false
- },
- {
-  "id": "ddd665079218",
-  "headline": "Houthis claim fresh attacks on Saudi refinery and Riyadh financial district",
-  "summary": "DW reports Iran-backed Yemeni Houthis said they set fire to Ras Tanura refinery and struck Riyadh’s financial district for a second time this week.",
-  "body": [
-   "According to DW, Iran-backed Yemeni Houthis said they carried out fresh retaliatory attacks in Saudi Arabia. They reported a fire at the Ras Tanura oil refinery. The attacks were described by the Houthis as retaliatory.",
-   "The group also said it hit Riyadh’s financial district, marking the second strike on that area within a week. The statements came after earlier strikes on the same financial district earlier in the week. The statements were made by the Houthis, who have been engaged in cross‑border operations against Saudi targets."
-  ],
-  "headline_bn": "হৌতি গোষ্ঠী দাবি করেছে সৌদি রিফাইনারি ও রিয়াদ আর্থিক জেলা লক্ষ্যবস্তুতে নতুন আক্রমণ",
-  "summary_bn": "DW অনুযায়ী, ইরান সমর্থিত ইয়েমেনি হৌতি গোষ্ঠী রাস তানুরা তেল রিফাইনারিতে অগ্নিকাণ্ড এবং রিয়াদের আর্থিক জেলায় দ্বিতীয়বার আক্রমণ ঘটিয়েছে।",
-  "body_bn": [
-   "DW রিপোর্টে বলা হয়েছে, ইরান-সমর্থিত ইয়েমেনি হৌতি গোষ্ঠী সৌদিতে নতুন প্রতিশোধমূলক আক্রমণ চালিয়েছে। তারা রাস তানুরা তেল রিফাইনারিতে অগ্নিকাণ্ড ঘটার কথা জানিয়েছে। হৌতি গোষ্ঠী এই আক্রমণগুলোকে প্রতিশোধ হিসেবে বর্ণনা করেছে।",
-   "গোষ্ঠী রিয়াদের আর্থিক জেলায় আক্রমণ চালিয়ে একই সপ্তাহে দ্বিতীয়বার এই এলাকায় আঘাত হানে। একই আর্থিক জেলায় পূর্বে আক্রমণ হওয়ার পর এই বিবৃতি প্রকাশ পেয়েছে। হৌতি গোষ্ঠী ক্রস-বর্ডার অপারেশনে যুক্ত এবং সৌদি লক্ষ্যবস্তুতে নিয়মিত আক্রমণ চালিয়ে যাচ্ছে।"
-  ],
-  "image_prompt": "illustration of a burning oil refinery and a city financial district skyline with smoke, representing attacks in Saudi Arabia",
-  "category": "World",
-  "source": "DW",
-  "source_url": "https://www.dw.com/en/houthis-claim-attacks-on-saudi-refinery-financial-district/a-80043632?maca=en-rss-en-all-1573-rdf",
-  "source_title": "Houthis claim attacks on Saudi refinery, financial district",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/houthis-claim-attacks-on-saudi-refinery-financial-district/a-80043632?maca=en-rss-en-all-1573-rdf",
-    "title": "Houthis claim attacks on Saudi refinery, financial district"
-   }
-  ],
-  "published": "2026-11-25T10:35:00+00:00",
-  "added": "2026-11-25T10:52:53.611076+00:00",
-  "hidden": false
- },
- {
-  "id": "94ff8296e797",
-  "headline": "Garment Workers' Wages Adjusted Across Grades, Reports Prothom Alo",
-  "summary": "Prothom Alo reports that wage rates for garment workers have been revised, with varying increases across employee grades.",
-  "body": [
-   "Prothom Alo published a report on wage revisions for garment sector employees, indicating that the pay scale has been updated.",
-   "The changes affect workers in different grade categories, each receiving a distinct increase, reflecting an effort to align compensation with industry standards.",
-   "According to the outlet, the revision applies across all grades, from entry‑level positions to senior roles, with each grade receiving a tailored raise.",
-   "The article does not disclose the exact amounts of increase for each grade, leaving the precise figures undisclosed."
-  ],
-  "headline_bn": "গার্মেন্ট শ্রমিকদের মজুরি গ্রেড অনুযায়ী বাড়ানো, প্রথম আলো রিপোর্ট",
-  "summary_bn": "প্রথম আলো জানিয়েছে গার্মেন্ট শ্রমিকদের বেতন পুনর্বিবেচনা করা হয়েছে, বিভিন্ন গ্রেডে ভিন্ন বৃদ্ধি পেয়েছে।",
-  "body_bn": [
-   "প্রথম আলো গার্মেন্ট সেক্টরের শ্রমিকদের বেতন সংশোধন সম্পর্কিত একটি প্রতিবেদন প্রকাশ করেছে, যেখানে বেতন কাঠামো আপডেট করা হয়েছে বলে জানানো হয়েছে।",
-   "এই পরিবর্তনগুলো বিভিন্ন গ্রেডের শ্রমিকদের প্রভাবিত করে, প্রতিটি গ্রেডে ভিন্ন বৃদ্ধি পেয়েছে, যা শিল্প মানদণ্ডের সঙ্গে বেতন সামঞ্জস্য করার প্রচেষ্টাকে প্রতিফলিত করে।",
-   "আউটলেটের মতে, এই সংশোধন সব গ্রেডে প্রযোজ্য, নবীন থেকে সিনিয়র পদ পর্যন্ত, প্রতিটি গ্রেডকে তার নিজস্ব বৃদ্ধি প্রদান করা হয়েছে।",
-   "প্রতিবেদনটি প্রতিটি গ্রেডের নির্দিষ্ট বৃদ্ধির পরিমাণ প্রকাশ করেনি, ফলে সুনির্দিষ্ট সংখ্যা অজানা রয়ে গেছে।"
-  ],
-  "image_prompt": "Illustration of a garment factory interior with workers and a chart showing wage increases, no identifiable faces",
-  "category": "Business",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/business/industry/poshaakshrmikder-mjuri-kon-gredde-kt-baadd-l",
-  "source_title": "পোশাকশ্রমিকদের মজুরি: কোন গ্রেডে কত বাড়ল",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/business/industry/poshaakshrmikder-mjuri-kon-gredde-kt-baadd-l",
-    "title": "পোশাকশ্রমিকদের মজুরি: কোন গ্রেডে কত বাড়ল"
-   }
-  ],
-  "published": "2026-11-25T10:28:35+00:00",
-  "added": "2026-11-25T10:53:03.137586+00:00",
-  "hidden": false
- },
- {
-  "id": "ee2e81c9abc1",
-  "headline": "PM advisor Mahdi Amin announces new garment workers' minimum wage on Facebook",
-  "summary": "Mahdi Amin said the new minimum wage for garment workers matches fair expectations, posting the comment on his verified Facebook page.",
-  "body": [
-   "Prime Minister's labour and employment adviser Mahdi Amin used his verified Facebook page to share his view on the minimum wage for garment workers. In the post, he stated that a new wage structure has been set that aligns with fair expectations. The statement was reported by Prothom Alo, which noted the advisor’s comment was made today. No additional details about the wage amount or implementation timeline were provided."
-  ],
-  "headline_bn": "প্রধানমন্ত্রীর শ্রম উপদেষ্টা মাহদী আমিন গার্মেন্ট শ্রমিকদের নতুন ন্যূনতম মজুরি ঘোষণা",
-  "summary_bn": "মাহদী আমিনের ফেসবুক পোস্টে বলা হয়েছে, গার্মেন্ট শ্রমিকদের নতুন ন্যূনতম মজুরি ন্যায্য প্রত্যাশার সঙ্গে সঙ্গতিপূর্ণ।",
-  "body_bn": [
-   "প্রধানমন্ত্রীর শ্রম ও কর্মসংস্থান উপদেষ্টা মাহদী আমিন আজ তার ভেরিফায়েড ফেসবুক পেজে গার্মেন্ট শ্রমিকদের ন্যূনতম মজুরি সম্পর্কে মতামত প্রকাশ করেছেন। পোস্টে তিনি জানিয়েছেন, নতুন মজুরিকাঠামো ন্যায্য প্রত্যাশার সঙ্গে সংগতিপূর্ণ হয়েছে। এই তথ্য প্রথম আলোতে প্রকাশিত হয়েছে, যেখানে উল্লেখ করা হয়েছে যে আজ উপদেষ্টা এই মন্তব্য করেছেন। মজুরির পরিমাণ বা বাস্তবায়নের সময়সূচি সম্পর্কে অতিরিক্ত কোনো তথ্য দেওয়া হয়নি।"
-  ],
-  "image_prompt": "illustration of a garment factory with workers and a wage document, neutral colors, no faces or logos",
-  "category": "Business",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/business/analysis/rjpncdwh1o",
-  "source_title": "ন্যায্য প্রত্যাশার সঙ্গে সংগতিপূর্ণ নতুন মজুরিকাঠামো নির্ধারণ হয়েছে: মাহদী আমিন",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/business/analysis/rjpncdwh1o",
-    "title": "ন্যায্য প্রত্যাশার সঙ্গে সংগতিপূর্ণ নতুন মজুরিকাঠামো নির্ধারণ হয়েছে: মাহদী আমিন"
-   }
-  ],
-  "published": "2026-11-25T10:26:39+00:00",
-  "added": "2026-11-25T10:53:11.725357+00:00",
-  "hidden": false
- },
- {
-  "id": "b524645b4669",
-  "headline": "Deepan Stands Before Rusted Gate Wrapped in Dry Bogenveller Branches",
-  "summary": "Prothom Alo reports Deepan encountered a rusted iron gate tangled with dry bogenveller branches, appearing untouched for days.",
-  "body": [
-   "According to Prothom Alo, Deepan crossed the road and came to a stop in front of a rusted iron gate. The gate, described as corroded, formed the focal point of his brief observation.",
-   "The report adds that from one side, dry branches of a bogenveller plant have wrapped around the gate in a manner suggesting that the structure has not been touched for an extended period."
-  ],
-  "headline_bn": "দীপন দাঁড়াল মরচে ধরা গেটের সামনে, বোগেনভেলিয়ার শুষ্ক ডালপালা জড়িয়ে",
-  "summary_bn": "প্রথম আলো জানায়, দীপন রাস্তা পার হয়ে মরচে গেটের সামনে দাঁড়িয়ে দেখলেন শুষ্ক ডালপালা দিয়ে জড়িয়ে থাকা গেট।",
-  "body_bn": [
-   "প্রথম আলো অনুযায়ী, দীপন রাস্তা পার হয়ে মরচে ধরা লোহার গেটের সামনে এসে থেমে ছিলেন। গেটটি ক্ষয়প্রাপ্ত এবং তার উপস্থিতি তার নজর কেড়েছে।",
-   "রিপোর্টে উল্লেখ করা হয়েছে যে গেটের এক পাশে বোগেনভেলিয়ার শুষ্ক ডালপালা জড়িয়ে রয়েছে, যেন বহুদিন কেউ সেটি স্পর্শ করেনি।"
-  ],
-  "image_prompt": "illustration of a rusted iron gate overgrown with dry branches on an empty street, no people, no flags, no logos",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.kishoralo.com/golpo/vmjsglo5zh",
-  "source_title": "ডিউক জনের ভৌতিক গল্প—ফেরা",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.kishoralo.com/golpo/vmjsglo5zh",
-    "title": "ডিউক জনের ভৌতিক গল্প—ফেরা"
-   }
-  ],
-  "published": "2026-11-25T10:25:52+00:00",
-  "added": "2026-11-25T10:53:19.097854+00:00",
-  "hidden": false
- },
- {
-  "id": "3201e17eb16c",
-  "headline": "BGB Boosts Night Patrols in Satkhira’s Wire‑Free Border Zone",
-  "summary": "BGB has intensified night surveillance in Satkhira’s border area using extra troops, boat patrols and modern technology to curb illegal entry and smuggling.",
-  "body": [
-   "According to Prothom Alo, the Bangladesh Border Guard (BGB) has increased its night patrols in a border sector of Satkhira that lacks barbed wire fencing. The move aims to strengthen monitoring of the area.",
-   "The agency has deployed additional personnel, introduced boat patrols and employed modern surveillance technology to prevent illegal crossings and smuggling activities, officials said. The enhanced presence is intended to deter both unauthorized entry and the transport of contraband across the frontier. Officials noted that the combination of manpower, waterborne units and technology represents a coordinated effort to secure the border."
-  ],
-  "headline_bn": "সাতক্ষীরার কাঁটাতারহীন সীমান্তে বি.জি.বি. বাড়িয়েছে রাতের টহল",
-  "summary_bn": "সাতক্ষীরার সীমান্তে অবৈধ অনুপ্রবেশ ও চোরাচালান রোধে অতিরিক্ত জনবল, নৌটহল ও আধুনিক প্রযুক্তি ব্যবহার করে বি.জি.বি. টহল বাড়িয়েছে।",
-  "body_bn": [
-   "প্রথম আলোর প্রতিবেদনে বলা হয়েছে, বাংলাদেশ সীমানা গার্ড (বিজিবি) সাতক্ষীরার কাঁটাতারহীন সীমান্তে রাতের টহল বাড়িয়েছে। এই পদক্ষেপটি এলাকায় নজরদারি শক্তিশালী করার উদ্দেশ্যে নেওয়া হয়েছে।",
-   "এ জন্য অতিরিক্ত জনবল মোতায়েন করা হয়েছে, নৌটহল চালু করা হয়েছে এবং আধুনিক নজরদারি প্রযুক্তি ব্যবহার করা হয়েছে, যাতে অবৈধ অনুপ্রবেশ ও চোরাচালান রোধ করা যায়।",
-   "কর্মকর্তারা জানান, জনবল, নৌটহল এবং প্রযুক্তির সমন্বয় সীমান্তে অননুমোদিত প্রবেশ ও অবৈধ পণ্য পরিবহনকে নিরুৎসাহিত করবে।"
-  ],
-  "image_prompt": "border patrol scene at night with boats, surveillance drones and equipment, no people faces, flags or logos",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/district/gf9z1mzn1d",
-  "source_title": "সাতক্ষীরার কাঁটাতারহীন এলাকায় রাতে টহল বাড়িয়েছে বিজিবি",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/district/gf9z1mzn1d",
-    "title": "সাতক্ষীরার কাঁটাতারহীন এলাকায় রাতে টহল বাড়িয়েছে বিজিবি"
-   }
-  ],
-  "published": "2026-11-25T10:25:00+00:00",
-  "added": "2026-11-25T10:53:28.405928+00:00",
-  "hidden": false
- },
- {
-  "id": "4699b427d721",
-  "headline": "Senior students scare peer with spider, she hospitalized",
-  "summary": "Three senior students locked a room and placed a spider near a junior's feet, causing her to scream, fall ill and be taken to hospital, Prothom Alo reports.",
-  "body": [
-   "According to Prothom Alo, three senior university students entered a classroom, shut the door and deliberately placed a spider at the feet of a junior female student. The act was intended as a prank.",
-   "The sudden sight of the spider caused the student to scream in fear. She subsequently felt unwell, and medical staff admitted her to a hospital for observation and care, the report says.",
-   "The incident was reported by the news outlet Prothom Alo, highlighting concerns about student behavior on campuses."
-  ],
-  "headline_bn": "সিনিয়র ছাত্রদের মাকড়সা চালনা, বিশ্ববিদ্যালয়ের ছাত্রী হাসপাতালে",
-  "summary_bn": "তিনজন সিনিয়র শিক্ষার্থী দরজা বন্ধ করে ছাত্রীয়ের পায়ের কাছে মাকড়সা রাখেন; ছাত্রী চিৎকার করে ভয়ে অসুস্থ হয়ে হাসপাতালে ভর্তি হয়।",
-  "body_bn": [
-   "প্রথম আলো অনুসারে, তিনজন সিনিয়র বিশ্ববিদ্যালয় শিক্ষার্থী একটি ক্লাসরুমে প্রবেশ করে দরজা বন্ধ করেন এবং ছাত্রীয়ের পায়ের কাছে একটি মাকড়সা রাখেন।",
-   "মাকড়সা দেখেই ছাত্রী চিৎকার করে ভয়ে অসুস্থ হয়ে পড়ে; পরে তাকে হাসপাতালে ভর্তি করা হয় পর্যবেক্ষণ ও চিকিৎসার জন্য, প্রতিবেদনে উল্লেখ আছে।",
-   "এই ঘটনা শিক্ষার্থীদের মধ্যে এমন ধরনের প্র্যাঙ্কের উপযুক্ততা নিয়ে প্রশ্ন তুলেছে, যদিও প্রতিবেদনে অতিরিক্ত কোনো বিশদ দেওয়া হয়নি।"
-  ],
-  "image_prompt": "a dim university hallway with a closed door and a spider on the floor, no people visible",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/district/d12pjkq7xc",
-  "source_title": "কক্ষে মাকড়সা ছেড়ে দরজা বন্ধ করে দেন সিনিয়ররা, অসুস্থ হয়ে হাসপাতালে বিশ্ববিদ্যালয়ের ছাত্রী",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/district/d12pjkq7xc",
-    "title": "কক্ষে মাকড়সা ছেড়ে দরজা বন্ধ করে দেন সিনিয়ররা, অসুস্থ হয়ে হাসপাতালে বিশ্ববিদ্যালয়ের ছাত্রী"
-   }
-  ],
-  "published": "2026-11-25T10:12:01+00:00",
-  "added": "2026-11-25T10:54:46.218635+00:00",
-  "hidden": false
  }
 ]
