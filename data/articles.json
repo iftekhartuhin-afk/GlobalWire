@@ -1,5 +1,271 @@
 [
  {
+  "id": "e68818173bc1",
+  "headline": "Trump says no immediate plan for new Iran strikes after meeting Israeli PM",
+  "summary": "The US president told reporters in Florida that Washington and Israel are not planning fresh military action against Iran.",
+  "body": [
+   "President Donald Trump said there is no immediate plan for new military action against Iran after meeting Israel’s new prime minister, Gadi Eisenkot, in Florida. The comments were reported by NPR World, Al Jazeera English and France 24, which noted the meeting covered Iran, Gaza, Syria and Lebanon.",
+   "Trump added that Iran is on its heels militarily and economically, and that fresh strikes are not needed, despite former Israeli leader Benjamin Netanyahu’s calls for renewed attacks. He said Washington and Israel are not preparing fresh strikes, according to the outlets."
+  ],
+  "headline_bn": "ট্রাম্প বলেছেন ইসরায়েলি প্রধানমন্ত্রী সঙ্গে সাক্ষাতের পর ইরানের নতুন আক্রমণের কোনো তাত্ক্ষণিক পরিকল্পনা নেই",
+  "summary_bn": "ফ্লোরিডায় প্রেসে ট্রাম্প জানান, যুক্তরাষ্ট্র ও ইসরায়েল ইরানের বিরুদ্ধে নতুন সামরিক পদক্ষেপের পরিকল্পনা করছে না।",
+  "body_bn": [
+   "যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প ফ্লোরিডায় ইসরায়েলের নতুন প্রধানমন্ত্রী গাদি আইসেনকটের সঙ্গে সাক্ষাতের পর ইরানের বিরুদ্ধে নতুন সামরিক পদক্ষেপের কোনো তাত্ক্ষণিক পরিকল্পনা নেই বলে জানান। NPR ও আল জাজিরা ও ফ্রান্স ২৪ প্রতিবেদনে উল্লেখ করা হয়েছে যে আলোচনায় ইরান, গাজা, সিরিয়া ও লেবানন অন্তর্ভুক্ত ছিল।",
+   "ট্রাম্প উল্লেখ করেন ইরান সামরিক ও অর্থনৈতিকভাবে দুর্বল অবস্থায় রয়েছে এবং নতুন আক্রমণের প্রয়োজন নেই, যদিও প্রাক্তন ইসরায়েলি নেতা বেনজামিন নেটানিয়াহু পুনরায় আক্রমণের আহ্বান জানিয়েছিলেন। তিনি যুক্তরাষ্ট্র ও ইসরায়েল কোনো নতুন আক্রমণ পরিকল্পনা করছে না বলে জোর দেন।"
+  ],
+  "image_prompt": "Illustration of a diplomatic meeting between US and Israeli leaders with a map of the Middle East showing Iran, no faces, flags, or text",
+  "category": "Politics",
+  "source": "NPR World, Al Jazeera English, France 24",
+  "source_url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+  "source_title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+  "sources": [
+   {
+    "name": "NPR World",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+    "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran"
+   },
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+    "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran"
+   },
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+    "title": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot"
+   }
+  ],
+  "published": "2026-12-23T06:11:14+00:00",
+  "added": "2026-12-23T06:20:44.086638+00:00",
+  "hidden": false,
+  "image": "data/img/e68818173bc1.jpg"
+ },
+ {
+  "id": "bd2ae83fc85a",
+  "headline": "Bangladesh sees sharp rise in corn prices as winter stocks dwindle",
+  "summary": "Domestic corn supplies, usually harvested in May-July, are nearly depleted by December, pushing prices up and tightening the poultry feed market, reports Prothom Alo.",
+  "body": [
+   "In Bangladesh corn is traditionally harvested during May, June and July. According to Prothom Alo, the country is now in December and the stored domestic corn inventory held by farmers and traders is approaching exhaustion.",
+   "The scarcity has led to an unusual surge in corn prices, which in turn is tightening the supply chain for the poultry feed industry that relies heavily on the grain."
+  ],
+  "headline_bn": "ডিসেম্বরে ভুট্টার দামের তীব্র বৃদ্ধি, পোলট্রি খাদ্যশিল্পে চাপ",
+  "summary_bn": "মে-জুলাইতে সংগ্রহিত ভুট্টার সংরক্ষিত মজুতি শেষের দিকে, দাম বাড়ে ও পোলট্রি খাদ্য সরবরাহে সংকট, প্রথাম অলোর প্রতিবেদন।",
+  "body_bn": [
+   "বাংলাদেশে সাধারণত মে, জুন ও জুলাই মাসে ভুট্টা সংগ্রহ করা হয়। প্রথাম অলোর মতে, এখন ডিসেম্বর মাসে কৃষক ও ব্যবসায়ীদের কাছে সংরক্ষিত দেশীয় ভুট্টার মজুতি প্রায় শেষের দিকে।",
+   "এই ঘাটতি ভুট্টার দামের অস্বাভাবিক বৃদ্ধি ঘটিয়েছে, যা ভুট্টা ভিত্তিক পোলট্রি খাদ্যশিল্পের সরবরাহ শৃঙ্খলে চাপ সৃষ্টি করছে।"
+  ],
+  "image_prompt": "illustration of corn kernels and poultry feed bags on a market stall, showing scarcity and price rise",
+  "category": "Business",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/business/corporate/0nvlefa9au",
+  "source_title": "অস্বাভাবিকভাবে বেড়েছে ভুট্টার দাম চাপে পোলট্রি খাদ্যশিল্প",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/business/corporate/0nvlefa9au",
+    "title": "অস্বাভাবিকভাবে বেড়েছে ভুট্টার দাম চাপে পোলট্রি খাদ্যশিল্প"
+   }
+  ],
+  "published": "2026-12-23T06:06:37+00:00",
+  "added": "2026-12-23T06:21:06.444126+00:00",
+  "hidden": false
+ },
+ {
+  "id": "cc459f9d16a9",
+  "headline": "Why prayer is called a believer’s “mirage”",
+  "summary": "Prothom Alo reports that on the night of mirage, Allah first made fifty obligatory prayers, and the Prophet, advised by Moses, repeatedly returned to Allah.",
+  "body": [
+   "According to Prothom Alo, the term “mirage” is applied to prayer for believers, referencing a night when Allah initially prescribed fifty obligatory prayers. The description links the concept of mirage with the spiritual significance of the acts of worship.",
+   "The report adds that, following the counsel of the Prophet Moses, the Prophet repeatedly turned back to Allah, underscoring the continual devotion required of the faithful."
+  ],
+  "headline_bn": "কেন নামাজকে মুমিনের ‘মেরাজ’ বলা হয়",
+  "summary_bn": "প্রথম আলো অনুযায়ী, মেরাজের রাতে আল্লাহ প্রথমে পঞ্চাশ ফরজ নামাজ আদেশ করেন, এবং নবী মুসার পরামর্শে নবীজি বারবার আল্লাহর কাছে ফিরে যান।",
+  "body_bn": [
+   "প্রথম আলো জানিয়েছে যে, মেরাজের রাতে আল্লাহ প্রথমে পঞ্চাশটি ফরজ নামাজ নির্ধারণ করেন, যা মুমিনদের জন্য ‘মেরাজ’ রূপে বর্ণিত হয়েছে।",
+   "এরপর নবী মুসার পরামর্শে নবীজি বারবার আল্লাহর কাছে ফিরে গিয়ে এই নামাজের গুরুত্ব পুনর্ব্যক্ত করেন।"
+  ],
+  "image_prompt": "illustration of a night sky with a mirage-like glow over a mosque silhouette, symbolic prayer scene, no people, flags, logos, or text",
+  "category": "Culture",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/religion/islam/o7o800fq5e",
+  "source_title": "নামাজকে কেন মুমিনের ‘মেরাজ’ বলে",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/religion/islam/o7o800fq5e",
+    "title": "নামাজকে কেন মুমিনের ‘মেরাজ’ বলে"
+   }
+  ],
+  "published": "2026-12-23T06:02:30+00:00",
+  "added": "2026-12-23T06:21:13.789073+00:00",
+  "hidden": false
+ },
+ {
+  "id": "2dfa8a76c269",
+  "headline": "Experts discuss potential Christmas truce between Russia and Ukraine",
+  "summary": "A proposed cease‑fire for Christmas, New Year and Orthodox Christmas could pause fighting, experts say.",
+  "body": [
+   "A cease‑fire covering the Christmas period, the New Year and Orthodox Christmas has been floated as a way to create three brief pauses in the Russia‑Ukraine conflict. The idea would temporarily halt hostilities during each holiday, offering a short respite for civilians and combatants alike.",
+   "DW consulted experts who argue that both sides now have strategic and humanitarian reasons to accept such pauses, suggesting the truce could also open space for broader diplomatic efforts."
+  ],
+  "headline_bn": "রাশিয়া-ইউক্রেনের ক্রিসমাস সাময়িক যুদ্ধবিরতি নিয়ে বিশেষজ্ঞদের বিশ্লেষণ",
+  "summary_bn": "ক্রিসমাস, নববর্ষ ও অর্থোডক্স ক্রিসমাসে তিনটি সংক্ষিপ্ত যুদ্ধবিরতি প্রস্তাব, বিশেষজ্ঞরা প্রয়োজনীয়তা তুলে ধরেছেন।",
+  "body_bn": [
+   "রাশিয়া ও ইউক্রেনের মধ্যে চলমান সংঘাতের মধ্যে ক্রিসমাস, নববর্ষ এবং অর্থোডক্স ক্রিসমাসের সময় তিনটি সংক্ষিপ্ত যুদ্ধবিরতি স্থাপনের প্রস্তাব রয়েছে। এই পরিকল্পনা প্রতিটি ছুটির দিনে সাময়িকভাবে লড়াই থামিয়ে নাগরিক ও সৈন্য উভয়ের জন্য স্বল্প সময়ের স্বস্তি প্রদান করতে পারে।",
+   "DW বিশেষজ্ঞদের সঙ্গে কথা বলে জানায়, উভয় পক্ষের কৌশলগত এবং মানবিক স্বার্থের জন্য এই বিরতি প্রয়োজনীয়, যা বৃহত্তর কূটনৈতিক প্রচেষ্টার জন্যও সুযোগ তৈরি করতে পারে।"
+  ],
+  "image_prompt": "snow-covered battlefield with holiday lights and a white dove hovering over broken weapons",
+  "category": "World",
+  "source": "DW",
+  "source_url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
+  "source_title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
+    "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?"
+   }
+  ],
+  "published": "2026-12-23T06:02:00+00:00",
+  "added": "2026-12-23T06:21:20.384315+00:00",
+  "hidden": false
+ },
+ {
+  "id": "153dc8e99b3a",
+  "headline": "Winter Cold Triggers Knee and Joint Pain, Experts Explain",
+  "summary": "Many feel frozen knees and aching finger joints on cold mornings, a natural response to weather changes, Prothom Alo reports.",
+  "body": [
+   "In winter mornings, numerous individuals report a sensation of frozen knees and sharp pain in finger joints. According to Prothom Alo, this discomfort is linked to the body's normal reaction to sudden drops in temperature.",
+   "The outlet notes that the shift in weather triggers physiological changes that can intensify joint stiffness and pain, suggesting that the phenomenon is a common seasonal effect rather than a sign of serious illness."
+  ],
+  "headline_bn": "শীতের ঠাণ্ডা বাড়ায় হাঁটু ও গিঁটের ব্যথা, বিশেষজ্ঞদের ব্যাখ্যা",
+  "summary_bn": "শীতের সকালে অনেকেই হাঁটু জমে যাওয়ার মতো এবং আঙুলের গিঁটে ব্যথা অনুভব করেন; এটি আবহাওয়ার পরিবর্তনের স্বাভাবিক প্রতিক্রিয়া, প্রোথোম আলো জানায়।",
+  "body_bn": [
+   "শীতের শীতল সকালে অনেক মানুষ হাঁটু জমে যাওয়ার অনুভূতি এবং আঙুলের গিঁটে তীক্ষ্ণ ব্যথা অনুভব করেন। প্রোথোম আলো অনুসারে, এই অস্বস্তি হঠাৎ তাপমাত্রা হ্রাসের প্রতি শরীরের স্বাভাবিক প্রতিক্রিয়ার ফল।",
+   "প্রতিবেদনে উল্লেখ করা হয়েছে যে, আবহাওয়ার পরিবর্তন শারীরিক পরিবর্তন ঘটায়, যা গিঁটের কঠোরতা এবং ব্যথা বাড়াতে পারে, ফলে এটি মৌসুমী প্রভাব হিসেবে বিবেচিত হয়, গুরুতর রোগের লক্ষণ নয়।"
+  ],
+  "image_prompt": "Illustration of a person holding a knee and a finger joint in a cold winter setting, with frosty air and no faces or logos",
+  "category": "Health",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/lifestyle/health/vn98x31xm1",
+  "source_title": "শীতে কেন হাঁটু ও জয়েন্টের ব্যথা বাড়ে, এক্ষেত্রে কী করবেন",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/lifestyle/health/vn98x31xm1",
+    "title": "শীতে কেন হাঁটু ও জয়েন্টের ব্যথা বাড়ে, এক্ষেত্রে কী করবেন"
+   }
+  ],
+  "published": "2026-12-23T06:00:00+00:00",
+  "added": "2026-12-23T06:21:27.442322+00:00",
+  "hidden": false
+ },
+ {
+  "id": "6eca90ee5746",
+  "headline": "Farm expands from five dumba to assets worth 4 million taka",
+  "summary": "Prothom Alo reports a farm that started with five dumba now holds dumba valued at 4 million taka.",
+  "body": [
+   "According to Prothom Alo, a farm that began with five dumba has grown to possess dumba worth 4 million taka. The report highlights the increase in the farm's assets without providing further details on the timeline or location."
+  ],
+  "headline_bn": "পাঁচটি দুম্বা দিয়ে শুরু, এখন ৪ লাখ টাকার দুম্বা খামারে",
+  "summary_bn": "প্রথম আলো জানায়, পাঁচটি দুম্বা দিয়ে শুরু করা খামারে এখন ৪ লাখ টাকার দুম্বা রয়েছে।",
+  "body_bn": [
+   "প্রথম আলোর প্রতিবেদনে উল্লেখ করা হয়েছে যে, পাঁচটি দুম্বা দিয়ে শুরু করা একটি খামারে এখন ৪ লাখ টাকার দুম্বা রয়েছে। প্রতিবেদনে সময় বা অবস্থান সম্পর্কে অতিরিক্ত কোনো তথ্য দেওয়া হয়নি।"
+  ],
+  "image_prompt": "Illustration of a farm with several small livestock or equipment showing growth, no people, flags, logos or text",
+  "category": "Business",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/video/bangladesh/ahqxhj9kcn",
+  "source_title": "পাঁচটি দুম্বা দিয়ে শুরু, এখন ৪০ লাখ টাকার দুম্বা আছে খামারে",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/video/bangladesh/ahqxhj9kcn",
+    "title": "পাঁচটি দুম্বা দিয়ে শুরু, এখন ৪০ লাখ টাকার দুম্বা আছে খামারে"
+   }
+  ],
+  "published": "2026-12-23T06:00:00+00:00",
+  "added": "2026-12-23T06:21:33.690945+00:00",
+  "hidden": false
+ },
+ {
+  "id": "59d8966a9a50",
+  "headline": "Oscar-winning director Clint Eastwood dies at 96",
+  "summary": "The legendary actor and filmmaker passed away from natural causes at his Carmel ranch.",
+  "body": [
+   "Clint Eastwood, the Oscar-winning Hollywood director and actor, died at age 96 on Tuesday at his ranch in Carmel, California, according to family statements reported by France 24.",
+   "Eastwood's career spanned more than seven decades, featuring iconic roles such as the tough detective in \"Dirty Harry\" and the enigmatic gunslinger of spaghetti Westerns, while his directorial work earned Oscars for films including \"Unforgiven\" and \"Million Dollar Baby,\" as noted by DW.",
+   "The entertainment world mourns the loss of a figure who shaped both acting and directing in American cinema, with Al Jazeera English confirming the cause of death as natural."
+  ],
+  "headline_bn": "অস্কার জয়ী পরিচালক ক্লিন্ট ইস্টউডের মৃত্যু, বয়স ৯৬",
+  "summary_bn": "দ্যুতি অভিনেতা ও চলচ্চিত্র নির্মাতা ক্যালিফোর্নিয়ার কার্মেল র‍্যাঞ্চে প্রাকৃতিক কারণে মারা গেছেন।",
+  "body_bn": [
+   "ক্লিন্ট ইস্টউড, অস্কার জয়ী হলিউড পরিচালক ও অভিনেতা, মঙ্গলবার ক্যালিফোর্নিয়ার কার্মেল র‍্যাঞ্চে ৯৬ বছর বয়সে মারা গেছেন, পরিবারে প্রকাশিত তথ্য অনুযায়ী, ফ্রান্স ২৪ জানিয়েছে।",
+   "তার ক্যারিয়ার সাত দশকেরও বেশি সময় ধরে বিস্তৃত, যেখানে তিনি \"ডার্টি হ্যারি\" তে কঠোর গোয়েন্দা ও স্প্যাগেটি ওয়েস্টার্নের রহস্যময় গনস্লিংগার চরিত্রে পরিচিত ছিলেন; পরিচালনায় \"আনফরগিভেন\" এবং \"মিলিয়ন ডলার বেবি\" ছবির জন্য অস্কার অর্জন করেছেন, ডব্লিউ উল্লেখ করেছে।",
+   "আল জাজিরা ইংলিশ জানিয়েছে মৃত্যুর কারণ প্রাকৃতিক, এবং চলচ্চিত্র জগৎ এই বিশাল ব্যক্তিত্বকে স্মরণ করে, যিনি অভিনয় ও পরিচালনা উভয় ক্ষেত্রেই প্রভাব ফেলেছেন।"
+  ],
+  "image_prompt": "illustration of a classic western film set with a director's chair and a vintage camera on a ranch backdrop",
+  "category": "World",
+  "source": "Al Jazeera English, DW, France 24",
+  "source_url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
+  "source_title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
+    "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96"
+   },
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-all-1573-rdf",
+    "title": "Clint Eastwood, Oscar-winning director and actor, dies at 96"
+   },
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96",
+    "title": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96"
+   }
+  ],
+  "published": "2026-12-23T05:32:08+00:00",
+  "added": "2026-12-23T06:20:51.668925+00:00",
+  "hidden": false
+ },
+ {
+  "id": "33aa4ce00b05",
+  "headline": "Russia launches missile strikes on Kyiv and Zaporizhzhia ahead of Christmas ceasefire",
+  "summary": "One person died in Kyiv and six were killed in Zaporizhzhia as Russia carried out a massive strike before the holiday truce.",
+  "body": [
+   "Officials reported that a ballistic missile struck Kyiv, killing one person, as the city faced attacks ahead of the scheduled Christmas ceasefire. The incident was noted by Al Jazeera English, which said the strike resulted in a single fatality.",
+   "In the southern city of Zaporizhzhia, Russian attacks killed six people and injured nine, including a child, according to DW. The outlet added that Russia confirmed the operation as a \"massive strike.\" The casualties underscore the intensity of the fighting just before the holiday truce."
+  ],
+  "headline_bn": "রাশিয়া ক্রিসমাস যুদ্ধবিরতির আগে কিয়েভ ও জাপোরিজহিয়ায় ক্ষেপণাস্ত্র হামলা চালায়",
+  "summary_bn": "কিয়েভে এক ব্যক্তি নিহত, জাপোরিজহিয়ায় ছয়জন মারা, রাশিয়া বিশাল আক্রমণ নিশ্চিত করেছে",
+  "body_bn": [
+   "কিয়েভে এক বেলিস্টিক ক্ষেপণাস্ত্র আঘাতের ফলে এক ব্যক্তি নিহত হয়েছে, যা ক্রিসমাস যুদ্ধবিরতির আগে ঘটেছে। আল জাজিরা ইংরেজি এই তথ্য জানিয়েছে।",
+   "দক্ষিণের জাপোরিজহিয়া শহরে রাশিয়ার আক্রমণে ছয়জন নিহত এবং নয়জন আহত হয়েছে, যার মধ্যে একটি শিশুও রয়েছে, ডব্লিউ ডব্লিউ রিপোর্ট করেছে। রাশিয়া এই অপারেশনকে \"বৃহৎ আক্রমণ\" বলে নিশ্চিত করেছে।"
+  ],
+  "image_prompt": "Illustration of missile impacts on city skylines with smoke and flames, no identifiable people or symbols",
+  "category": "World",
+  "source": "Al Jazeera English, DW",
+  "source_url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+  "source_title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+    "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire"
+   },
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf",
+    "title": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire"
+   }
+  ],
+  "published": "2026-12-23T00:18:25+00:00",
+  "added": "2026-12-23T06:20:59.795636+00:00",
+  "hidden": false
+ },
+ {
   "id": "e4c1552b21ae",
   "headline": "Israeli Prime Minister Eisenkot meets President Trump at Mar-a-Lago",
   "summary": "Israeli Prime Minister Gadi Eisenkot arrived at Mar-a-Lago to hold his first meeting with U.S. President Donald Trump, Al Jazeera reports.",
@@ -18373,257 +18639,5 @@
   "published": "2026-11-26T02:00:00+00:00",
   "added": "2026-11-26T02:59:24.178396+00:00",
   "hidden": false
- },
- {
-  "id": "89eb16b80cec",
-  "headline": "74-year-old Alzheimer’s patient rescued after 11 days lost in Brazil’s Amazon",
-  "summary": "Al Jazeera English reports that a 74-year-old man with Alzheimer’s was found alive after disappearing for 11 days in Brazil’s Amazon rainforest.",
-  "body": [
-   "A 74-year-old man suffering from Alzheimer’s disease was rescued alive after being missing for 11 days in Brazil’s Amazon rainforest, Al Jazeera English reported.",
-   "The man, who had become lost in the dense jungle, was located by rescue teams and taken to safety, ending a harrowing ordeal that highlighted the challenges of navigating the remote region.",
-   "Authorities said the successful recovery underscores the importance of swift response in the vast rainforest, where disorientation can quickly become life‑threatening for vulnerable individuals."
-  ],
-  "headline_bn": "ব্রাজিলের আমাজন জঙ্গলে ১১ দিন হারিয়ে ৭৪‑বছর বয়সী আলঝেইমার রোগীকে উদ্ধার",
-  "summary_bn": "Al Jazeera English জানিয়েছে, আলঝেইমার রোগে আক্রান্ত ৭৪‑বছর বয়সী এক ব্যক্তি ১১ দিন হারিয়ে যাওয়ার পর ব্রাজিলের আমাজন রেইনফরেস্টে জীবিত পাওয়া গেছে।",
-  "body_bn": [
-   "Al Jazeera English রিপোর্ট করেছে যে আলঝেইমার রোগে আক্রান্ত ৭৪‑বছর বয়সী একজন পুরুষকে ব্রাজিলের আমাজন রেইনফরেস্টে ১১ দিন হারিয়ে যাওয়ার পর জীবিত অবস্থায় উদ্ধার করা হয়েছে।",
-   "প্রকৃতির ঘন জঙ্গলে হারিয়ে যাওয়া এই ব্যক্তি উদ্ধারকারী দলের মাধ্যমে খুঁজে পাওয়া গিয়ে নিরাপদে ফিরিয়ে আনা হয়েছে, যা দূরবর্তী অঞ্চলে নেভিগেশনের কঠিনতা তুলে ধরেছে।",
-   "অধিকর্তারা বলছেন, বিশাল রেইনফরেস্টে দ্রুত প্রতিক্রিয়া জীবন রক্ষার জন্য অত্যন্ত গুরুত্বপূর্ণ, বিশেষত দিশা হারিয়ে যাওয়া দুর্বল ব্যক্তিদের জন্য।"
-  ],
-  "image_prompt": "Dense Amazon jungle scene with rescue team navigating foliage, highlighting a silhouette of an elderly man being assisted, no faces, flags, or text",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/25/aje-onl-nf_man-with-alzheimers-rescued-after-11-days-in-amazon-251126?traffic_source=rss",
-  "source_title": "Elderly man with Alzheimer’s rescued after 11 days in Amazon jungle",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/25/aje-onl-nf_man-with-alzheimers-rescued-after-11-days-in-amazon-251126?traffic_source=rss",
-    "title": "Elderly man with Alzheimer’s rescued after 11 days in Amazon jungle"
-   }
-  ],
-  "published": "2026-11-25T19:57:08+00:00",
-  "added": "2026-11-25T20:18:26.034341+00:00",
-  "hidden": false
- },
- {
-  "id": "256a1542f481",
-  "headline": "Two Senior Police Officers Arrested Amid Internal Surveillance Drive",
-  "summary": "Prothom Alo reports two senior officers detained, one held, and broader surveillance as police tighten oversight in seven districts.",
-  "body": [
-   "According to Prothom Alo, two senior police officers were arrested and another placed in custody as part of an internal surveillance operation. The action follows heightened vigilance measures that will remain in effect through December.",
-   "The report also says many officers are under monitoring and that seven districts have received new police superintendents. Authorities allege that some personnel colluded in leaking internal information and engaging in sabotage."
-  ],
-  "headline_bn": "অভ্যন্তরীণ নজরদারিতে দুই ঊর্ধ্বতন পুলিশ কর্মকর্তা গ্রেপ্তার",
-  "summary_bn": "প্রথম আলো জানায় দুইজন উচ্চপদস্থ কর্মকর্তা আটক, আরেকজন হেফাজতে, সাত জেলা নতুন সুপারintendents সহ ব্যাপক নজরদারি চালু।",
-  "body_bn": [
-   "প্রথম আলোর মতে, দুইজন ঊর্ধ্বতন পুলিশ কর্মকর্তা গ্রেপ্তার এবং আরেকজন হেফাজতে রাখা হয়েছে অভ্যন্তরীণ নজরদারি কার্যক্রমের অংশ হিসেবে। এই পদক্ষেপটি ডিসেম্বর পর্যন্ত বাড়তি সতর্কতা বজায় রাখার পরিপ্রেক্ষিতে নেওয়া হয়েছে।",
-   "রিপোর্টে উল্লেখ করা হয়েছে যে অনেক কর্মকর্তা নজরদারির আওতায় রয়েছে এবং সাতটি জেলায় নতুন পুলিশ সুপারিনটেনডেন্ট নিয়োগ করা হয়েছে। কর্তৃপক্ষের অভিযোগে কিছু কর্মী অভ্যন্তরীণ তথ্য ফাঁস ও নাশক কাজে জড়িত ছিল।"
-  ],
-  "image_prompt": "generic illustration of police badge, surveillance cameras and documents in an office setting, no faces, flags, logos or text",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/crime/8fmrx9f9lo",
-  "source_title": "পুলিশে অভ্যন্তরীণ নজরদারি: দুই ঊর্ধ্বতন কর্মকর্তা গ্রেপ্তার, একজন হেফাজতে, নজরদারিতে অনেকে",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/crime/8fmrx9f9lo",
-    "title": "পুলিশে অভ্যন্তরীণ নজরদারি: দুই ঊর্ধ্বতন কর্মকর্তা গ্রেপ্তার, একজন হেফাজতে, নজরদারিতে অনেকে"
-   }
-  ],
-  "published": "2026-11-25T19:53:49+00:00",
-  "added": "2026-11-25T20:18:33.374775+00:00",
-  "hidden": false
- },
- {
-  "id": "266eaffb494b",
-  "headline": "US Army calls Iowa lead azide disposal ‘tremendously successful’",
-  "summary": "The Army praised the Iowa detonation, while experts caution possible hidden toxins.",
-  "body": [
-   "The US Army announced that the recent detonation of lead azide in Iowa was \"tremendously successful,\" according to Al Jazeera English. The operation was intended to dispose of the explosive material safely.",
-   "However, some experts have warned that the blast could have released hidden toxins, urging continued monitoring of the site."
-  ],
-  "headline_bn": "ইউআইওয়ায় লিড আজাইড ধ্বংসে মার্কিন সেনাবাহিনী বললেন \"অত্যন্ত সফল\"",
-  "summary_bn": "সেনাবাহিনী ধ্বংসের প্রশংসা করলেও বিশেষজ্ঞরা সম্ভাব্য লুকানো বিষের সতর্কতা দিয়েছেন।",
-  "body_bn": [
-   "মার্কিন সেনাবাহিনী আল জাজিরা ইংলিশের প্রতিবেদনে জানিয়েছে যে ইউআইওয়ায় লিড আজাইড ধ্বংস \"অত্যন্ত সফল\" ছিল। এই কার্যক্রমটি বিস্ফোরক পদার্থটি নিরাপদে নির্মূল করার জন্য করা হয়েছিল।",
-   "তবে কিছু বিশেষজ্ঞ সতর্ক করেছেন যে বিস্ফোরণে লুকানো বিষ মুক্তি পেতে পারে, ফলে সাইটের পর্যবেক্ষণ চালিয়ে যাওয়া প্রয়োজন।"
-  ],
-  "image_prompt": "illustration of a military demolition site with explosive charges, safety barriers and dust clouds, no people, flags, logos or text",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/25/us-army-declares-iowa-lead-azide-detonation-tremendously-successful?traffic_source=rss",
-  "source_title": "US Army declares Iowa lead azide detonation ‘tremendously successful’",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/25/us-army-declares-iowa-lead-azide-detonation-tremendously-successful?traffic_source=rss",
-    "title": "US Army declares Iowa lead azide detonation ‘tremendously successful’"
-   }
-  ],
-  "published": "2026-11-25T19:41:49+00:00",
-  "added": "2026-11-25T20:18:40.051705+00:00",
-  "hidden": false
- },
- {
-  "id": "1f65d7c53225",
-  "headline": "Vehicle carrying petroleum products ignites in Egypt, killing at least 30",
-  "summary": "A fire on a petroleum-laden vehicle in Egypt resulted in at least 30 deaths and 15 injuries, according to Al Jazeera English.",
-  "body": [
-   "A vehicle transporting petroleum products caught fire in Egypt, causing a deadly blaze. According to Al Jazeera English, the incident left at least 30 people dead and 15 injured.",
-   "The report provides limited details beyond the casualty figures, highlighting the severity of the fire involving hazardous material."
-  ],
-  "headline_bn": "ইজিপ্টে তেলবাহী গাড়ি আগুনে পুড়িয়ে কমপক্ষে ৩০ জনের মৃত্যু",
-  "summary_bn": "অ্যাল জাজিরা ইংরেজি অনুযায়ী, তেলবাহী গাড়ি আগুনে পুড়িয়ে ৩০ জনের বেশি প্রাণ হারিয়ে ১৫ জন আহত হয়েছে।",
-  "body_bn": [
-   "ইজিপ্টে তেলবাহী গাড়ি আগুনে পুড়িয়ে মারাত্মক দুর্ঘটনা ঘটেছে। অ্যাল জাজিরা ইংরেজি জানায়, এই ঘটনায় কমপক্ষে ৩০ জনের মৃত্যু এবং ১৫ জনের আঘাত হয়েছে।",
-   "রিপোর্টে আরও বিশদ তথ্য না থাকলেও, বিপজ্জনক পণ্যবাহী গাড়ির আগুনের তীব্রতা স্পষ্টভাবে প্রকাশ পেয়েছে।"
-  ],
-  "image_prompt": "illustration of a burning vehicle carrying fuel drums, smoke and flames, no people, no flags, no logos",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/25/aje-onl-nf_dozens-killed-in-egypt-vehicle-fire-251126?traffic_source=rss",
-  "source_title": "Dozens killed in Egypt vehicle fire",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/25/aje-onl-nf_dozens-killed-in-egypt-vehicle-fire-251126?traffic_source=rss",
-    "title": "Dozens killed in Egypt vehicle fire"
-   }
-  ],
-  "published": "2026-11-25T19:41:14+00:00",
-  "added": "2026-11-25T20:18:47.181354+00:00",
-  "hidden": false
- },
- {
-  "id": "b8755c77a652",
-  "headline": "India pledges $160 million aid to Nepal, signs trade, hydro and transport deals",
-  "summary": "Prime Minister Balendra Shah announced the assistance and agreements during his first Delhi visit, Prothom Alo reports.",
-  "body": [
-   "Indian Prime Minister Balendra Shah, on his inaugural trip to Delhi, pledged financial assistance to Nepal amounting to $160 million, according to Prothom Alo.",
-   "The announcement accompanied the signing of three bilateral agreements covering trade, hydro‑electric cooperation and transport links, aiming to deepen economic ties between the neighboring countries.",
-   "The aid and agreements are presented as a step toward strengthening the strategic partnership, with both governments expecting increased commerce and infrastructure connectivity."
-  ],
-  "headline_bn": "ভারত নেপালকে ১৬০ কোটি ডলার সহায়তা, বাণিজ্য‑জলবিদ্যুৎ‑পরিবহন চুক্তি স্বাক্ষর",
-  "summary_bn": "প্রধানমন্ত্রী বালেন্দ্র শাহর প্রথম দিল্লি সফরে এই সহায়তা ও চুক্তি ঘোষণা করেছেন, প্রথম আলো রিপোর্ট করেছে।",
-  "body_bn": [
-   "ভারতীয় প্রধানমন্ত্রী বালেন্দ্র শাহর প্রথম দিল্লি সফরের সময় নেপালকে ১৬০ কোটি ডলার আর্থিক সহায়তা দেওয়ার প্রতিশ্রুতি জানিয়েছেন, প্রথম আলো অনুসারে।",
-   "একই সময়ে বাণিজ্য, জলবিদ্যুৎ সহযোগিতা এবং পরিবহন সংযোগের উপর তিনটি দ্বিপাক্ষিক চুক্তি স্বাক্ষরিত হয়েছে, যা দুই দেশের অর্থনৈতিক সম্পর্ককে গভীর করার লক্ষ্য রাখে।",
-   "এই সহায়তা ও চুক্তিগুলোকে কৌশলগত অংশীদারিত্ব শক্তিশালী করার একটি পদক্ষেপ হিসেবে দেখা হচ্ছে, এবং উভয় সরকার বাণিজ্য ও অবকাঠামো সংযোগ বাড়ার প্রত্যাশা প্রকাশ করেছে।"
-  ],
-  "image_prompt": "Illustration of India and Nepal maps linked by arrows representing trade, hydroelectric and transport connections, without faces, flags or text",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/world/asia/hr0vd2og3v",
-  "source_title": "নেপালকে ১৬০ কোটি ডলার দিয়ে কি নতুন সম্পর্কের সূচনা করছে ভারত",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/world/asia/hr0vd2og3v",
-    "title": "নেপালকে ১৬০ কোটি ডলার দিয়ে কি নতুন সম্পর্কের সূচনা করছে ভারত"
-   }
-  ],
-  "published": "2026-11-25T19:38:39+00:00",
-  "added": "2026-11-25T20:18:55.661687+00:00",
-  "hidden": false
- },
- {
-  "id": "3dd7c9fd68fe",
-  "headline": "Two-Day Exhibition Showcases Memorials of 590 Martyrs",
-  "summary": "Authorities launch a large-scale display after museum space constraints left many donated memorials unexhibited.",
-  "body": [
-   "The museum will host a two‑day special exhibition featuring memorial items linked to 590 martyrs. Organisers say the event responds to a shortage of gallery space that prevented many family‑donated artifacts from being stored or shown.",
-   "By moving the collection to a larger venue, authorities aim to ensure the donated memorials receive public exposure, preserving the memory of the fallen as reported by Prothom Alo."
-  ],
-  "headline_bn": "দুই দিনের প্রদর্শনীতে ৫৯০ শহীদদের স্মারক",
-  "summary_bn": "গ্যালারির জায়গার অভাবে দানকৃত স্মারকগুলোকে বৃহৎভাবে প্রদর্শনের উদ্যোগ।",
-  "body_bn": [
-   "মিউজিয়াম দুই দিনের বিশেষ প্রদর্শনী আয়োজন করছে, যেখানে ৫৯০ শহীদদের স্মারক অন্তর্ভুক্ত থাকবে। গ্যালারির স্থান সীমাবদ্ধতার কারণে পরিবারগুলোর দানকৃত অনেক স্মারক সংরক্ষণ বা প্রদর্শন করা সম্ভব হয়নি, এ কারণেই এই আয়োজন করা হয়েছে।",
-   "বৃহত্তর স্থানে এই নিদর্শনগুলোকে জনসাধারণের সামনে তুলে ধরার মাধ্যমে শহীদদের স্মৃতি সংরক্ষণ ও সম্মানিত করার লক্ষ্য রাখা হয়েছে, প্রথাম অলের প্রতিবেদনে উল্লেখ করা হয়েছে।"
-  ],
-  "image_prompt": "museum interior with rows of historical artifacts and memorial plaques, empty gallery space, soft lighting",
-  "category": "Culture",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/rfg226mgas",
-  "source_title": "শহীদদের স্মারক নিয়ে শুরু হচ্ছে দুই দিনের বিশেষ প্রদর্শনী",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/rfg226mgas",
-    "title": "শহীদদের স্মারক নিয়ে শুরু হচ্ছে দুই দিনের বিশেষ প্রদর্শনী"
-   }
-  ],
-  "published": "2026-11-25T19:33:05+00:00",
-  "added": "2026-11-25T20:19:03.566359+00:00",
-  "hidden": false
- },
- {
-  "id": "51d63bda36c2",
-  "headline": "Bellingham's wondergoal draws Zidane comparisons",
-  "summary": "Jude Bellingham's spectacular strike in Real Madrid's 5-1 win over PSV has been likened to the feats of club legend Zinedine Zidane, reports Al Jazeera English.",
-  "body": [
-   "Jude Bellingham scored a spectacular goal as Real Madrid defeated PSV 5-1, a performance that has attracted attention for its quality. According to Al Jazeera English, the strike prompted observers to compare the young midfielder with Real Madrid legend Zinedine Zidane.",
-   "The comparison underscores the impact of Bellingham's contribution in a dominant victory, highlighting the level of skill that reminds fans of the club's historic greats."
-  ],
-  "headline_bn": "বেলিংহামের চমকপ্রদ গোল জিদানের সঙ্গে তুলনা উদ্রেক করেছে",
-  "summary_bn": "আল জাজিরা ইংলিশের মতে, রিয়াল মাদ্রিদের ৫-১ জয়ের সময় জুড বেলিংহামের চমকপ্রদ শটকে ক্লাবের কিংবদন্তি জিদানের সঙ্গে তুলনা করা হয়েছে।",
-  "body_bn": [
-   "রিয়াল মাদ্রিদ ৫-১ স্কোরে পিএসভি পরাজিত করার সময় জুড বেলিংহাম একটি চমকপ্রদ গোল মারেন, যা দর্শকদের দৃষ্টি আকর্ষণ করে। আল জাজিরা ইংলিশের মতে, এই শটকে ক্লাবের কিংবদন্তি জিদানের সঙ্গে তুলনা করা হয়েছে।",
-   "এই তুলনা বেলিংহামের পারফরম্যান্সের প্রভাবকে তুলে ধরে, যা ক্লাবের ঐতিহাসিক মহানদের স্মরণ করিয়ে দেয়।"
-  ],
-  "image_prompt": "illustration of a football stadium with a player scoring a spectacular goal, no faces, logos, or text",
-  "category": "Sports",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/25/bellinghams-wondergoal-sparks-zidane-comparisons?traffic_source=rss",
-  "source_title": "Bellingham’s wondergoal sparks Zidane comparisons",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/25/bellinghams-wondergoal-sparks-zidane-comparisons?traffic_source=rss",
-    "title": "Bellingham’s wondergoal sparks Zidane comparisons"
-   }
-  ],
-  "published": "2026-11-25T19:27:56+00:00",
-  "added": "2026-11-25T20:19:10.987669+00:00",
-  "hidden": false
- },
- {
-  "id": "f4d89a9ba152",
-  "headline": "Spain's Supreme Court ends case against Puigdemont, clearing path for December return",
-  "summary": "The court applied a 2024 amnesty law to drop criminal proceedings, allowing the exiled leader to plan a return to Barcelona on Dec 12.",
-  "body": [
-   "Spain's Supreme Court has invoked the controversial amnesty law passed by parliament in 2024 to close criminal proceedings against former Catalan separatist leader Carles Puigdemont, related to the 2017 independence bid, according to France 24.",
-   "The decision arrives just before a snap general election scheduled for Sunday, marking the final step in implementing the amnesty legislation, France 24 reported.",
-   "DW says Puigdemont announced he will return to Barcelona on December 12, after nearly a decade in exile, now that the case has been dismissed."
-  ],
-  "headline_bn": "স্পেনের সুপ্রিম কোর্টে পুইগডেমন্টের মামলা বন্ধ, ডিসেম্বর ফিরে আসার পথ সুগম",
-  "summary_bn": "কোর্ট ২০২৪ সালের অম্নেসি আইন প্রয়োগ করে অপরাধমূলক মামলা বাতিল করেছে, ফলে প্রাক্তন নেতা ডিসেম্বর ১২ তারিখে বার্সেলোনায় ফিরে আসতে পারেন।",
-  "body_bn": [
-   "স্পেনের সুপ্রিম কোর্ট ২০২৪ সালে পার্লামেন্টে পাশ হওয়া বিতর্কিত অম্নেসি আইন প্রয়োগ করে প্রাক্তন ক্যাটালান স্বতন্ত্রতাবাদী নেতা কার্লেস পুইগডেমন্টের ২০১৭ সালের স্বাধীনতা প্রচেষ্টার সঙ্গে যুক্ত অপরাধমূলক মামলা বন্ধ করেছে, France 24 অনুসারে।",
-   "এই রায়টি রবিবার নির্ধারিত ত্বরিত সাধারণ নির্বাচনের আগে প্রকাশিত হয়েছে এবং অম্নেসি আইনের সম্পূর্ণ বাস্তবায়নের শেষ ধাপ হিসেবে বিবেচিত, France 24 জানিয়েছে।",
-   "DW অনুযায়ী, পুইগডেমন্ট প্রায় দশ বছর পর, ১২ ডিসেম্বর বার্সেলোনায় ফিরে আসার পরিকল্পনা প্রকাশ করেছেন, কারণ আদালত তার বিরুদ্ধে মামলা বাদ দিয়েছে।"
-  ],
-  "image_prompt": "Illustration of a courtroom with legal documents and a map of Catalonia, no faces or logos",
-  "category": "Politics",
-  "source": "France 24, DW",
-  "source_url": "https://www.france24.com/en/video/20261125-top-spanish-court-closes-case-against-catalan-separatist-leader",
-  "source_title": "Top Spanish court closes case against Catalan separatist leader",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/video/20261125-top-spanish-court-closes-case-against-catalan-separatist-leader",
-    "title": "Top Spanish court closes case against Catalan separatist leader"
-   },
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/spain-catalan-separatist-puigdemont-sets-date-for-return/a-80045846?maca=en-rss-en-all-1573-rdf",
-    "title": "Spain: Catalan separatist Puigdemont sets date for return"
-   }
-  ],
-  "published": "2026-11-25T16:25:28+00:00",
-  "added": "2026-11-25T20:18:15.911200+00:00",
-  "hidden": false,
-  "image": "data/img/f4d89a9ba152.jpg"
  }
 ]

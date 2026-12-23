@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-23T00:01:56.271729+00:00",
+ "last_run": "2026-12-23T06:20:29.408070+00:00",
  "sources": {
   "UN News": {
    "ok": false,
@@ -23,11 +23,11 @@
   },
   "Prothom Alo": {
    "ok": true,
-   "items": 4
+   "items": 60
   }
  },
  "added": 8,
  "paused": false,
  "images": 1,
- "facebook": "error 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 03-Nov-26 07:00:00 PST. The current time is Tuesday, 22-Dec-26 16:"
+ "facebook": "error 400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Tuesday, 03-Nov-26 07:00:00 PST. The current time is Tuesday, 22-Dec-26 22:"
 }
