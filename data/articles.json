@@ -1,5 +1,250 @@
 [
  {
+  "id": "55afc4912fc5",
+  "headline": "At least 34 Killed in Second Peru Landslide This Week",
+  "summary": "A landslide in San Gaban, southern Peru, left over 100 injured, according to Al Jazeera English.",
+  "body": [
+   "A landslide struck the town of San Gaban in southern Peru, killing at least 34 people and injuring more than 100, according to Al Jazeera English.",
+   "The event marks the second landslide to affect Peru within a week, underscoring the country's ongoing exposure to severe slope failures.",
+   "Rescue teams have been deployed to the affected area to search for survivors and provide medical assistance, while local authorities assess the extent of the damage."
+  ],
+  "headline_bn": "পেরুর সান গাবানে দ্বিতীয় স্লাইডে কমপক্ষে ৩৪ জন নিহত",
+  "summary_bn": "আল জাজিরা ইংরেজি অনুযায়ী, স্লাইডে ১০০‑এর বেশি মানুষ আহত হয়েছে।",
+  "body_bn": [
+   "আল জাজিরা ইংরেজি জানায়, পেরুর দক্ষিণে সান গাবান শহরে স্লাইডে কমপক্ষে ৩৪ জন নিহত এবং ১০০‑এর বেশি মানুষ আহত হয়েছে।",
+   "এটি এক সপ্তাহের মধ্যে পেরুকে প্রভাবিত দ্বিতীয় স্লাইড, যা দেশের ঢালভঙ্গের ঝুঁকি বাড়িয়ে তুলছে।",
+   "রেসকিউ দলগুলো ক্ষতিগ্রস্ত এলাকায় প্রবেশ করে বেঁচে থাকা মানুষ খুঁজে বের করা ও চিকিৎসা সহায়তা প্রদান করছে, আর স্থানীয় কর্তৃপক্ষ ক্ষতির পরিমাণ নির্ণয় করছে।"
+  ],
+  "image_prompt": "illustration of a mountainous landslide with debris, trees and earth movement, no people, flags, logos or text",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
+  "source_title": "Dozens dead in second landslide to hit Peru in a week",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
+    "title": "Dozens dead in second landslide to hit Peru in a week"
+   }
+  ],
+  "published": "2026-12-23T19:48:32+00:00",
+  "added": "2026-12-23T20:02:17.580950+00:00",
+  "hidden": false,
+  "image": "data/img/55afc4912fc5.jpg"
+ },
+ {
+  "id": "34169620f78c",
+  "headline": "US Confirms Death of Missing Iranian Mahmood Habibi After Four Years",
+  "summary": "Washington says it will arrange repatriation of Habibi’s remains.",
+  "body": [
+   "The United States announced that Mahmood Habibi, missing for more than four years, has been confirmed dead. The confirmation was reported earlier this week by Al Jazeera English.",
+   "Washington officials said efforts are under way to bring his remains back to his home country, though no further details were provided."
+  ],
+  "headline_bn": "যুক্তরাষ্ট্র নিশ্চিত করেছে মাহমুদ হাবিবির মৃত্যু, চার বছরের বেশি সময়ের অনুপস্থিতি",
+  "summary_bn": "ওয়াশিংটন হাবিবির দেহাবশেষ বাড়ি ফিরিয়ে দেওয়ার পরিকল্পনা জানিয়েছে।",
+  "body_bn": [
+   "যুক্তরাষ্ট্রের সরকার ঘোষণা করেছে যে মাহমুদ হাবিবি, যিনি চার বছরেরও বেশি সময় ধরে নিখোঁজ ছিলেন, তার মৃত্যু নিশ্চিত হয়েছে। এই নিশ্চিতকরণ সপ্তাহের শুরুর দিকে আল জাজিরা ইংলিশের মতে প্রকাশিত হয়েছে।",
+   "ওয়াশিংটন কর্মকর্তারা জানান যে তার দেহাবশেষ তার মাতৃভূমিতে ফেরত আনার জন্য ব্যবস্থা নেওয়া হচ্ছে। অতিরিক্ত কোনো তথ্য প্রকাশিত হয়নি।"
+  ],
+  "image_prompt": "a quiet diplomatic office with a sealed envelope and a world map, symbolizing the return of a missing person's remains",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing?traffic_source=rss",
+  "source_title": "US confirms death of Mahmood Habibi after more than four years missing",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing?traffic_source=rss",
+    "title": "US confirms death of Mahmood Habibi after more than four years missing"
+   }
+  ],
+  "published": "2026-12-23T19:40:49+00:00",
+  "added": "2026-12-23T20:02:24.324401+00:00",
+  "hidden": false
+ },
+ {
+  "id": "fd54150e4613",
+  "headline": "Cuba's Washington Diplomat Calls for Dialogue Amid US Blockade and Threats",
+  "summary": "Cuba's top diplomat in Washington says the country seeks dialogue despite U.S. blockade and military threats, Al Jazeera reports.",
+  "body": [
+   "Cuba's charge d'affaires in Washington, Lianys Torres Rivera, told Al Jazeera English that the island nation is looking for dialogue with the United States despite ongoing restrictions.",
+   "She emphasized that the call for talks comes even as the United States maintains a blockade and has made military threats, underscoring Cuba's desire to engage diplomatically.",
+   "The diplomat's remarks highlight Cuba's willingness to pursue diplomatic channels while confronting what it describes as a sustained economic embargo and intimidation by Washington and pressure."
+  ],
+  "headline_bn": "কিউবার ওয়াশিংটন কূটনীতিক বলছেন, যুক্তরাষ্ট্রের অবরোধ ও হুমকির মাঝেও সংলাপের ইচ্ছা",
+  "summary_bn": "কিউবার শীর্ষ কূটনীতিক আল জাজিরা ইংরেজি অনুযায়ী, যুক্তরাষ্ট্রের অবরোধ ও সামরিক হুমকি সত্ত্বেও সংলাপের আহ্বান জানিয়েছেন।",
+  "body_bn": [
+   "কিউবার চার্জ দ্যাফেয়ার্স লিয়ানিস টোরেস রিভেরা, ওয়াশিংটনে, আল জাজিরা ইংরেজি জানিয়েছেন যে দেশটি চলমান সীমাবদ্ধতা সত্ত্বেও যুক্তরাষ্ট্রের সঙ্গে সংলাপের ইচ্ছা প্রকাশ করেছে।",
+   "তিনি জোর দিয়ে বলেছেন যে এই সংলাপের আহ্বান যুক্তরাষ্ট্রের অবরোধ বজায় রাখা এবং সামরিক হুমকি করার পরেও এসেছে, যা কিউবার কূটনৈতিক সম্পৃক্ততার ইচ্ছাকে তুলে ধরে।",
+   "কূটনীতিকের মন্তব্য কিউবার ইচ্ছা প্রকাশ করে যে তারা কূটনৈতিক চ্যানেল অনুসরণ করতে চায়, যদিও তারা যুক্তরাষ্ট্রের দ্বারা ধারাবাহিক অর্থনৈতিক অবরোধ এবং হুমকি ও চাপের মুখোমুখি।"
+  ],
+  "image_prompt": "A symbolic diplomatic table with maps, documents and speech bubbles, representing dialogue between nations, without faces, flags or logos.",
+  "category": "Politics",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats?traffic_source=rss",
+  "source_title": "Q&A: Cuba’s top diplomat in Washington discusses US threats",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats?traffic_source=rss",
+    "title": "Q&A: Cuba’s top diplomat in Washington discusses US threats"
+   }
+  ],
+  "published": "2026-12-23T19:34:01+00:00",
+  "added": "2026-12-23T20:02:32.699093+00:00",
+  "hidden": false
+ },
+ {
+  "id": "c829b654de68",
+  "headline": "Ronaldo's goal powers Al-Nassr to 3-1 Saudi Super Cup win over Al-Ahli",
+  "summary": "Al-Nassr defeated Al-Ahli 3-1 in the Saudi Super Cup final, with Cristiano Ronaldo scoring as he approaches 1,000 career goals, according to Al Jazeera English.",
+  "body": [
+   "Al-Nassr beat Al-Ahli 3-1 in the Saudi Super Cup final, with Cristiano Ronaldo providing the decisive goal that helped secure the trophy.",
+   "Ronaldo, a former Manchester United and Real Madrid forward, is nearing the milestone of 1,000 career goals."
+  ],
+  "headline_bn": "রোনালদোর গোল দিয়ে আল-নাসর ৩-১ স্কোরে আল-আহলিকে পরাজিত করে সাউদি সুপার কাপ জিতেছে",
+  "summary_bn": "আল-নাসর আল-আহলিকে ৩-১ স্কোরে পরাজিত করেছে, ক্রিস্টিয়ানো রোনালদো গোল করেছেন এবং ১,০০০ ক্যারিয়ার গোলের কাছাকাছি পৌঁছাচ্ছেন, আল জাজিরা ইংলিশের মতে।",
+  "body_bn": [
+   "সাউদি সুপার কাপের চূড়ান্ত ম্যাচে আল-নাসর আল-আহলিকে ৩-১ স্কোরে পরাজিত করেছে। ক্রিস্টিয়ানো রোনালদোর গোল দলকে জয়ের পথে এগিয়ে নিয়ে গিয়েছিল।",
+   "রোনালদো, যিনি পূর্বে ম্যানচেস্টার ইউনাইটেড ও রিয়াল মাদ্রিদে খেলেছেন, তার ক্যারিয়ার গোলের সংখ্যা ১,০০০ এর কাছাকাছি পৌঁছাচ্ছে।"
+  ],
+  "image_prompt": "A football stadium scene with a net, a soccer ball crossing the goal line, and cheering crowds, no faces, flags, or logos",
+  "category": "Sports",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup?traffic_source=rss",
+  "source_title": "Cristiano Ronaldo goal helps Al-Nassr beat Al-Ahli to win Saudi Super Cup",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup?traffic_source=rss",
+    "title": "Cristiano Ronaldo goal helps Al-Nassr beat Al-Ahli to win Saudi Super Cup"
+   }
+  ],
+  "published": "2026-12-23T19:33:44+00:00",
+  "added": "2026-12-23T20:02:39.837676+00:00",
+  "hidden": false
+ },
+ {
+  "id": "7e1d957d4b3f",
+  "headline": "Six Die After Lightning Strikes Football Match in Limpopo, South Africa",
+  "summary": "Six people were killed when lightning struck a football game in Raphahlelo village, Limpopo province, according to Al Jazeera English.",
+  "body": [
+   "Six people were killed after a lightning strike hit a football match being played on a sports ground in Raphahlelo village, a settlement in South Africa’s Limpopo province, northeast of Johannesburg.",
+   "Al Jazeera English reported the tragedy, noting that the fatalities occurred during the game and that the incident took place in the village’s sports facility. Al Jazeera English was identified as the source of the information.",
+   "The report did not include additional information on the cause of the strike or any injuries beyond the six deaths."
+  ],
+  "headline_bn": "লিম্পোপো, দক্ষিণ আফ্রিকায় ফুটবল ম্যাচে বজ্রপাতের ফলে ছয়জনের মৃত্যু",
+  "summary_bn": "আল জাজিরা ইংলিশের মতে রাফাহেলো গ্রামে ফুটবল খেলায় বজ্রপাতের আঘাতে ছয়জন মারা গেছেন।",
+  "body_bn": [
+   "দক্ষিণ আফ্রিকার লিম্পোপো প্রদেশের রাফাহেলো গ্রামে একটি ক্রীড়া ময়দানে ফুটবল ম্যাচ চলাকালীন বজ্রপাতের ফলে ছয়জনের মৃত্যু হয়েছে।",
+   "আল জাজিরা ইংলিশ এই ট্র্যাজেডি রিপোর্ট করেছে এবং জানিয়েছে যে মৃত্যুর সংখ্যা ম্যাচের সময়ই ঘটেছে। আল জাজিরা ইংলিশ তথ্যের উৎস হিসেবে উল্লেখ করা হয়েছে।",
+   "রিপোর্টে বজ্রপাতের কারণ বা অতিরিক্ত আঘাতের বিষয়ে কোনো অতিরিক্ত তথ্য দেওয়া হয়নি, শুধুমাত্র ছয়জনের মৃত্যু উল্লেখ করা হয়েছে।"
+  ],
+  "image_prompt": "illustration of a lightning strike hitting a football field in a rural village, with clouds and a stadium outline, no people, no flags, no text",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss",
+  "source_title": "Six killed in South Africa by lightning strike during football match",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss",
+    "title": "Six killed in South Africa by lightning strike during football match"
+   }
+  ],
+  "published": "2026-12-23T19:19:48+00:00",
+  "added": "2026-12-23T20:02:48.175101+00:00",
+  "hidden": false
+ },
+ {
+  "id": "eded83277387",
+  "headline": "AfD Government in Saxony-Anhalt Plans Remigration Coordination Office",
+  "summary": "DW reports the new far‑right administration intends to create a remigration office, though its feasibility is uncertain.",
+  "body": [
+   "According to DW, the newly formed far‑right AfD government in the German state of Saxony‑Anhalt intends to establish a remigration coordination office. The proposal is part of the administration’s broader migration policy agenda. According to DW, not all of its proposals are feasible, and legal challenges could pose a problem for the government.",
+   "The office is announced, but its practicality remains uncertain, and the administration may have to currently defend the plan potentially effectively in court if it is contested."
+  ],
+  "headline_bn": "স্যাক্সনি-আনহাল্টে আফডি সরকার রিমাইগ্রেশন সমন্বয় অফিস গঠন পরিকল্পনা",
+  "summary_bn": "DW জানিয়েছে, নতুন দূর‑ডান সরকার রিমাইগ্রেশন অফিস গঠন করতে চায়, তবে এর বাস্তবায়নযোগ্যতা নিয়ে প্রশ্ন রয়ে গেছে।",
+  "body_bn": [
+   "DW অনুযায়ী, জার্মানির স্যাক্সনি-আনহাল্ট রাজ্যে নতুন দূর‑ডান আফডি সরকার রিমাইগ্রেশন সমন্বয় অফিস স্থাপন করার পরিকল্পনা করেছে। এই পদক্ষেপটি সরকারের বিস্তৃত অভিবাসন নীতি কাঠামোর অংশ।",
+   "DW উল্লেখ করেছে, এর সব প্রস্তাব বাস্তবায়নযোগ্য নয়, এবং আইনি চ্যালেঞ্জগুলো সরকারকে সমস্যায় ফেলতে পারে। অফিসটি ঘোষিত হয়েছে, তবে এর কার্যকারিতা অনিশ্চিত, এবং সরকারকে আদালতে পরিকল্পনা রক্ষা করতে হতে পারে যদি এটি চ্যালেঞ্জ করা হয়।"
+  ],
+  "image_prompt": "illustration of a government office building with documents labeled 'remigration coordination', abstract, no people, flags, logos or text",
+  "category": "Politics",
+  "source": "DW",
+  "source_url": "https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-rdf",
+  "source_title": "AfD remigration plans in Saxony-Anhalt: How far can they go?",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-rdf",
+    "title": "AfD remigration plans in Saxony-Anhalt: How far can they go?"
+   }
+  ],
+  "published": "2026-12-23T19:18:00+00:00",
+  "added": "2026-12-23T20:02:56.637728+00:00",
+  "hidden": false
+ },
+ {
+  "id": "8190ffbf1905",
+  "headline": "England's Ollie Robinson Becomes World No.1 Test Bowler",
+  "summary": "Ollie Robinson tops the ICC Test bowling rankings, overtaking Australia's Mitchell Starc, calling the achievement surreal, Al Jazeera reports.",
+  "body": [
+   "England fast‑bowler Ollie Robinson has risen to the top of the International Cricket Council’s Test bowling rankings, supplanting Australian paceman Mitchell Starc, according to Al Jazeera English. Robinson described the ascent as ‘surreal’, reflecting on the rapid progression of his career to the sport’s highest individual accolade in the longest format. The new ranking underscores England’s growing strength in pace bowling and marks a significant personal milestone for Robinson, who has been a regular feature in the national side’s Test attack."
+  ],
+  "headline_bn": "ইংল্যান্ডের অলি রবিনসন টেস্ট ক্রিকেটে বিশ্ব নম্বর এক বোলার",
+  "summary_bn": "অলি রবিনসন টেস্ট বোলিং র‍্যাঙ্কিংয়ে অস্ট্রেলিয়ার মিচেল স্টার্ককে ছাড়িয়ে শীর্ষে পৌঁছেছেন, তিনি এটিকে 'অসাধারণ' বলে উল্লেখ করেছেন, আল জাজিরা জানায়।",
+  "body_bn": [
+   "ইংল্যান্ডের দ্রুতগামী বোলার অলি রবিনসন আন্তর্জাতিক ক্রিকেট কাউন্সিলের টেস্ট বোলিং র‍্যাঙ্কিংয়ে শীর্ষে উঠে অস্ট্রেলিয়ার পেসম্যান মিচেল স্টার্ককে পিছনে ফেলেছেন, আল জাজিরা ইংরেজি প্রতিবেদনে জানায়। রবিনসন এই অর্জনকে 'অসাধারণ' বলে বর্ণনা করেছেন, যা তার ক্যারিয়ারের দ্রুত অগ্রগতি এবং দীর্ঘতম ফরম্যাটে ব্যক্তিগত সাফল্যকে নির্দেশ করে। নতুন র‍্যাঙ্কিং ইংল্যান্ডের পেসিং শক্তিকে জোরদার করে এবং রবিনসনের জন্য একটি গুরুত্বপূর্ণ মাইলফলক হিসেবে বিবেচিত, যিনি জাতীয় টেস্ট দলে নিয়মিতভাবে দায়িত্ব পালন করছেন। এই শীর্ষস্থানীয় অবস্থান ইংল্যান্ডের ভবিষ্যৎ টেস্ট সিরিজে প্রতিপক্ষদের জন্য নতুন চ্যালেঞ্জ তৈরি করবে অবশ্যই।"
+  ],
+  "image_prompt": "illustration of a cricket fast bowler delivering a ball on a green pitch, stadium background, no faces, flags, logos",
+  "category": "Sports",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss",
+  "source_title": "England’s Ollie Robinson named cricket’s world number one Test bowler",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss",
+    "title": "England’s Ollie Robinson named cricket’s world number one Test bowler"
+   }
+  ],
+  "published": "2026-12-23T19:01:05+00:00",
+  "added": "2026-12-23T20:03:43.012434+00:00",
+  "hidden": false
+ },
+ {
+  "id": "9fbce89da4f8",
+  "headline": "Spain's Conservatives Secure Parliamentary Control with Vox Support",
+  "summary": "The Popular Party, aided by Vox, now leads both chambers of Spain's new parliament, appointing Cayetana Alvarez de Toledo as speaker.",
+  "body": [
+   "On Wednesday, Spain's conservative Popular Party secured control of both chambers of the newly elected parliament, according to France 24. The party's majority was achieved with the backing of far‑right Vox lawmakers, giving it authority over budgets and legislation.",
+   "Following the vote, Cayetana Alvarez de Toledo, described as a Spanish‑French‑Argentine marchioness with nationalist views and combative rhetoric, was elected speaker of the Congress of Deputies."
+  ],
+  "headline_bn": "স্পেনের রক্ষণশীলরা ভোটে জয়, ভক্সের সমর্থনে পার্লামেন্টের শাসন",
+  "summary_bn": "পপুলার পার্টি, ভক্সের সমর্থনে, স্পেনের নতুন পার্লামেন্টের উভয় চেম্বার নিয়ন্ত্রণে নিয়ে সায়েতানা আলভারেজ দে টলেডোকে স্পিকার হিসেবে নির্বাচিত করেছে।",
+  "body_bn": [
+   "বুধবার, স্পেনের রক্ষণশীল পপুলার পার্টি নতুন নির্বাচিত পার্লামেন্টের উভয় চেম্বার নিয়ন্ত্রণে পৌঁছেছে, ফ্রান্স ২৪ অনুযায়ী। পার্টি ভক্সের দূর‑ডান আইনসভার সমর্থন পেয়ে বাজেট ও আইন প্রণয়নে পূর্ণ ক্ষমতা অর্জন করেছে।",
+   "এরপর, স্প্যানিশ‑ফরাসি‑আর্জেন্টাইন মার্শালিন, জাতীয়তাবাদী দৃষ্টিভঙ্গি ও তীব্র ভাষণশৈলীর জন্য পরিচিত ক্যায়েতানা আলভারেজ দে টলেডোকে কংগ্রেস অফ ডিপুটিদের স্পিকার নির্বাচিত করা হয়।"
+  ],
+  "image_prompt": "Illustration of a parliamentary chamber with seats, a speaker's podium and flags of Spain, showing a conservative party and a far‑right party presence",
+  "category": "Politics",
+  "source": "France 24",
+  "source_url": "https://www.france24.com/en/europe/20261223-spain-conservatives-take-control-of-new-parliament-with-support-from-far-right",
+  "source_title": "Spain's conservatives take control of new parliament with support from far right",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/europe/20261223-spain-conservatives-take-control-of-new-parliament-with-support-from-far-right",
+    "title": "Spain's conservatives take control of new parliament with support from far right"
+   }
+  ],
+  "published": "2026-12-23T19:00:10+00:00",
+  "added": "2026-12-23T20:03:50.172308+00:00",
+  "hidden": false
+ },
+ {
   "id": "048763ea94a5",
   "headline": "Maresca defends Donnarumma amid five errors that risk City’s title hopes",
   "summary": "Al Jazeera reports Italy’s goalkeeper Donnarumma’s five season errors have led to goals, prompting Man City’s Maresca to defend him before the Newcastle match.",
@@ -18387,248 +18632,5 @@
   "added": "2026-11-26T20:40:49.814511+00:00",
   "hidden": false,
   "image": "data/img/98f0fe36a495.jpg"
- },
- {
-  "id": "540bc9c39a84",
-  "headline": "LeBron James Sets Record as Oldest NBA Player with Triple-Double in 76ers Victory",
-  "summary": "LeBron James recorded 25 points, 12 assists and 10 rebounds, becoming the oldest NBA player to achieve a triple‑double as Philadelphia ended Miami’s seven‑game streak.",
-  "body": [
-   "LeBron James posted 25 points, 12 assists and 10 rebounds, making him the oldest NBA player to register a triple‑double. The performance came in a game where the Philadelphia 76ers defeated the Miami Heat, ending Miami's seven‑game winning streak.",
-   "The win was highlighted by Al Jazeera English, noting the significance of the record‑setting night for James and the impact on both teams' recent form."
-  ],
-  "headline_bn": "লেব্রন জেমস সর্ববয়স্ক NBA খেলোয়াড়ের ট্রিপল‑ডাবল রেকর্ডে, 76ers জয়ের সঙ্গে",
-  "summary_bn": "লেব্রন জেমস ২৫ পয়েন্ট, ১২ অ্যাসিস্ট, ১০ রিবাউন্ড করে সর্ববয়স্ক NBA খেলোয়াড়ের ট্রিপল‑ডাবল রেকর্ড গড়ে তুলেছেন, যখন ফিলাডেলফিয়া মায়ামির সাত ম্যাচের জয়ধারা শেষ করেছে।",
-  "body_bn": [
-   "লেব্রন জেমস ২৫ পয়েন্ট, ১২ অ্যাসিস্ট এবং ১০ রিবাউন্ড সংগ্রহ করে ট্রিপল‑ডাবল সম্পন্ন করেন, যা তাকে সর্ববয়স্ক NBA খেলোয়াড়ের রেকর্ডধারী করে তুলেছে। এই পারফরম্যান্সটি ফিলাডেলফিয়া 76ers এবং মায়ামি হিটের মধ্যে অনুষ্ঠিত ম্যাচে ঘটেছে।",
-   "এই জয়ে ফিলাডেলফিয়া হিটের সাত ম্যাচের জয়ধারা শেষ করে। আল জাজিরা ইংলিশ এই তথ্য রিপোর্ট করেছে।"
-  ],
-  "image_prompt": "illustration of a basketball court with a player celebrating a triple-double, scoreboard showing 76ers victory, no faces or logos",
-  "category": "Sports",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/sports/2026/11/26/lebron-james-nba-oldest-player-triple-double-philadelphia-76ers?traffic_source=rss",
-  "source_title": "LeBron James becomes oldest NBA player to post triple-double as 76ers win",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/sports/2026/11/26/lebron-james-nba-oldest-player-triple-double-philadelphia-76ers?traffic_source=rss",
-    "title": "LeBron James becomes oldest NBA player to post triple-double as 76ers win"
-   }
-  ],
-  "published": "2026-11-26T11:38:20+00:00",
-  "added": "2026-11-26T11:47:59.050768+00:00",
-  "hidden": false,
-  "image": "data/img/540bc9c39a84.jpg"
- },
- {
-  "id": "6d6e50138c00",
-  "headline": "Bangladesh Bank urges cooperation as 104 Grameen Bank branches damaged, 29 closed",
-  "summary": "Bangladesh Bank calls for public help to maintain banking services after damage to 104 Grameen Bank branches and security-related closure of 29 branches.",
-  "body": [
-   "According to Prothom Alo, 104 branches and offices of Grameen Bank have been damaged, and 29 branches have been closed for security reasons.",
-   "In response, Bangladesh Bank has asked the public to cooperate in order to keep banking services operating normally."
-  ],
-  "headline_bn": "বাংলাদেশ ব্যাংক চায় সহযোগিতা, গ্রামীণ ব্যাংকের ১০৪টি শাখা ক্ষতিগ্রস্ত, ২৯টি বন্ধ",
-  "summary_bn": "গ্রামীণ ব্যাংকের শাখা ও অফিসে ক্ষতি ও নিরাপত্তা কারণে বন্ধের পর, ব্যাংকিং সেবা স্বাভাবিক রাখতে বাংলাদেশ ব্যাংক জনসাধারণের সহায়তা চেয়েছে।",
-  "body_bn": [
-   "প্রথম আলো অনুসারে, গ্রামীণ ব্যাংকের ১০৪টি শাখা ও কার্যালয় ক্ষতিগ্রস্ত হয়েছে, এবং নিরাপত্তা উদ্বেগের ফলে ২৯টি শাখা বন্ধ করা হয়েছে।",
-   "এই পরিস্থিতিতে, বাংলাদেশ ব্যাংক ব্যাংকিং সেবা স্বাভাবিক রাখতে জনসাধারণের সহযোগিতা চেয়েছে।"
-  ],
-  "image_prompt": "Illustration of a bank building with damaged signs and closed doors, representing a central bank urging public cooperation, no people, flags, or logos",
-  "category": "Business",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/business/bank/sqmi8x8esc",
-  "source_title": "ব্যাংকিং সেবা স্বাভাবিক রাখতে সবার সহযোগিতা চায় বাংলাদেশ ব্যাংক",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/business/bank/sqmi8x8esc",
-    "title": "ব্যাংকিং সেবা স্বাভাবিক রাখতে সবার সহযোগিতা চায় বাংলাদেশ ব্যাংক"
-   }
-  ],
-  "published": "2026-11-26T11:30:00+00:00",
-  "added": "2026-11-26T11:48:07.072478+00:00",
-  "hidden": false
- },
- {
-  "id": "86ad3ca1426c",
-  "headline": "Fuel truck overturn sparks fire killing 31 on Cairo highway",
-  "summary": "A fuel truck overturned on a Cairo highway on Wednesday, causing a blaze that killed at least 31 people; the driver was detained the next day.",
-  "body": [
-   "A fire erupted on a heavily trafficked highway in Cairo, Egypt’s capital, on Wednesday after a fuel truck is reported to have overturned, according to France 24. The blaze rapidly engulfed the area, and the death toll rose to at least 31 people, as emergency services struggled to contain the flames on the busy thoroughfare. The details were released by the prosecutor’s office and reported by France 24.",
-   "Egypt’s public prosecutor’s office announced that the suspected driver was taken into custody on Thursday, confirming the arrest linked to the incident."
-  ],
-  "headline_bn": "কায়রোর হাইওয়েতে জ্বালানি ট্রাক উল্টে আগুনে ৩১ জনের মৃত্যু",
-  "summary_bn": "বুধবার কায়রোর ব্যস্ত হাইওয়েতে জ্বালানি ট্রাক উল্টে আগুন লাগায় অন্তত ৩১ জন নিহত, সন্দেহভাজন চালককে পরের দিন গ্রেপ্তার করা হয়েছে।",
-  "body_bn": [
-   "বুধবার মিশরের রাজধানী কায়রোর ব্যস্ত হাইওয়েতে জ্বালানি ট্রাক উল্টে যাওয়ার পর আগুন ছড়িয়ে পড়ে, ফ্রান্স ২৪ জানায়। অগ্নি দ্রুত বিস্তার পেয়ে কমপক্ষে ৩১ জনের মৃত্যু ঘটায়, যেহেতু জরুরি সেবাগুলি ব্যস্ত রাস্তায় আগুন নিয়ন্ত্রণে সংগ্রাম করে। ঘটনাটি ফ্রান্স ২৪-এ প্রতিবেদন করা হয়েছে।",
-   "মিসরের পাবলিক প্রসিকিউটরের অফিস জানিয়েছে যে সন্দেহভাজন চালককে বৃহস্পতিবার গ্রেপ্তার করা হয়েছে, এবং ঘটনাটি ফ্রান্স ২৪-এ প্রতিবেদন করা হয়েছে।"
-  ],
-  "image_prompt": "Illustration of an overturned fuel tanker on a highway with flames and emergency responders, no identifiable people, flags, or logos",
-  "category": "World",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/video/20261126-egypt-31-people-killed-in-cairo-after-fuel-truck-overturns",
-  "source_title": "Egypt: 31 people killed in Cairo after fuel truck overturns",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/video/20261126-egypt-31-people-killed-in-cairo-after-fuel-truck-overturns",
-    "title": "Egypt: 31 people killed in Cairo after fuel truck overturns"
-   }
-  ],
-  "published": "2026-11-26T11:28:29+00:00",
-  "added": "2026-11-26T11:48:19.662225+00:00",
-  "hidden": false
- },
- {
-  "id": "053ed654702b",
-  "headline": "Alleged IS Propagandist Emily Konig Faces Trial in Paris",
-  "summary": "Emily Konig, accused of being a leading French IS propagandist, began her trial in Paris, facing charges that could carry up to 30 years in prison.",
-  "body": [
-   "Emily Konig, identified by French authorities as one of the Islamic State group's most active French propagandists, appeared before a Paris court on Thursday. The Brittany‑born woman spent roughly ten years in Syria before returning to France in 2022.",
-   "She is charged with criminal association with a terrorist organisation, an offence that carries a maximum penalty of 30 years' imprisonment. FRANCE 24's correspondent Luke Shrago is monitoring the proceedings and reports on the defence's strategy. If convicted, she could face the full term."
-  ],
-  "headline_bn": "ইসলামিক স্টেটের প্রচারক এমিলি কোনি গাঁথা প্যারিসে বিচার",
-  "summary_bn": "ব্রিটানি-জন্মের এমিলি কোনি, যাকে ফ্রান্সে সক্রিয় আইএস প্রচারক বলা হয়, প্যারিসে বিচার শুরু, সর্বোচ্চ ৩০ বছর কারাদণ্ডের সম্ভাবনা।",
-  "body_bn": [
-   "ফরাসি কর্তৃপক্ষের মতে, ইসলামিক স্টেটের অন্যতম সক্রিয় ফরাসি প্রচারক হিসেবে চিহ্নিত এমিলি কোনি বৃহস্পতিবার প্যারিসের আদালতে হাজির হন। ব্রিটানি-জন্মী এই নারী প্রায় দশ বছর সিরিয়ায় কাটিয়ে ২০২২ সালে ফ্রান্সে ফিরে আসেন।",
-   "তিনি সন্ত্রাসী সংগঠনের সঙ্গে অপরাধমূলক সহযোগিতার অভিযোগে অভিযুক্ত, যার সর্বোচ্চ শাস্তি ৩০ বছরের কারাদণ্ড। FRANCE 24-এর প্রতিবেদক লুক শ্রাগো মামলাটি অনুসরণ করছেন এবং রক্ষা দলের কৌশল সম্পর্কে জানাচ্ছেন। দোষী প্রমাণিত হলে তিনি পূর্ণ শাস্তি পেতে পারেন।"
-  ],
-  "image_prompt": "illustration of a Paris courtroom with legal documents and a shadowy figure, no faces, flags or logos",
-  "category": "World",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/video/20261126-alleged-islamic-state-group-propagandist-emily-konig-on-trial-in-france",
-  "source_title": "Alleged Islamic State group propagandist Emily Konig on trial in France",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/video/20261126-alleged-islamic-state-group-propagandist-emily-konig-on-trial-in-france",
-    "title": "Alleged Islamic State group propagandist Emily Konig on trial in France"
-   }
-  ],
-  "published": "2026-11-26T11:27:35+00:00",
-  "added": "2026-11-26T11:48:28.443571+00:00",
-  "hidden": false
- },
- {
-  "id": "7314cf7acf14",
-  "headline": "French outlets release alleged 2013 anti‑Semitic messages from far‑right leader Bardella",
-  "summary": "Mediapart and Le Monde say the messages show Jordan Bardella’s anti‑Semitic views as a young party member.",
-  "body": [
-   "France 24 reported that French media outlets Mediapart and Le Monde published a new collection of messages that they say demonstrate far‑right leader Jordan Bardella’s anti‑Semitic thoughts when he was a young party member in 2013.",
-   "The same review noted that France is holding the first trial of a female jihadist, Émilie König, that Kilmar Abrego Garcia, previously identified as the public face of Donald Trump’s mass deportations, has arrived in Spain, and that analysts are examining why the wealthy world is experiencing a “sex recession.”"
-  ],
-  "headline_bn": "ফরাসি মিডিয়া প্রকাশ করেছে জর্ডান বার্ডেলা’র ২০১৩ সালের বিরোধী-সেমিটিক বার্তা",
-  "summary_bn": "মেডিয়াপার্ট ও লে মন্ডে বলছে বার্ডেলা’র তরুণ সদস্য হিসেবে অ্যান্টি‑সেমিটিক মতামত প্রকাশিত হয়েছে।",
-  "body_bn": [
-   "ফ্রান্স ২৪ জানিয়েছে ফরাসি মিডিয়া মিডিয়াপার্ট ও লে মন্ডে একটি নতুন দলিল প্রকাশ করেছে, যেখানে তারা দাবি করে যে জর্ডান বার্ডেলা, এক সময়ের দূর‑ডান নেতা, ২০১৩ সালে তরুণ সদস্য হিসেবে বিরোধী‑সেমিটিক মত প্রকাশ করেছিলেন।",
-   "একই পর্যালোচনায় উল্লেখ করা হয়েছে যে ফ্রান্সে প্রথম নারী জিহাদী, এমিলি কোয়েনিগের বিচার চলছে, ডোনাল্ড ট্রাম্পের ব্যাপক নির্বাসনের মুখোমুখি হিসেবে পরিচিত কিলমার আবেগো গার্সিয়া স্পেনে পৌঁছেছেন, এবং বিশ্লেষকরা সমৃদ্ধ বিশ্বের “সেক্স রিসেশন” ঘটার কারণ তদন্ত করছেন।"
-  ],
-  "image_prompt": "Illustration of newspaper clippings and documents revealing controversial political messages, without faces or logos.",
-  "category": "World",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/tv-shows/press-review/20261126-french-media-publish-fresh-claims-of-far-right-leader-bardella-s-anti-semitic-torrent",
-  "source_title": "French media publish fresh claims of far-right leader Bardella's 'anti-Semitic torrent'",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/tv-shows/press-review/20261126-french-media-publish-fresh-claims-of-far-right-leader-bardella-s-anti-semitic-torrent",
-    "title": "French media publish fresh claims of far-right leader Bardella's 'anti-Semitic torrent'"
-   }
-  ],
-  "published": "2026-11-26T11:26:33+00:00",
-  "added": "2026-11-26T11:48:37.178001+00:00",
-  "hidden": false
- },
- {
-  "id": "20f08bc8d654",
-  "headline": "French Officials Investigated Over Alleged Leaks to Far-Right National Rally",
-  "summary": "কট্টর ডানপন্থী ন্যাশনাল র্যালির কাছে গোপন তথ্য ফাঁসের সন্দেহে ফ্রান্সের দুজন শীর্ষস্থানীয় কর্মকর্তা তদন্তের মুখোমুখি হয়েছেন।",
-  "body": [
-   "According to France 24, two senior figures in France are facing investigation over suspected information leaks to the far-right National Rally. Hugues Moutouh, the prefect of the Loiret and a former high-ranking official at the Interior Ministry, has been dismissed from his position due to suspicions that he shared confidential data regarding investigations.",
-   "Additionally, a deputy prosecutor in Paris is currently facing an administrative inquiry after police discovered the official at the political party's headquarters during a search operation, as reported by France 24."
-  ],
-  "headline_bn": "ফ্রান্সে কট্টর ডানপন্থী ন্যাশনাল র্যালির কাছে তথ্য ফাঁসের অভিযোগে ঊর্ধ্বতন কর্মকর্তারা তদন্তের মুখে",
-  "summary_bn": "",
-  "body_bn": [
-   "ফ্রান্স ২৪-এর তথ্য অনুযায়ী, কট্টর ডানপন্থী ন্যাশনাল র্যালির কাছে গোপন তথ্য ফাঁসের অভিযোগে ফ্রান্সের দুজন ঊর্ধ্বতন কর্মকর্তা তদন্তের মুখে পড়েছেন। তদন্ত সম্পর্কিত গোপনীয় তথ্য পাচারের সন্দেহে লয়েটের প্রিফেক্ট এবং স্বরাষ্ট্র মন্ত্রণালয়ের সাবেক শীর্ষ কর্মকর্তা হিউজ মুতুকে তাঁর পদ থেকে অপসারণ করা হয়েছে।",
-   "এছাড়া, ফ্রান্স ২৪ জানিয়েছে যে প্যারিসের একজন উপ-প্রসিকিউটরকে পুলিশি তল্লাশির সময় ওই রাজনৈতিক দলের সদর দফতরে পাওয়া যাওয়ার পর বর্তমানে তাঁর বিরুদ্ধে একটি প্রশাসনিক তদন্ত চলছে।"
-  ],
-  "image_prompt": "An exterior view of a government building in France with police vehicles parked outside under an overcast sky.",
-  "category": "Politics",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/video/20261126-france-senior-officials-investigated-over-suspected-leaks-to-far-right-national-rally",
-  "source_title": "France: Senior officials investigated over suspected leaks to far-right National Rally",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/video/20261126-france-senior-officials-investigated-over-suspected-leaks-to-far-right-national-rally",
-    "title": "France: Senior officials investigated over suspected leaks to far-right National Rally"
-   }
-  ],
-  "published": "2026-11-26T11:24:58+00:00",
-  "added": "2026-11-26T11:49:28.183235+00:00",
-  "hidden": false
- },
- {
-  "id": "74aabae28552",
-  "headline": "Iraq Refutes Claims of Army Deployments to Kurdish Region",
-  "summary": "The Iraqi government says media reports of troop movements toward Kurdistan are unfounded, Al Jazeera English reports.",
-  "body": [
-   "According to a report by Al Jazeera English, the Iraqi government has denied recent media claims that units of the Iraqi army were being moved toward the Kurdistan region. Officials stated that there is 'no truth' to the reports and emphasized that no such deployments have taken place. The denial comes amid heightened sensitivity to security developments in the semi‑autonomous Kurdish area. No further details were provided by the authorities regarding the source of the original reports."
-  ],
-  "headline_bn": "ইরাক কুর্দিস্তান অঞ্চলে সেনা মোতায়েনের রিপোর্ট অস্বীকার করেছে",
-  "summary_bn": "আল জাজিরা ইংরেজি অনুযায়ী, ইরাকি সরকার কুর্দিস্তান দিকে সেনা চলাচলের খবরকে মিথ্যা বলে খন্ডন করেছে।",
-  "body_bn": [
-   "আল জাজিরা ইংরেজি দ্বারা প্রকাশিত প্রতিবেদনের মতে, ইরাক সরকার সাম্প্রতিক মিডিয়া রিপোর্টে উল্লেখিত ইরাকি সেনা ইউনিটগুলোকে কুর্দিস্তান অঞ্চলে পাঠানোর দাবি অস্বীকার করেছে। সরকারি সূত্র জানিয়েছে যে এসব রিপোর্টের কোনো সত্যতা নেই এবং এমন কোনো মোতায়েন ঘটেনি। এই খণ্ডনটি স্বায়ত্তশাসিত কুর্দি অঞ্চলের নিরাপত্তা পরিস্থিতি সংক্রান্ত সংবেদনশীলতার প্রেক্ষাপটে প্রকাশিত হয়েছে। কর্তৃপক্ষ মূল রিপোর্টের উত্স সম্পর্কে অতিরিক্ত কোনো তথ্য প্রদান করেনি।"
-  ],
-  "image_prompt": "illustration of military trucks on a road near mountainous terrain, with a faint outline of Iraq's map in the background",
-  "category": "Politics",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/26/iraq-denies-reports-of-troop-movements-towards-kurdish-region?traffic_source=rss",
-  "source_title": "Iraq denies reports of troop movements towards Kurdish region",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/26/iraq-denies-reports-of-troop-movements-towards-kurdish-region?traffic_source=rss",
-    "title": "Iraq denies reports of troop movements towards Kurdish region"
-   }
-  ],
-  "published": "2026-11-26T11:23:29+00:00",
-  "added": "2026-11-26T11:49:35.699480+00:00",
-  "hidden": false
- },
- {
-  "id": "df39911bb601",
-  "headline": "Explosion on Giza Highway Kills 31, Injures Dozens",
-  "summary": "A blast on a Giza highway left 31 dead and dozens wounded, reported by Al Jazeera English.",
-  "body": [
-   "An explosion ripped through a highway in Giza, Egypt, killing 31 people and wounding dozens, according to Al Jazeera English.",
-   "Rescue teams arrived quickly, clearing debris and transporting the injured to nearby hospitals, while officials began an investigation into the cause of the blast.",
-   "The tragedy highlights ongoing safety challenges on Egyptian roads and railways, a topic previously examined by Al Jazeera English.",
-   "Authorities have urged the public to remain cautious while the investigation proceeds, and families of the victims are being notified."
-  ],
-  "headline_bn": "গিজা হাইওয়েতে বিস্ফোরণে ৩১ জন নিহত, বহু আহত",
-  "summary_bn": "গিজা হাইওয়েতে ঘটিত বিস্ফোরণে ৩১ জনের মৃত্যু এবং বহুজনের আঘাত, আল জাজিরা ইংরেজি রিপোর্ট করেছে।",
-  "body_bn": [
-   "আল জাজিরা ইংরেজি অনুসারে, মিশরের গিজা শহরের একটি হাইওয়েতে বিস্ফোরণ ঘটিয়ে ৩১ জন নিহত এবং বহুজন আহত হয়েছে।",
-   "তৎক্ষণাৎ উদ্ধার দল现场ে পৌঁছে ধ্বংসাবশেষ পরিষ্কার করে আহতদের নিকটস্থ হাসপাতালগুলোতে নিয়ে যায়, এবং ঘটনার কারণ তদন্ত শুরু হয়েছে।",
-   "এই ঘটনা মিশরের সড়ক ও রেলপথের নিরাপত্তা সমস্যাকে আবারও তুলে ধরেছে, যা আল জাজিরা ইংরেজি পূর্বে বিশ্লেষণ করেছে।",
-   "অনুসন্ধান চলাকালে কর্তৃপক্ষ জনগণকে সতর্ক থাকতে আহ্বান জানিয়েছে এবং শিকারের পরিবারগুলোকে জানানো হচ্ছে।"
-  ],
-  "image_prompt": "illustration of a highway explosion with smoke, emergency vehicles and debris, no faces or logos",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/26/highway-explosion-in-giza-how-deadly-are-egypts-roads-and-railways?traffic_source=rss",
-  "source_title": "Highway explosion in Giza: How deadly are Egypt’s roads and railways?",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/26/highway-explosion-in-giza-how-deadly-are-egypts-roads-and-railways?traffic_source=rss",
-    "title": "Highway explosion in Giza: How deadly are Egypt’s roads and railways?"
-   }
-  ],
-  "published": "2026-11-26T11:22:59+00:00",
-  "added": "2026-11-26T11:49:44.205597+00:00",
-  "hidden": false
  }
 ]
