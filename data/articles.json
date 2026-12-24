@@ -1,5 +1,249 @@
 [
  {
+  "id": "922b87e01077",
+  "headline": "Two motorbikes collide at high speed in Kadamtola, youth killed",
+  "summary": "A head‑on crash between two fast‑moving motorcycles in Kadamtola left a young rider dead and three passengers injured, reported by Prothom Alo.",
+  "body": [
+   "Late at night in the Kadamtola area, two motorcycles travelling at high speed met head‑on, according to Prothom Alo.",
+   "One of the bikes carried only a rider identified as Rakib, while the other had three occupants. The impact resulted in the death of a young person and injuries to the three passengers on the second motorcycle."
+  ],
+  "headline_bn": "দ্রুতগতিতে চলা দুই মোটরসাইকেল সংঘর্ষে তরুণের প্রাণ হারালেন",
+  "summary_bn": "কদমতলা এলাকায় রাতের সময় দুই দ্রুতগতির মোটরসাইকেলের মুখোমুখি ধাক্কায় একজন তরুণের মৃত্যু এবং তিনজনের আঘাত, প্রথম আলো রিপোর্ট করেছে।",
+  "body_bn": [
+   "রাতে কদমতলা এলাকায় দ্রুতগতিতে চলা দুইটি মোটরসাইকেল মুখোমুখি ধাক্কা খায়, প্রথম আলো জানায়।",
+   "একটি মোটরসাইকেলে রাকিব একাই ছিলেন, অন্যটিতে তিনজন যাত্রী ছিলেন। সংঘর্ষে একজন তরুণের প্রাণ গেল এবং অন্য তিনজনের আঘাত লেগেছে।"
+  ],
+  "image_prompt": "Night street scene with two motorcycles colliding, emergency lights, no identifiable people",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/district/mcn92tm5lp",
+  "source_title": "দ্রুতগতিতে চলছিল দুই মোটরসাইকেল, সংঘর্ষে প্রাণ গেল তরুণের",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/district/mcn92tm5lp",
+    "title": "দ্রুতগতিতে চলছিল দুই মোটরসাইকেল, সংঘর্ষে প্রাণ গেল তরুণের"
+   }
+  ],
+  "published": "2026-12-24T06:34:28+00:00",
+  "added": "2026-12-24T06:53:48.077490+00:00",
+  "hidden": false,
+  "image": "data/img/922b87e01077.jpg"
+ },
+ {
+  "id": "b01d64456f7e",
+  "headline": "U.S. and China Extend Trade Truce for Six Months Until July",
+  "summary": "According to NPR World, the United States and China will keep tariffs low and ease export limits, including on rare earths, through July.",
+  "body": [
+   "According to NPR World, the United States and China have agreed to extend their trade truce for six months, now running until July. The agreement maintains low tariff rates between the two economies.",
+   "The deal also includes a relaxation of export restrictions, notably on Chinese rare earth elements that are critical for manufacturing a range of products such as electric vehicles, fighter jets and missiles. These materials are vital for high‑tech and defense industries worldwide."
+  ],
+  "headline_bn": "যুক্তরাষ্ট্র ও চীন ছয় মাসের জন্য বাণিজ্যিক বিরতি বাড়িয়ে জুলাই পর্যন্ত",
+  "summary_bn": "NPR World অনুসারে, যুক্তরাষ্ট্র ও চীন ট্যারিফ কম রাখবে এবং রেয়ার আর্থ রপ্তানি সীমা শিথিল করবে, জুলাই পর্যন্ত।",
+  "body_bn": [
+   "NPR World জানিয়েছে, যুক্তরাষ্ট্র ও চীন তাদের বাণিজ্যিক বিরতি ছয় মাস বাড়িয়ে জুলাই পর্যন্ত চালিয়ে যাবে। এই চুক্তি উভয় দেশের মধ্যে ট্যারিফ হার কম রাখবে।",
+   "চুক্তিতে চীনের রেয়ার আর্থ উপাদানের রপ্তানি সীমা শিথিল করা অন্তর্ভুক্ত, যা ইলেকট্রিক গাড়ি, ফাইটার জেট এবং মিসাইলসহ বিভিন্ন পণ্যের উৎপাদনে অপরিহার্য। এই উপাদানগুলো উচ্চ প্রযুক্তি ও প্রতিরক্ষা শিল্পের জন্য গুরুত্বপূর্ণ।"
+  ],
+  "image_prompt": "Illustration of cargo ships and containers with low tariff symbols and rare earth mineral icons, generic trade scene, no people or logos",
+  "category": "World",
+  "source": "NPR World",
+  "source_url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+  "source_title": "U.S. and China agree to extend their trade truce for 6 months until July",
+  "sources": [
+   {
+    "name": "NPR World",
+    "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+    "title": "U.S. and China agree to extend their trade truce for 6 months until July"
+   }
+  ],
+  "published": "2026-12-24T06:33:05+00:00",
+  "added": "2026-12-24T06:53:55.527248+00:00",
+  "hidden": false
+ },
+ {
+  "id": "ae6b0f2a9138",
+  "headline": "Prothom Alo reports sweet shop offers 20 varieties priced 240‑500 taka per kg",
+  "summary": "The shop’s most popular items are rasmalai, rajbhog, white cham cham and rosogolla.",
+  "body": [
+   "Prothom Alo reported that shop owner Bhogirath disclosed his establishment prepares roughly twenty different types of traditional sweets, with prices ranging from 240 to 500 taka per kilogram.",
+   "Among the assortment, the sweets that attract the greatest customer demand are rasmalai, rajbhog, white cham cham and rosogolla, according to the same source.",
+   "The shop’s catalogue lists these four items as the most frequently requested products."
+  ],
+  "headline_bn": "প্রথম আলোতে প্রকাশিত, মিষ্টি দোকানে ২০ ধরনের পণ্য, দাম ২৪০‑৫০০ টাকা প্রতি কেজি",
+  "summary_bn": "রসমালাই, রাজভোগ, সাদা চমচম ও রসগোল্লা সবচেয়ে বেশি চাহিদা পায়।",
+  "body_bn": [
+   "প্রথম আলো জানিয়েছে, দোকানের মালিক ভগীরথের মতে, তাদের দোকানে প্রায় বিশটি ভিন্ন ধরনের ঐতিহ্যবাহী মিষ্টি প্রস্তুত হয়, যার দাম প্রতি কেজি ২৪০ থেকে ৫০০ টাকা।",
+   "এই বিস্তৃত তালিকায় রসমালাই, রাজভোগ, সাদা চমচম এবং রসগোল্লা সবচেয়ে বেশি গ্রাহকের চাহিদা পায়, প্রথম আলোর তথ্য অনুযায়ী।",
+   "দোকানের ক্যাটালগে এই চারটি মিষ্টি সর্বাধিক অনুরোধকৃত পণ্য হিসেবে তালিকাভুক্ত।"
+  ],
+  "image_prompt": "illustration of a traditional sweet shop display with assorted Bengali sweets in jars, wooden counters, and weighing scales, no people, no logos",
+  "category": "Culture",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/business/economics/mita26h03d",
+  "source_title": "বাঘার নামের সঙ্গে জড়িয়ে আছে গৌর পালের মিষ্টি",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/business/economics/mita26h03d",
+    "title": "বাঘার নামের সঙ্গে জড়িয়ে আছে গৌর পালের মিষ্টি"
+   }
+  ],
+  "published": "2026-12-24T06:30:31+00:00",
+  "added": "2026-12-24T06:54:03.253031+00:00",
+  "hidden": false
+ },
+ {
+  "id": "c0a2d4aeab5b",
+  "headline": "Reading Sessions Offer Gaza Children a Chance to Express and Learn",
+  "summary": "Al Jazeera English reports that a Gaza reading campaign gives children space to speak, reconnect with learning and enjoy moments of joy.",
+  "body": [
+   "A reading campaign in Gaza is providing children with a dedicated space where they can express themselves, according to Al Jazeera English. The initiative sets up sessions that allow youngsters to share thoughts and stories, creating a supportive environment amid the challenges they face.",
+   "Organisers say the sessions also help the children reconnect with learning and experience moments of joy. By engaging with books and group activities, the program aims to restore a sense of normalcy and foster emotional well‑being."
+  ],
+  "headline_bn": "গাজা শিশুদের জন্য পাঠ সেশন, প্রকাশ ও শিক্ষার সুযোগ দিচ্ছে",
+  "summary_bn": "আল জাজিরা ইংলিশের রিপোর্টে বলা হয়েছে, গাজায় পাঠ ক্যাম্পেইন শিশুদের প্রকাশের স্থান, শিক্ষার পুনঃসংযোগ এবং আনন্দের মুহূর্ত দেয়।",
+  "body_bn": [
+   "গাজায় একটি পাঠ ক্যাম্পেইন শিশুদের জন্য একটি নির্দিষ্ট স্থান তৈরি করছে, যেখানে তারা নিজেদের প্রকাশ করতে পারে, আল জাজিরা ইংলিশের মতে। এই উদ্যোগে সেশনগুলো আয়োজন করা হয়, যা তরুণদের তাদের চিন্তা ও গল্প শেয়ার করার সুযোগ দেয় এবং চ্যালেঞ্জের মাঝেও একটি সহায়ক পরিবেশ গড়ে তোলে।",
+   "আয়োজকরা জানান, এই সেশনগুলো শিশুদের শিক্ষার সঙ্গে পুনঃসংযোগ স্থাপন এবং আনন্দের মুহূর্ত উপভোগ করতে সহায়তা করে। বই ও দলীয় কার্যক্রমের মাধ্যমে, প্রোগ্রামটি স্বাভাবিকতার অনুভূতি পুনরুদ্ধার এবং মানসিক সুস্থতা বাড়ানোর লক্ষ্য রাখে।"
+  ],
+  "image_prompt": "illustration of children gathered around books in a simple tent, soft light filtering in",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
+  "source_title": "‘He wants to tell stories again’: How reading sessions help Gaza children",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
+    "title": "‘He wants to tell stories again’: How reading sessions help Gaza children"
+   }
+  ],
+  "published": "2026-12-24T06:29:52+00:00",
+  "added": "2026-12-24T06:54:10.572673+00:00",
+  "hidden": false
+ },
+ {
+  "id": "832bba7fd5bd",
+  "headline": "Ronaldo's 992nd Goal Helps Al-Nassr Secure Saudi Super Cup",
+  "summary": "France 24 reports Ronaldo's strike brings Al-Nassr the Super Cup and leaves him eight goals shy of 1,000 career goals.",
+  "body": [
+   "According to France 24, Cristiano Ronaldo scored his 992nd career goal for Al-Nassr in the Saudi Super Cup final, a strike that secured the trophy for his club.",
+   "The goal places Ronaldo just eight goals away from the symbolic milestone of 1,000 career goals, a benchmark that underscores his long‑term scoring record."
+  ],
+  "headline_bn": "রোনালদোর ৯৯২তম গোল আল-নাসরের সুপার কাপ জয় নিশ্চিত করেছে",
+  "summary_bn": "France 24 জানায় রোনালদোর গোল আল-নাসরকে সুপার কাপ জিতে দেয় এবং তাকে ১,০০০ ক্যারিয়ার গোলের কাছাকাছি নিয়ে যায়।",
+  "body_bn": [
+   "France 24 অনুসারে, ক্রিস্টিয়ানো রোনালদো আল-নাসরের হয়ে সৌদি সুপার কাপের ফাইনালে তার ৯৯২তম ক্যারিয়ার গোল করেছেন, যা দলকে জয় নিশ্চিত করেছে।",
+   "এই গোলের মাধ্যমে রোনালদো ১,০০০ ক্যারিয়ার গোলের ঐতিহাসিক সীমা থেকে মাত্র আট গোল দূরে রয়েছেন।"
+  ],
+  "image_prompt": "illustration of a football stadium with a goal and a shining soccer ball, no people, flags, logos or text",
+  "category": "Sports",
+  "source": "France 24",
+  "source_url": "https://www.france24.com/en/tv-shows/sports/20261224-cristiano-ronaldo-scores-992nd-goal-as-al-nassr-win-super-cup",
+  "source_title": "Cristiano Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/tv-shows/sports/20261224-cristiano-ronaldo-scores-992nd-goal-as-al-nassr-win-super-cup",
+    "title": "Cristiano Ronaldo scores 992nd goal as Al-Nassr win Super Cup"
+   }
+  ],
+  "published": "2026-12-24T06:29:03+00:00",
+  "added": "2026-12-24T06:54:17.176872+00:00",
+  "hidden": false
+ },
+ {
+  "id": "c47fb155c702",
+  "headline": "Workplace Romance Complexities Highlight Sweden-Bangladesh Social Differences",
+  "summary": "Prothom Alo examines how love and relationships at work are viewed differently in Sweden and Bangladesh.",
+  "body": [
+   "Prothom Alo reports a discussion focusing on the complexities of love and relationships within the workplace, addressing how such personal matters intersect with professional environments.",
+   "The discussion contrasts social attitudes in Sweden and Bangladesh, revealing distinct cultural perspectives on workplace romance and the differing societal expectations that shape them."
+  ],
+  "headline_bn": "কর্মক্ষেত্রে প্রেমের জটিলতা উন্মোচন করে সুইডেন-বাংলাদেশের পার্থক্য",
+  "summary_bn": "প্রোথোম আলো কর্মস্থলে প্রেম ও সম্পর্কের সামাজিক দৃষ্টিভঙ্গি তুলনা করেছে।",
+  "body_bn": [
+   "প্রোথোম আলো কর্মক্ষেত্রে প্রেম ও সম্পর্কের জটিলতা নিয়ে একটি আলোচনা উপস্থাপন করেছে, যেখানে ব্যক্তিগত সম্পর্কের পেশাগত পরিবেশের সঙ্গে মেলবন্ধন বিশ্লেষণ করা হয়েছে।",
+   "এই আলোচনায় সুইডেন ও বাংলাদেশের সামাজিক ধ্যানধারণার পার্থক্য তুলে ধরা হয়েছে, যা কর্মস্থলে প্রেমের প্রতি ভিন্ন ভিন্ন সাংস্কৃতিক দৃষ্টিভঙ্গি ও প্রত্যাশা প্রকাশ করে।"
+  ],
+  "image_prompt": "illustration of two office desks with subtle heart symbols, showing cultural contrast, no faces",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://nagorik.prothomalo.com/durporobash/ihbx2yo71k",
+  "source_title": "সহকর্মীর প্রেমে পড়েছেন",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://nagorik.prothomalo.com/durporobash/ihbx2yo71k",
+    "title": "সহকর্মীর প্রেমে পড়েছেন"
+   }
+  ],
+  "published": "2026-12-24T06:26:47+00:00",
+  "added": "2026-12-24T06:54:23.688634+00:00",
+  "hidden": false
+ },
+ {
+  "id": "c762425f929e",
+  "headline": "Police arrest two men linked to former MP Shamiul Osmane in Narayanganj",
+  "summary": "Police detained Shalik Adiyat and former district council chairman Chandan Shil in Narayanganj's Jamata area, according to Prothom Alo.",
+  "body": [
+   "Police in Bangladesh detained two individuals in the Jamata neighbourhood of Narayanganj city on Tuesday, Prothom Alo reported. The operation targeted Shalik Adiyat, identified as an associate of former Narayanganj‑4 constituency MP Shamiul Osmane, and former district council chairman Chandan Shil. The police took both men into custody after locating them in the area.",
+   "Authorities said the arrests were part of an ongoing investigation into alleged wrongdoing linked to the former lawmaker, though specific charges were not disclosed. The action highlights law enforcement’s focus on individuals connected to political figures."
+  ],
+  "headline_bn": "নারায়ণগঞ্জে শামীম ওসমানের সহযোগীর সঙ্গে দুজনের গ্রেপ্তার",
+  "summary_bn": "প্রথম আলো অনুযায়ী, নারায়ণগঞ্জের জামাতলা এলাকায় পুলিশ শ্যালক আদিয়াত ও চন্দন শীলকে গ্রেপ্তার করেছে।",
+  "body_bn": [
+   "প্রথম আলো জানায়, মঙ্গলবার নারায়ণগঞ্জ শহরের জামাতলা এলাকায় পুলিশ দুইজনকে গ্রেপ্তার করেছে। গ্রেপ্তারের মধ্যে রয়েছে শ্যালক আদিয়াত, যাকে শামীম ওসমানের সহযোগী হিসেবে চিহ্নিত করা হয়েছে, এবং জেলা পরিষদের প্রাক্তন চেয়ারম্যান চন্দন শীল। পুলিশ উভয়কে এলাকায় ধরা পড়ার পর জেলায় নিয়ে গিয়েছে।",
+   "অধিকারের মতে, এই গ্রেপ্তারটি প্রাক্তন সংসদ সদস্যের সঙ্গে যুক্ত ব্যক্তিদের ওপর চলমান তদন্তের অংশ, তবে নির্দিষ্ট অভিযোগ প্রকাশ করা হয়নি। এই পদক্ষেপটি রাজনৈতিক ব্যক্তিত্বের সঙ্গে যুক্ত ব্যক্তিদের ওপর আইন প্রয়োগের গুরুত্বকে তুলে ধরেছে।"
+  ],
+  "image_prompt": "Police officers arresting two men on a city street with patrol cars, no faces visible",
+  "category": "Politics",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/district/a0gp2y3q96",
+  "source_title": "নারায়ণগঞ্জে শামীম ওসমানের শ্যালকসহ দুজন গ্রেপ্তার",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/district/a0gp2y3q96",
+    "title": "নারায়ণগঞ্জে শামীম ওসমানের শ্যালকসহ দুজন গ্রেপ্তার"
+   }
+  ],
+  "published": "2026-12-24T06:24:56+00:00",
+  "added": "2026-12-24T06:54:32.334996+00:00",
+  "hidden": false
+ },
+ {
+  "id": "0c463f9d701b",
+  "headline": "14-year-old Mubin’s dismembered body found near Chokriya highway, police say",
+  "summary": "Police recovered the boy’s remains in two bags beside the highway after he left home for work, Prothom Alo reports.",
+  "body": [
+   "According to Prothom Alo, 14‑year‑old Mubin left his home to go to work. The following day police searching the Chokriya area recovered his dismembered remains.",
+   "Investigators found the body split into two bags near the side of the highway that runs alongside the main road. The location is described as the side of the highway near the main road in Chokriya. The discovery has prompted a police investigation, though further details have not been been released."
+  ],
+  "headline_bn": "১৪ বছর বয়সী মুবিনের খণ্ডিত দেহ চকরিয়া মহাসড়কের পাশে পাওয়া গেছে",
+  "summary_bn": "প্রথম আলো অনুযায়ী, কাজের জন্য বাড়ি ছেড়ে যাওয়া মুবিনের দেহ দুই বস্তায় মহাসড়কের পাশে উদ্ধার করা হয়েছে",
+  "body_bn": [
+   "প্রথম আলো অনুযায়ী, ১৪ বছর বয়সী মুবিন কাজের জন্য বাড়ি ছেড়ে গিয়েছিলেন। পরের দিন চকরিয়া এলাকায় পুলিশ তার খণ্ডিত দেহ দুই বস্তায় উদ্ধার করে।",
+   "দেহটি মহাসড়কের পাশে, প্রধান রাস্তায় সংলগ্ন স্থানে দুটি বস্তায় ভাগ করা অবস্থায় পাওয়া যায়। স্থানটি চকরিয়া অঞ্চলের মহাসড়কের পাশে হিসেবে বর্ণিত হয়েছে। তদন্তের জন্য পুলিশ কাজ চালিয়ে যাচ্ছে, তবে অতিরিক্ত কোনো তথ্য প্রকাশ করা হয়নি।",
+   "অধিকারেরা এখনো কোনো প্রেরণা বা সন্দেহভাজন প্রকাশ করেননি, এবং ফরেনসিক বিশ্লেষণের পর ফলাফল জানার জন্য মামলা খোলা রয়েছে।"
+  ],
+  "image_prompt": "police investigation scene on a highway with evidence bags, no faces, flags or text",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/district/iqhmoyyue7",
+  "source_title": "‘আমার ছেলেটাকে টুকরা টুকরা করে ফেলল, তাদের একটুও বুক কাঁপল না’",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/district/iqhmoyyue7",
+    "title": "‘আমার ছেলেটাকে টুকরা টুকরা করে ফেলল, তাদের একটুও বুক কাঁপল না’"
+   }
+  ],
+  "published": "2026-12-24T06:00:45+00:00",
+  "added": "2026-12-24T06:55:18.397786+00:00",
+  "hidden": false
+ },
+ {
   "id": "dce4e658e30b",
   "headline": "Catherine Pollard Becomes First Female Interim Leader of UN",
   "summary": "Catherine Pollard was sworn in as the United Nations' first female interim head after member states could not agree on a permanent chief, DW reports.",
@@ -18383,242 +18627,5 @@
   "added": "2026-11-27T12:52:18.995795+00:00",
   "hidden": false,
   "image": "data/img/83250d3e00bd.jpg"
- },
- {
-  "id": "6df48c6868b3",
-  "headline": "New Zealand election results in hung parliament",
-  "summary": "Final count shows neither the centre‑right nor the opposition left bloc achieved a majority, leaving the parliament hung.",
-  "body": [
-   "The final vote count of New Zealand’s recent election revealed that neither the centre‑right bloc nor the opposition left bloc secured a majority.",
-   "As a result, the parliament is hung, meaning no single bloc can form a government without negotiating a coalition or support agreement.",
-   "The situation will likely lead to talks between the two blocs to determine a governing arrangement, as the parliamentary composition does not provide an outright ruling majority."
-  ],
-  "headline_bn": "নিউজিল্যান্ডের নির্বাচন ফলাফল হ্যাং পার্লামেন্টে শেষ",
-  "summary_bn": "চূড়ান্ত গণনা দেখায় কেন্দ্র‑ডান ও বিরোধী বাম গোষ্ঠী কোনো সংখ্যাগরিষ্ঠতা পায়নি, ফলে পার্লামেন্ট হ্যাং অবস্থায়।",
-  "body_bn": [
-   "নিউজিল্যান্ডের সাম্প্রতিক নির্বাচনের চূড়ান্ত ভোট গণনা দেখিয়েছে যে কেন্দ্র‑ডান গোষ্ঠী ও বিরোধী বাম গোষ্ঠী উভয়ই সংখ্যাগরিষ্ঠতা অর্জন করতে পারেনি।",
-   "ফলস্বরূপ, পার্লামেন্ট হ্যাং অবস্থায় রয়েছে, যার মানে কোনো একক গোষ্ঠী সরকার গঠন করতে পারে না, যতক্ষণ না জোট বা সমর্থন চুক্তি করা হয়।",
-   "এটি দুই গোষ্ঠীর মধ্যে আলোচনার দিকে নিয়ে যাবে, কারণ পার্লামেন্টের গঠন স্পষ্ট শাসনক্ষমতা প্রদান করে না।"
-  ],
-  "image_prompt": "Illustration of a parliamentary chamber with empty seats and a split vote chart, no faces or logos",
-  "category": "Politics",
-  "source": "DW",
-  "source_url": "https://www.dw.com/en/new-zealand-election-ends-in-hung-parliament/a-80070240?maca=en-rss-en-all-1573-rdf",
-  "source_title": "New Zealand election ends in hung parliament",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/new-zealand-election-ends-in-hung-parliament/a-80070240?maca=en-rss-en-all-1573-rdf",
-    "title": "New Zealand election ends in hung parliament"
-   }
-  ],
-  "published": "2026-11-27T03:13:00+00:00",
-  "added": "2026-11-27T03:21:55.629860+00:00",
-  "hidden": false
- },
- {
-  "id": "d2ff54c08d29",
-  "headline": "Government to intervene if workers' rent rises, says Prothom Alo",
-  "summary": "The government pledged action against any rent hikes affecting labourers, according to Prothom Alo.",
-  "body": [
-   "According to Prothom Alo, the government announced it will take measures should landlords increase rent for workers. The statement highlights the authorities’ intent to safeguard low‑income earners from rising housing costs. Officials indicated that any unjustified rent hikes would trigger intervention to maintain affordable accommodation for the labour sector. The pledge aims to prevent financial strain on workers who already face limited earnings. The government did not specify the mechanisms of enforcement, but affirmed its readiness to act immediately and promptly."
-  ],
-  "headline_bn": "শ্রমিকদের বাড়িভাড়া বাড়লে সরকার হস্তক্ষেপ করবে",
-  "summary_bn": "প্রথম আলো অনুযায়ী সরকার শ্রমিকদের বাড়িভাড়া বাড়লে ব্যবস্থা নেবে।",
-  "body_bn": [
-   "প্রথম আলোর মতে, শ্রমিকদের বাড়িভাড়া বাড়লে সরকার ব্যবস্থা নেবে বলে জানিয়েছে। এই ঘোষণায় নিম্ন আয়ের কর্মীদের বাড়ি ভাড়া বৃদ্ধির ঝুঁকি থেকে রক্ষা করার ইচ্ছা প্রকাশ পেয়েছে। কর্মকর্তারা উল্লেখ করেছেন যে অযৌক্তিক বাড়িভাড়া বৃদ্ধি হলে হস্তক্ষেপের মাধ্যমে সাশ্রয়ী বাসস্থান নিশ্চিত করা হবে। সরকার কীভাবে হস্তক্ষেপ করবে তা স্পষ্ট করা হয়নি, তবে দ্রুত ও তৎক্ষণাৎ পদক্ষেপ নেওয়ার প্রতিশ্রুতি দিয়েছে।"
-  ],
-  "image_prompt": "city street with apartment blocks, rent protest signs, no faces, neutral tones",
-  "category": "Politics",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/video/bangladesh/2pavrqqrhi",
-  "source_title": "শ্রমিকদের বাড়িভাড়া বাড়ানো হলে ব্যবস্থা নেবে সরকার",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/video/bangladesh/2pavrqqrhi",
-    "title": "শ্রমিকদের বাড়িভাড়া বাড়ানো হলে ব্যবস্থা নেবে সরকার"
-   }
-  ],
-  "published": "2026-11-27T03:00:00+00:00",
-  "added": "2026-11-27T03:22:04.467522+00:00",
-  "hidden": false
- },
- {
-  "id": "ff8f635cab6e",
-  "headline": "Festival atmosphere frames new episode of popular magazine show ‘Ittadi’ in Joypurhat",
-  "summary": "The latest ‘Ittadi’ episode was recorded at Nandail Dighi College campus in Kalai Upazila, Joypurhat, amid a festive setting.",
-  "body": [
-   "According to Prothom Alo, the newest installment of the well‑known magazine programme ‘Ittadi’ was filmed on the grounds of Nandail Dighi College in Kalai Upazila, Joypurhat. The production captured a lively, festival‑like ambience surrounding the set, highlighting the local environment as part of the episode’s backdrop."
-  ],
-  "headline_bn": "উৎসবমুখর পরিবেশে রেকর্ড করা হল ‘ইত্যাদি’র নতুন পর্ব",
-  "summary_bn": "জয়পুরহাটের কালাই উপজেলার নান্দাইল দিঘি কলেজ প্রাঙ্গণে জনপ্রিয় ম্যাগাজিন অনুষ্ঠান ‘ইত্যাদি’র সর্বশেষ পর্ব ধারণ করা হয়েছে।",
-  "body_bn": [
-   "প্রথম আলো অনুসারে, জনপ্রিয় ম্যাগাজিন অনুষ্ঠান ‘ইত্যাদি’র সর্বশেষ পর্বটি জয়পুরহাটের কালাই উপজেলার নান্দাইল দিঘি কলেজ প্রাঙ্গণে রেকর্ড করা হয়েছে। পরিবেশটি উৎসবমুখর ছিল, যা শুটিং সেটের চারপাশে স্থানীয় পরিবেশকে তুলে ধরেছে।"
-  ],
-  "image_prompt": "illustration of a festive outdoor filming set at a college campus with cameras and crew, no faces, flags, logos or text",
-  "category": "Culture",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/entertainment/tv/mmc2y5fyr0",
-  "source_title": "ছাই দিয়ে আঁকা ছবি থেকে সোনালি মুরগি, আজকের ‘ইত্যাদি’তে যত চমক",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/entertainment/tv/mmc2y5fyr0",
-    "title": "ছাই দিয়ে আঁকা ছবি থেকে সোনালি মুরগি, আজকের ‘ইত্যাদি’তে যত চমক"
-   }
-  ],
-  "published": "2026-11-27T03:00:00+00:00",
-  "added": "2026-11-27T03:22:11.521658+00:00",
-  "hidden": false
- },
- {
-  "id": "357d55679f0a",
-  "headline": "Nationwide gathering of friends creates joyful atmosphere, organizers say",
-  "summary": "Organizers praised participants and volunteers for uniting friends from across the country in a celebratory event.",
-  "body": [
-   "According to Prothom Alo, an event brought together friends from various parts of the country, ensuring broad participation and a joyful environment.",
-   "The outlet noted that organizers who led from the front and volunteers who contributed time and labor, both large and small, helped make the gathering successful, and expressed sincere respect and affection for all involved."
-  ],
-  "headline_bn": "দেশব্যাপী বন্ধুত্বের সমাবেশে আনন্দের পরিবেশ, আয়োজকরা বলছেন",
-  "summary_bn": "আয়োজকরা অংশগ্রহণকারী ও স্বেচ্ছাসেবকদের প্রশংসা করেছেন, যারা দেশের বিভিন্ন প্রান্তের বন্ধুদের একত্রিত করে উদযাপনমূলক অনুষ্ঠান তৈরি করেছেন।",
-  "body_bn": [
-   "প্রথম আলো অনুযায়ী, দেশের বিভিন্ন প্রান্তের বন্ধুদের একত্রিত করে একটি অনুষ্ঠান অনুষ্ঠিত হয়েছে, যেখানে ব্যাপক অংশগ্রহণ এবং আনন্দময় পরিবেশ নিশ্চিত করা হয়েছে।",
-   "প্রতিবেদনটি উল্লেখ করেছে যে, সামনে থেকে দায়িত্ব পালনকারী আয়োজক এবং নেপথ্যে সময় ও শ্রম প্রদানকারী স্বেচ্ছাসেবক, বড় ও ছোট অবদান দিয়ে সমাবেশকে সফল করেছেন, এবং সকলের প্রতি আন্তরিক শ্রদ্ধা ও ভালোবাসা প্রকাশ করা হয়েছে।"
-  ],
-  "image_prompt": "Illustration of a festive gathering of diverse people from different regions of a country, smiling and celebrating together in an outdoor setting",
-  "category": "Culture",
-  "source": "Prothom Alo",
-  "source_url": "https://www.bondhushava.com/feature/8rqvd0k1rf",
-  "source_title": "মনে থাকবে, মনে রাখব বন্ধুত্বের এই গল্প",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.bondhushava.com/feature/8rqvd0k1rf",
-    "title": "মনে থাকবে, মনে রাখব বন্ধুত্বের এই গল্প"
-   }
-  ],
-  "published": "2026-11-27T03:00:00+00:00",
-  "added": "2026-11-27T03:22:19.374461+00:00",
-  "hidden": false
- },
- {
-  "id": "e9e01d3aacdc",
-  "headline": "Fatherhood Celebrated in South African Dressing Rooms, Reports Prothom Alo",
-  "summary": "Prothom Alo reports that South African dressing rooms are witnessing a wave of new fathers, growing children, and families expecting new arrivals.",
-  "body": [
-   "Prothom Alo's article titled \"Father's Reign in South Africa's Dressing Room\" highlights a social trend observed in dressing rooms across South Africa, where fatherhood is prominently featured.",
-   "The report notes that some men have recently become fathers, others see their children growing older, and many families are awaiting the arrival of new members."
-  ],
-  "headline_bn": "দক্ষিণ আফ্রিকায় ড্রেসিং রুমে বাবাদের উদযাপন, প্রথা আলো রিপোর্ট",
-  "summary_bn": "প্রথা আলোর মতে, দক্ষিণ আফ্রিকায় ড্রেসিং রুমে নতুন পিতারা, বড় হচ্ছেন সন্তান এবং পরিবারে নতুন অতিথির অপেক্ষা চলছে।",
-  "body_bn": [
-   "প্রথা আলোর \"দক্ষিণ আফ্রিকার ড্রেসিংরুমে ‘বাবাদের রাজত্ব’\" শিরোনামের প্রতিবেদনে দক্ষিণ আফ্রিকায় ড্রেসিং রুমে পিতৃত্বের উত্সবের কথা উল্লেখ করা হয়েছে।",
-   "রিপোর্টে বলা হয়েছে যে কেউ সদ্য বাবা হয়েছে, অন্যের সন্তান বড় হচ্ছে, এবং অনেক পরিবার নতুন অতিথির আগমনের অপেক্ষায় রয়েছে।"
-  ],
-  "image_prompt": "Illustration of a neutral dressing room interior with subtle silhouettes suggesting families and a father figure, no faces or logos.",
-  "category": "Culture",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/sports/cricket/wws9idzbn0",
-  "source_title": "দক্ষিণ আফ্রিকার ড্রেসিংরুমে ‘বাবাদের রাজত্ব’",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/sports/cricket/wws9idzbn0",
-    "title": "দক্ষিণ আফ্রিকার ড্রেসিংরুমে ‘বাবাদের রাজত্ব’"
-   }
-  ],
-  "published": "2026-11-27T03:00:00+00:00",
-  "added": "2026-11-27T03:22:26.740351+00:00",
-  "hidden": false
- },
- {
-  "id": "39a851830808",
-  "headline": "Spain and Morocco's U-17 Teams Clash as Co-Hosts Eye 2030 World Cup",
-  "summary": "Al Jazeera English reports that Spain and Morocco, co-hosts of the 2030 World Cup, met in the under‑17 tournament, highlighting their youth prospects.",
-  "body": [
-   "Spain and Morocco, confirmed as co‑hosts of the 2030 FIFA World Cup, met in a match at the under‑17 World Cup, Al Jazeera English reports. The game formed part of the under‑17 tournament schedule, with each nation fielding its youth squad.",
-   "Both federations view the under‑17 clash as an early indicator of the preparation needed for the larger event they will jointly host in 2030."
-  ],
-  "headline_bn": "স্পেন ও মরক্কোর ইউ-১৭ দল ২০৩০ বিশ্বকাপের সহ-আয়োজক হিসেবে মুখোমুখি",
-  "summary_bn": "আল জাজিরা ইংরেজি জানিয়েছে, ২০৩০ বিশ্বকাপের সহ-আয়োজক স্পেন ও মরক্কো তাদের ইউ-১৭ দলে মুখোমুখি হয়ে ভবিষ্যৎ তারকা দেখিয়েছে।",
-  "body_bn": [
-   "আল জাজিরা ইংরেজি জানিয়েছে যে, ২০৩০ ফিফা বিশ্বকাপের সহ-আয়োজক হিসেবে নিশ্চিত স্পেন ও মরক্কো ইউ-১৭ বিশ্বকাপের একটি ম্যাচে মুখোমুখি হয়েছে। এই খেলা ইউ-১৭ টুর্নামেন্টের অংশ হিসেবে অনুষ্ঠিত হয়, যেখানে উভয় দেশ তাদের যুব দল পাঠিয়েছে।",
-   "এই যুবম্যাচ দুই দেশের ভবিষ্যৎ প্রতিভা গড়ে তোলার ওপর জোর দেয়, যা ২০৩০ সালে তারা একসাথে আয়োজক হিসেবে পালন করবে।",
-   "দুই ফেডারেশনই এই ইউ-১৭ মুখোমুখি হওয়াকে বড় ইভেন্টের প্রস্তুতির প্রাথমিক সূচক হিসেবে দেখছে।"
-  ],
-  "image_prompt": "Illustration of a youth football match on a stadium field, showing two teams in action, no faces, flags, or logos",
-  "category": "Sports",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/spain-and-morocco-under-17-stars-target-world-cup-2030?traffic_source=rss",
-  "source_title": "Spain and Morocco under-17 stars target World Cup 2030",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/spain-and-morocco-under-17-stars-target-world-cup-2030?traffic_source=rss",
-    "title": "Spain and Morocco under-17 stars target World Cup 2030"
-   }
-  ],
-  "published": "2026-11-27T02:58:48+00:00",
-  "added": "2026-11-27T03:22:37.501354+00:00",
-  "hidden": false
- },
- {
-  "id": "1adbf1e27d17",
-  "headline": "Young Man Turns Train Waits into Reading Sessions at Gafargaon Station",
-  "summary": "At Gafargaon railway station in Mymensingh, 27‑year‑old Shah Wakilur Rahman spends waiting time reading books, a unique initiative.",
-  "body": [
-   "Gafargaon railway station in the Mymensingh region has become a quiet reading spot as a young resident uses the waiting period for trains to read books.",
-   "According to Prothom Alo, 27‑year‑old Shah Wakilur Rahman, also known as Rahat, has introduced this unconventional practice, turning ordinary platform time into a literary activity."
-  ],
-  "headline_bn": "গফরগাঁও রেলস্টেশনে তরুণের বইপাঠের উদ্যোগ",
-  "summary_bn": "২৭‑বছরের শাহ ওয়াকিলুর রহমান ট্রেনের অপেক্ষায় বই পড়ে, গফরগাঁও রেলস্টেশনে অনন্য উদ্যোগ",
-  "body_bn": [
-   "ময়মনসিংহের গফরগাঁও রেলস্টেশনে ট্রেনের অপেক্ষার সময়কে বই পড়ার সুযোগে রূপান্তরিত করা হয়েছে।",
-   "প্রথম আলো অনুসারে, ২৭ বছর বয়সী শাহ ওয়াকিলুর রহমান (রাহাত) এই অস্বাভাবিক উদ্যোগ গ্রহণ করে প্ল্যাটফর্মের সময়কে সাহিত্যিক কার্যকলাপে পরিণত করেছেন।"
-  ],
-  "image_prompt": "A young man reading a book on a railway platform while a train approaches, generic illustration, no faces or logos",
-  "category": "Culture",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/district/7cj4glhaqt",
-  "source_title": "ট্রেনের অপেক্ষায় সময় কাটে বইয়ের পাতায়",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/district/7cj4glhaqt",
-    "title": "ট্রেনের অপেক্ষায় সময় কাটে বইয়ের পাতায়"
-   }
-  ],
-  "published": "2026-11-27T02:30:00+00:00",
-  "added": "2026-11-27T03:23:23.586674+00:00",
-  "hidden": false
- },
- {
-  "id": "a3ec1458e14d",
-  "headline": "Closed Mishkar Noor Hotel Reopens with Free Dal‑Rice Offer on 100‑Taka Beef",
-  "summary": "The Tangail eatery, now bustling, offers dal‑rice complimentary with a 100‑taka beef meal, reports Prothom Alo.",
-  "body": [
-   "According to Prothom Alo, the Mishkar Noor Hotel and Restaurant owned by Alaudin has reopened in Hijuli village, Elenga municipality area of Kalihati upazila, Tangail. The previously closed establishment is now busy, drawing customers with a promotion that includes free dal and rice when diners order a beef dish priced at 100 taka. The offer has turned the venue into a lively spot for locals seeking an inexpensive meal."
-  ],
-  "headline_bn": "বন্ধ মিশকার নূর হোটেল পুনরায় খুলে ১০০ টাকার গরুর মাংসে ডাল‑ভাত ফ্রি",
-  "summary_bn": "প্রথম আলো অনুযায়ী, তাঙ্গাইলের রেস্তোরাঁ এখন জমজমাট, ১০০ টাকায় গরুর মাংসের সঙ্গে ডাল‑ভাত বিনামূল্যে দেয়।",
-  "body_bn": [
-   "প্রথম আলোর প্রতিবেদনে বলা হয়েছে, আলাউদ্দিনের মালিকানাধীন মিশকার নূর হোটেল এন্ড রেস্টুরেন্ট টাঙ্গাইলের কালিহাতী উপজেলার হিজুলী গ্রাম, এলেঙ্গা পৌর এলাকার মধ্যে পুনরায় খুলেছে। বন্ধ রেস্তোরাঁটি এখন জমজমাট, যেখানে ১০০ টাকার গরুর মাংসের সঙ্গে ডাল‑ভাত ফ্রি অফার করা হচ্ছে। এই প্রচার স্থানীয় গ্রাহকদের সাশ্রয়ী খাবারের জন্য আকৃষ্ট করছে।"
-  ],
-  "image_prompt": "illustration of a bustling local restaurant interior with steaming dishes of beef, dal and rice on tables, no people faces, no logos",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/district/vk57momr53",
-  "source_title": "১০০ টাকার গরুর মাংসের সঙ্গে ডাল-ভাত ফ্রি, বন্ধ রেস্তোরাঁ এখন জমজমাট",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/district/vk57momr53",
-    "title": "১০০ টাকার গরুর মাংসের সঙ্গে ডাল-ভাত ফ্রি, বন্ধ রেস্তোরাঁ এখন জমজমাট"
-   }
-  ],
-  "published": "2026-11-27T02:15:00+00:00",
-  "added": "2026-11-27T03:23:30.871451+00:00",
-  "hidden": false
  }
 ]
