@@ -1,5 +1,258 @@
 [
  {
+  "id": "d577fd875f09",
+  "headline": "Pakistan shuts Al Jazeera bureau in Islamabad",
+  "summary": "CCTV footage shows security officials involved in the closure of the news outlet’s Islamabad office.",
+  "body": [
+   "According to Al Jazeera English, security officials were seen on CCTV taking part in the shutdown of the network’s bureau in Islamabad. The footage captures the officials entering the premises as the bureau was closed down.",
+   "The closure marks a development in the media environment in Pakistan, though the report does not provide further details on the reasons behind the action."
+  ],
+  "headline_bn": "পাকিস্তান ইস্লামাবাদে আল জাজিরা ব্যুরো বন্ধ",
+  "summary_bn": "সিসিটিভি ফুটেজে নিরাপত্তা কর্মকর্তাদের ব্যুরো বন্ধের দৃশ্য দেখা যায়।",
+  "body_bn": [
+   "আল জাজিরা ইংলিশের মতে, সিসিটিভি ফুটেজে নিরাপত্তা কর্মকর্তাদের ইস্লামাবাদে নেটওয়ার্কের ব্যুরো বন্ধ করতে দেখা যায়। ফুটেজে কর্মকর্তারা ব্যুরোর প্রবেশদ্বার বন্ধ করার সময় দেখা যায়।",
+   "এই বন্ধটি পাকিস্তানের মিডিয়া পরিবেশের একটি পরিবর্তন নির্দেশ করে, যদিও প্রতিবেদনে বন্ধের কারণ সম্পর্কে অতিরিক্ত তথ্য দেয়া হয়নি।"
+  ],
+  "image_prompt": "CCTV view of an empty news bureau being secured by uniformed officials, with doors locked and equipment covered",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+  "source_title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+    "title": "Pakistan shuts Al Jazeera bureau in Islamabad"
+   }
+  ],
+  "published": "2026-12-25T19:45:43+00:00",
+  "added": "2026-12-25T19:58:29.845583+00:00",
+  "hidden": false
+ },
+ {
+  "id": "18632b48b1d7",
+  "headline": "Pakistan shuts Al Jazeera office after controversial Balochistan report",
+  "summary": "Al Jazeera’s office was closed in Pakistan following an Islamabad objection to its report labeling banned group members as fighters and separatists in a Balochistan mine.",
+  "body": [
+   "Prothom Alo reported that Pakistan has closed the office of Al Jazeera. The action follows a protest from Islamabad over a report on an incident in the Rekodik mine in Balochistan, where the outlet described members of a banned group as \"fighters\" and \"separatists\".",
+   "The description prompted objections from the capital, leading authorities to block the Al Jazeera office. Earlier, the country also blocked the English-language website of Al Jazeera, according to the same source."
+  ],
+  "headline_bn": "পাকিস্তান আল-জাজিরার কার্যালয় বন্ধ করেছে",
+  "summary_bn": "আল-জাজিরার বেলুচিস্তান রেকো দিক খনির প্রতিবেদনে নিষিদ্ধ গোষ্ঠীর সদস্যদের 'যোদ্ধা' ও 'বিচ্ছিন্নতাবাদী' বলা নিয়ে ইসলামাবাদের আপত্তি পর অফিস বন্ধ",
+  "body_bn": [
+   "প্রথম আলো জানিয়েছে পাকিস্তান আল-জাজিরার কার্যালয় বন্ধ করেছে। এটি বেলুচিস্তানের রেকো দিক খনিতে ঘটনার প্রতিবেদনে নিষিদ্ধ গোষ্ঠীর সদস্যদের \"যোদ্ধা\" ও \"বিচ্ছিন্নতাবাদী\" বলে উল্লেখের পর ইসলামাবাদের আপত্তির ফল।",
+   "বিবরণে উত্থাপিত আপত্তি সরকারের পদক্ষেপে আল-জাজিরার অফিস বন্ধের দিকে নিয়ে যায়। একই সূত্রে উল্লেখ করা হয়েছে, দেশের ইংরেজি ওয়েবসাইটও পূর্বে বন্ধ করা হয়েছিল।"
+  ],
+  "image_prompt": "A news office building with a closed sign and a newspaper headline about Al Jazeera, no people, flags, logos, or text",
+  "category": "Politics",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/world/pakistan/zpeujgv6w9",
+  "source_title": "আল-জাজিরার কার্যালয় বন্ধ করল পাকিস্তান",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/world/pakistan/zpeujgv6w9",
+    "title": "আল-জাজিরার কার্যালয় বন্ধ করল পাকিস্তান"
+   }
+  ],
+  "published": "2026-12-25T19:19:17+00:00",
+  "added": "2026-12-25T19:58:37.112873+00:00",
+  "hidden": false
+ },
+ {
+  "id": "0b071b09790c",
+  "headline": "Israeli Strikes Cause Widespread Destruction Across Gaza",
+  "summary": "Al Jazeera English reports extensive damage in Gaza following Israeli airstrikes.",
+  "body": [
+   "According to Al Jazeera English, Israeli airstrikes have resulted in widespread destruction throughout the Gaza Strip. The attacks have damaged residential areas, infrastructure and public facilities, leaving many structures reduced to rubble. Observers note that the scale of the damage underscores the intensity of the ongoing conflict and raises concerns about the humanitarian situation for civilians in the region. The report highlights the extent of the devastation but provides no specific casualty figures or timeline. International agencies are monitoring the aftermath, urging protection for civilians."
+  ],
+  "headline_bn": "ইসরায়েলি বোমা হামলা গাজায় ব্যাপক ধ্বংসের কারণ",
+  "summary_bn": "আল জাজিরা ইংরেজি জানিয়েছে গাজায় ইসরায়েলি বোমা হামলার ফলে বিশাল ক্ষতি হয়েছে।",
+  "body_bn": [
+   "আল জাজিরা ইংরেজি অনুযায়ী, ইসরায়েলি বোমা হামলা গাজা উপত্যকায় ব্যাপক ধ্বংসের কারণ হয়েছে। এই আক্রমণে আবাসিক এলাকা, অবকাঠামো এবং জনসেবা সুবিধা ক্ষতিগ্রস্ত হয়েছে, অনেক ভবন ধ্বংসাবশেষে পরিণত হয়েছে। পর্যবেক্ষকরা উল্লেখ করেছেন যে ক্ষতির পরিমাণ চলমান সংঘর্ষের তীব্রতা প্রকাশ করে এবং অঞ্চলের বেসামরিক জনগণের মানবিক অবস্থার বিষয়ে উদ্বেগ বাড়িয়ে তুলেছে। প্রতিবেদনে নির্দিষ্ট প্রাণহানি বা সময়সীমা উল্লেখ করা হয়নি। আন্তর্জাতিক সংস্থাগুলি পরিণতি পর্যবেক্ষণ করছে এবং বেসামরিকদের সুরক্ষার আহ্বান জানাচ্ছে।"
+  ],
+  "image_prompt": "Illustration of damaged buildings and rubble in a Gaza urban area after airstrikes",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+  "source_title": "Israeli strikes leave widespread destruction across Gaza",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+    "title": "Israeli strikes leave widespread destruction across Gaza"
+   }
+  ],
+  "published": "2026-12-25T19:15:44+00:00",
+  "added": "2026-12-25T19:58:44.311473+00:00",
+  "hidden": false
+ },
+ {
+  "id": "e810cbed68d6",
+  "headline": "Robbery at Tanatibazar shop nets 500 gold units, police say",
+  "summary": "Police report a midday robbery at a Meghna Corporation shop in Tanatibazar, with thieves stealing approximately 500 units of gold.",
+  "body": [
+   "According to Prothom Alo, a robbery occurred on Friday at around 1:30 p.m. in a building on Tanatibazar that houses the Meghna Corporation factory. The incident took place on the second floor of the premises identified as Kotwali Police Station's 9/2 Tanatibazar address.",
+   "The thieves are reported to have taken roughly 500 bhori of gold from the shop. Police are investigating the case, but no further details have been released."
+  ],
+  "headline_bn": "তান্তিবাজারের দোকানে ডাকাতি, চুরি হয়েছে ৫০০ ভরি সোনা",
+  "summary_bn": "প্রতিবেদন অনুযায়ী, তান্তিবাজারের মেঘনা কর্পোরেশন শপে দুপুরে ডাকাতি, ৫০০ ভরি সোনা লুট হয়েছে।",
+  "body_bn": [
+   "প্রথম আলো অনুযায়ী, শুক্রবার দুপুরে প্রায় ১ঃ৩০ টায় তান্তিবাজারের একটি ভবনে মেঘনা কর্পোরেশন কারখানা অবস্থিত শপে ডাকাতি ঘটেছে। ঘটনা ঘটেছে কোতোয়ালি থানার ৯/২ তান্তিবাজারের ওই ভবনের দ্বিতীয় তলায়।",
+   "ডাকাতরা প্রায় ৫০০ ভরি সোনা চুরি করার অভিযোগে পুলিশ তদন্ত চালিয়ে যাচ্ছে, তবে আরও কোনো তথ্য প্রকাশিত হয়নি।"
+  ],
+  "image_prompt": "daylight shop robbery scene, masked figures fleeing, bags of gold, empty storefront, city street, no faces or logos",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/crime/pd5p6ce3va",
+  "source_title": "তাঁতীবাজারে দিনদুপুরে দোকানে ডাকাতি, ‘৫০০ ভরি সোনা’ লুট",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/crime/pd5p6ce3va",
+    "title": "তাঁতীবাজারে দিনদুপুরে দোকানে ডাকাতি, ‘৫০০ ভরি সোনা’ লুট"
+   }
+  ],
+  "published": "2026-12-25T19:14:27+00:00",
+  "added": "2026-12-25T19:58:50.895585+00:00",
+  "hidden": false
+ },
+ {
+  "id": "5ad87a22533a",
+  "headline": "Dhaka police arrest 533 people in 24‑hour sweep, including 60 Awami League members",
+  "summary": "According to a DMP bulletin, the arrests were made between Thursday 8 a.m. and Friday 8 a.m., and an IED‑cocktail was seized in Keraniganj.",
+  "body": [
+   "Dhaka police reported a 24‑hour operation that resulted in the arrest of 533 individuals, among them 60 persons linked to the Awami League. The figures cover the period from Thursday 8 a.m. to Friday 8 a.m., as detailed in a separate press release sent by the Dhaka Metropolitan Police on Friday.",
+   "In addition to the arrests, authorities recovered an improvised explosive device cocktail in the Keraniganj area, according to the same DMP bulletin."
+  ],
+  "headline_bn": "ঢাকায় ২৪ ঘণ্টার মধ্যে ৫৩৩ জন গ্রেপ্তার, আ.লীগের ৬০ সদস্যসহ",
+  "summary_bn": "ডিএমপি বিজ্ঞপ্তি অনুযায়ী বৃহস্পতিবার সকাল ৮টা থেকে শুক্রবার সকাল ৮টা পর্যন্ত গ্রেপ্তার, কেরানীগঞ্জে আইইডি‑ককটেল উদ্ধার।",
+  "body_bn": [
+   "ঢাকা পুলিশ একটি ২৪‑ঘণ্টার অভিযান চালিয়ে ৫৩৩ জন ব্যক্তিকে গ্রেপ্তার করেছে, যার মধ্যে আ.লীগের সঙ্গে যুক্ত ৬০ জন অন্তর্ভুক্ত। এই সংখ্যা বৃহস্পতিবার সকাল ৮টা থেকে শুক্রবার সকাল ৮টা পর্যন্ত গৃহীত, যা ডিএমপি শুক্রবার পাঠানো পৃথক সংবাদ বিজ্ঞপ্তিতে জানানো হয়েছে।",
+   "এছাড়া, একই বিজ্ঞপ্তি অনুযায়ী কেরানীগঞ্জে একটি আইইডি‑ককটেল উদ্ধার করা হয়েছে।"
+  ],
+  "image_prompt": "illustration of police officers conducting a citywide arrest operation, with vehicles and evidence bags, no faces or logos",
+  "category": "Politics",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/crime/mkrgb5vo8d",
+  "source_title": "রাজধানীতে ২৪ ঘণ্টায় কার্যক্রম নিষিদ্ধ আ.লীগ সংশ্লিষ্ট ৬০ জনসহ গ্রেপ্তার ৫৩৩, কেরানীগঞ্জে উদ্ধার আইইডি-ককটেল",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/crime/mkrgb5vo8d",
+    "title": "রাজধানীতে ২৪ ঘণ্টায় কার্যক্রম নিষিদ্ধ আ.লীগ সংশ্লিষ্ট ৬০ জনসহ গ্রেপ্তার ৫৩৩, কেরানীগঞ্জে উদ্ধার আইইডি-ককটেল"
+   }
+  ],
+  "published": "2026-12-25T19:12:46+00:00",
+  "added": "2026-12-25T19:58:57.476838+00:00",
+  "hidden": false
+ },
+ {
+  "id": "38e0dc42be5c",
+  "headline": "Trump says 'Merry Christmas' while defending crime, immigration record and downplaying GOP midterm losses",
+  "summary": "President Trump wished a Merry Christmas as he highlighted his administration’s crime and deportation achievements and minimized the impact of recent Republican midterm setbacks, Al Jazeera reports.",
+  "body": [
+   "President Trump delivered a holiday greeting, saying “Merry Christmas,” while launching a critique of criminals and immigration policies. He emphasized his administration’s record on crime reduction and deportations.",
+   "He also addressed the political context, noting the Republican Party’s losses in recent midterm elections and suggesting they should not distract from his policy successes, according to Al Jazeera English."
+  ],
+  "headline_bn": "ট্রাম্পের 'মেরি ক্রিসমাস' শুভেচ্ছা, অপরাধ ও অভিবাসন রেকর্ড রক্ষা, গপের মধ্যমেয়াদী ক্ষতি হ্রাস",
+  "summary_bn": "প্রেসিডেন্ট ট্রাম্প ক্রিসমাসের শুভেচ্ছা জানিয়ে অপরাধ ও ডিপোর্টেশন সাফল্য তুলে ধরেছেন এবং রিপাবলিকানদের সাম্প্রতিক মধ্যমেয়াদী ক্ষতি হ্রাস করেছেন, আল জাজিরা রিপোর্ট করেছে।",
+  "body_bn": [
+   "প্রেসিডেন্ট ট্রাম্প ক্রিসমাসের শুভেচ্ছা জানিয়ে ‘মেরি ক্রিসমাস’ বলার সঙ্গে সঙ্গে অপরাধী ও অভিবাসন নীতির সমালোচনা করেন। তিনি তার সরকারের অপরাধ হ্রাস ও ডিপোর্টেশন রেকর্ডকে গুরুত্ব দেন।",
+   "তিনি রাজনৈতিক প্রেক্ষাপটেও মন্তব্য করে গপের সাম্প্রতিক মধ্যমেয়াদী নির্বাচনের ক্ষতি উল্লেখ করেন এবং তা তার নীতি সাফল্য থেকে মনোযোগ সরিয়ে না দেওয়ার আহ্বান জানান, আল জাজিরা ইংরেজি অনুযায়ী।"
+  ],
+  "image_prompt": "Illustration of a Christmas-themed political rally with a microphone and holiday decorations, no faces, flags, logos or text",
+  "category": "Politics",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+  "source_title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+    "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration"
+   }
+  ],
+  "published": "2026-12-25T19:12:43+00:00",
+  "added": "2026-12-25T19:59:04.423265+00:00",
+  "hidden": false
+ },
+ {
+  "id": "672969468ac7",
+  "headline": "A. League Leaders Remain Abroad After Purchasing Plane Tickets, Reports Prothom Alo",
+  "summary": "Prothom Alo reports that A. League leaders have not returned despite having bought airline tickets.",
+  "body": [
+   "Prothom Alo reports that senior members of the Awami League have not returned to the country even after securing airline tickets for a scheduled flight.",
+   "The ticket purchases were confirmed, yet the leaders remain absent, and no official statement has been released regarding the delay or cancellation of their travel plans.",
+   "Observers note that the continued non‑appearance may affect the party’s activities, but the outlet did not provide further information.",
+   "The situation remains unresolved as the airline ticket remains unused, highlighting a gap between travel arrangements and actual movement of the political figures."
+  ],
+  "headline_bn": "আ.লীগ নেতারা টিকিট কাটলেও দেশে ফিরে আসেননি, প্রথম আলো রিপোর্ট",
+  "summary_bn": "প্রথম আলো জানিয়েছে, আ.লীগের নেতারা বিমান টিকিট কাটলেও এখনও ফিরে আসেননি।",
+  "body_bn": [
+   "প্রথম আলো অনুসারে, আ.লীগের উচ্চপদস্থ সদস্যরা নির্ধারিত ফ্লাইটের জন্য বিমান টিকিট কাটলেও দেশে ফিরে আসেননি।",
+   "টিকিট ক্রয়ের নিশ্চিতকরণ সত্ত্বেও, নেতারা অনুপস্থিত রয়েছেন এবং তাদের ভ্রমণ পরিকল্পনার বিলম্ব বা বাতিল সম্পর্কে কোনো সরকারি বিবৃতি প্রকাশিত হয়নি।",
+   "পর্যবেক্ষকরা উল্লেখ করছেন, এই অব্যাহত অনুপস্থিতি দলীয় কার্যক্রমে প্রভাব ফেলতে পারে, তবে প্রতিবেদনে অতিরিক্ত তথ্য দেয়া হয়নি।",
+   "বিমান টিকিট এখনো ব্যবহার হয়নি, যা রাজনৈতিক ব্যক্তিদের ভ্রমণ পরিকল্পনা ও বাস্তব গমনমার্গের মধ্যে পার্থক্য নির্দেশ করে।"
+  ],
+  "image_prompt": "an empty airplane seat with a printed ticket on a tray table, symbolizing political leaders not returning",
+  "category": "Politics",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/bimaaner-ttikitt-ketteo-phirlen-naa-aa-liig-netaaraa",
+  "source_title": "বিমানের টিকিট কেটেও ফিরলেন না আ.লীগ নেতারা",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/bimaaner-ttikitt-ketteo-phirlen-naa-aa-liig-netaaraa",
+    "title": "বিমানের টিকিট কেটেও ফিরলেন না আ.লীগ নেতারা"
+   }
+  ],
+  "published": "2026-12-25T19:10:24+00:00",
+  "added": "2026-12-25T19:59:12.019534+00:00",
+  "hidden": false
+ },
+ {
+  "id": "ed31524a70ae",
+  "headline": "Finland summons Russian ambassador after shooting down suspected Kh-101 cruise missile",
+  "summary": "Finland says a Finnish fighter downed a likely Russian Kh-101 missile in a serious airspace breach, prompting a diplomatic protest.",
+  "body": [
+   "Finland's foreign ministry summoned Russia's ambassador on Friday after a Finnish fighter jet shot down an object identified as a Russian Kh-101 cruise missile, which it described as a \"serious and exceptional\" breach of its airspace.",
+   "President Petteri Stubb said the missile was likely carrying explosives, and Al Jazeera English reported that there is no evidence Finland was deliberately targeted. France 24 noted that the Kh-101 has been widely used in Russian attacks on Ukrainian cities and energy infrastructure."
+  ],
+  "headline_bn": "ফিনল্যান্ড রাশিয়ার দূতাবাসকে ডেকেছে, সন্দেহজনক খ-১০১ ক্রুজ মিসাইল নিক্ষেপের পর",
+  "summary_bn": "ফিনল্যান্ডের ফাইটার জেট রাশিয়ার সম্ভাব্য খ-১০১ মিসাইল নিক্ষেপ করে, গুরুতর আকাশভঙ্গের জন্য রাশিয়ার দূতাবাসকে ডেকেছে।",
+  "body_bn": [
+   "ফিনল্যান্ডের পররাষ্ট্র মন্ত্রণালয় শুক্রবার রাশিয়ার দূতাবাসকে ডেকেছে, কারণ একটি ফিনিশ ফাইটার জেট রাশিয়ার খ-১০১ ক্রুজ মিসাইল হিসেবে চিহ্নিত একটি বস্তু নিক্ষেপ করে, যা আকাশভঙ্গকে \"গুরুতর ও ব্যতিক্রমী\" বলে বিবেচনা করা হয়েছে।",
+   "প্রেসিডেন্ট পেট্টেরি স্টুব বলেছেন মিসাইলটি সম্ভবত বিস্ফোরক বহন করছিল, এবং আল জাজিরা ইংরেজি জানিয়েছে ফিনল্যান্ডকে ইচ্ছাকৃতভাবে লক্ষ্য করা হয়েছে এমন কোনো প্রমাণ নেই। ফ্রান্স ২৪ উল্লেখ করেছে খ-১০১ রাশিয়ার ইউক্রেনের শহর ও জ্বালানি অবকাঠামোতে আক্রমণে ব্যাপকভাবে ব্যবহৃত হয়েছে।"
+  ],
+  "image_prompt": "illustration of a fighter jet intercepting a cruise missile over a northern European sky",
+  "category": "World",
+  "source": "Al Jazeera English, France 24, DW",
+  "source_url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+  "source_title": "Finland says it likely shot down an armed Russian cruise missile",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+    "title": "Finland says it likely shot down an armed Russian cruise missile"
+   },
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
+    "title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace"
+   },
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf",
+    "title": "Finland downed suspected Russian cruise missile, Stubb says"
+   }
+  ],
+  "published": "2026-12-25T15:10:00+00:00",
+  "added": "2026-12-25T19:58:23.114357+00:00",
+  "hidden": false,
+  "image": "data/img/ed31524a70ae.jpg"
+ },
+ {
   "id": "9964664a5516",
   "headline": "BNP worker killed by explosive thrown at Awami League rally in Naria, Shariatpur",
   "summary": "A grenade thrown during a prohibited Awami League rally in Naria, Shariatpur killed a Bangladesh Nationalist Party activist, reports Prothom Alo.",
@@ -18368,257 +18621,6 @@
   ],
   "published": "2026-11-29T08:50:13+00:00",
   "added": "2026-11-29T09:38:28.730162+00:00",
-  "hidden": false
- },
- {
-  "id": "86e1fc67f836",
-  "headline": "Electric scooter rider disrupts third‑tier football match in Stalowa Wola",
-  "summary": "A pitch invader on an electric scooter halted play during a lower‑division game in Stalowa Wola, Poland, reports Al Jazeera English.",
-  "body": [
-   "During a third‑tier football match, part of Poland's third‑division league, at the local stadium in the eastern town of Stalowa Wola, play was halted when a pitch invader entered the field riding an electric scooter. The unexpected arrival caused a brief interruption to the game, prompting officials to stop the action.",
-   "Al Jazeera English reported that after the rider was removed and the pitch cleared, the match resumed without further incident."
-  ],
-  "headline_bn": "ইলেকট্রিক স্কুটার চালানো ব্যক্তি স্টালোয়া ভোলা ফুটবল ম্যাচে বাধা সৃষ্টি",
-  "summary_bn": "আল জাজিরা ইংলিশের মতে, ইলেকট্রিক স্কুটার চালিয়ে একটি পিচ ইনভেডার পোল্যান্ডের স্টালোয়া ভোলা তৃতীয় স্তরের ফুটবল ম্যাচে খেলায় বাধা দেয়।",
-  "body_bn": [
-   "পোল্যান্ডের পূর্বাঞ্চলের স্টালোয়া ভোলা শহরের স্থানীয় স্টেডিয়ামে তৃতীয় স্তরের ফুটবল ম্যাচ, যা দেশের তৃতীয় বিভাগীয় লিগের অংশ, চলাকালীন একটি পিচ ইনভেডার ইলেকট্রিক স্কুটার চালিয়ে মাঠে প্রবেশ করে খেলা থামিয়ে দেয়। অপ্রত্যাশিত এই প্রবেশের ফলে খেলায় সংক্ষিপ্ত বিরতি ঘটে এবং কর্মকর্তারা কার্যক্রম বন্ধ করেন।",
-   "নিরাপত্তা কর্মীরা স্কুটার চালানো ব্যক্তিকে মাঠ থেকে বের করে নিয়ে যায়, এবং মাঠ পরিষ্কার হওয়ার পর ম্যাচটি পুনরায় শুরু হয়, আল জাজিরা ইংলিশ রিপোর্ট করেছে।"
-  ],
-  "image_prompt": "illustration of a football stadium with a small electric scooter on the pitch, officials and security around, no faces",
-  "category": "Sports",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss",
-  "source_title": "Electric scooter interrupts Polish football match",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss",
-    "title": "Electric scooter interrupts Polish football match"
-   }
-  ],
-  "published": "2026-11-29T01:32:06+00:00",
-  "added": "2026-11-29T01:45:24.981956+00:00",
-  "hidden": false
- },
- {
-  "id": "806a207b11ef",
-  "headline": "UN expert Francesca Albanese denied entry to Costa Rica, proceeds to Mexico",
-  "summary": "According to DW, the UN specialist was turned away by Costa Rican immigration over a terrorism alert and then traveled to Mexico.",
-  "body": [
-   "UN expert Francesca Albanese, who focuses on the Palestinian territories, attempted to enter Costa Rica but was denied entry after immigration authorities said she was the subject of an alert linking her to terrorist acts, DW reported.",
-   "Following the denial, Albanese entered Mexico, where she is expected to continue her work. The incident underscores how security alerts can affect diplomatic travel, according to DW."
-  ],
-  "headline_bn": "ইউএন বিশেষজ্ঞ ফ্রান্সেস্কা আলব্যানেজকে কোস্টা রিকায় প্রবেশ নিষেধ, মেক্সিকোতে পৌঁছালেন",
-  "summary_bn": "DW অনুযায়ী, সন্ত্রাসী সতর্কতার কারণে কোস্টা রিকার ইমিগ্রেশন তাকে প্রবেশের অনুমতি দেয়নি, এরপর তিনি মেক্সিকো গেছেন।",
-  "body_bn": [
-   "ফ্রান্সেস্কা আলব্যানেজ, যিনি ফিলিস্তিনীয় ভূখণ্ডের জন্য যুক্তরাষ্ট্রের সংযুক্ত জাতিসংঘের বিশেষজ্ঞ, কোস্টা রিকায় প্রবেশের চেষ্টা করেন, তবে ইমিগ্রেশন কর্তৃপক্ষ তাকে সন্ত্রাসী সংযোগের সতর্কতা থাকার কারণে প্রবেশ নিষেধ করে।",
-   "এরপর তিনি মেক্সিকোতে পৌঁছান, যেখানে তিনি তার কাজ চালিয়ে যাবেন। DW জানায়, এই ঘটনা নিরাপত্তা সতর্কতা কীভাবে কূটনৈতিক ভ্রমণকে প্রভাবিত করে তা তুলে ধরে।"
-  ],
-  "image_prompt": "illustration of a passport with a red alert stamp beside a map of Central America, no faces or logos",
-  "category": "World",
-  "source": "DW",
-  "source_url": "https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482?maca=en-rss-en-all-1573-rdf",
-  "source_title": "UN expert Albanese arrives in Mexico after Costa Rica denied entry",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482?maca=en-rss-en-all-1573-rdf",
-    "title": "UN expert Albanese arrives in Mexico after Costa Rica denied entry"
-   }
-  ],
-  "published": "2026-11-29T01:15:00+00:00",
-  "added": "2026-11-29T01:45:32.586090+00:00",
-  "hidden": false
- },
- {
-  "id": "c06fc52607a2",
-  "headline": "Men Gather in Vienna to Protest Violence Against Women",
-  "summary": "Around 2,500 men marched in Vienna, marking Austria's second male-led rally against gender‑based violence this year, Al Jazeera reports.",
-  "body": [
-   "Men in Vienna assembled for a public demonstration against violence toward women, according to Al Jazeera English. Organisers reported that about 2,500 participants joined the rally, making it the country's second male‑led protest on gender‑based violence this year.",
-   "The gathering aimed to raise awareness and call for stronger measures to protect women, reflecting a growing movement of men publicly opposing such abuse. The event underscores a broader societal push in Austria to address gender violence and encourage male involvement in prevention efforts."
-  ],
-  "headline_bn": "ভিয়েনায় পুরুষরা নারী সহিংসতার বিরোধে র্যালি",
-  "summary_bn": "আল জাজিরার মতে, প্রায় ২,৫০০ জন পুরুষ ভিয়েনায় সমাবেশ করে, যা এই বছর অস্ট্রিয়ার দ্বিতীয় পুরুষ-নেতৃত্বাধীন লিঙ্গভিত্তিক সহিংসতা বিরোধী প্রতিবাদ।",
-  "body_bn": [
-   "ভিয়েনায় পুরুষদের একটি সমাবেশ নারী সহিংসতার বিরুদ্ধে প্রতিবাদ করতে অনুষ্ঠিত হয়েছে, আল জাজিরা ইংলিশের তথ্য অনুযায়ী। আয়োজকরা জানান, প্রায় ২,৫০০ অংশগ্রহণকারী র্যালিতে যোগ দিয়েছেন, যা এই বছর অস্ট্রিয়ার দ্বিতীয় পুরুষ-নেতৃত্বাধীন লিঙ্গভিত্তিক সহিংসতা বিরোধী প্রতিবাদ।",
-   "এই সমাবেশের লক্ষ্য হল সচেতনতা বৃদ্ধি করা এবং নারীর সুরক্ষার জন্য কঠোর পদক্ষেপের আহ্বান জানানো, যা পুরুষদের সক্রিয়ভাবে সহিংসতা বিরোধে অংশগ্রহণের প্রবণতা তুলে ধরে। এই ঘটনা অস্ট্রিয়ায় লিঙ্গ সহিংসতা মোকাবেলায় সমাজের বিস্তৃত প্রচেষ্টাকে নির্দেশ করে।"
-  ],
-  "image_prompt": "Illustration of a crowd of men holding signs against violence toward women in a city square",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss",
-  "source_title": "Men in Vienna rally against violence towards women",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss",
-    "title": "Men in Vienna rally against violence towards women"
-   }
-  ],
-  "published": "2026-11-29T01:08:17+00:00",
-  "added": "2026-11-29T01:45:41.607087+00:00",
-  "hidden": false
- },
- {
-  "id": "13566c90e0e5",
-  "headline": "Visa rejections raise concerns among international students in Ireland",
-  "summary": "International students worry that Ireland's visa process is becoming stricter after recent rejections, reports Prothom Alo.",
-  "body": [
-   "Ireland is seeing growing anxiety among international students after a number of visa applications were rejected, according to Prothom Alo. The refusals have sparked fears that the country's visa procedures are tightening, potentially affecting future enrolments. Students cite the recent denials as a sign that the approval process may be becoming more rigorous, prompting calls for clearer guidance and support from authorities."
-  ],
-  "headline_bn": "আয়ারল্যান্ডে ভিসা প্রত্যাখ্যানের ফলে আন্তর্জাতিক শিক্ষার্থীদের উদ্বেগ বাড়ছে",
-  "summary_bn": "প্রথম আলো রিপোর্টে, ভিসা প্রক্রিয়া কঠোর হওয়ার আশঙ্কা নিয়ে শিক্ষার্থীরা উদ্বিগ্ন।",
-  "body_bn": [
-   "আয়ারল্যান্ডে সাম্প্রতিক ভিসা প্রত্যাখ্যানের পর আন্তর্জাতিক শিক্ষার্থীদের মধ্যে উদ্বেগ বৃদ্ধি পেয়েছে, প্রথম আলো জানায়। এই প্রত্যাখ্যানগুলো ভিসা প্রক্রিয়া কঠোর হচ্ছে বলে ধারণা জাগিয়ে তুলেছে, যা ভবিষ্যৎ ভর্তি প্রভাবিত করতে পারে। শিক্ষার্থীরা এই প্রবণতাকে আরও কঠোর অনুমোদন প্রক্রিয়ার ইঙ্গিত হিসেবে দেখছে এবং কর্তৃপক্ষের কাছ থেকে স্পষ্ট নির্দেশনা ও সহায়তা চাচ্ছে।"
-  ],
-  "image_prompt": "Illustration of a visa office desk with documents, stamps, and a globe, no faces or logos",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/education/higher-education/31onls8yc0",
-  "source_title": "ভিসা কি ধীরে ধীরে সংকুচিত হচ্ছে? আয়ারল্যান্ডে আন্তর্জাতিক শিক্ষার্থীদের নতুন উদ্বেগ",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/education/higher-education/31onls8yc0",
-    "title": "ভিসা কি ধীরে ধীরে সংকুচিত হচ্ছে? আয়ারল্যান্ডে আন্তর্জাতিক শিক্ষার্থীদের নতুন উদ্বেগ"
-   }
-  ],
-  "published": "2026-11-29T01:00:00+00:00",
-  "added": "2026-11-29T01:45:48.001381+00:00",
-  "hidden": false
- },
- {
-  "id": "e598cdefd904",
-  "headline": "US Aims to Rebuild Ties with Sahel Military Regimes as Russia, China Expand Influence",
-  "summary": "Washington is working to restore relations with Sahel’s military governments amid rising Russian and Chinese presence, according to Al Jazeera English.",
-  "body": [
-   "According to Al Jazeera English, Washington is seeking to rebuild its relationships with the Sahel’s military‑run governments. The move comes as Russian and Chinese influence in the region continues to expand.",
-   "U.S. officials hope that renewed engagement will counterbalance the growing presence of the two powers and preserve American interests in the Sahel. The strategy involves diplomatic outreach and potential security cooperation, though details remain limited. Observers note that the shifting dynamics reflect broader competition for influence across Africa."
-  ],
-  "headline_bn": "মার্কিন যুক্তরাষ্ট্র সেহেলের সামরিক শাসনগুলোর সঙ্গে সম্পর্ক পুনর্গঠন করতে চায় রাশিয়া-চীনের প্রভাব বৃদ্ধির প্রেক্ষিতে",
-  "summary_bn": "আল জাজিরা ইংরেজি অনুযায়ী, রাশিয়া ও চীনের বাড়তে থাকা উপস্থিতির মাঝে ওয়াশিংটন সেহেলের সামরিক সরকারগুলোর সঙ্গে পুনরায় সংযোগ স্থাপন করছে।",
-  "body_bn": [
-   "আল জাজিরা ইংরেজি মতে, ওয়াশিংটন সেহেল অঞ্চলের সামরিক শাসনগুলোর সঙ্গে সম্পর্ক পুনর্গঠনের চেষ্টা করছে। এই পদক্ষেপটি রাশিয়া ও চীনের প্রভাব বাড়ার সঙ্গে সঙ্গে নেওয়া হয়েছে।",
-   "মার্কিন কর্মকর্তারা আশা করছেন যে পুনরায় জড়িত হওয়া দুই শক্তির বাড়তে থাকা উপস্থিতিকে সামঞ্জস্য করবে এবং সেহেলে আমেরিকান স্বার্থ রক্ষা করবে। কৌশলটি কূটনৈতিক সংযোগ এবং সম্ভাব্য নিরাপত্তা সহযোগিতা অন্তর্ভুক্ত করে, যদিও বিশদ এখনও সীমিত। পর্যবেক্ষকরা উল্লেখ করেন যে এই পরিবর্তনশীল গতিবিদ্যা আফ্রিকায় প্রভাবের বিস্তৃত প্রতিযোগিতাকে প্রতিফলিত করে।"
-  ],
-  "image_prompt": "Illustration of diplomatic handshake over a map of the Sahel region with symbols representing the United States, Russia and China",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
-  "source_title": "Can the US regain influence in the Sahel?",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
-    "title": "Can the US regain influence in the Sahel?"
-   }
-  ],
-  "published": "2026-11-29T00:49:29+00:00",
-  "added": "2026-11-29T01:46:01.787270+00:00",
-  "hidden": false
- },
- {
-  "id": "8b4fe2d03886",
-  "headline": "Delta flight aborts LAX landing after earthquake shakes airport",
-  "summary": "Air traffic controllers instructed a Delta Airlines aircraft to abort its landing at Los Angeles International Airport following an earthquake, Al Jazeera English reports.",
-  "body": [
-   "Air traffic controllers at Los Angeles International Airport instructed a Delta Airlines aircraft to abort its landing after an earthquake shook the facility, Al Jazeera English reported. The pilots complied and the plane entered a holding pattern while the runway was inspected for safety. Officials said the decision was taken to ensure passenger safety amid the seismic activity. The incident caused a temporary disruption of airport operations, but no injuries were reported and the airline planned to reschedule the flight once conditions were cleared."
-  ],
-  "headline_bn": "ডেল্টা ফ্লাইট লস এঞ্জেলেস আন্তর্জাতিক বিমানবন্দরে ভূকম্পনের কারণে অবতরণ বাতিল",
-  "summary_bn": "আল জাজিরা ইংলিশের মতে, ভূকম্পনের পর লস এঞ্জেলেস আন্তর্জাতিক বিমানবন্দরে এয়ার ট্র্যাফিক কন্ট্রোলাররা ডেল্টা এয়ারলাইনের একটি বিমানে অবতরণ বাতিলের নির্দেশ দেন।",
-  "body_bn": [
-   "আল জাজিরা ইংলিশের প্রতিবেদন অনুযায়ী, লস এঞ্জেলেস আন্তর্জাতিক বিমানবন্দরের এয়ার ট্র্যাফিক কন্ট্রোলাররা ভূকম্পনের ফলে ডেল্টা এয়ারলাইনের একটি বিমানে অবতরণ বাতিলের নির্দেশ দেন। পাইলটরা নির্দেশ মেনে বিমানটি হোল্ডিং প্যাটার্নে প্রবেশ করে, যখন রানওয়ে নিরাপত্তার জন্য পরীক্ষা করা হয়। কর্মকর্তারা জানান, সিকোয়েন্সিয়াল কার্যকলাপের সময় যাত্রীদের নিরাপত্তা নিশ্চিত করতে এই সিদ্ধান্ত নেওয়া হয়েছে। ঘটনাটি বিমানবন্দরের সাময়িক বন্ধের কারণ হয়, তবে কোনো আঘাতের রিপোর্ট নেই এবং শর্ত সঠিক হলে বিমানটি পুনরায় সময়সূচি করা হবে।"
-  ],
-  "image_prompt": "illustration of an airport runway with a plane circling and seismic waves, no people or logos",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
-  "source_title": "Pilot ordered to abort landing as earthquake shakes LAX",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
-    "title": "Pilot ordered to abort landing as earthquake shakes LAX"
-   }
-  ],
-  "published": "2026-11-29T00:25:48+00:00",
-  "added": "2026-11-29T01:46:09.289836+00:00",
-  "hidden": false
- },
- {
-  "id": "c0e2c0a40fbf",
-  "headline": "Ukraine limits media coverage of damage from Russian strikes on critical infrastructure",
-  "summary": "Ukraine announced new rules barring outlets from publishing details on how Russian attacks affect essential services, aiming to hinder Moscow’s assessment of strike effectiveness.",
-  "body": [
-   "Ukrainian authorities said they will restrict media outlets from publishing details about the impact of Russian strikes on critical infrastructure as the attacks continue. The restriction applies to reporting on damage to essential services and facilities.",
-   "The measure comes as Russia steps up bombardments ahead of winter. Officials said the goal is to make it harder for Russian forces to understand how successful their hits have been, according to DW and France 24."
-  ],
-  "headline_bn": "রাশিয়ার হামলার প্রভাব সম্পর্কে ইউক্রেন মিডিয়ার প্রতিবেদন সীমিত করবে",
-  "summary_bn": "ইউক্রেনের নতুন নিয়মে গুরুত্বপূর্ণ অবকাঠামোর ক্ষতি সম্পর্কে তথ্য প্রকাশে বাধা, রাশিয়ার আক্রমণের মূল্যায়ন কঠিন করতে।",
-  "body_bn": [
-   "ইউক্রেনের কর্তৃপক্ষ জানিয়েছে যে রাশিয়ার অবকাঠামো লক্ষ্য করে চালানো হামলার প্রভাব সম্পর্কে মিডিয়ার প্রতিবেদন সীমিত করা হবে, যা চলমান আক্রমণের সময়ে প্রযোজ্য।",
-   "এই পদক্ষেপটি রাশিয়া শীতের আগে বোমাবর্ষণ বাড়ানোর সঙ্গে যুক্ত, এবং লক্ষ্য হল রাশিয়ান বাহিনীর আক্রমণের সাফল্য নির্ণয় কঠিন করা, DW এবং France 24 অনুযায়ী।"
-  ],
-  "image_prompt": "illustration of damaged power lines and communication towers under dark clouds, muted colors, no people, flags, logos or text",
-  "category": "World",
-  "source": "DW, France 24",
-  "source_url": "https://www.dw.com/en/amid-russian-strikes-ukraine-restricts-reporting-on-their-impact/a-80088461?maca=en-rss-en-all-1573-rdf",
-  "source_title": "Amid Russian strikes, Ukraine restricts reporting on their impact",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/amid-russian-strikes-ukraine-restricts-reporting-on-their-impact/a-80088461?maca=en-rss-en-all-1573-rdf",
-    "title": "Amid Russian strikes, Ukraine restricts reporting on their impact"
-   },
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
-    "title": "Ukraine restricts reporting on impact of Russian strikes"
-   }
-  ],
-  "published": "2026-11-28T22:44:00+00:00",
-  "added": "2026-11-29T01:45:14.880500+00:00",
-  "hidden": false
- },
- {
-  "id": "96d7ac1829d6",
-  "headline": "Netanyahu proposes rotating premiership with Eisenkot, coalition talks set for Sunday",
-  "summary": "Israel's caretaker prime minister offered a rotating premiership to opposition leader Gadi Eisenkot, with talks scheduled for Sunday.",
-  "body": [
-   "According to France 24, caretaker Prime Minister Benjamin Netanyahu said he would step aside for opposition leader Gadi Eisenkot, allowing Eisenkot to serve as the first prime minister in a rotating arrangement. Netanyahu argued that threats to the country's existence justified abandoning the tradition that the largest party leads the government.",
-   "DW reported that Eisenkot accepted the proposal and that both leaders will meet on Sunday for coalition talks, a development also confirmed by Al Jazeera English."
-  ],
-  "headline_bn": "নেতান্যাহু ইসেনকোটের সঙ্গে ঘূর্ণায়মান প্রধানমন্ত্রী পদ প্রস্তাব, রবিবার জোট আলোচনা",
-  "summary_bn": "ইসরায়ের তত্ত্বাবধায়ক প্রধানমন্ত্রী নেটান্যাহু গাদি ইসেনকোটকে ঘূর্ণায়মান প্রধানমন্ত্রী পদ প্রস্তাব করেছেন, রবিবার আলোচনা নির্ধারিত।",
-  "body_bn": [
-   "ফ্রান্স ২৪ অনুসারে, ইসরায়ের তত্ত্বাবধায়ক প্রধানমন্ত্রী বেনজামিন নেটান্যাহু গাদি ইসেনকোটকে ঘূর্ণায়মান প্রধানমন্ত্রী পদ প্রস্তাব করেছেন, যুক্তি দিয়ে যে দেশের অস্তিত্বের হুমকি বড় দলকে সরকারে নেতৃত্ব দিতে বাধ্য করে না।",
-   "ডব্লিউ অনুযায়ী এবং আল জাজিরা ইংরেজি জানিয়েছে, ইসেনকোট ও নেটান্যাহু রবিবার জোট গঠনের আলোচনার জন্য সাক্ষাৎ করবেন।"
-  ],
-  "image_prompt": "illustration of two political figures shaking hands over a document, symbolizing a rotating premiership agreement, no faces or logos",
-  "category": "Politics",
-  "source": "DW, Al Jazeera English, France 24",
-  "source_url": "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-rdf",
-  "source_title": "Israel: Netanyahu, Eisenkot to meet for coalition talks after rotating premiership offer",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/israel-netanyahu-eisenkot-to-meet-for-coalition-talks-after-rotating-premiership-offer/a-80088422?maca=en-rss-en-all-1573-rdf",
-    "title": "Israel: Netanyahu, Eisenkot to meet for coalition talks after rotating premiership offer"
-   },
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
-    "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot"
-   },
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal",
-    "title": "Israel's Netanyahu proposes rival Eisenkot serve as first PM in rotating premiership"
-   }
-  ],
-  "published": "2026-11-28T20:39:00+00:00",
-  "added": "2026-11-29T01:45:07.785798+00:00",
   "hidden": false
  }
 ]
