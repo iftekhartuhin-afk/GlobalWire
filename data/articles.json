@@ -1,5 +1,250 @@
 [
  {
+  "id": "2eaa5d571117",
+  "headline": "Egyptian court sentences Mada Masr editor, shuts portal and files terrorism charges against newsroom",
+  "summary": "A court sentenced Lina Attalah, ordered Mada Masr closed and charged its staff with terrorism, signaling a tighter clampdown on independent media, DW reports.",
+  "body": [
+   "A court in Egypt sentenced Lina Attalah, the editor of the independent news portal Mada Masr, to prison and simultaneously issued an order that forces the outlet to cease operations.",
+   "The same proceedings also brought terrorism accusations against the entire Mada Masr newsroom. According to DW, the actions illustrate an intensified effort by Egyptian authorities to suppress independent media voices.",
+   "Human rights groups have warned that such legal actions threaten press freedom and could deter journalists from reporting on sensitive issues."
+  ],
+  "headline_bn": "মাদা মাসর সম্পাদক লিনা আটালাহকে সাজা, পোর্টাল বন্ধ, সাংবাদিকদের ওপর সন্ত্রাসী অভিযোগ",
+  "summary_bn": "মিশরের আদালত লিনা আটালাহকে দণ্ডিত করেছে, মাদা মাসর বন্ধ করেছে এবং পুরো সংবাদদলের ওপর সন্ত্রাসী অভিযোগ আনা হয়েছে, যা স্বাধীন মিডিয়ার ওপর বাড়তি চাপের ইঙ্গিত দেয়।",
+  "body_bn": [
+   "মিশরের একটি আদালত স্বাধীন সংবাদ পোর্টাল মাদা মাসরের সম্পাদক লিনা আটালাহকে কারাদণ্ড প্রদান করেছে এবং একই সঙ্গে পোর্টালটি বন্ধ করার আদেশ জারি করেছে।",
+   "এই মামলায় মাদা মাসরের পুরো সংবাদদলকে সন্ত্রাসী অভিযোগেও অভিযুক্ত করা হয়েছে। DW অনুযায়ী, এই পদক্ষেপগুলি স্বাধীন মিডিয়ার ওপর বাড়তি দমনমূলক নীতি নির্দেশ করে।",
+   "মানবাধিকার সংস্থাগুলি সতর্ক করেছে যে এমন আইনি কার্যক্রম প্রেসের স্বাধীনতাকে হুমকির মুখে ফেলতে পারে এবং সাংবাদিকদের সংবেদনশীল বিষয়ের প্রতিবেদন থেকে বিরত রাখতে পারে।"
+  ],
+  "image_prompt": "illustration of a closed newspaper office with legal documents and a gavel",
+  "category": "World",
+  "source": "DW",
+  "source_url": "https://www.dw.com/en/mada-masr-case-in-egypt-puts-independent-journalism-on-trial/a-80285705?maca=en-rss-en-all-1573-rdf",
+  "source_title": "Mada Masr case in Egypt puts independent journalism on trial",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/mada-masr-case-in-egypt-puts-independent-journalism-on-trial/a-80285705?maca=en-rss-en-all-1573-rdf",
+    "title": "Mada Masr case in Egypt puts independent journalism on trial"
+   }
+  ],
+  "published": "2026-12-26T16:36:00+00:00",
+  "added": "2026-12-26T16:43:00.046947+00:00",
+  "hidden": false,
+  "image": "data/img/2eaa5d571117.jpg"
+ },
+ {
+  "id": "51c49b881fc0",
+  "headline": "Child Born at Kishoreganj Ferry Ghat After Four‑Hour Wait",
+  "summary": "A newborn was delivered at Balikhola ferry ghat in Astagram upazila, Kishoreganj, Saturday morning after a four‑hour ferry delay, reports Prothom Alo.",
+  "body": [
+   "On Saturday morning at around 6:30 a.m., a woman gave birth at the Balikhola ferry ghat in Astagram upazila of Kishoreganj district. She had been waiting for a ferry for four hours before the delivery took place at the riverbank.",
+   "The incident was reported by Prothom Alo, which noted the unusual circumstances of the birth occurring at the ferry landing."
+  ],
+  "headline_bn": "চার ঘণ্টা অপেক্ষার পর ঘাটে শিশুর জন্ম",
+  "summary_bn": "প্রতিবেদনে বলা হয়েছে, কিশোরগঞ্জের অষ্টগ্রাম উপজেলার বালিখলা ফেরিঘাটে শনিবার সকাল ৬:৩০টায় চার ঘণ্টা অপেক্ষার পর শিশুর জন্ম হয়।",
+  "body_bn": [
+   "শনি­বার সকাল প্রায় ৬:৩০টায় কিশোরগঞ্জের অষ্টগ্রাম উপজেলার বালিখলা ফেরিঘাটে একটি মহিলা চার ঘণ্টা ফেরির অপেক্ষা করার পর শিশুর জন্ম দেন।",
+   "প্রতিবেদনটি প্রোথোম আলো থেকে এসেছে, যা এই অস্বাভাবিক ঘটনার তথ্য জানিয়েছে।"
+  ],
+  "image_prompt": "River ferry dock at dawn with a newborn baby wrapped, misty water, no identifiable faces or logos",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/district/3zov16kt0t",
+  "source_title": "ফেরির জন্য চার ঘণ্টা অপেক্ষা, ঘাটেই সন্তান প্রসব",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/district/3zov16kt0t",
+    "title": "ফেরির জন্য চার ঘণ্টা অপেক্ষা, ঘাটেই সন্তান প্রসব"
+   }
+  ],
+  "published": "2026-12-26T16:08:30+00:00",
+  "added": "2026-12-26T16:43:06.589677+00:00",
+  "hidden": false
+ },
+ {
+  "id": "7a0a62862c4d",
+  "headline": "Russians Purchase New High‑Rise Apartments Built on Mariupol Ruins",
+  "summary": "In occupied Mariupol, Russia is erecting high‑rise blocks on destroyed sites, with Russian buyers moving into the new homes.",
+  "body": [
+   "According to DW, Russia is constructing high‑rise residential buildings in the occupied Ukrainian city of Mariupol on locations where structures were demolished during the invasion.",
+   "The newly completed apartments are being purchased by Russian residents, replacing the former Ukrainian dwellings that were destroyed."
+  ],
+  "headline_bn": "মারিয়ুপলে ধ্বংসাবশেষে নির্মিত নতুন উচ্চবিল্ডিংয়ে রাশিয়ানরা বাড়ি কিনছে",
+  "summary_bn": "অধিগৃহীত মারিয়ুপলে ধ্বংসপ্রাপ্ত সাইটে উচ্চবিল্ডিং তৈরি, রাশিয়ান ক্রেতারা নতুন বাড়িতে স্থানান্তরিত হচ্ছেন।",
+  "body_bn": [
+   "DW অনুযায়ী, রাশিয়া মারিয়ুপল শহরে, যা বর্তমানে দখল করা আছে, যুদ্ধের সময় ধ্বংসপ্রাপ্ত ভবনের সাইটে উচ্চবিল্ডিং নির্মাণ করছে।",
+   "নতুন সম্পূর্ণ হওয়া এই অ্যাপার্টমেন্টগুলো রাশিয়ান ক্রেতাদের দ্বারা ক্রয় করা হচ্ছে, যা পূর্বে ইউক্রেনীয়দের বসতস্থান ছিল এমন ধ্বংসপ্রাপ্ত বাড়িগুলোর পরিবর্তে।"
+  ],
+  "image_prompt": "illustration of high-rise apartment blocks under construction on a war‑damaged urban site, with generic buildings and cranes, no people or flags",
+  "category": "World",
+  "source": "DW",
+  "source_url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-all-1573-rdf",
+  "source_title": "Russians snap up new homes built on Ukraine 'graveyard'",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-all-1573-rdf",
+    "title": "Russians snap up new homes built on Ukraine 'graveyard'"
+   }
+  ],
+  "published": "2026-12-26T16:03:00+00:00",
+  "added": "2026-12-26T16:43:14.059703+00:00",
+  "hidden": false
+ },
+ {
+  "id": "372edba12912",
+  "headline": "Nine AI Trends Fuel Social Media Surge in 2026",
+  "summary": "ChatGPT, Google Gemini and Meta AI have simplified creation of AI‑generated visuals, sweeping users worldwide, including Bangladesh, into a viral wave of nine trends.",
+  "body": [
+   "Social media platforms continued to be driven by AI‑generated images and videos throughout 2026, according to Prothom Alo.",
+   "Tools such as ChatGPT, Google Gemini and Meta AI have lowered barriers, leading to widespread participation from users globally, including Bangladesh, across nine identified trends."
+  ],
+  "headline_bn": "৯টি এআই ট্রেন্ডে ২০২৬ সালের সামাজিক মিডিয়া ঝড়",
+  "summary_bn": "চ্যাটজিপিটি, গুগল জেমিনাই ও মেটা এআই সহজ করেছে এআই‑চিত্র‑ভিডিও তৈরি, যা বাংলাদেশসহ বিশ্বজুড়ে ব্যবহারকারীদের আকৃষ্ট করেছে।",
+  "body_bn": [
+   "২০২৬ সালে সামাজিক যোগাযোগমাধ্যমে এআই‑সৃষ্ট ছবি ও ভিডিও প্রধান ভূমিকা পালন করেছে, প্রথম আলো প্রতিবেদনের মতে।",
+   "চ্যাটজিপিটি, গুগল জেমিনাই এবং মেটা এআই ব্যবহার সহজ করেছে, ফলে বাংলাদেশসহ বিশ্বজুড়ে ব্যবহারকারীরা নয়টি ট্রেন্ডে যুক্ত হয়েছে।"
+  ],
+  "image_prompt": "illustration of AI‑generated images and videos flowing through social media icons, with abstract digital patterns, no faces or logos",
+  "category": "Technology",
+  "source": "Prothom Alo",
+  "source_url": "https://www.bondhushava.com/feature/onug81gdet",
+  "source_title": "২০২৬ সালে ভাইরাল হওয়া ৯টি এআই ট্রেন্ড",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.bondhushava.com/feature/onug81gdet",
+    "title": "২০২৬ সালে ভাইরাল হওয়া ৯টি এআই ট্রেন্ড"
+   }
+  ],
+  "published": "2026-12-26T16:00:00+00:00",
+  "added": "2026-12-26T16:43:20.848183+00:00",
+  "hidden": false
+ },
+ {
+  "id": "fd51db0f7f25",
+  "headline": "DW Fact Check debunks over 100 viral falsehoods in 2026",
+  "summary": "DW Fact Check reports it dismantled more than 100 misleading narratives on election interference, AI fakes, wartime propaganda and heat‑wave myths throughout 2026.",
+  "body": [
+   "DW Fact Check says it examined and refuted over 100 viral falsehoods that spread during 2026.",
+   "The misinformation covered claims of election interference, AI‑generated fabricated content, wartime propaganda and myths about heat waves.",
+   "The outlet highlighted the need for verification as these narratives shaped public perception across the year."
+  ],
+  "headline_bn": "DW ফ্যাক্ট চেক ২০২৬ সালে ১০০‑এরও বেশি ভুয়া তথ্য খণ্ডন করেছে",
+  "summary_bn": "DW ফ্যাক্ট চেকের মতে, নির্বাচনী হস্তক্ষেপ, এআই‑নির্মিত ভুয়া, যুদ্ধপ্রচার এবং তাপপ্রবাহের মিথ্যা সম্পর্কে ২০২৬ সালে ১০০‑এরও বেশি ভুল ধারণা খণ্ডন করা হয়েছে।",
+  "body_bn": [
+   "DW ফ্যাক্ট চেক জানায়, ২০২৬ সালে এটি ১০০‑এরও বেশি ভাইরাল ভুয়া তথ্য বিশ্লেষণ ও খণ্ডন করেছে।",
+   "এই ভুল তথ্যগুলোতে নির্বাচনী হস্তক্ষেপ, এআই‑সৃষ্ট জালিয়াতি, যুদ্ধপ্রচার এবং তাপপ্রবাহের মিথ্যা অন্তর্ভুক্ত ছিল।",
+   "এই সব কাহিনী জনমতকে প্রভাবিত করায় যাচাই‑প্রক্রিয়ার গুরুত্বকে প্রকাশ করেছে।"
+  ],
+  "image_prompt": "illustration of digital misinformation symbols like false news icons, AI graphics, election ballot, heat wave icons, generic, no faces",
+  "category": "World",
+  "source": "DW",
+  "source_url": "https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048?maca=en-rss-en-all-1573-rdf",
+  "source_title": "Fact check: Did you fall for these viral fakes in 2026?",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048?maca=en-rss-en-all-1573-rdf",
+    "title": "Fact check: Did you fall for these viral fakes in 2026?"
+   }
+  ],
+  "published": "2026-12-26T15:50:00+00:00",
+  "added": "2026-12-26T16:43:27.437831+00:00",
+  "hidden": false
+ },
+ {
+  "id": "0918874de83f",
+  "headline": "Al Jazeera Reacts to Pakistan’s Shutdown of Islamabad Office",
+  "summary": "Al Jazeera English says it has responded after Pakistan ordered the closure of its Islamabad bureau.",
+  "body": [
+   "Pakistan authorities have ordered the closure of Al Jazeera English’s bureau in Islamabad, ending the network’s on‑ground operations in the capital.",
+   "Al Jazeera English confirmed it has issued a response to the decision, though the outlet has not disclosed the content of that response."
+  ],
+  "headline_bn": "পাকিস্তানের ইসলামাবাদ দপ্তর বন্ধে আল জাজিরার প্রতিক্রিয়া",
+  "summary_bn": "আল জাজিরা ইংলিশ পাকিস্তানের ইসলামাবাদ বুরোর বন্ধের পর তার উত্তর জানিয়েছে।",
+  "body_bn": [
+   "পাকিস্তানের কর্তৃপক্ষ আল জাজিরা ইংলিশের ইসলামাবাদ বুরো বন্ধের আদেশ দিয়েছে, যা রাজধানীতে নেটওয়ার্কের সরাসরি কার্যক্রম শেষ করে।",
+   "আল জাজিরা ইংলিশ জানিয়েছে যে সে এই সিদ্ধান্তের প্রতি একটি উত্তর প্রদান করেছে, যদিও উত্তরটির বিষয়বস্তু প্রকাশ করা হয়নি।"
+  ],
+  "image_prompt": "illustration of a closed news bureau building with a sign indicating shutdown, empty streets, neutral tones",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+  "source_title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+    "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau"
+   }
+  ],
+  "published": "2026-12-26T15:46:05+00:00",
+  "added": "2026-12-26T16:43:34.004969+00:00",
+  "hidden": false
+ },
+ {
+  "id": "534ccf8903a3",
+  "headline": "Iraq promises firm retaliation after militia threatens US embassy",
+  "summary": "Iraq says it will respond strongly after Iran‑backed Kataeb Hezbollah threatened the US embassy and the prime minister’s business interests, DW reports.",
+  "body": [
+   "The Iraqi government announced it will adopt an \"iron fist\" response following threats made by the Iran‑backed Kataeb Hezbollah militia. The militia warned of actions against the United States embassy in Baghdad and the commercial holdings linked to Prime Minister Ali al‑Zaidi.",
+   "The statement comes as Baghdad intensifies a crackdown on the group, signaling a heightened stance against militia activities that challenge state authority, according to DW."
+  ],
+  "headline_bn": "ইরাক কঠোর প্রতিক্রিয়া জানাল কাতাব হেজবোল্লা ইউএস দূতাবাস হুমকির পর",
+  "summary_bn": "ইরাক বলছে কঠোর পদক্ষেপ নেবে, ইরান‑সমর্থিত কাতাব হেজবোল্লা ইউএস দূতাবাস ও প্রধানমন্ত্রী আলি আল‑যাইদির ব্যবসায়িক স্বার্থের হুমকি দিয়েছে, DW জানায়।",
+  "body_bn": [
+   "ইরাকি সরকার ঘোষণা করেছে \"আয়রন ফিস্ট\" প্রতিক্রিয়া, ইরান‑সমর্থিত কাতাব হেজবোল্লা মিলিশিয়া বাগদাদে যুক্তরাষ্ট্রের দূতাবাস এবং প্রধানমন্ত্রী আলি আল‑যাইদির ব্যবসায়িক সম্পদের বিরুদ্ধে হুমকি জানিয়ে।",
+   "এই মন্তব্যটি মিলিশিয়ার ওপর বাড়তি দমনমূলক পদক্ষেপের সময় এসেছে, যা রাষ্ট্রের কর্তৃত্বকে চ্যালেঞ্জ করা গোষ্ঠীর বিরুদ্ধে কঠোর অবস্থান নির্দেশ করে, DW অনুযায়ী।"
+  ],
+  "image_prompt": "Illustration of a diplomatic embassy building surrounded by security forces and vague militia silhouettes, no faces, flags, logos, or text",
+  "category": "Politics",
+  "source": "DW",
+  "source_url": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-rdf",
+  "source_title": "Iraq vows 'iron fist' response as militia threatens US embassy",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-rdf",
+    "title": "Iraq vows 'iron fist' response as militia threatens US embassy"
+   }
+  ],
+  "published": "2026-12-26T15:45:00+00:00",
+  "added": "2026-12-26T16:43:40.849409+00:00",
+  "hidden": false
+ },
+ {
+  "id": "fc6dc6f16905",
+  "headline": "Nigeria’s Bauchi Christmas event crush kills at least 20, following Calabar tragedy",
+  "summary": "A crowd surge at a Bauchi state event on Christmas left at least 20 dead, a day after 19 people died in a similar crush in Calabar, according to Al Jazeera English.",
+  "body": [
+   "A crowd surged through a gate at a Christmas‑time event in Bauchi state, causing a crush that killed at least 20 people, Al Jazeera English reported. The incident occurred on December 25 and involved attendees trying to enter the venue, leading to a deadly bottleneck.",
+   "The Bauchi tragedy follows a similar crush in Calabar the previous day, where 19 people lost their lives. The back‑to‑back incidents underscore the heightened risk of overcrowding at holiday gatherings in Nigeria."
+  ],
+  "headline_bn": "বাউচি রাজ্যের ক্রিসমাস ইভেন্টে গুচ্ছধাক্কা, কমপক্ষে ২০ জন নিহত; কালাবারে ১৯ জনের মৃত্যুর পর",
+  "summary_bn": "একই ছুটির দিনে, বাউচি ও কালাবারে ধারাবাহিক ক্রাশে মোট ৩৯ জনের মৃত্যু ঘটেছে।",
+  "body_bn": [
+   "বাউচি রাজ্যের একটি ক্রিসমাস ইভেন্টে গেটের মাধ্যমে জনতা গুচ্ছভিত্তিক ধাক্কা খেয়ে কমপক্ষে ২০ জনের মৃত্যু ঘটেছে, আল জাজিরা ইংলিশ জানায়। ঘটনাটি ২৫ ডিসেম্বর ঘটেছে, যেখানে উপস্থিতিরা প্রবেশের চেষ্টা করায় গুচ্ছভিত্তিক বাধা সৃষ্টি হয়।",
+   "এই ধাক্কা পূর্বের দিন কালাবারে ঘটিত গুচ্ছধাক্কার পরেই ঘটেছে, যেখানে ১৯ জনের মৃত্যু হয়েছে। দু’টি ধারাবাহিক ঘটনা নাইজেরিয়ার ছুটির সময়ে জনসমাগমের ঝুঁকি তুলে ধরছে।"
+  ],
+  "image_prompt": "crowded outdoor event with a bottleneck at a gate, illustrating a stampede scene",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+  "source_title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+    "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days"
+   }
+  ],
+  "published": "2026-12-26T15:43:43+00:00",
+  "added": "2026-12-26T16:43:47.487224+00:00",
+  "hidden": false
+ },
+ {
   "id": "716bff670b77",
   "headline": "Bollywood actor Mehmud offers lead role and advance payment to impressed youngster",
   "summary": "Mehmud decided to cast the young man as the hero of his next film after being impressed, providing an advance fee.",
@@ -18352,259 +18597,6 @@
   ],
   "published": "2026-11-30T15:46:18+00:00",
   "added": "2026-11-30T22:46:08.540300+00:00",
-  "hidden": false
- },
- {
-  "id": "647cc41034ca",
-  "headline": "European leaders applaud Spanish conservative victory",
-  "summary": "Italian PM Meloni, French far‑right leader Le Pen and German Chancellor Merz praised the right‑wing win in Spain's snap election, per DW.",
-  "body": [
-   "According to DW, Italian Prime Minister Giorgia Meloni and French far‑right politician Marine Le Pen celebrated the victory of Spain's conservative parties in a snap election.",
-   "German Chancellor Friedrich Merz said he looks forward to \"future cooperation\" with the new Spanish government."
-  ],
-  "headline_bn": "ইউরোপীয় নেতারা স্পেনের রক্ষণশীল জয়কে স্বাগত জানালেন",
-  "summary_bn": "ইতালির প্রধানমন্ত্রী মেলোনি, ফরাসি ডানপন্থী লে পেন এবং জার্মান চ্যান্সেলর মের্জ স্পেনের স্ন্যাপ নির্বাচন জয়কে প্রশংসা করেছেন, DW অনুযায়ী।",
-  "body_bn": [
-   "DW অনুযায়ী, ইতালির প্রধানমন্ত্রী গিয়র্জিয়া মেলোনি এবং ফরাসি ডানপন্থী নেতা মারিন লে পেন স্পেনের স্ন্যাপ নির্বাচনে রক্ষণশীল পার্টির জয় উদযাপন করেছেন।",
-   "জার্মান চ্যান্সেলর ফ্রিডরিখ মের্জ নতুন স্প্যানিশ সরকারের সঙ্গে \"ভবিষ্যৎ সহযোগিতা\" প্রত্যাশা প্রকাশ করেছেন।"
-  ],
-  "image_prompt": "Illustration of European symbols and a stylized map of Spain showing a parliament building, representing political cooperation, without faces or text",
-  "category": "Politics",
-  "source": "DW",
-  "source_url": "https://www.dw.com/en/world-leaders-congratulate-spanish-conservatives-on-victory/live-80088854?maca=en-rss-en-all-1573-rdf",
-  "source_title": "World leaders congratulate Spanish conservatives on victory",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/world-leaders-congratulate-spanish-conservatives-on-victory/live-80088854?maca=en-rss-en-all-1573-rdf",
-    "title": "World leaders congratulate Spanish conservatives on victory"
-   }
-  ],
-  "published": "2026-11-30T09:00:00+00:00",
-  "added": "2026-11-30T09:14:44.930746+00:00",
-  "hidden": false
- },
- {
-  "id": "135ef180a2e0",
-  "headline": "Brac Bank and Tufts University Hold Workshop on MSME Financing Challenges",
-  "summary": "Brac Bank partnered with Tufts University to host a research‑focused workshop addressing financing hurdles for Bangladesh’s micro, small and medium enterprises.",
-  "body": [
-   "Brac Bank organized a workshop in collaboration with Tufts University of the United States to explore research‑based solutions for the financing challenges faced by micro, small and medium enterprises (MSMEs) in Bangladesh, according to Prothom Alo. The event aimed to generate practical strategies to improve access to capital for the sector. Participants included banking officials, academics and small‑business representatives who discussed potential policy reforms and innovative financing models."
-  ],
-  "headline_bn": "ব্র্যাক ব্যাংক ও টাফটস বিশ্ববিদ্যালয় যৌথভাবে এমএসএমই অর্থায়ন কর্মশালা আয়োজন",
-  "summary_bn": "ব্র্যাক ব্যাংক ও টাফটস বিশ্ববিদ্যালয় মাইক্রো, ক্ষুদ্র ও মাঝারি উদ্যোগের অর্থায়ন সমস্যার সমাধানে গবেষণাভিত্তিক কর্মশালা পরিচালনা করেছে।",
-  "body_bn": [
-   "ব্র্যাক ব্যাংক যুক্তরাষ্ট্রের টাফটস বিশ্ববিদ্যালয়ের সঙ্গে মিলে বাংলাদেশের মাইক্রো, ক্ষুদ্র ও মাঝারি উদ্যোগ (এমএসএমই) এর অর্থায়ন চ্যালেঞ্জ মোকাবিলার জন্য গবেষণাভিত্তিক সমাধান খুঁজে বের করার উদ্দেশ্যে একটি কর্মশালা আয়োজন করেছে, প্রথাম আলো অনুযায়ী। এই ইভেন্টটি সেক্টরের জন্য মূলধন প্রবেশ সহজ করার বাস্তব কৌশল প্রণয়নকে লক্ষ্য করেছে। ব্যাংকিং কর্মকর্তাবৃন্দ, একাডেমিক এবং ছোট ব্যবসার প্রতিনিধিরা সম্ভাব্য নীতি সংস্কার ও নতুন অর্থায়ন মডেল নিয়ে আলোচনা করেন।"
-  ],
-  "image_prompt": "illustration of a conference table with documents, charts and laptops representing a workshop on small business financing",
-  "category": "Business",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/business/corporate/n9l0fhp23t",
-  "source_title": "ব্র্যাক ব্যাংক ও যুক্তরাষ্ট্রের টাফটস বিশ্ববিদ্যালয়ের যৌথ কর্মশালা",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/business/corporate/n9l0fhp23t",
-    "title": "ব্র্যাক ব্যাংক ও যুক্তরাষ্ট্রের টাফটস বিশ্ববিদ্যালয়ের যৌথ কর্মশালা"
-   }
-  ],
-  "published": "2026-11-30T08:58:00+00:00",
-  "added": "2026-11-30T09:14:52.988207+00:00",
-  "hidden": false
- },
- {
-  "id": "5877b3e4ccbe",
-  "headline": "Bangladeshi Official Defects to United States After Manila Trip",
-  "summary": "According to Prothom Alo, a government envoy on an official visit to Manila fled to the U.S.",
-  "body": [
-   "Prothom Alo reports that a Bangladeshi government official who was on an official trip to Manila left the Philippines and traveled to the United States without completing the scheduled duties.",
-   "The departure was described as a defection, raising questions about the official’s motives, though no further details were provided in the report.",
-   "The incident occurred during the official visit, and the individual’s sudden exit has prompted authorities to seek clarification, though no official comment has been released. The case underscores concerns about diplomatic accountability."
-  ],
-  "headline_bn": "ম্যানিলা সফর শেষে বাংলাদেশি সরকারি কর্মকর্তা যুক্তরাষ্ট্রে পলায়ন",
-  "summary_bn": "প্রথম আলো অনুযায়ী, ম্যানিলায় সরকারি সফরে থাকা এক কর্মকর্তা যুক্তরাষ্ট্রে পালিয়ে গেছেন।",
-  "body_bn": [
-   "প্রথম আলো জানিয়েছে যে ম্যানিলায় সরকারি সফরে থাকা একটি বাংলাদেশি সরকারি কর্মকর্তা ফিলিপাইনে থেকে যুক্তরাষ্ট্রে গমন করেন, নির্ধারিত কাজ সম্পন্ন না করে।",
-   "এই পদক্ষেপকে পলায়ন হিসেবে বর্ণনা করা হয়েছে, যদিও কর্মকর্তার উদ্দেশ্য সম্পর্কে কোনো স্পষ্ট তথ্য প্রকাশিত হয়নি।",
-   "অধিকারের দায়িত্বশীলরা বিষয়টি নিয়ে ব্যাখ্যা চাইছে, তবে এখনো কোনো সরকারি মন্তব্য পাওয়া যায়নি।",
-   "এই ঘটনা কূটনৈতিক জবাবদিহিতার উদ্বেগ বাড়িয়ে তুলেছে।"
-  ],
-  "image_prompt": "illustration of an airplane flying from Manila to the United States, with a passport and official documents",
-  "category": "Politics",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/myaanilaayy-srkaari-sphre-giyye-paaliyye-yuktraassttre",
-  "source_title": "ম্যানিলায় সরকারি সফরে গিয়ে ‘পালিয়ে’ যুক্তরাষ্ট্রে",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/myaanilaayy-srkaari-sphre-giyye-paaliyye-yuktraassttre",
-    "title": "ম্যানিলায় সরকারি সফরে গিয়ে ‘পালিয়ে’ যুক্তরাষ্ট্রে"
-   }
-  ],
-  "published": "2026-11-30T08:50:48+00:00",
-  "added": "2026-11-30T09:15:01.763064+00:00",
-  "hidden": false
- },
- {
-  "id": "8ec2f65c829f",
-  "headline": "Defense Cross‑Examination Starts in Sexual Harassment Case, Parimoni Calls for Fair Justice",
-  "summary": "Parimoni arrived at the court around 10:30 am, attended a rally, and faced the defense at 11:45 am in Kathagora, saying she will be satisfied with proper justice, Prothom Alo reports.",
-  "body": [
-   "According to Prothom Alo, the defense’s cross‑examination in a sexual harassment case began on Tuesday. Parimoni entered the court premises at approximately 10:30 am.",
-   "She later joined a rally before returning to the courtroom, where at 11:45 am she stood in Kathagora and faced the defense, stating she will be satisfied only with a correct judgment."
-  ],
-  "headline_bn": "যৌন হয়রানির মামলায় জেরার সূচনা, পরীমনি দাবি ‘সঠিক বিচারই যথেষ্ট’",
-  "summary_bn": "প্রাতঃ ১০:৩০ টায় আদালতে আসা পরীমনি, পরে এজলাসে অংশগ্রহণের পর ১১:৪৫ টায় কাঠগড়ায় জেরার মুখোমুখি হন, সঠিক বিচারই যথেষ্ট হবে বলে প্রকাশ করেছেন, প্রথম আলো রিপোর্ট।",
-  "body_bn": [
-   "প্রথম আলো অনুসারে, যৌন হয়রানির মামলায় আজ জেরার সূচনা হয়েছে। পরীমনি সকাল প্রায় ১০:৩০ টায় আদালত প্রাঙ্গণে উপস্থিত হন।",
-   "এরপর তিনি এজলাসে অংশ নেন এবং ১১:৪৫ টায় কাঠগড়ায় দাঁড়িয়ে জেরার মুখোমুখি হন, যেখানে তিনি সঠিক বিচারই যথেষ্ট হবে বলে মন্তব্য করেন।"
-  ],
-  "image_prompt": "Illustration of an empty courtroom with a podium, legal documents and a banner reading ‘sexual harassment case’, no faces or logos",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/p7sd8gbpfq",
-  "source_title": "যৌন হয়রানির মামলায় আসামিপক্ষের জেরা শুরু, পরীমনি বললেন ‘সঠিক বিচার নিয়েই ক্ষান্ত হব’",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/p7sd8gbpfq",
-    "title": "যৌন হয়রানির মামলায় আসামিপক্ষের জেরা শুরু, পরীমনি বললেন ‘সঠিক বিচার নিয়েই ক্ষান্ত হব’"
-   }
-  ],
-  "published": "2026-11-30T08:48:10+00:00",
-  "added": "2026-11-30T09:15:10.059668+00:00",
-  "hidden": false
- },
- {
-  "id": "aa506e579dd1",
-  "headline": "Former Philippine President Duterte to Face ICC Trial Over Drug War Killings",
-  "summary": "DW reports that families of victims have pushed for an ICC case accusing Duterte of crimes against humanity.",
-  "body": [
-   "The International Criminal Court has opened a trial against former Philippine President Rodrigo Duterte, alleging crimes against humanity linked to the country's anti‑drug campaign that resulted in thousands of deaths, according to DW.",
-   "The prosecution says the campaign constituted a systematic crackdown, while Duterte’s legal team argues the case is flawed and questions his fitness to stand trial. Victims' families have sought accountability through the ICC process."
-  ],
-  "headline_bn": "প্রাক্তন ফিলিপাইন প্রেসিডেন্ট দুতের্তে আইসিসি ট্রায়ালের মুখে, মাদক যুদ্ধের হত্যাকাণ্ড",
-  "summary_bn": "DW জানায়, শিকারের পরিবার আইসিসি-তে দুতের্তের বিরুদ্ধে মানবতার অপরাধের মামলা চালু করেছে।",
-  "body_bn": [
-   "আন্তর্জাতিক অপরাধ আদালত (আইসিসি) ফিলিপাইনের প্রাক্তন প্রেসিডেন্ট রড্রিগো দুতের্তের বিরুদ্ধে ট্রায়াল শুরু করেছে, যেখানে তার মাদক বিরোধী ক্যাম্পেইনের সময় হাজার হাজার মৃত্যুর সঙ্গে মানবতার অপরাধের অভিযোগ আনা হয়েছে, DW রিপোর্ট করেছে।",
-   "প্রসিকিউশন ক্যাম্পেইনকে একটি পরিকল্পিত দমনমূলক কার্যক্রম হিসেবে উপস্থাপন করেছে, আর দুতের্তের আইনজীবীরা মামলাটির বৈধতা ও তার ট্রায়ালযোগ্যতা নিয়ে প্রশ্ন তুলছে। শিকার পরিবারের সদস্যরা আইসিসি প্রক্রিয়ার মাধ্যমে দায়িত্বশীলতা দাবি করছেন।"
-  ],
-  "image_prompt": "Illustration of an international courtroom with legal documents and a silhouette of a former leader, no faces or flags",
-  "category": "World",
-  "source": "DW",
-  "source_url": "https://www.dw.com/en/former-philippine-president-duterte-faces-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-all-1573-rdf",
-  "source_title": "Former Philippine President Duterte faces ICC trial over killings during his war on drugs",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/former-philippine-president-duterte-faces-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-all-1573-rdf",
-    "title": "Former Philippine President Duterte faces ICC trial over killings during his war on drugs"
-   }
-  ],
-  "published": "2026-11-30T08:47:00+00:00",
-  "added": "2026-11-30T09:15:20.275995+00:00",
-  "hidden": false
- },
- {
-  "id": "b2135cd5b1f5",
-  "headline": "Modhumoti Bank Holds Annual Risk Conference 2026 in Dhaka",
-  "summary": "The bank's 2026 risk conference took place last Saturday at its Gulshan headquarters, Prothom Alo reports.",
-  "body": [
-   "According to Prothom Alo, Modhumoti Bank conducted its annual risk conference for 2026 on Saturday.",
-   "The event was hosted at the bank's main office in Gulshan, Dhaka."
-  ],
-  "headline_bn": "মধুমতি ব্যাংক আয়োজন করেছে ২০২৬ সালের বার্ষিক ঝুঁকি সম্মেলন",
-  "summary_bn": "প্রথম আলো অনুযায়ী, ব্যাংকের গুলশান প্রধান কার্যালয়ে গত শনিবার সম্মেলন অনুষ্ঠিত হয়েছে।",
-  "body_bn": [
-   "প্রথম আলো জানায়, মধুমতি ব্যাংক গত শনিবার ২০২৬ সালের বার্ষিক ঝুঁকি সম্মেলন পরিচালনা করেছে।",
-   "সম্মেলনটি ব্যাংকের গুলশান প্রধান কার্যালয়ে অনুষ্ঠিত হয়।"
-  ],
-  "image_prompt": "Illustration of a corporate conference room with tables, microphones and charts, no people visible",
-  "category": "Business",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/business/corporate/ctl1efv9i6",
-  "source_title": "মধুমতি ব্যাংকের বার্ষিক ঝুঁকি বিষয়ক সম্মেলন অনুষ্ঠিত",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/business/corporate/ctl1efv9i6",
-    "title": "মধুমতি ব্যাংকের বার্ষিক ঝুঁকি বিষয়ক সম্মেলন অনুষ্ঠিত"
-   }
-  ],
-  "published": "2026-11-30T08:45:52+00:00",
-  "added": "2026-11-30T09:15:27.612370+00:00",
-  "hidden": false
- },
- {
-  "id": "cc8b3607852c",
-  "headline": "China's Xi Jinping to Host North Korea's Kim Jong Un on State Visit",
-  "summary": "North Korean leader Kim Jong Un will travel to China at President Xi's invitation, with talks expected to broaden cooperation, reports say.",
-  "body": [
-   "According to NPR World, Chinese President Xi Jinping will host North Korean leader Kim Jong Un on a state visit, the two governments announced Monday. The invitation was extended by Xi, and the trip is set to focus on expanding cooperation between the two nations.",
-   "France 24 added that the visit will be Kim's first official state trip to China and his seventh foreign trip since assuming power in 2011. It follows a visit to China last month, and both sides have not disclosed a specific date for the meeting."
-  ],
-  "headline_bn": "চীন রাষ্ট্রপতি শি জিনপিং উত্তর কোরিয়ার কিম জং উনকে রাষ্ট্রদূত সফরে স্বাগত জানাবেন",
-  "summary_bn": "উত্তর কোরিয়ার নেতা কিম জং উন শি জিনপিংয়ের আমন্ত্রণে চীনে সফর করবেন, সহযোগিতা বাড়ানোর লক্ষ্য বলে জানানো হয়েছে।",
-  "body_bn": [
-   "NPR ওয়ার্ল্ডের মতে, চীনের রাষ্ট্রপতি শি জিনপিং উত্তর কোরিয়ার নেতা কিম জং উনকে রাষ্ট্রদূত সফরে স্বাগত জানাবেন, দুই সরকার সোমবার জানিয়েছে। শি জিনপিংয়ের আমন্ত্রণে এই সফর দুই দেশের সহযোগিতা বাড়ানোর দিকে মনোনিবেশ করবে।",
-   "ফ্রান্স ২৪ জানিয়েছে, এই সফর কিমের চীনে প্রথম সরকারি রাষ্ট্রদূত সফর এবং ২০১১ সালে ক্ষমতায় আসার পর তার সপ্তম বিদেশি সফর হবে। এটি গত মাসে চীনে তার সফরের পরপরই অনুষ্ঠিত হবে, এবং নির্দিষ্ট তারিখ এখনও প্রকাশিত হয়নি।"
-  ],
-  "image_prompt": "Illustration of two silhouetted figures shaking hands over a stylized map of Asia, symbolizing diplomatic talks",
-  "category": "World",
-  "source": "NPR World, France 24",
-  "source_url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
-  "source_title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
-  "sources": [
-   {
-    "name": "NPR World",
-    "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
-    "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit"
-   },
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/asia-pacific/20261130-north-korea-leader-kim-jong-un-china",
-    "title": "North Korea’s Kim to meet with Xi on first official state visit to China"
-   }
-  ],
-  "published": "2026-11-30T08:40:34+00:00",
-  "added": "2026-11-30T09:14:28.516251+00:00",
-  "hidden": false
- },
- {
-  "id": "c750eb03e29f",
-  "headline": "Pakistani astronaut Muhammad Zeeshan Ali returns after historic Tiangong mission",
-  "summary": "Muhammad Zeeshan Ali became the first foreign astronaut on China's Tiangong station and returned to Earth on Monday, marking a milestone for Pakistan's space goals.",
-  "body": [
-   "Muhammad Zeeshan Ali, a Pakistani national, completed a brief stay aboard China’s Tiangong space station and returned to Earth on Monday, according to DW.",
-   "Al Jazeera English described the flight as a landmark moment for Pakistan’s space ambitions, noting that Ali was the first foreigner to visit the Chinese orbital laboratory.",
-   "The mission underscores growing international cooperation in space and highlights Pakistan’s emerging role in human spaceflight, as the country celebrates Ali’s achievement as a step forward for its scientific community."
-  ],
-  "headline_bn": "পাকিস্তানি মহাকাশচারী মুহাম্মদ জিশান আলি টিয়াংগং মিশনের পর পৃথিবীতে ফিরে আসেন",
-  "summary_bn": "মুহাম্মদ জিশান আলি চীনের টিয়াংগং স্টেশনে প্রথম বিদেশি মহাকাশচারী হয়ে সোমবার পৃথিবীতে ফিরে আসেন, যা পাকিস্তানের মহাকাশ লক্ষ্যকে চিহ্নিত করে।",
-  "body_bn": [
-   "ডব্লিউ অনুযায়ী, পাকিস্তানি নাগরিক মুহাম্মদ জিশান আলি চীনের টিয়াংগং স্পেস স্টেশনে সংক্ষিপ্ত সময় কাটিয়ে সোমবার পৃথিবীতে ফিরে আসেন।",
-   "আল জাজিরা ইংলিশ এই ভ্রমণকে পাকিস্তানের মহাকাশ উচ্চাকাঙ্ক্ষার জন্য একটি গুরুত্বপূর্ণ মুহূর্ত হিসেবে উল্লেখ করেছে, এবং আলি প্রথম বিদেশি হিসেবে চীনের কক্ষীয় গবেষণা কেন্দ্রের দর্শক হয়েছেন।",
-   "এই মিশন আন্তর্জাতিক মহাকাশ সহযোগিতার বাড়তি গুরুত্ব এবং পাকিস্তানের বৈজ্ঞানিক সম্প্রদায়ের জন্য একটি গুরুত্বপূর্ণ অগ্রগতি নির্দেশ করে।"
-  ],
-  "image_prompt": "Illustration of a spacecraft docking with a space station orbiting Earth, with a subtle Pakistani flag, no faces, logos, or text",
-  "category": "Science",
-  "source": "Al Jazeera English, DW",
-  "source_url": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission?traffic_source=rss",
-  "source_title": "Pakistan’s first astronaut returns to Earth after historic space mission",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission?traffic_source=rss",
-    "title": "Pakistan’s first astronaut returns to Earth after historic space mission"
-   },
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/pakistani-astronaut-returns-from-china-s-space-station/a-80093840?maca=en-rss-en-all-1573-rdf",
-    "title": "Pakistani astronaut returns from China's space station"
-   }
-  ],
-  "published": "2026-11-30T07:51:28+00:00",
-  "added": "2026-11-30T09:14:37.281054+00:00",
   "hidden": false
  }
 ]
