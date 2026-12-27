@@ -1,5 +1,246 @@
 [
  {
+  "id": "475417bde0a3",
+  "headline": "Hezbollah blocks access roads to Beirut airport, flights suspended",
+  "summary": "Road blockades by Hezbollah have halted airport traffic, leading to flight cancellations amid weeks of protests against a ban on its military activities.",
+  "body": [
+   "Hezbollah, the Iran-backed Shiite militant group, blocked the main roads leading to Beirut’s international airport, forcing the airport to cancel scheduled flights.",
+   "The blockades are part of demonstrations that have continued for weeks as the group seeks to overturn Lebanese government decisions that banned its military activities."
+  ],
+  "headline_bn": "হেজবোল্লাহ বেইরুট বিমানবন্দরের পথে রোড ব্লক, ফ্লাইট বাতিল",
+  "summary_bn": "হেজবোল্লাহর রোড ব্লকেডে বিমানবন্দরের চলাচল থেমে গেছে, সরকারী সামরিক কার্যক্রম নিষেধাজ্ঞা উল্টাতে সপ্তাহব্যাপী প্রতিবাদ চলছে।",
+  "body_bn": [
+   "ইরান-সমর্থিত শিয়া সশস্ত্র গোষ্ঠী হেজবোল্লাহ বেইরুট আন্তর্জাতিক বিমানবন্দরের প্রধান রাস্তা বন্ধ করেছে, ফলে বিমানবন্দরে নির্ধারিত ফ্লাইটগুলো বাতিল করা হয়েছে।",
+   "এই রোড ব্লকেডটি কয়েক সপ্তাহ ধরে চলমান প্রতিবাদের অংশ, যেখানে গোষ্ঠী লেবাননের সরকারী সিদ্ধান্তকে উল্টাতে চাচ্ছে, যা তার সামরিক কার্যক্রমে নিষেধাজ্ঞা আরোপ করেছে।"
+  ],
+  "image_prompt": "illustration of protest barricades blocking a road leading to an airport, with signs, no people faces",
+  "category": "World",
+  "source": "DW",
+  "source_url": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-rdf",
+  "source_title": "Hezbollah blocks roads to Beirut airport, flights canceled",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-rdf",
+    "title": "Hezbollah blocks roads to Beirut airport, flights canceled"
+   }
+  ],
+  "published": "2026-12-26T23:28:00+00:00",
+  "added": "2026-12-27T00:13:57.250043+00:00",
+  "hidden": false,
+  "image": "data/img/475417bde0a3.jpg"
+ },
+ {
+  "id": "9aa8572da230",
+  "headline": "Netanyahu Leads Thousands in Tel Aviv Rally as Clashes Injure Police",
+  "summary": "Police say five officers were injured and three protesters arrested after clashes during the rally.",
+  "body": [
+   "Prime Minister Benjamin Netanyahu addressed a crowd of thousands in Tel Aviv, calling for support against Israel’s newly formed government, according to Al Jazeera English.",
+   "Police reported that five officers were injured and three protesters were arrested after clashes erupted between demonstrators and security forces."
+  ],
+  "headline_bn": "নেতান্যাহু নেতৃত্বে তেলআভিভে হাজারো সমর্থক, ধাক্কা মারার ফলে পুলিশে আঘাত",
+  "summary_bn": "পুলিশের মতে, ধাক্কা মারার সময় পাঁচজন অফিসার আহত এবং তিনজন প্রতিবাদকারী গ্রেফতার",
+  "body_bn": [
+   "প্রধানমন্ত্রীর বেনজামিন নেটান্যাহু তেলআভিভে হাজারো সমাবেশে নতুন সরকারকে বিরোধিতা করে সমর্থন আহ্বান করেন, আল জাজিরা ইংলিশের মতে।",
+   "পুলিশ জানিয়েছে, ধাক্কা মারার সময় পাঁচজন অফিসার আহত এবং তিনজন প্রতিবাদকারীকে গ্রেফতার করা হয়েছে।"
+  ],
+  "image_prompt": "illustration of a large protest crowd facing police barricades on a city street",
+  "category": "Politics",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+  "source_title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+    "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv"
+   }
+  ],
+  "published": "2026-12-26T23:26:07+00:00",
+  "added": "2026-12-27T00:14:03.992845+00:00",
+  "hidden": false
+ },
+ {
+  "id": "e890756a5e2e",
+  "headline": "Man City edge Newcastle 2-1 as Brighton beats Fulham and Liverpool draws with Hull",
+  "summary": "Manchester City move nearer to Arsenal after a 2-1 win over Newcastle, while Brighton win and Liverpool are held by Hull.",
+  "body": [
+   "Manchester City secured a 2-1 victory over Newcastle, a result that brings them close to Arsenal in the league standings, according to Al Jazeera English. The match featured a notable error by goalkeeper Donnarumma, described as a howler.",
+   "In other Premier League action, Brighton defeated Fulham, and Liverpool were held to a draw by Hull, as reported by Al Jazeera English."
+  ],
+  "headline_bn": "ম্যান সিটি ২-১ে নিউক্যাসল পরাজিত, ব্রাইটন ফালহাম জয়, লিভারপুল হালের সঙ্গে ড্র",
+  "summary_bn": "ম্যান সিটি আরসেনালের কাছাকাছি, ব্রাইটন জয়, লিভারপুল ড্র।",
+  "body_bn": [
+   "ম্যান সিটি নিউক্যাসলকে ২-১ে পরাজিত করে, যা তাদেরকে আরসেনালের কাছাকাছি নিয়ে আসে, আল জাজিরা ইংলিশের মতে। ম্যাচে গোলকিপার ডোনারুম্মার একটি ভুল ঘটেছে।",
+   "অন্যান্য প্রিমিয়ার লীগ ম্যাচে, ব্রাইটন ফালহামকে হারায় এবং লিভারপুল হালের সঙ্গে ড্র করে, আল জাজিরা ইংলিশের রিপোর্ট অনুযায়ী।"
+  ],
+  "image_prompt": "illustration of a football stadium with teams playing, scoreboard showing 2-1, generic soccer scene",
+  "category": "Sports",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
+  "source_title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
+    "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again"
+   }
+  ],
+  "published": "2026-12-26T23:25:44+00:00",
+  "added": "2026-12-27T00:14:10.413778+00:00",
+  "hidden": false
+ },
+ {
+  "id": "9bdf04de58de",
+  "headline": "Diplomatic Deal in Vienna Saves OSCE from Collapse",
+  "summary": "A last‑minute agreement in Vienna averted institutional paralysis for the OSCE, Al Jazeera English reports.",
+  "body": [
+   "The Organization for Security and Co‑operation in Europe (OSCE) was on the verge of institutional paralysis, but a diplomatic compromise reached in Vienna at the eleventh hour pulled the body back from that brink, according to Al Jazeera English.",
+   "The agreement, described as a narrow escape, restores the OSCE’s ability to continue its work across Europe, preventing a potential breakdown of its security coordination mechanisms."
+  ],
+  "headline_bn": "ভিয়েনায় কূটনৈতিক চুক্তি OSCE-কে ধসে পড়া থেকে রক্ষা করেছে",
+  "summary_bn": "ভিয়েনায় শেষ মুহূর্তের চুক্তি OSCE-কে প্রাতিষ্ঠানিক অক্ষমতা থেকে রক্ষা করেছে, Al Jazeera English জানায়।",
+  "body_bn": [
+   "ইউরোপীয় নিরাপত্তা ও সহযোগিতা সংস্থা (OSCE) প্রাতিষ্ঠানিক অক্ষমতার প্রান্তে ছিল, তবে ভিয়েনায় শেষ মুহূর্তে গৃহীত কূটনৈতিক চুক্তি সংস্থাটিকে সেই বিপদ থেকে রক্ষা করেছে, Al Jazeera English রিপোর্ট করেছে।",
+   "এই চুক্তি, যা একটি সংকীর্ণ রক্ষা হিসেবে বর্ণিত, OSCE-কে ইউরোপ জুড়ে তার নিরাপত্তা সমন্বয় কাজ চালিয়ে যাওয়ার সক্ষমতা পুনরুদ্ধার করেছে, সম্ভাব্য ভাঙনের ঝুঁকি দূর করেছে।"
+  ],
+  "image_prompt": "A generic conference hall with a round table, European maps on walls, and diplomatic documents, no people or logos",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
+  "source_title": "How Europe’s security organisation narrowly avoided a breakdown",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
+    "title": "How Europe’s security organisation narrowly avoided a breakdown"
+   }
+  ],
+  "published": "2026-12-26T23:05:52+00:00",
+  "added": "2026-12-27T00:14:17.112458+00:00",
+  "hidden": false
+ },
+ {
+  "id": "5bbdcf4ff68f",
+  "headline": "Fire in BZB vehicle and Padma bridge closure halt traffic in 21 districts",
+  "summary": "A vehicle fire and Padma bridge blockage caused traffic stoppages across 21 districts, with incidents reported from 7:30 am to 12:30 pm, Prothom Alo says.",
+  "body": [
+   "According to Prothom Alo, a fire broke out in a BZB vehicle around 7:30 am, prompting immediate road closures. The blaze contributed to widespread disruption on the Dhaka‑Barisal highway and nearby routes.",
+   "The same period saw the Padma bridge closed, halting movement in 21 districts. Authorities reported destructive incidents across various locations from 7:30 am to 12:30 pm."
+  ],
+  "headline_bn": "বিজিবি গাড়িতে আগুন, পদ্মা সেতু বন্ধে ২১ জেলা জুড়ে চলাচল থেমে",
+  "summary_bn": "সকাল ৭:৩০ থেকে দুপুর ১২:৩০ পর্যন্ত গাড়ি আগুন ও সেতু বন্ধের ফলে ২১ জেলায় ট্রাফিক বন্ধ, প্রথম আলো জানায়।",
+  "body_bn": [
+   "প্রথম আলো অনুযায়ী, সকাল সাড়ে ৭টায় বিজিবি গাড়িতে আগুন লেগে দ্রুতই সড়ক বন্ধ হয়ে যায়। এই আগুন ঢাকা‑বরিশাল মহাসড়ক ও পার্শ্ববর্তী রাস্তায় ব্যাঘাত সৃষ্টি করে।",
+   "একই সময়ে পদ্মা সেতু বন্ধ থাকায় ২১ জেলায় চলাচল বাধাগ্রস্ত হয়। সকাল ৭:৩০ থেকে দুপুর ১২:৩০ পর্যন্ত বিভিন্ন এলাকায় নাশকতা ঘটেছে।"
+  ],
+  "image_prompt": "illustration of a burning vehicle on a highway with traffic halted, no people, faces, flags, logos or text",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/h26l88ftq9",
+  "source_title": "বিজিবির গাড়িতে আগুন, পদ্মা সেতু হয়ে ২১ জেলায় যান চলাচল বন্ধ",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/h26l88ftq9",
+    "title": "বিজিবির গাড়িতে আগুন, পদ্মা সেতু হয়ে ২১ জেলায় যান চলাচল বন্ধ"
+   }
+  ],
+  "published": "2026-12-26T23:00:00+00:00",
+  "added": "2026-12-27T00:14:24.006431+00:00",
+  "hidden": false
+ },
+ {
+  "id": "0211b5bd93c7",
+  "headline": "Winter Mornings Trigger Seasonal Low Mood, Prothom Alo Reports",
+  "summary": "Reduced daylight in winter can increase sleepiness and heaviness, a condition described as seasonal depression.",
+  "body": [
+   "Prothom Alo notes that the shorter daylight hours of winter lead some individuals to sleep longer, struggle to focus at work, and feel an unexplained heaviness. The piece mentions three habits suggested by Navijir to counteract this morning lethargy.",
+   "Modern psychology classifies these symptoms as seasonal depression, a mood disorder associated with reduced sunlight exposure. Understanding this link can inform personal routines and public health approaches during winter months. Experts suggest that increased indoor lighting and regular physical activity may alleviate the condition. Employers are advised to consider flexible schedules to support affected workers."
+  ],
+  "headline_bn": "শীতের সকালে ঘুমের অতিরিক্ততা ও মনোভাবের পরিবর্তন, প্রথম আলোতে রিপোর্ট",
+  "summary_bn": "শীতের কম সূর্যালোকে ঘুমের সময় বাড়ে, মনোযোগে সমস্যা হয় এবং অপ্রয়োজনীয় ভারী অনুভূতি দেখা যায়, যা আধুনিক মনোবিজ্ঞানে মৌসুমি অবসাদ বলা হয়।",
+  "body_bn": [
+   "প্রথম আলোতে জানানো হয়েছে যে শীতের কম সূর্যালোকে কিছু মানুষ বেশি ঘুমায়, কাজের সময় মনোযোগে সমস্যা হয় এবং অপ্রয়োজনীয় ভারী অনুভূতি পায়। প্রতিবেদনে নবীজির প্রস্তাবিত তিনটি অভ্যাসের উল্লেখ রয়েছে, যা সকালবেলার অলসতা দূর করতে সাহায্য করতে পারে।",
+   "আধুনিক মনোবিজ্ঞান এই লক্ষণগুলোকে মৌসুমি অবসাদ হিসেবে চিহ্নিত করে, যা কম সূর্যালোকে সংযুক্ত। বিশেষজ্ঞরা বাড়ির ভিতরে আলো বাড়ানো এবং নিয়মিত শারীরিক ব্যায়ামকে উপশমের উপায় হিসেবে সুপারিশ করেন। নিয়োগকর্তাদেরও প্রভাবিত কর্মীদের সমর্থনে নমনীয় সময়সূচি বিবেচনা করা উচিত।"
+  ],
+  "image_prompt": "Winter bedroom with dim sunrise, alarm clock, and a person feeling sleepy, illustrating seasonal low mood",
+  "category": "Health",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/religion/islam/erdxxfhdcc",
+  "source_title": "শীতের সকালে ঘুম ভাঙতে কষ্ট হয়? ভোরের অলসতা কাটাতে নবীজির ৩ অভ্যাস",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/religion/islam/erdxxfhdcc",
+    "title": "শীতের সকালে ঘুম ভাঙতে কষ্ট হয়? ভোরের অলসতা কাটাতে নবীজির ৩ অভ্যাস"
+   }
+  ],
+  "published": "2026-12-26T22:30:00+00:00",
+  "added": "2026-12-27T00:14:32.086809+00:00",
+  "hidden": false
+ },
+ {
+  "id": "b14486cccbc5",
+  "headline": "UN appoints first female Secretary-General for two‑month term in 2027",
+  "summary": "The United Nations will be led by its first female Secretary-General for a two‑month period starting early 2027, NPR reports.",
+  "body": [
+   "According to NPR World, the United Nations announced the appointment of its first female Secretary-General. The appointment is temporary, covering a two‑month period that begins at the start of 2027.",
+   "The two‑month tenure makes the appointment a historic milestone as the UN’s inaugural female Secretary‑General, albeit on a short‑term basis."
+  ],
+  "headline_bn": "ইউএন ২০২৭ সালে প্রথম নারী সেক্রেটারি-জেনারেলকে দুই মাসের জন্য নিয়োগ করেছে",
+  "summary_bn": "NPR অনুযায়ী, ইউএন ২০২৭ সালের শুরুর দিকে দুই মাসের জন্য প্রথম নারী সেক্রেটারি-জেনারেলকে নেতৃত্ব দেবে।",
+  "body_bn": [
+   "NPR World জানিয়েছে, যুক্তরাষ্ট্রের জাতিসংঘ তার প্রথম নারী সেক্রেটারি-জেনারেলকে অস্থায়ীভাবে নিয়োগ করেছে। এই অস্থায়ী মেয়াদ দুই মাসের, যা ২০২৭ সালের শুরুর দিকে শুরু হবে।",
+   "দুই মাসের এই মেয়াদে, সংস্থাটি তার ইতিহাসে প্রথমবারের মতো নারী সেক্রেটারি-জেনারেলকে নেতৃত্ব দিতে পারবে, যদিও মেয়াদটি স্বল্প।"
+  ],
+  "image_prompt": "illustration of UN headquarters with a symbolic female silhouette and a two‑month calendar, neutral tones",
+  "category": "World",
+  "source": "NPR World",
+  "source_url": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027",
+  "source_title": "A temporary Secretary-General to lead the U.N. at the start of 2027",
+  "sources": [
+   {
+    "name": "NPR World",
+    "url": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027",
+    "title": "A temporary Secretary-General to lead the U.N. at the start of 2027"
+   }
+  ],
+  "published": "2026-12-26T22:21:34+00:00",
+  "added": "2026-12-27T00:14:38.821572+00:00",
+  "hidden": false
+ },
+ {
+  "id": "f044fd528d02",
+  "headline": "Manchester United linked with Matata, Toney and Hall, says Al Jazeera",
+  "summary": "Al Jazeera reports United are heavily linked with Jean‑Philippe Matata and Ivan Toney, with Lewis Hall a long‑term target.",
+  "body": [
+   "Manchester United are reportedly focusing on strengthening their squad during the January transfer window, according to Al Jazeera English.",
+   "The club is heavily linked with French forward Jean‑Philippe Matata and striker Ivan Toney, while English midfielder Lewis Hall is identified as a long‑term target."
+  ],
+  "headline_bn": "ম্যানচেস্টার ইউনাইটেডকে জাঁ-ফিলিপ ম্যাটাটা, ইভান টনি ও লুইস হলের সঙ্গে যুক্ত করা হচ্ছে, আল জাজিরা জানায়",
+  "summary_bn": "আল জাজিরা জানিয়েছে ইউনাইটেড জাঁ-ফিলিপ ম্যাটাটা ও ইভান টনি-কে ঘনিষ্ঠভাবে অনুসন্ধান করছে, লুইস হল দীর্ঘমেয়াদী লক্ষ্য।",
+  "body_bn": [
+   "ম্যানচেস্টার ইউনাইটেড জানুয়ারি ট্রান্সফার উইন্ডোতে দলকে শক্তিশালী করার জন্য কাজ করছে, আল জাজিরা ইংলিশের মতে।",
+   "ক্লাবটি ফরাসি ফরোয়ার্ড জাঁ-ফিলিপ ম্যাটাটা এবং স্ট্রাইকার ইভান টনি-কে ঘনিষ্ঠভাবে যুক্ত করেছে, আর ইংরেজ মিডফিল্ডার লুইস হলকে দীর্ঘমেয়াদী লক্ষ্য হিসেবে চিহ্নিত করেছে।"
+  ],
+  "image_prompt": "illustration of a football transfer market scene showing player silhouettes, contract documents and a stadium backdrop, without faces or logos",
+  "category": "Sports",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
+  "source_title": "Who are Manchester United’s top five January transfer window targets?",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
+    "title": "Who are Manchester United’s top five January transfer window targets?"
+   }
+  ],
+  "published": "2026-12-26T22:19:57+00:00",
+  "added": "2026-12-27T00:14:45.449728+00:00",
+  "hidden": false
+ },
+ {
   "id": "88dd95769e2a",
   "headline": "Syrian mother and toddler deported after months of detention in Munich",
   "summary": "A Syrian woman and her four-year-old daughter, held at Munich Airport since November, were deported following national attention and a UN committee’s involvement, DW reports.",
@@ -18325,279 +18566,5 @@
   "added": "2026-12-02T09:13:23.024037+00:00",
   "hidden": false,
   "image": "data/img/492f727c6bee.jpg"
- },
- {
-  "id": "33dca814d2da",
-  "headline": "France 24 marks 20 years of global reporting on Dec 6",
-  "summary": "The network celebrates two decades of coverage, recalling the 2014 Maidan Revolution as a defining moment, according to its correspondents.",
-  "body": [
-   "France 24 announced that on Dec 6 it will commemorate its 20th anniversary, highlighting two decades of international news delivered by a network of 200 correspondents worldwide. The outlet asked its journalists which recent event left the strongest impression, prompting reflections on its coverage history.",
-   "The Ukraine correspondent recalled the February 2014 Maidan Revolution, noting that the uprising reshaped the nation’s trajectory. The reminder underscores the channel’s focus on pivotal events across its two‑decade span."
-  ],
-  "headline_bn": "ফ্রান্স ২৪ উদযাপন করবে ২০ বছর আন্তর্জাতিক প্রতিবেদনের",
-  "summary_bn": "নেটওয়ার্ক দুই দশকের সেবা স্মরণ করে, সাম্প্রতিক ঘটনায় ২০১৪ সালের মায়দান বিপ্লবকে গুরুত্বপূর্ণ হিসেবে চিহ্নিত করেছে।",
-  "body_bn": [
-   "ফ্রান্স ২৪ জানিয়েছে যে ৬ ডিসেম্বর এটি তার ২০তম বার্ষিকী উদযাপন করবে, যেখানে ২০০ correspondents‑এর একটি বিশ্বব্যাপী নেটওয়ার্কের মাধ্যমে দুই দশক ধরে আন্তর্জাতিক সংবাদ সরবরাহ করা হয়েছে। সংস্থা তার সাংবাদিকদের জিজ্ঞাসা করেছে কোন সাম্প্রতিক ঘটনা সবচেয়ে বেশি প্রভাব ফেলেছে, যা তাদের কভারেজ ইতিহাসের উপর প্রতিফলন উত্থাপন করেছে।",
-   "ইউক্রেনের correspondent ফেব্রুয়ারি ২০১৪ সালের মায়দান বিপ্লবকে স্মরণ করে উল্লেখ করেছে যে, সেই উত্থান দেশের পথ পরিবর্তন করেছে। এই স্মরণীয় ঘটনা চ্যানেলের দুই দশকের সময়কালে গুরুত্বপূর্ণ ঘটনাগুলোর প্রতি মনোযোগকে তুলে ধরে।"
-  ],
-  "image_prompt": "illustration of a modern newsroom with world map, broadcast equipment and anniversary banner, no faces or logos",
-  "category": "World",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/video/20261201-20-years-of-france-24-covering-the-maidan-revolution-and-the-war-in-ukraine",
-  "source_title": "20 years of France 24: Covering the Maidan Revolution and the war in Ukraine",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/video/20261201-20-years-of-france-24-covering-the-maidan-revolution-and-the-war-in-ukraine",
-    "title": "20 years of France 24: Covering the Maidan Revolution and the war in Ukraine"
-   }
-  ],
-  "published": "2026-12-01T11:10:56+00:00",
-  "added": "2026-12-01T11:21:19.814788+00:00",
-  "hidden": false
- },
- {
-  "id": "02c88a8f28e3",
-  "headline": "Prothom Alo: Fundamental Errors in Zakat Management Keep Poverty Unchanged",
-  "summary": "Prothom Alo reports that despite years of Zakat donations, poor numbers stay high due to basic missteps in its administration.",
-  "body": [
-   "According to Prothom Alo, the practice of giving Zakat in Bangladesh has continued for many years, yet the proportion of people living in poverty has not shown a corresponding decline.",
-   "The outlet attributes this stagnation to several fundamental mistakes in how Zakat is managed and perceived, and notes that five specific errors have been identified. It suggests that revising the management framework and shifting perspectives are essential steps toward reducing the number of impoverished households. The analysis underscores the importance of effective charitable governance for social welfare."
-  ],
-  "headline_bn": "প্রথম আলো: জাকাত ব্যবস্থাপনায় মৌলিক ত্রুটি দরিদ্রতা কমাতে ব্যর্থ",
-  "summary_bn": "প্রথম আলোর মতে, বহু বছর জাকাত দান সত্ত্বেও দারিদ্র্যের সংখ্যা কমেনি, কারণ ব্যবস্থাপনা ও দৃষ্টিভঙ্গিতে মৌলিক ত্রুটি রয়েছে।",
-  "body_bn": [
-   "প্রথম আলোর রিপোর্টে বলা হয়েছে, বাংলাদেশে জাকাতের ধারাবাহিক দান সত্ত্বেও দরিদ্র মানুষের অনুপাত উল্লেখযোগ্যভাবে কমেনি।",
-   "সংস্থাটি জাকাতের পরিচালনা ও দৃষ্টিভঙ্গিতে মৌলিক ত্রুটিগুলোকে মূল কারণ হিসেবে চিহ্নিত করেছে এবং পাঁচটি নির্দিষ্ট ত্রুটি উল্লেখ করেছে। প্রতিবেদনে বলা হয়েছে, ব্যবস্থাপনা কাঠামো পুনর্গঠন ও দৃষ্টিভঙ্গি পরিবর্তন দরিদ্রতার হার কমাতে অপরিহার্য। বিশ্লেষণটি সামাজিক কল্যাণে কার্যকর দান শাসনের গুরুত্ব তুলে ধরে।"
-  ],
-  "image_prompt": "Illustration of abstract money flow from donors to recipients, symbolizing charitable distribution, with neutral colors and no identifiable faces or logos",
-  "category": "Culture",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/religion/islam/zu25wwe0c7",
-  "source_title": "জাকাত ব্যবস্থাপনায় আমরা যে ৫ ভুল করি",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/religion/islam/zu25wwe0c7",
-    "title": "জাকাত ব্যবস্থাপনায় আমরা যে ৫ ভুল করি"
-   }
-  ],
-  "published": "2026-12-01T11:06:27+00:00",
-  "added": "2026-12-01T11:21:29.092513+00:00",
-  "hidden": false
- },
- {
-  "id": "e09436a13c7e",
-  "headline": "Tracing Hidden Ancient Structures Poses Significant Challenges",
-  "summary": "Locating ancient ruins concealed underground or beneath forests remains a difficult task.",
-  "body": [
-   "Locating remnants of ancient architecture buried deep underground or hidden within thick forests remains an arduous challenge, according to a report by Prothom Alo. The publication noted the persistent hurdles faced in identifying traces of historical structures that have become concealed beneath earth and foliage over time.",
-   "Within this context, an individual identified under the pseudonym Nila stood holding an image depicting an old archaeological location. The report touched on the concept of artificial intelligence operating in archaeological discovery to address the difficulties of uncovering buried remains."
-  ],
-  "headline_bn": "মাটির নিচে লুকানো প্রাচীন স্থাপনা শনাক্তের জটিলতা",
-  "summary_bn": "মাটির নিচে কিংবা বনাঞ্চলে ঢাকা প্রাচীন স্থাপনার চিহ্ন খুঁজে বের করা এক কঠিন কাজ।",
-  "body_bn": [
-   "প্রথম আলোর এক প্রতিবেদনে জানানো হয়েছে, মাটির গভীরে কিংবা বনাঞ্চলে ঢাকা প্রাচীন স্থাপনার চিহ্ন শনাক্ত করা অত্যন্ত দুরূহ একটি কাজ। সময়ের সঙ্গে সঙ্গে মাটির নিচে অথবা ঘন জঙ্গলের আড়ালে চলে যাওয়া ঐতিহাসিক নিদর্শনের সন্ধান পাওয়া মোটেই সহজ নয়।",
-   "এই প্রেক্ষাপটে নীলা (ছদ্মনাম) নামের এক ব্যক্তিকে একটি পুরোনো প্রত্নতাত্ত্বিক স্থানের ছবি হাতে নিয়ে দাঁড়িয়ে থাকতে দেখা যায়। প্রত্নতত্ত্বে কৃত্রিম বুদ্ধিমত্তার ভূমিকার বিষয়টি সামনে রেখে প্রতিবেদনে মাটির নিচে ঢাকা পড়া প্রাচীন ধ্বংসাবশেষ খুঁজে বের করার বিভিন্ন জটিলতা তুলে ধরা হয়েছে।"
-  ],
-  "image_prompt": "An overgrown forest clearing with partially uncovered ancient stone ruins embedded in the mossy ground.",
-  "category": "Science",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/technology/artificial-intelligence/6ru3f26a79",
-  "source_title": "এআই যখন প্রত্নতত্ত্ববিদ",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/technology/artificial-intelligence/6ru3f26a79",
-    "title": "এআই যখন প্রত্নতত্ত্ববিদ"
-   }
-  ],
-  "published": "2026-12-01T11:04:36+00:00",
-  "added": "2026-12-01T11:21:46.093465+00:00",
-  "hidden": false
- },
- {
-  "id": "639ca606b864",
-  "headline": "UN says Israel may have committed war crimes and crimes against humanity in Lebanon",
-  "summary": "The UN human rights office says it has reasonable grounds to believe Israel committed war crimes and crimes against humanity in Lebanon since March.",
-  "body": [
-   "The UN Office of the High Commissioner for Human Rights announced on Tuesday that it has \"reasonable grounds to believe\" Israel committed war crimes and crimes against humanity during its military operations in Lebanon that began in March, according to reports from NPR World and France 24.",
-   "The same report also notes that Hezbollah carried out \"indiscriminate and targeted attacks\" in northern Israel, highlighting the broader escalation of hostilities in the region.",
-   "The findings underscore international concern over civilian protection and may lead to further investigations, although the notes do not specify any next steps."
-  ],
-  "headline_bn": "ইউএন বলছে ইসরায়েল লেবাননে যুদ্ধাপরাধ ও মানবতার বিরুদ্ধে অপরাধ করেছে",
-  "summary_bn": "ইউএন মানবাধিকার অফিসের মতে, মার্চ থেকে লেবাননে ইসরায়েলের সামরিক কর্মকাণ্ডে যুদ্ধাপরাধ ও মানবতার বিরুদ্ধে অপরাধের যুক্তিসঙ্গত ভিত্তি আছে।",
-  "body_bn": [
-   "ইউএন মানবাধিকার অফিস মঙ্গলবার জানিয়েছে যে, ইসরায়েল মার্চ মাসে শুরু হওয়া লেবাননের যুদ্ধকালীন কার্যক্রমে যুদ্ধাপরাধ ও মানবতার বিরুদ্ধে অপরাধ করেছে বলে \"যুক্তিসঙ্গত ভিত্তি\" রয়েছে, NPR ও ফ্রান্স ২৪ের রিপোর্টে উল্লেখ করা হয়েছে।",
-   "একই প্রতিবেদনে উল্লেখ করা হয়েছে যে, হিজবুল্লাহ উত্তর ইসরায়েলে \"অব্যবস্থাপিত ও লক্ষ্যভিত্তিক আক্রমণ\" চালিয়েছে, যা অঞ্চলের উত্তেজনা বাড়িয়ে তুলেছে।",
-   "এই ফলাফলগুলো আন্তর্জাতিক সম্প্রদায়ের নাগরিক সুরক্ষা সংক্রান্ত উদ্বেগ বাড়িয়ে তুলেছে এবং অতিরিক্ত তদন্তের সম্ভাবনা নির্দেশ করে।"
-  ],
-  "image_prompt": "war-torn landscape with smoke, damaged buildings and rubble, no people or flags",
-  "category": "World",
-  "source": "NPR World, France 24",
-  "source_url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
-  "source_title": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
-  "sources": [
-   {
-    "name": "NPR World",
-    "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
-    "title": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon"
-   },
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/middle-east/20261201-un-report-slams-likely-israeli-crimes-against-humanity-lebanon-hezbollah",
-    "title": "UN report slams likely Israeli 'crimes against humanity' in Lebanon"
-   }
-  ],
-  "published": "2026-12-01T10:38:36+00:00",
-  "added": "2026-12-01T11:20:48.303860+00:00",
-  "hidden": false
- },
- {
-  "id": "79b8e9723432",
-  "headline": "Israeli settlers set fire to churches in West Bank villages of Taybeh and Aboud",
-  "summary": "Settlers vandalised churches and a priest's vehicle in Taybeh and Aboud, prompting condemnation from Israeli hopeful Gadi Eisenkot and the US ambassador.",
-  "body": [
-   "According to France 24, Israeli settlers vandalised and set fire to churches and a priest's vehicle during nighttime attacks on the occupied West Bank villages of Taybeh and Aboud on Tuesday, the army and religious authorities said.",
-   "Israeli prime ministerial hopeful Gadi Eisenkot condemned the attacks as \"acts of terror\", saying they tarnished Israel's image. Al Jazeera English reported that the US ambassador to Israel also condemned the attacks on the churches in Taybeh and Aboud near Ramallah."
-  ],
-  "headline_bn": "ইসরায়েলি বসতবাড়ি তায়বেহ ও আবুদ গ্রামে গির্জা দহন করেছে",
-  "summary_bn": "বসতবাড়ি গির্জা ও পুরোহিতের গাড়ি ধ্বংস করেছে, গাদি আইসেনকট ও মার্কিন দূত নিন্দা করেছেন",
-  "body_bn": [
-   "ফ্রান্স ২৪ অনুযায়ী, ইসরায়েলি বসতবাড়ি তায়বেহ ও আবুদ গ্রামে, রামাল্লার নিকটবর্তী, রাতের সময় গির্জা এবং একজন পুরোহিতের গাড়ি ধ্বংস ও অগ্নিকাণ্ড ঘটায়। সশস্ত্র বাহিনী ও ধর্মীয় কর্তৃপক্ষ এই ঘটনা নিশ্চিত করেছে।",
-   "ইসরায়েলি প্রধানমন্ত্রী প্রার্থী গাদি আইসেনকট এই হামলাকে \"সন্ত্রাসী কাজ\" বলে নিন্দা করে, ইসরায়েলের চিত্র ক্ষতিগ্রস্ত হয়েছে বলে উল্লেখ করেছেন। আল জাজিরা ইংরেজি জানিয়েছে যে যুক্তরাষ্ট্রের ইসরায়েল দূতও গির্জা আক্রমণকে কঠোরভাবে নিন্দা করেছেন।"
-  ],
-  "image_prompt": "illustration of damaged church buildings and a burned vehicle in a West Bank village at night, with smoke, no people, flags, logos or text",
-  "category": "World",
-  "source": "France 24, Al Jazeera English",
-  "source_url": "https://www.france24.com/en/middle-east/20261201-israeli-settlers-vandalise-set-fire-churches-occupied-west-bank",
-  "source_title": "Israeli settlers vandalise, set fire to churches in occupied West Bank",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/middle-east/20261201-israeli-settlers-vandalise-set-fire-churches-occupied-west-bank",
-    "title": "Israeli settlers vandalise, set fire to churches in occupied West Bank"
-   },
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
-    "title": "Israeli settlers target churches in attacks on Palestinian villages"
-   }
-  ],
-  "published": "2026-12-01T10:07:02+00:00",
-  "added": "2026-12-01T11:20:56.591434+00:00",
-  "hidden": false
- },
- {
-  "id": "dd757bad10c6",
-  "headline": "Macron urges Trump to stay out of French election",
-  "summary": "French President says US leader should not interfere as Marine Le Pen leads the race",
-  "body": [
-   "French President Emmanuel Macron told Politico on Monday that U.S. President Donald Trump should not interfere in France’s presidential election, which is set for April. He emphasized that respecting other nations’ electoral processes is essential.",
-   "Macron made the appeal as Marine Le Pen leads the race, with opinion polls indicating she could face left‑wing candidate Jean‑Luc Mélenchon in a runoff. According to DW, Trump has previously praised Le Pen. The warning underscores diplomatic sensitivities ahead of the vote."
-  ],
-  "headline_bn": "ম্যাক্রন ট্রাম্পকে ফরাসি নির্বাচনে হস্তক্ষেপ না করতে আহ্বান",
-  "summary_bn": "ফরাসি প্রেসিডেন্ট বলেছেন মার্কিন নেতা হস্তক্ষেপ না করুক, যখন মারিন লে পেন শীর্ষে",
-  "body_bn": [
-   "ফ্রান্সের প্রেসিডেন্ট এমমানুয়েল ম্যাক্রন সোমবার পলিটিকোকে জানিয়ে বলেছেন যে যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পকে ফরাসি প্রেসিডেন্ট নির্বাচনে হস্তক্ষেপ করা উচিত নয়, যা এপ্রিল মাসে অনুষ্ঠিত হবে। তিনি অন্য দেশের নির্বাচনের স্বতন্ত্রতা রক্ষার গুরুত্ব উল্লেখ করেন।",
-   "ম্যাক্রনের মন্তব্যের সময় মারিন লে পেন ফরাসি প্রেসিডেন্ট নির্বাচনের অগ্রভাগে আছেন, এবং মতামত জরিপে দেখা যায় তিনি বামপন্থী জঁ-লুক মেলঁশনের সঙ্গে দ্বিতীয় রাউন্ডে মুখোমুখি হতে পারেন। ডব্লিউ অনুযায়ী, ট্রাম্প পূর্বে লে পেনকে প্রশংসা করেছেন। এই সতর্কতা ভোটের আগে কূটনৈতিক সংবেদনশীলতা তুলে ধরে।"
-  ],
-  "image_prompt": "Illustration of two world leaders in a diplomatic discussion, with abstract symbols of France and the United States, no faces",
-  "category": "Politics",
-  "source": "DW, France 24",
-  "source_url": "https://www.dw.com/en/france-s-macron-warns-us-president-trump-not-to-interfere-in-election/a-80102781?maca=en-rss-en-all-1573-rdf",
-  "source_title": "France's Macron warns US President Trump not to interfere in election",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/france-s-macron-warns-us-president-trump-not-to-interfere-in-election/a-80102781?maca=en-rss-en-all-1573-rdf",
-    "title": "France's Macron warns US President Trump not to interfere in election"
-   },
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/france/20261201-macron-trump-french-presidential-election",
-    "title": "Macron tells Trump 'not to interfere' in French presidential election"
-   }
-  ],
-  "published": "2026-12-01T08:06:00+00:00",
-  "added": "2026-12-01T11:21:05.391881+00:00",
-  "hidden": false
- },
- {
-  "id": "2fb5a325513b",
-  "headline": "Kim Jong Un arrives in Beijing for first state visit, meets Xi Jinping",
-  "summary": "Kim Jong Un arrived by armored train in Beijing to meet President Xi Jinping, with talks expected on bilateral ties and regional issues.",
-  "body": [
-   "According to DW, Kim Jong Un's armored train pulled into Beijing Railway Station, marking his first state visit to China. The North Korean leader is set to meet Chinese President Xi Jinping during the trip.",
-   "Al Jazeera English reports that the upcoming talks are expected to focus on bilateral relations, regional issues and strategic trust between the two countries. The discussions aim to strengthen diplomatic ties and address shared concerns in the region.",
-   "France 24 notes that the visit follows US President Donald Trump's unsuccessful attempt to hold talks with Kim at a November summit in China, and highlights China’s emerging role as a potential intermediary between the North Korean leader and the United States."
-  ],
-  "headline_bn": "কিম জং উন বেইজিংয়ে প্রথম রাষ্ট্রভ্রমণে পৌঁছাল, শি জিনপিংয়ের সঙ্গে সাক্ষাৎ",
-  "summary_bn": "কিম জং উন বর্মযুক্ত ট্রেনে বেইজিংয়ে পৌঁছে শি জিনপিংয়ের সঙ্গে দ্বিপাক্ষিক সম্পর্ক ও আঞ্চলিক বিষয় নিয়ে আলোচনা করবেন।",
-  "body_bn": [
-   "DW অনুসারে, কিমের বর্মযুক্ত ট্রেন বেইজিং রেলওয়ে স্টেশনে পৌঁছেছে, যা চীনে তার প্রথম রাষ্ট্রভ্রমণ চিহ্নিত করে। উত্তর কোরিয়ার নেতা শি জিনপিংয়ের সঙ্গে সাক্ষাতের জন্য প্রস্তুত।",
-   "Al Jazeera English জানায় যে, আলোচিত বিষয়গুলো দ্বিপাক্ষিক সম্পর্ক, আঞ্চলিক বিষয় এবং কৌশলগত বিশ্বাসের উপর কেন্দ্রীভূত হবে, যা দুই দেশের কূটনৈতিক সম্পর্ক শক্তিশালী করতে লক্ষ্য রাখে।",
-   "France 24 উল্লেখ করে যে, এই ভ্রমণটি মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের নভেম্বরের চীনে অনুষ্ঠিত শীর্ষ সম্মেলনে কিমের সঙ্গে আলোচনার ব্যর্থ প্রচেষ্টার পরে ঘটছে, এবং চীনকে উত্তর কোরিয়ার নেতা ও ট্রাম্পের মধ্যে সম্ভাব্য মধ্যস্থতাকারী হিসেবে দেখা হচ্ছে।"
-  ],
-  "image_prompt": "Armored train at a railway station, with a diplomatic meeting table and empty chairs, symbolizing a state visit.",
-  "category": "Politics",
-  "source": "DW, Al Jazeera English, France 24",
-  "source_url": "https://www.dw.com/en/north-korea-s-kim-jong-un-arrives-in-china/a-80103010?maca=en-rss-en-all-1573-rdf",
-  "source_title": "North Korea's Kim Jong Un arrives in China",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/north-korea-s-kim-jong-un-arrives-in-china/a-80103010?maca=en-rss-en-all-1573-rdf",
-    "title": "North Korea's Kim Jong Un arrives in China"
-   },
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit?traffic_source=rss",
-    "title": "North Korea’s Kim Jong Un in China for first state visit"
-   },
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/asia-pacific/20261201-north-korea-s-kim-jong-un-arrives-in-china-for-first-state-visit-with-xi-jinping",
-    "title": "North Korea's Kim Jong-un arrives in China for first state visit with Xi Jinping"
-   }
-  ],
-  "published": "2026-12-01T06:49:00+00:00",
-  "added": "2026-12-01T11:20:39.490402+00:00",
-  "hidden": false
- },
- {
-  "id": "5f4d842ab0c3",
-  "headline": "Former Syrian General Bassam al-Hassan Arrested in Lebanon",
-  "summary": "Bassam al-Hassan, wanted by France for a 2013 chemical attack and by international prosecutors for crimes against humanity and the kidnapping of journalist Austin Tice, was detained in Lebanon.",
-  "body": [
-   "According to Al Jazeera English, former Syrian major general Bassam al-Hassan, who has been sought by French authorities over alleged involvement in a 2013 chemical weapons attack, was arrested in Lebanon. The arrest was confirmed by local officials.",
-   "NPR World reported that al-Hassan is also wanted for crimes against humanity and for his role in the abduction of missing American journalist Austin Tice. The detention brings a high‑profile suspect in multiple serious allegations to the attention of Lebanese and international courts."
-  ],
-  "headline_bn": "লেবাননে গ্রেফতার হল প্রাক্তন সিরিয়ান জেনারেল বাসাম আল-হাসান",
-  "summary_bn": "ফ্রান্সের ২০১৩ সালের রাসায়নিক আক্রমণের অভিযোগ এবং আন্তর্জাতিক আদালতে মানবাধিকার লঙ্ঘন ও আমেরিকান সাংবাদিক অস্টিন টাইসের অপহরণের অভিযোগেwanted বাসাম আল-হাসানকে লেবাননে আটক করা হয়েছে।",
-  "body_bn": [
-   "আল জাজিরা ইংলিশের মতে, ফরাসি কর্তৃপক্ষের অনুসন্ধানে থাকা প্রাক্তন সিরিয়ান মেজর জেনারেল বাসাম আল-হাসানকে লেবাননে গ্রেফতার করা হয়েছে, যাকে ২০১৩ সালের রাসায়নিক অস্ত্র আক্রমণের সঙ্গে যুক্ত করা হয়েছে।",
-   "এনপিআর ওয়ার্ল্ড জানিয়েছে, আল-হাসানকে মানবাধিকার লঙ্ঘনের জন্য এবং হারিয়ে যাওয়া আমেরিকান সাংবাদিক অস্টিন টাইসের অপহরণে জড়িত থাকার অভিযোগে আন্তর্জাতিক প্রসিকিউটররা চেয়েছেন। তার আটক লেবানন এবং আন্তর্জাতিক আদালতে গুরুত্বপূর্ণ প্রভাব ফেলবে।"
-  ],
-  "image_prompt": "Illustration of a courtroom with legal documents and a map of Lebanon, no faces or logos",
-  "category": "World",
-  "source": "Al Jazeera English, NPR World",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss",
-  "source_title": "Former Syrian general arrested for ties to 2013 chemical attack",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss",
-    "title": "Former Syrian general arrested for ties to 2013 chemical attack"
-   },
-   {
-    "name": "NPR World",
-    "url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
-    "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon"
-   }
-  ],
-  "published": "2026-12-01T04:51:49+00:00",
-  "added": "2026-12-01T11:21:12.790932+00:00",
-  "hidden": false
  }
 ]
