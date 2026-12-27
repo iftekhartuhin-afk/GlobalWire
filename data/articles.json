@@ -1,5 +1,253 @@
 [
  {
+  "id": "7a259e8067f8",
+  "headline": "Israeli Airstrike Kills Hezbollah Chief of Staff Near Beirut",
+  "summary": "Israel says its strike killed Hezbollah’s top commander, prompting a funeral procession in Beirut, Hezbollah says.",
+  "body": [
+   "The Israeli Defence Forces said an air strike south of Beirut hit a hideout in the Mount Lebanon region, killing Bilal Abu Issa, whom they described as Hezbollah’s chief of staff and an immediate threat.",
+   "Hezbollah confirmed the death of the senior commander, denounced the operation as a treacherous Israeli attack and announced that a funeral procession would be held in the Lebanese capital on Sunday.",
+   "The strike follows ongoing tensions between Israel and the Iran‑backed group, which has been engaged in cross‑border hostilities."
+  ],
+  "headline_bn": "ইসরায়েলি বিমান হামলায় বেইরুটের কাছে হেজবোল্লাহ প্রধান কর্মী নিহত",
+  "summary_bn": "ইসরায়েলি হামলা হেজবোল্লাহর শীর্ষ কমান্ডারকে হত্যা করেছে, বেইরুটে সমাধি অনুষ্ঠানের পরিকল্পনা।",
+  "body_bn": [
+   "ইসরায়েলি প্রতিরক্ষা বাহিনী বলেছে, বেইরুটের দক্ষিণে মাউন্ট লেবানন অঞ্চলের একটি গোপন ঘাঁটিতে বিমান হামলা করে হেজবোল্লাহর প্রধান কর্মী বিলাল আবু ইসা নিহত হয়েছেন, যাকে তারা অবিলম্বে হুমকি হিসেবে চিহ্নিত করেছিল।",
+   "হেজবোল্লাহ তার সিনিয়র কমান্ডারের মৃত্যুকে স্বীকার করে, অপারেশনকে ‘ধোঁকাবাজ ইসরায়েলি আক্রমণ’ বলে নিন্দা করেছে এবং রবিবার লেবাননের রাজধানীতে সমাধি অনুষ্ঠানের পরিকল্পনা জানিয়েছে।",
+   "এই হামলা ইসরায়েল ও ইরান‑সমর্থিত হেজবোল্লাহর মধ্যে চলমান উত্তেজনার ধারাকে প্রতিফলিত করে, যা সীমান্তে ধারাবিক সংঘর্ষে রূপান্তরিত হয়েছে।"
+  ],
+  "image_prompt": "illustration of a military airstrike over a mountainous area with smoke and distant buildings",
+  "category": "Politics",
+  "source": "France 24",
+  "source_url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
+  "source_title": "Hezbollah commander killed near Beirut",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
+    "title": "Hezbollah commander killed near Beirut"
+   }
+  ],
+  "published": "2026-12-27T13:36:18+00:00",
+  "added": "2026-12-27T13:44:54.674759+00:00",
+  "hidden": false
+ },
+ {
+  "id": "23d50befaa47",
+  "headline": "Srinagar Endures Heaviest Snowfall in Decades Amid New Year Tourist Rush",
+  "summary": "DW reports two incidents with victims as extreme snow hits the city during peak New Year tourism.",
+  "body": [
+   "According to DW, Srinagar experienced the heaviest snowfall in decades, blanketing the city in thick snow.",
+   "The extreme weather resulted in victims being recorded in two separate incidents, while the city also hosts a large influx of tourists for New Year's celebrations."
+  ],
+  "headline_bn": "সিনিগড়ে দশকের সবচেয়ে ভারী তুষারপাত, নতুন বছরের পর্যটক ভিড়ের মধ্যে",
+  "summary_bn": "DW জানায়, তীব্র তুষারবৃষ্টিতে দুইটি ঘটনার শিকার হয়েছে, যখন শহরে নতুন বছরের পর্যটকরা জমায়েত হয়।",
+  "body_bn": [
+   "DW অনুসারে, সিনিগড়ে দশকের মধ্যে সবচেয়ে ভারী তুষারপাত হয়েছে, যা শহরকে সাদা চাদরে ঢেকে দিয়েছে।",
+   "এই চরম আবহাওয়ায় দুইটি আলাদা ঘটনার শিকার রেকর্ড করা হয়েছে, আর একই সময়ে নতুন বছরের উদযাপনের জন্য পর্যটকদের বড়ো ভিড় শহরে জমা হয়।"
+  ],
+  "image_prompt": "snow-covered city streets with piled snow and muted buildings, no people, flags, logos, or text",
+  "category": "World",
+  "source": "DW",
+  "source_url": "https://www.dw.com/en/kashmir-srinagar-sees-heaviest-snowfall-in-decades/a-80300816?maca=en-rss-en-all-1573-rdf",
+  "source_title": "Kashmir: Srinagar sees heaviest snowfall in decades",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/kashmir-srinagar-sees-heaviest-snowfall-in-decades/a-80300816?maca=en-rss-en-all-1573-rdf",
+    "title": "Kashmir: Srinagar sees heaviest snowfall in decades"
+   }
+  ],
+  "published": "2026-12-27T13:33:00+00:00",
+  "added": "2026-12-27T13:45:01.540707+00:00",
+  "hidden": false
+ },
+ {
+  "id": "2735c925dbaf",
+  "headline": "YouTube halts earnings for channels repeatedly posting AI-generated videos",
+  "summary": "YouTube has blocked monetisation for many creators who repeatedly upload similar AI-made videos, Prothom Alo reports.",
+  "body": [
+   "YouTube has disabled monetisation for a large number of channels that continuously upload AI‑generated videos that are largely identical in style and content, thereby ending the creators’ ability to earn from those uploads.",
+   "The step, reported by Prothom Alo, is part of YouTube’s broader effort to prevent repetitive AI content from exploiting its advertising revenue system and to maintain the quality of material available to viewers.",
+   "Creators who relied on the revenue stream now face a sudden loss of income, prompting them to reconsider the use of AI tools for content production."
+  ],
+  "headline_bn": "ইউটিউব বন্ধ করেছে বহু চ্যানেলের আয়, যারা বারবার এআই‑নির্মিত ভিডিও প্রকাশ করে",
+  "summary_bn": "প্রথম আলো অনুযায়ী, ইউটিউব একই ধরনের এআই ভিডিও ধারাবাহিকভাবে আপলোড করা চ্যানেলগুলোর আয় বন্ধ করেছে।",
+  "body_bn": [
+   "ইউটিউব বহু চ্যানেলের জন্য মনিটাইজেশন বন্ধ করেছে, যারা ক্রমাগত একই রকমের এআই‑নির্মিত ভিডিও প্রকাশ করে, ফলে তাদের আয় অর্জনের সুযোগ শেষ হয়েছে।",
+   "প্রথম আলো জানিয়েছে, এই পদক্ষেপটি ইউটিউবের বৃহত্তর নীতি অনুসরণ করে, যাতে পুনরাবৃত্তি এআই কন্টেন্ট বিজ্ঞাপন আয় ব্যবস্থাকে অপব্যবহার না করে এবং দর্শকদের জন্য মানসম্পন্ন বিষয়বস্তু নিশ্চিত হয়।",
+   "এধরনের আয় বন্ধ হওয়ায় পূর্বে এআই ভিডিও থেকে আয় করা নির্মাতারা হঠাৎ আয়ের ক্ষতি ভোগ করছেন এবং এআই টুলের ব্যবহার পুনর্বিবেচনা করতে বাধ্য হচ্ছেন।"
+  ],
+  "image_prompt": "illustration of a computer screen showing AI video icons with a red stop sign overlay, representing blocked YouTube monetisation",
+  "category": "Technology",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/technology/artificial-intelligence/ijj9k678hn",
+  "source_title": "ইউটিউবে এআই ভিডিও, আয় বন্ধ অনেক চ্যানেলের",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/technology/artificial-intelligence/ijj9k678hn",
+    "title": "ইউটিউবে এআই ভিডিও, আয় বন্ধ অনেক চ্যানেলের"
+   }
+  ],
+  "published": "2026-12-27T13:22:47+00:00",
+  "added": "2026-12-27T13:45:10.451333+00:00",
+  "hidden": false
+ },
+ {
+  "id": "e0783093b797",
+  "headline": "India allegedly seeks to push Sheikh Hasina into Bangladesh, says NCP advocate",
+  "summary": "NCP spokesperson Nahid Islam warns that Bangladesh is prepared if India declares a shadow war.",
+  "body": [
+   "Prothom Alo reported that Nahid Islam, an advocate of the Nationalist Congress Party, claimed India is attempting to push Prime Minister Sheikh Hasina into Bangladesh.",
+   "He warned, ‘ভারত যদি ছায়াযুদ্ধ ঘোষণা করে, বাংলাদেশের জনগণও প্রস্তুত আছে,’ indicating that the Bangladeshi people are prepared if India declares a shadow war.",
+   "The report did not provide further details on the alleged push or the context of the statement."
+  ],
+  "headline_bn": "ভারত শেখ হাসিনাকে বাংলাদেশে ঠেলতে চায়, বলেন এনসিপি প্রতিনিধি",
+  "summary_bn": "এনসিপি প্রতিনিধি নাহিদ ইসলাম সতর্ক করেছেন, ভারত ছায়াযুদ্ধ ঘোষণা করলে বাংলাদেশের জনগণ প্রস্তুত।",
+  "body_bn": [
+   "প্রথম আলো প্রতিবেদনে জানানো হয়েছে যে এনসিপি-র আহ্বায়ক নাহিদ ইসলাম দাবি করেছেন, ভারত শেখ হাসিনাকে বাংলাদেশে ঠেলতে চায়।",
+   "তিনি সতর্ক করে বলেছেন, ‘ভারত যদি ছায়াযুদ্ধ ঘোষণা করে, বাংলাদেশের জনগণও প্রস্তুত আছে,’ যা নির্দেশ করে যে ভারত ছায়াযুদ্ধ ঘোষণা করলে বাংলাদেশী জনগণ প্রস্তুত।",
+   "প্রতিবেদনটি এই দাবির অতিরিক্ত কোনো বিশদ বা প্রেক্ষাপট প্রদান করেনি।"
+  ],
+  "image_prompt": "illustration of two neighboring countries with abstract symbols of tension, such as shadowy silhouettes and maps, no people or flags",
+  "category": "Politics",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/politics/76qxlwtfk3",
+  "source_title": "ভারত শেখ হাসিনাকে বাংলাদেশে পুশ ইন করতে চাইছে: নাহিদ ইসলাম",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/politics/76qxlwtfk3",
+    "title": "ভারত শেখ হাসিনাকে বাংলাদেশে পুশ ইন করতে চাইছে: নাহিদ ইসলাম"
+   }
+  ],
+  "published": "2026-12-27T13:20:00+00:00",
+  "added": "2026-12-27T13:45:18.855044+00:00",
+  "hidden": false
+ },
+ {
+  "id": "ed42235109f6",
+  "headline": "Bangladesh warns of immediate arrest for ex-PM Hasina if she returns from India",
+  "summary": "Bangladesh says former PM Sheikh Hasina will be detained at Benapole if she attempts to cross from India, despite a death sentence in absentia.",
+  "body": [
+   "Bangladesh has warned that former Prime Minister Sheikh Hasina will be arrested immediately if she tries to return from exile in India. The government announced that security forces have tightened measures at the Benapole border crossing, where authorities expect her supporters to gather.",
+   "Hasina’s party says she intends to cross the border on Monday, even though a court sentenced her to death in absentia for alleged crimes against humanity linked to a 2024 crackdown on protesters, charges she denies. The situation underscores heightened political tension ahead of any potential return."
+  ],
+  "headline_bn": "বাংলাদেশ সতর্ক করেছে, হাসিনা ফিরে এলে তৎক্ষণাৎ গ্রেপ্তার হবে",
+  "summary_bn": "বাংলাদেশের সরকার বলছে, হাসিনা ভারত থেকে বেনাপোল সীমান্তে প্রবেশের চেষ্টা করলে আটক করা হবে, যদিও তাকে মৃত্যুদণ্ড দেওয়া হয়েছে",
+  "body_bn": [
+   "বাংলাদেশ জানিয়েছে, প্রাক্তন প্রধানমন্ত্রী শেখ হাসিনা ভারত থেকে শরণার্থী অবস্থায় ফিরে আসার চেষ্টা করলে তাকে তৎক্ষণাৎ গ্রেপ্তার করা হবে। নিরাপত্তা বাহিনী বেনাপোল সীমান্তে নিরাপত্তা ব্যবস্থা বাড়িয়ে দিয়েছে, যেখানে তার সমর্থকদের সমাবেশের আহ্বান জানানো হয়েছে।",
+   "হাসিনার দল জানিয়েছে, তিনি সোমবার সীমান্ত পার হতে চান, যদিও ২০২৪ সালের প্রতিবাদকারীদের উপর কঠোর দমনমূলক অভিযান সম্পর্কিত অপরাধের জন্য তাকে অনুপস্থিতিতে মৃত্যুদণ্ড দেওয়া হয়েছে, যা তিনি অস্বীকার করেন। এই পরিস্থিতি রাজনৈতিক উত্তেজনা বাড়িয়ে তুলেছে।"
+  ],
+  "image_prompt": "A fortified border checkpoint with fences, barriers and security personnel, illustrating heightened tension, no recognizable faces or logos",
+  "category": "Politics",
+  "source": "France 24",
+  "source_url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
+  "source_title": "Ex PM Hasina to return to Bangladesh",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
+    "title": "Ex PM Hasina to return to Bangladesh"
+   }
+  ],
+  "published": "2026-12-27T13:17:31+00:00",
+  "added": "2026-12-27T13:45:26.490800+00:00",
+  "hidden": false
+ },
+ {
+  "id": "e13b7a28d472",
+  "headline": "Serbia votes for new president amid boycott and recent factory blast",
+  "summary": "Serbians head to polls on Sunday to choose a president after a student-led parliamentary win, with the ruling party boycotting and a recent factory explosion killing 20.",
+  "body": [
+   "France 24 reports that Serbia is holding a presidential election on Sunday, with polls closing at 8 p.m. local time. The vote follows a student‑backed movement that secured a parliamentary majority two months earlier.",
+   "Chemistry professor Radomir Saičić leads a three‑candidate race, while the party of former president Aleksandar Vučić has announced a boycott. The election occurs two weeks after explosions at an arms factory killed 20 people, and early results are expected later this evening."
+  ],
+  "headline_bn": "সার্বিয়ায় নতুন প্রেসিডেন্টের জন্য ভোট, বহিষ্কারের পর এবং সাম্প্রতিক কারখানা বিস্ফোরণ",
+  "summary_bn": "সার্বিয়ানরা রবিবার ভোটে অংশ নিচ্ছেন, ছাত্র‑নেতৃত্বাধীন পার্লামেন্টারি জয়ের পর প্রেসিডেন্ট নির্বাচন, শাসক দল বহিষ্কারে, এবং সাম্প্রতিক কারখানা বিস্ফোরণে ২০ জনের মৃত্যু",
+  "body_bn": [
+   "ফ্রান্স ২৪ অনুসারে, সার্বিয়া রবিবার প্রেসিডেন্ট নির্বাচন পরিচালনা করছে, ভোটের সময় শেষ হবে স্থানীয় সময় সন্ধ্যা ৮টায়। এই নির্বাচন দুই মাস আগে ছাত্র‑সমর্থিত আন্দোলন পার্লামেন্টে বিজয় অর্জনের পর অনুষ্ঠিত হচ্ছে।",
+   "রসায়ন অধ্যাপক রাদোমির সাইচিচ তিনজন প্রার্থীর মধ্যে অগ্রগণ্য, আর প্রাক্তন প্রেসিডেন্ট আলেকজান্ডার ভুচিচের দল ভোট থেকে বিরত রয়েছে। এই নির্বাচন সাম্প্রতিক অস্ত্র কারখানায় বিস্ফোরণের দুই সপ্তাহ পর অনুষ্ঠিত, যেখানে ২০ জন নিহত হয়েছেন; প্রাথমিক ফলাফল আজ সন্ধ্যায় প্রকাশের আশা।"
+  ],
+  "image_prompt": "Illustration of a Serbian polling station with ballot boxes and voting booths, showing a quiet urban setting",
+  "category": "Politics",
+  "source": "France 24",
+  "source_url": "https://www.france24.com/en/voting-underway-in-serbia",
+  "source_title": "Voting underway in Serbia",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/voting-underway-in-serbia",
+    "title": "Voting underway in Serbia"
+   }
+  ],
+  "published": "2026-12-27T13:16:36+00:00",
+  "added": "2026-12-27T13:45:34.068062+00:00",
+  "hidden": false
+ },
+ {
+  "id": "4995f376c023",
+  "headline": "Bangladesh Cabinet Sets New Office Hours for Ramadan 2027",
+  "summary": "The cabinet announced a revised work schedule for all government and semi‑government bodies during the holy month of Ramadan in Hijri year 1448 (2027).",
+  "body": [
+   "The cabinet has issued a directive establishing a new office timetable for the upcoming holy month of Ramadan in Hijri year 1448, which corresponds to the Gregorian year 2027.",
+   "According to a report by Prothom Alo, the schedule applies uniformly to all government, semi‑government, autonomous and semi‑autonomous institutions, including ministries, departments and agencies, throughout the country.",
+   "The revised timings will be observed for the entire duration of Ramadan, ensuring that official work hours correspond with the observance of the month."
+  ],
+  "headline_bn": "বাংলাদেশের মন্ত্রিসভা রমজান ২০২৭-এ অফিসের নতুন সময়সূচি নির্ধারণ করেছে",
+  "summary_bn": "মন্ত্রিসভা রমজান মাসে সরকারি ও আধা-সরকারি, স্বায়ত্তশাসিত ও আধা-স্বায়ত্তশাসিত প্রতিষ্ঠানগুলোর জন্য নতুন অফিস সময়সূচি ঘোষণা করেছে।",
+  "body_bn": [
+   "মন্ত্রিসভা রমজান মাসের জন্য নতুন অফিস সময়সূচি নির্ধারণের নির্দেশ জারি করেছে, যা হিজরি ১৪৪৮ (২০২৭) সালের সাথে সামঞ্জস্যপূর্ণ।",
+   "প্রথম আলো অনুযায়ী, এই সময়সূচি সরকারি, আধা-সরকারি, স্বায়ত্তশাসিত ও আধা-স্বায়ত্তশাসিত সকল প্রতিষ্ঠান, যার মধ্যে মন্ত্রণালয়, বিভাগ ও সংস্থা অন্তর্ভুক্ত, সমগ্র দেশে প্রযোজ্য হবে।",
+   "নতুন সময়সূচি রমজান মাসের পুরো সময়ের জন্য কার্যকর থাকবে, যাতে সরকারি কাজের সময় মাসের পবিত্রতা অনুযায়ী সমন্বয় করা যায়।"
+  ],
+  "image_prompt": "illustration of office building with a calendar marked Ramadan and a clock, generic, no people, flags, logos or text",
+  "category": "Politics",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/pj1oi7yy9i",
+  "source_title": "পবিত্র রমজানে অফিসের নতুন সময়সূচি",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/pj1oi7yy9i",
+    "title": "পবিত্র রমজানে অফিসের নতুন সময়সূচি"
+   }
+  ],
+  "published": "2026-12-27T13:15:32+00:00",
+  "added": "2026-12-27T13:46:21.299770+00:00",
+  "hidden": false
+ },
+ {
+  "id": "30e08324d10d",
+  "headline": "Israeli shelling disables water pumping station in southern Syria",
+  "summary": "Israeli forces bombed multiple sites in southern Syria, leaving a water pumping station serving 15,000 people out of operation, Al Jazeera English reports.",
+  "body": [
+   "According to Al Jazeera English, Israeli forces bombed several areas in southern Syria. The attacks included shelling that struck a water pumping station.",
+   "The station, which supplies water to around 15,000 residents, was rendered non‑functional by the shelling, raising concerns about water access for the affected population."
+  ],
+  "headline_bn": "ইসরায়েলি গোলাবারুদ দক্ষিণ সিরিয়ার পানির পাম্পিং স্টেশন বন্ধ করে",
+  "summary_bn": "ইসরায়েলি সেনাবাহিনী দক্ষিণ সিরিয়ার বহু এলাকায় বোমা বর্ষণ করে, ১৫,০০০ মানুষের পানি সরবরাহকারী পাম্পিং স্টেশন বন্ধ হয়েছে, আল জাজিরা ইংরেজি জানায়।",
+  "body_bn": [
+   "আল জাজিরা ইংরেজি অনুসারে, ইসরায়েলি সেনাবাহিনী দক্ষিণ সিরিয়ার বিভিন্ন স্থানে বোমা বর্ষণ করেছে। এই আক্রমণে একটি পানি পাম্পিং স্টেশনও লক্ষ্যবস্তু হয়।",
+   "ওই স্টেশনটি প্রায় ১৫,০০০ বাসীর জন্য পানি সরবরাহ করত; শেলিংয়ের ফলে এটি কাজ বন্ধ করে দিয়েছে, যা স্থানীয় জনগণের পানির প্রবেশে বাধা সৃষ্টি করছে।"
+  ],
+  "image_prompt": "illustration of damaged water pumping station in desert landscape with smoke and shell fragments, no people",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
+  "source_title": "Israeli forces bombard several areas of southern Syria",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
+    "title": "Israeli forces bombard several areas of southern Syria"
+   }
+  ],
+  "published": "2026-12-27T13:09:16+00:00",
+  "added": "2026-12-27T13:46:28.075669+00:00",
+  "hidden": false
+ },
+ {
   "id": "9e9ed10ada8a",
   "headline": "Hezbollah senior commander killed in Israeli strike near Beirut",
   "summary": "Israel hit a senior Hezbollah military leader south of Beirut, the group said on Sunday, marking the closest strike to the capital since the June ceasefire.",
@@ -18305,255 +18553,6 @@
   ],
   "published": "2026-12-03T18:29:43+00:00",
   "added": "2026-12-04T07:28:15.254722+00:00",
-  "hidden": false
- },
- {
-  "id": "b6dbd5782f55",
-  "headline": "Arts24 honors Michael Caine and previews new French film releases",
-  "summary": "The weekly arts24 program commemorates Michael Caine while reviewing 'Astérix: Le Royaume de Nubie', the tennis drama 'Forty Love', and the feature 'One Minute to Midnight'.",
-  "body": [
-   "This week’s Arts24 French film show pays tribute to British screen legend Michael Caine, who died at 93, and highlights his long‑standing connection with French cinema.",
-   "The program reviews the latest animated adventure of France’s favourite Gauls, \"Astérix: Le Royaume de Nubie\".",
-   "It also examines the tennis drama \"Forty Love\" starring Paul Kircher, Guillaume Canet and Romeo Beckham in his acting debut, and Nicolas Pariser’s introspective feature \"One Minute to Midnight\" featuring Melvil Poupaud, Chiara Mastroianni and Golshifteh Farahani."
-  ],
-  "headline_bn": "Arts24-এ মাইকেল কেইনকে সম্মান ও নতুন ফরাসি চলচ্চিত্রের পর্যালোচনা",
-  "summary_bn": "সাপ্তাহিক Arts24 প্রোগ্রামটি মাইকেল কেইনের স্মরণে এবং 'Astérix: Le Royaume de Nubie', টেনিস নাটক 'Forty Love' ও 'One Minute to Midnight' চলচ্চিত্রের পর্যালোচনা করে।",
-  "body_bn": [
-   "এই সপ্তাহের Arts24 ফরাসি চলচ্চিত্র শোতে ব্রিটিশ স্ক্রিন কিংবদন্তি মাইকেল কেইনের প্রতি শ্রদ্ধা জানানো হয়েছে, যিনি ৯৩ বছর বয়সে মারা গেছেন এবং ফরাসি সিনেমার সঙ্গে তার দীর্ঘস্থায়ী সংযোগ রয়েছে।",
-   "শোতে ফ্রান্সের প্রিয় গলদের সর্বশেষ অ্যানিমেটেড অভিযানের পর্যালোচনা করা হয়েছে, 'Astérix: Le Royaume de Nubie'।",
-   "এছাড়া টেনিস নাটক 'Forty Love'‑এর বিশ্লেষণ করা হয়েছে, যেখানে পল কিরশে, গিলোম ক্যানেট এবং রোমিও বেকহ্যাম (তার অভিনয় debut) অভিনয় করেছেন, এবং নিকোলাস পারিসের অন্তর্মুখী ফিচার 'One Minute to Midnight'‑এ মেলভিল পুপো, চিয়ারা মাস্ত্রিয়ানি এবং গলশিফতে ফারাহানি অভিনয় করেছেন।"
-  ],
-  "image_prompt": "illustration of a film reel with animated Gaul characters, a tennis court, and a classic movie poster, no faces or logos",
-  "category": "Culture",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/tv-shows/arts24/20261203-asterix-goes-to-africa-romeo-beckham-hits-the-court-and-michael-caine-remembered",
-  "source_title": "Asterix goes to Africa, Romeo Beckham hits the court and Michael Caine remembered",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/tv-shows/arts24/20261203-asterix-goes-to-africa-romeo-beckham-hits-the-court-and-michael-caine-remembered",
-    "title": "Asterix goes to Africa, Romeo Beckham hits the court and Michael Caine remembered"
-   }
-  ],
-  "published": "2026-12-03T11:46:07+00:00",
-  "added": "2026-12-03T11:50:25.550654+00:00",
-  "hidden": false
- },
- {
-  "id": "04fc08982a48",
-  "headline": "FRANCE 24’s InfoMigrants marks 20 years of countering migration misinformation",
-  "summary": "The platform, launched in 2017 within France Médias Monde, provides verified migration news in multiple languages.",
-  "body": [
-   "InfoMigrants, a project of FRANCE 24, celebrated its 20th anniversary this year. Established in 2017, the service was created to combat false information and rumours about migration journeys.",
-   "The website, operating under the umbrella of France Médias Monde, focuses on on‑the‑ground reporting and delivers reliable, verified content in several languages, aiming to dispel myths surrounding migrants, asylum seekers and refugees."
-  ],
-  "headline_bn": "FRANCE 24-এর InfoMigrants পূর্ণ ২০ বছর মিথ্যা তথ্যের বিরুদ্ধে লড়াই করে",
-  "summary_bn": "২০১৭ সালে চালু হওয়া এই প্ল্যাটফর্মটি বহু ভাষায় যাচাই করা অভিবাসন সংবাদ প্রদান করে।",
-  "body_bn": [
-   "InfoMigrants, FRANCE 24-এর একটি উদ্যোগ, এই বছর তার ২০তম বার্ষিকী উদযাপন করেছে। ২০১৭ সালে প্রতিষ্ঠিত, এটি অভিবাসন যাত্রা সম্পর্কিত ভুল তথ্য ও গুজব মোকাবেলায় তৈরি হয়েছিল।",
-   "ফ্রান্স মিডিয়া মন্ডের অংশ হিসেবে এই ওয়েবসাইটটি মাঠে সরাসরি প্রতিবেদনকে গুরুত্ব দেয় এবং বহু ভাষায় নির্ভরযোগ্য, যাচাই করা বিষয়বস্তু সরবরাহ করে, যা অভিবাসী, আশ্রয়প্রার্থী ও শরণার্থীদের সম্পর্কে প্রচলিত মিথ্যা ভাঙতে সহায়তা করে।"
-  ],
-  "image_prompt": "Illustration of a multilingual news website interface displaying verified migration information, with maps and icons, no faces or logos",
-  "category": "World",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/europe/20261203-france-24-turns-20-infomigrants-migration-news-to-counter-misinformation",
-  "source_title": "FRANCE 24 turns 20: InfoMigrants, migration news to counter misinformation",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/europe/20261203-france-24-turns-20-infomigrants-migration-news-to-counter-misinformation",
-    "title": "FRANCE 24 turns 20: InfoMigrants, migration news to counter misinformation"
-   }
-  ],
-  "published": "2026-12-03T11:45:39+00:00",
-  "added": "2026-12-03T11:50:33.794220+00:00",
-  "hidden": false
- },
- {
-  "id": "3da9894a8fea",
-  "headline": "Nvidia lawyer says he was surprised by CEO's alleged spy-linked affair in House probe",
-  "summary": "In a closed-door House hearing, Nvidia's general counsel Tim Teter said he was surprised by Jensen Huang's affair with a Chinese businesswoman suspected of spying, yet answered extensive operational questions.",
-  "body": [
-   "Tim Teter, Nvidia's general counsel, testified before House committees in a daylong closed-door session in Washington, according to France 24. He described himself as forthright while lawmakers examined possible national-security risks linked to CEO Jensen Huang’s personal relationship with Alice Huang, a former Megaspeed International executive described as a Chinese businesswoman believed to be a spy.",
-   "Teter said he was taken aback when he first learned of the affair, but he spent hours answering the panels’ detailed inquiries about Nvidia’s operations. The hearing reflects growing congressional scrutiny of technology firms with alleged ties to foreign intelligence services."
-  ],
-  "headline_bn": "Nvidia-র শীর্ষ আইনজীবী বলেন, হাউস তদন্তে সিইওর গোপন সম্পর্কের ওপর অবাক",
-  "summary_bn": "একটি গোপন হাউস শোনানিতে, Nvidia-র জেনারেল কাউন্সেল টিম টেটার জানান, তিনি চীনা ব্যবসায়ীর সঙ্গে জেনসেন হুয়াংয়ের সম্পর্ক নিয়ে অবাক, তবে কোম্পানির কার্যক্রমের ব্যাপক প্রশ্নের উত্তর দেন।",
-  "body_bn": [
-   "Nvidia-র জেনারেল কাউন্সেল টিম টেটার ওয়াশিংটনে হাউস কমিটির সামনে এক দিনের গোপন শোনানিতে সাক্ষ্য দেন, ফ্রান্স ২৪ জানায়। তিনি সৎ ছিলেন এবং আইনসভা সদস্যরা জেনসেন হুয়াংয়ের চীনা ব্যবসায়ী অ্যালিস হুয়াংয়ের সঙ্গে ব্যক্তিগত সম্পর্কের সম্ভাব্য জাতীয় নিরাপত্তা ঝুঁকি নিয়ে প্রশ্ন তুলেছেন, যাকে চীনের গুপ্তচর হিসেবে সন্দেহ করা হয়।",
-   "টেটার বলেন, তিনি প্রথমে এই সম্পর্ক সম্পর্কে জানার পর অবাক হয়েছিলেন, তবে তিনি ঘণ্টার পর ঘণ্টা কমিটির বিশদ প্রশ্নের উত্তর দিয়ে Nvidia-র কার্যক্রমের তথ্য প্রদান করেছেন। এই শোনানি প্রযুক্তি সংস্থার বিদেশি গোয়েন্দা সংস্থার সঙ্গে সম্ভাব্য সংযোগ নিয়ে বাড়তে থাকা কংগ্রেসীয় নজরদারির অংশ।"
-  ],
-  "image_prompt": "A closed-door congressional hearing room with tables, documents and a blurred tech company logo, no people faces",
-  "category": "Politics",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/video/20261203-nvidia-s-top-lawyer-contradicts-huang-testimony-in-widening-inquiry",
-  "source_title": "Nvidia's top lawyer contradicts Huang testimony in widening inquiry",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/video/20261203-nvidia-s-top-lawyer-contradicts-huang-testimony-in-widening-inquiry",
-    "title": "Nvidia's top lawyer contradicts Huang testimony in widening inquiry"
-   }
-  ],
-  "published": "2026-12-03T11:45:18+00:00",
-  "added": "2026-12-03T11:50:44.462554+00:00",
-  "hidden": false
- },
- {
-  "id": "2ce069a8d775",
-  "headline": "Eisenkot's bid to oust Netanyahu stalls as partners reject Arab-backed minority government",
-  "summary": "Coalition allies have ruled out a minority cabinet supported by Arab parties, narrowing the former chief’s chances, reports say.",
-  "body": [
-   "According to France 24, former Israeli military chief Gadi Eisenkot's effort to form a government after the October elections became more difficult on Wednesday when a coalition partner dismissed the prospect of a minority administration backed by Israel's main Arab factions. Eisenkot had been close to securing agreements with allied parties for a minority coalition and was preparing to bring it to a confidence vote within days.",
-   "DW reported that former prime minister Naftali Bennett also turned down a minority government that would depend on an Arab-led bloc for support. Bennett's rejection further narrows Eisenkot's path to replacing incumbent Benjamin Netanyahu."
-  ],
-  "headline_bn": "ইসেনকোটের নেটানিয়াহু অপসারণের প্রচেষ্টা থেমে গেল, অংশীদাররা আরব-নেতৃত্বাধীন সংখ্যালঘু সরকার প্রত্যাখ্যান",
-  "summary_bn": "সহযোগী দলগুলো আরব পার্টির সমর্থনভিত্তিক সংখ্যালঘু ক্যাবিনেট প্রত্যাখ্যান করেছে, যা ইসেনকোটের সম্ভাবনা সংকুচিত করেছে।",
-  "body_bn": [
-   "ফ্রান্স ২৪ অনুযায়ী, প্রাক্তন ইসরায়েলি সামরিক প্রধান গাদি ইসেনকোটের অক্টোবর নির্বাচনের পর সরকার গঠনের প্রচেষ্টা বুধবার কঠিন হয়ে দাঁড়িয়েছে, যখন একটি জোটের অংশীদার প্রধান আরব গোষ্ঠীর সমর্থনভিত্তিক সংখ্যালঘু সরকারকে বাদ দিয়েছে। ইসেনকোট মিত্র পার্টিগুলোর সঙ্গে চুক্তি সম্পন্ন করতে কাছাকাছি ছিলেন এবং কয়েক দিনের মধ্যে আত্মবিশ্বাস ভোটে নিয়ে যাওয়ার পরিকল্পনা করছিলেন।",
-   "ডি ডব্লিউ অনুযায়ী, প্রাক্তন প্রধানমন্ত্রী নাফতালি বেনেট্ট আরব-নেতৃত্বাধীন ব্লকের উপর নির্ভরশীল সংখ্যালঘু সরকারকে প্রত্যাখ্যান করেছেন। বেনেট্টের এই সিদ্ধান্ত ইসেনকোটের নেটানিয়াহুকে বদলে দেওয়ার পথে আরও বাধা সৃষ্টি করেছে।"
-  ],
-  "image_prompt": "Illustration of parliamentary negotiation scene with empty chairs and documents, no faces or symbols",
-  "category": "Politics",
-  "source": "France 24, DW",
-  "source_url": "https://www.france24.com/en/video/20261203-eisenkot-s-path-to-ousting-netanyahu-narrows-as-coalition-ally-sets-new-demand",
-  "source_title": "Eisenkot's path to ousting Netanyahu narrows as coalition ally sets new demand",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/video/20261203-eisenkot-s-path-to-ousting-netanyahu-narrows-as-coalition-ally-sets-new-demand",
-    "title": "Eisenkot's path to ousting Netanyahu narrows as coalition ally sets new demand"
-   },
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/former-israeli-prime-minister-naftali-bennett-rejects-a-government-reliant-on-an-arab-led-bloc-complicating-gadi-eisenkot-s-bid-to-oust-netanyahu/a-80124488?maca=en-rss-en-all-1573-rdf",
-    "title": "Former Israeli Prime Minister Naftali Bennett rejects a government reliant on an Arab-led bloc, complicating Gadi Eisenkot's bid to oust Netanyahu"
-   }
-  ],
-  "published": "2026-12-03T11:44:28+00:00",
-  "added": "2026-12-03T11:50:16.837401+00:00",
-  "hidden": false
- },
- {
-  "id": "017d02f0fdbf",
-  "headline": "Warren Buffett’s Life Marked by Contrasts, Says Prothom Alo",
-  "summary": "Prothom Alo highlights Buffett’s investment success, modest lifestyle, family dynamics and philanthropy.",
-  "body": [
-   "According to Prothom Alo, Warren Buffett’s life is characterized by striking contradictions. While he has achieved unparalleled success in investing, he continues to live modestly and maintains a simple personal style. The article also notes that his investment strategies have placed him among the most renowned figures in finance.",
-   "The report also highlights his long‑standing friendship with Charlie Munger, the complexities within his family, and his extensive charitable contributions. It emphasizes that despite family challenges, his philanthropy remains a central element of his public profile."
-  ],
-  "headline_bn": "ওয়ারেন বাফেটের জীবনের বৈপরীত্য, প্রোথোম আলোর প্রতিবেদন",
-  "summary_bn": "প্রোথোম আলো বাফেটের বিনিয়োগ সাফল্য, সরল জীবন, পারিবারিক জটিলতা ও দাতব্য কাজ তুলে ধরেছে।",
-  "body_bn": [
-   "প্রোথোম আলোর মতে, ওয়ারেন বাফেটের জীবন বৈপরীত্যে পূর্ণ। তিনি বিনিয়োগে বিশাল সাফল্য অর্জন করলেও সরল জীবনযাপন বজায় রাখেন এবং ব্যক্তিগতভাবে সহজ শৈলী বজায় রাখেন। প্রতিবেদনে উল্লেখ করা হয়েছে যে তার বিনিয়োগ কৌশল তাকে আর্থিক জগতে অন্যতম পরিচিত ব্যক্তিত্বে পরিণত করেছে।",
-   "প্রতিবেদনটি তার চার্লি মাঙ্গারের সঙ্গে দীর্ঘমেয়াদী বন্ধুত্ব, পারিবারিক জটিলতা এবং বিশাল দাতব্য কাজের ওপরও আলোকপাত করেছে। এটি জোর দেয় যে পারিবারিক চ্যালেঞ্জ সত্ত্বেও তার দাতব্য কার্যক্রম তার জনসাধারণের চিত্রের মূল অংশ রয়ে গেছে।"
-  ],
-  "image_prompt": "illustration of a modest house beside a pile of investment charts and charity boxes, no people, neutral colors",
-  "category": "Business",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/world/usa/ccvn0ht81f",
-  "source_title": "ওয়ারেন বাফেটের নানা বৈপরীত্যে ভরা জীবন",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/world/usa/ccvn0ht81f",
-    "title": "ওয়ারেন বাফেটের নানা বৈপরীত্যে ভরা জীবন"
-   }
-  ],
-  "published": "2026-12-03T11:34:32+00:00",
-  "added": "2026-12-03T11:50:59.072108+00:00",
-  "hidden": false
- },
- {
-  "id": "e1360788b149",
-  "headline": "Israeli coalition talks stall as key ally rejects Arab party support",
-  "summary": "A senior supporter of Gadi Eisenkot dismissed the prospect of a minority coalition backed by the main Arab party, delaying his bid to replace Benjamin Netanyahu.",
-  "body": [
-   "Israel's political landscape faced a setback on Wednesday when a prominent ally of Gadi Eisenkot, the former military chief seeking to form a broad left‑to‑right coalition, ruled out a minority government that would rely on the backing of the largest Arab‑minority party.",
-   "Eisenkot had been expected to announce a new cabinet within days, potentially with the external support of two Arab‑Israeli parties that would not join the coalition but would vote for it in parliament, according to France 24's Noga Tarnopolsky reporting from Jerusalem."
-  ],
-  "headline_bn": "ইসরায়েলি জোটের আলোচনায় বাধা, মূল মিত্র আরব পার্টির সমর্থন প্রত্যাখ্যান",
-  "summary_bn": "গাদি আইসেনকটের একজন গুরুত্বপূর্ণ সমর্থক প্রধান আরব পার্টির সমর্থনসহ সংখ্যালঘু জোটের সম্ভাবনা বাতিল করে, বেনজামিন নেটানিয়াহুকে বদলানোর তার প্রচেষ্টা বিলম্বিত হয়েছে।",
-  "body_bn": [
-   "ইসরায়েলের রাজনৈতিক পরিবেশে বুধবার একটি বড় ধাক্কা লেগেছে, যখন গাদি আইসেনকটের (প্রাক্তন সামরিক প্রধান) একটি মূল মিত্র সংখ্যালঘু সরকার গঠনকে প্রত্যাখ্যান করেন, যা বৃহত্তম আরব সংখ্যালঘু পার্টির সমর্থনের উপর নির্ভরশীল ছিল।",
-   "আইসেনকটের নতুন সরকার ঘোষণার প্রত্যাশা ছিল কয়েক দিনের মধ্যে, যেখানে দুইটি আরব‑ইসরায়েলি পার্টি জোটে না যোগ করে পার্লামেন্টে ভোট দিয়ে সমর্থন দেবে, এ বিষয়ে জেরুজালেম থেকে ফ্রান্স ২৪-এর নোগা টার্নোপলস্কি রিপোর্ট করেছেন।"
-  ],
-  "image_prompt": "Illustration of a parliamentary chamber with empty seats and documents, symbolizing coalition negotiations, no faces, flags, logos, or text",
-  "category": "Politics",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/video/20261203-eisenkot-ally-throws-last-minute-doubt-on-new-israeli-government",
-  "source_title": "Eisenkot ally throws last-minute doubt on new Israeli government",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/video/20261203-eisenkot-ally-throws-last-minute-doubt-on-new-israeli-government",
-    "title": "Eisenkot ally throws last-minute doubt on new Israeli government"
-   }
-  ],
-  "published": "2026-12-03T11:23:36+00:00",
-  "added": "2026-12-03T11:52:16.332754+00:00",
-  "hidden": false
- },
- {
-  "id": "caf67f772483",
-  "headline": "US lawmakers question Nvidia's export‑control oversight in congressional hearing",
-  "summary": "France 24 reports a House Foreign Affairs Committee member said Nvidia lacks a clear compliance lead amid US chip export bans.",
-  "body": [
-   "During a congressional hearing, Democrat Gregory Meeks, ranking member of the House Foreign Affairs Committee, questioned Nvidia’s top lawyer, Teter, under oath. The questioning followed Meeks’ interview with CEO Jensen Huang the previous day.",
-   "Meeks asserted that Nvidia does not have a designated individual responsible for export‑control compliance, raising concerns about the company’s ability to enforce U.S. restrictions on advanced AI chips destined for China, according to France 24.",
-   "The remarks highlight ongoing scrutiny of how chip designers monitor shipments to prevent circumvention of export bans, a key issue for U.S. policymakers."
-  ],
-  "headline_bn": "ইউএস আইনপ্রণেতারা এনভিডিয়ার রপ্তানি নিয়ন্ত্রণ তদারকি নিয়ে হাউস কমিটিতে প্রশ্ন তুলেছেন",
-  "summary_bn": "ফ্রান্স ২৪ জানিয়েছে, হাউস ফরেন অ্যাফেয়ার্স কমিটির সদস্য জি. মিক্স বলেছেন, চীনে উন্নত এআই চিপ বিক্রির নিষেধাজ্ঞা সত্ত্বেও এনভিডিয়ার স্পষ্ট কমপ্লায়েন্স দায়িত্বশীল নেই।",
-  "body_bn": [
-   "কংগ্রেসের একটি হিয়ারিংয়ে ডেমোক্র্যাট গ্রেগরি মিক্স, হাউস ফরেন অ্যাফেয়ার্স কমিটির র‍্যাঙ্কিং সদস্য, এনভিডিয়ার প্রধান আইনজীবী টেটারকে শপথের নিচে প্রশ্ন করেন। এই প্রশ্নের আগে মিক্স জেনসেন হুয়াংকে সাক্ষাৎকার দিয়েছিলেন।",
-   "মিক্সের মতে, এনভিডিয়ার রপ্তানি-নিয়ন্ত্রণের জন্য কোনো স্পষ্ট দায়িত্বশীল ব্যক্তি নেই, যা চীনে উন্নত এআই চিপ বিক্রির ওপর যুক্তরাষ্ট্রের নিষেধাজ্ঞা লঙ্ঘনের ঝুঁকি বাড়ায়, ফ্রান্স ২৪ রিপোর্ট করেছে।",
-   "এই মন্তব্যগুলো চিপ ডিজাইনারদের শিপমেন্ট পর্যবেক্ষণ এবং রপ্তানি নিষেধাজ্ঞা লঙ্ঘন রোধে তদারকি করার প্রয়োজনীয়তা তুলে ধরে, যা মার্কিন নীতি নির্ধারকদের জন্য গুরুত্বপূর্ণ বিষয়।"
-  ],
-  "image_prompt": "A congressional hearing room with legal documents and computer chips on a table, no faces or logos",
-  "category": "Politics",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/video/20261203-nvidia-grilled-by-us-congress-top-lawyer-contradicts-ceo-jensen-huang-on-key-issues",
-  "source_title": "Nvidia grilled by US Congress: Top lawyer contradicts CEO Jensen Huang on key issues",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/video/20261203-nvidia-grilled-by-us-congress-top-lawyer-contradicts-ceo-jensen-huang-on-key-issues",
-    "title": "Nvidia grilled by US Congress: Top lawyer contradicts CEO Jensen Huang on key issues"
-   }
-  ],
-  "published": "2026-12-03T11:21:48+00:00",
-  "added": "2026-12-03T11:52:25.248316+00:00",
-  "hidden": false
- },
- {
-  "id": "4c49b04c993e",
-  "headline": "Russian drone and missile strikes kill 24 across Ukraine, German embassy hit",
-  "summary": "Wednesday attacks killed ten in Kyiv region, six at a Kharkiv bus station, and damaged the German embassy.",
-  "body": [
-   "On Wednesday, Russia launched drone and missile attacks that caused at least 24 deaths across Ukraine, France 24 reported. Among the targets was the German embassy in Kyiv, marking the latest diplomatic building hit in the capital.",
-   "Ukrainian authorities said ten people were killed in the Kyiv region, while a strike on a bus station in Kharkiv killed six. President Volodymyr Zelensky condemned the Kharkiv attack as horrific. The incidents bring the total reported fatalities from the Wednesday attacks to at least 24."
-  ],
-  "headline_bn": "রাশিয়ার ড্রোন ও ক্ষেপণাস্ত্র আক্রমণে ইউক্রেনে ২৪ জনের মৃত্যু, জার্মান দূতাবাসেও আঘাত",
-  "summary_bn": "বুধবারের আক্রমণে কিয়েভ অঞ্চলে দশ, খারকিভে ছয়জন নিহত, দূতাবাসে ক্ষতি",
-  "body_bn": [
-   "বুধবার রাশিয়া ড্রোন ও ক্ষেপণাস্ত্র আক্রমণ চালায়, যার ফলে ইউক্রেনে কমপক্ষে ২৪ জনের মৃত্যু হয়, ফ্রান্স ২৪ রিপোর্ট করেছে। আক্রমণের লক্ষ্যগুলোর মধ্যে ছিল কিয়েভের জার্মান দূতাবাস, যা রাজধানীর সর্বশেষ আঘাতপ্রাপ্ত কূটনৈতিক ভবন।",
-   "উক্রেন কর্তৃপক্ষ জানায় কিয়েভ অঞ্চলে দশজন নিহত, আর খারকিভের একটি বাসস্টেশনে আঘাতে ছয়জন মারা গেছেন। প্রেসিডেন্ট ভ্লাদিমির জেলেনস্কি এই খারকিভের আক্রমণকে 'ভয়ানক' বলে নিন্দা করেছেন। ঘটনাগুলো বুধবারের আক্রমণের মোট মৃত্যুর সংখ্যা কমপক্ষে ২৪ হিসেবে তুলে ধরেছে।"
-  ],
-  "image_prompt": "A city skyline under drone and missile strikes, showing damaged buildings and smoke, without people, flags, logos or text",
-  "category": "World",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/video/20261203-russian-strikes-leave-24-dead-across-ukraine-opera-and-german-embassy-hit",
-  "source_title": "Russian strikes leave 24 dead across Ukraine, Opera and German embassy hit",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/video/20261203-russian-strikes-leave-24-dead-across-ukraine-opera-and-german-embassy-hit",
-    "title": "Russian strikes leave 24 dead across Ukraine, Opera and German embassy hit"
-   }
-  ],
-  "published": "2026-12-03T11:20:28+00:00",
-  "added": "2026-12-03T11:52:34.740864+00:00",
   "hidden": false
  }
 ]
