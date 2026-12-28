@@ -1,5 +1,252 @@
 [
  {
+  "id": "fddd4c673458",
+  "headline": "WHO reports optimism for global health in 2026 despite challenges",
+  "summary": "The UN health agency says the year has brought notable advances in disease prevention, treatment and health‑system resilience despite ongoing conflicts and funding shortfalls.",
+  "body": [
+   "The United Nations World Health Organization said that, despite ongoing conflicts, natural disasters and persistent funding shortfalls that continue to strain the global health sector, the year 2026 has delivered notable progress in preventing diseases, improving treatment options, saving lives and bolstering health‑system capacity.",
+   "The agency presented these developments as twelve reasons for optimism, stressing that continued international cooperation and investment are essential to maintain and expand the gains achieved in disease prevention, treatment and health‑system resilience. Such advances are viewed as critical for safeguarding populations against future health threats."
+  ],
+  "headline_bn": "বিশ্ব স্বাস্থ্য সংস্থা ২০২৬ সালে গ্লোবাল স্বাস্থ্য উন্নয়নে আশাবাদী",
+  "summary_bn": "সংঘাত, দুর্যোগ ও তহবিলের ঘাটতি সত্ত্বেও, WHO বলছে রোগ প্রতিরোধ, চিকিৎসা ও স্বাস্থ্য ব্যবস্থা শক্তিশালীকরণে উল্লেখযোগ্য অগ্রগতি হয়েছে।",
+  "body_bn": [
+   "জাতিসংঘের বিশ্ব স্বাস্থ্য সংস্থা জানিয়েছে যে, চলমান সংঘাত, প্রাকৃতিক দুর্যোগ এবং তহবিলের ঘাটতি গ্লোবাল স্বাস্থ্য খাতে চাপ সৃষ্টি করলেও, ২০২৬ সালে রোগ প্রতিরোধ, চিকিৎসা উন্নয়ন, প্রাণরক্ষা এবং স্বাস্থ্য ব্যবস্থার সক্ষমতা বৃদ্ধিতে উল্লেখযোগ্য অগ্রগতি হয়েছে।",
+   "সংগঠন এই অগ্রগতিগুলোকে বারোটি আশাবাদের কারণ হিসেবে উপস্থাপন করেছে এবং ভবিষ্যতে স্বাস্থ্য নিরাপত্তা নিশ্চিত করতে আন্তর্জাতিক সহযোগিতা ও বিনিয়োগ অব্যাহত রাখার গুরুত্ব তুলে ধরেছে।"
+  ],
+  "image_prompt": "A stylized globe surrounded by medical symbols like a stethoscope, vaccine vial and health chart, representing global health progress",
+  "category": "Health",
+  "source": "UN News",
+  "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169075",
+  "source_title": "12 reasons to be optimistic about global health in 2026",
+  "sources": [
+   {
+    "name": "UN News",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169075",
+    "title": "12 reasons to be optimistic about global health in 2026"
+   }
+  ],
+  "published": "2026-12-28T12:00:00+00:00",
+  "added": "2026-12-28T10:35:11.350258+00:00",
+  "hidden": false
+ },
+ {
+  "id": "704da69c51b0",
+  "headline": "Cuban envoy in Qatar denounces US strikes as crime",
+  "summary": "Cuba’s ambassador to Qatar told Al Jazeera the United States’ military action against Cuba is a crime.",
+  "body": [
+   "Cuba’s ambassador to Qatar publicly condemned the United States’ recent military strikes on Cuban territory, describing the action as a crime. Speaking to Al Jazeera English, the diplomat said the attacks violated international norms and called for an immediate cessation of hostilities. The statement underscores heightened tensions between the two nations and reflects Cuba’s demand for accountability. The ambassador emphasized that such aggression undermines regional stability. He urged the international community to address the issue through diplomatic channels."
+  ],
+  "headline_bn": "কিউবার কাতার দূত মার্কিন হামলাকে অপরাধ বলে নিন্দা করেছেন",
+  "summary_bn": "কিউবার দূত আল জাজিরার সঙ্গে বলছেন যুক্তরাষ্ট্রের কিউবায় সামরিক আক্রমণ একটি অপরাধ।",
+  "body_bn": [
+   "কিউবার কাতার দূত যুক্তরাষ্ট্রের সাম্প্রতিক কিউবায় সামরিক হামলাকে অপরাধ বলে জনসমক্ষে নিন্দা করেছেন। আল জাজিরা ইংরেজির সঙ্গে কথা বলার সময় তিনি এই আক্রমণকে আন্তর্জাতিক মানদণ্ডের লঙ্ঘন হিসেবে উল্লেখ করে অবিলম্বে যুদ্ধবিরতি দাবি করেছেন। এই বক্তব্য দুই দেশের মধ্যে উত্তেজনা বাড়িয়ে তুলেছে এবং কিউবা দায়িত্বশীলতা চায়। দূত আরও বলেন যে এমন আগ্রাসন আঞ্চলিক স্থিতিশীলতাকে ক্ষতিগ্রস্ত করে। তিনি আন্তর্জাতিক সম্প্রদায়কে কূটনৈতিক পথের মাধ্যমে বিষয়টি সমাধান করার আহ্বান জানিয়েছেন।"
+  ],
+  "image_prompt": "illustration of diplomatic protest with broken weapons and peace symbols, no faces",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
+  "source_title": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
+    "title": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba"
+   }
+  ],
+  "published": "2026-12-28T10:29:32+00:00",
+  "added": "2026-12-28T10:35:18.673769+00:00",
+  "hidden": false
+ },
+ {
+  "id": "6902cf73be31",
+  "headline": "Pansy Flower First Introduced at Kalyanpur Horticulture Center on Dec 12, 2009",
+  "summary": "Prothom Alo reports that the Kalyanpur Horticulture Center in Chapainawabganj first received pansy flowers on 12 December 2009.",
+  "body": [
+   "According to Prothom Alo, the Kalyanpur Horticulture Center in Chapainawabganj, Bangladesh, marked its initial encounter with the pansy flower on 12 December 2009. The introduction was recorded as a notable event for the center's horticultural activities. No further details about the purpose or subsequent cultivation were provided. The date is cited as the first time the species was brought to the facility, highlighting a step in diversifying the plant collection. The report does not mention any subsequent planting programs or public displays related to the pansy."
+  ],
+  "headline_bn": "চাঁপাইনবাবগঞ্জের কল্যাণপুর হর্টিকালচার সেন্টারে প্যান্সি ফুলের প্রথম পরিচয়, ১২ ডিসেম্বর ২০০৯",
+  "summary_bn": "প্রথম আলো জানায়, কল্যাণপুর হর্টিকালচার সেন্টারে ১২ ডিসেম্বর ২০০৯-এ প্যান্সি ফুল প্রথমবার পরিচিত হয়।",
+  "body_bn": [
+   "প্রথম আলো অনুসারে, চাঁপাইনবাবগঞ্জ, বাংলাদেশে অবস্থিত কল্যাণপুর হর্টিকালচার সেন্টার ১২ ডিসেম্বর ২০০৯ তারিখে প্যান্সি ফুলের সঙ্গে প্রথম পরিচয় লাভ করে।",
+   "এই তারিখটি সেন্টারের উদ্ভিদ সংগ্রহে নতুন প্রজাতি যুক্ত করার একটি গুরুত্বপূর্ণ মুহূর্ত হিসেবে উল্লেখ করা হয়েছে।",
+   "রিপোর্টে প্যান্সি ফুলের পরবর্তী চাষ বা জনসাধারণের প্রদর্শনীর কোনো তথ্য দেওয়া হয়নি।"
+  ],
+  "image_prompt": "A garden scene at a horticulture center showing blooming pansy flowers, without people, flags, logos, or text",
+  "category": "Science",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/environment/e9tmvo23uo",
+  "source_title": "প্যান্সি ফুলের রূপমাধুরী",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/environment/e9tmvo23uo",
+    "title": "প্যান্সি ফুলের রূপমাধুরী"
+   }
+  ],
+  "published": "2026-12-28T10:18:10+00:00",
+  "added": "2026-12-28T10:35:26.364276+00:00",
+  "hidden": false
+ },
+ {
+  "id": "025c25e50b6a",
+  "headline": "Yemen's war escalation drives consumers to cut spending, hurts businesses",
+  "summary": "Al Jazeera reports that rising conflict in Yemen has collapsed purchasing power, leaving basic goods and services unaffordable for many.",
+  "body": [
+   "According to Al Jazeera English, the intensifying war in Yemen has eroded consumers' purchasing power, prompting many to reduce spending on essential goods and services.",
+   "The resulting economic strain is affecting businesses, as the reduced ability to afford basic items hampers commercial activity across the country."
+  ],
+  "headline_bn": "ইয়েমেনে যুদ্ধের তীব্রতা বাড়ার ফলে ভোক্তারা ব্যয় কমাচ্ছেন, ব্যবসা ক্ষতিগ্রস্ত",
+  "summary_bn": "Al Jazeera রিপোর্ট করেছে, যুদ্ধের তীব্রতা ইয়েমেনে ক্রয়ক্ষমতা হ্রাস করেছে, মৌলিক পণ্য ও সেবা অনেকের জন্য অপ্রাপ্য করে তুলেছে।",
+  "body_bn": [
+   "Al Jazeera English অনুসারে, যুদ্ধের অব্যাহত তীব্রতা ইয়েমেনে ভোক্তাদের ক্রয়ক্ষমতা হ্রাস করেছে, ফলে তারা মৌলিক পণ্য ও সেবার জন্য ব্যয় কমাচ্ছেন।",
+   "এই অর্থনৈতিক চাপ ব্যবসাগুলোর উপর প্রভাব ফেলছে, কারণ মৌলিক পণ্য ও সেবার দাম বাড়ার ফলে অনেক ব্যবসা ক্ষতিগ্রস্ত হচ্ছে।"
+  ],
+  "image_prompt": "A war-torn market street with empty stalls and shoppers carrying few bags, illustrating economic hardship",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
+  "source_title": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
+    "title": "As Yemen’s war escalates, consumers cut spending and businesses suffer"
+   }
+  ],
+  "published": "2026-12-28T10:15:52+00:00",
+  "added": "2026-12-28T10:35:33.379267+00:00",
+  "hidden": false
+ },
+ {
+  "id": "5beb89656dde",
+  "headline": "Kurds Face New Setbacks in Turkey, Syria and Iraq, DW Reports",
+  "summary": "DW notes a year of political setbacks weakening Kurdish influence and autonomy across the region.",
+  "body": [
+   "According to Deutsche Welle, the past twelve months have seen a series of political setbacks for Kurdish groups in Turkey, Syria and Iraq.",
+   "These developments are eroding the influence and autonomy that Kurdish communities have previously secured in the three countries, raising concerns about the future of their regional standing."
+  ],
+  "headline_bn": "কুর্দরা টার্কি, সিরিয়া ও ইরাকে নতুন প্রতিবন্ধকতার মুখে, DW রিপোর্ট",
+  "summary_bn": "DW জানায়, এক বছরের রাজনৈতিক ব্যর্থতা কুর্দদের প্রভাব ও স্বায়ত্তশাসনকে দুর্বল করেছে।",
+  "body_bn": [
+   "ডয়চে ওয়েলের মতে, গত বারো মাসে টার্কি, সিরিয়া এবং ইরাকে কুর্দ গ্রুপগুলোকে একাধিক রাজনৈতিক প্রতিবন্ধকতা মোকাবিলা করতে হয়েছে।",
+   "এই ঘটনাগুলি পূর্বে অর্জিত কুর্দ প্রভাব ও স্বায়ত্তশাসনকে ক্ষয় করছে, যা তাদের আঞ্চলিক অবস্থানের ভবিষ্যৎ নিয়ে উদ্বেগ বাড়িয়ে তুলছে।"
+  ],
+  "image_prompt": "Illustration of rugged mountains with stylized Kurdish symbols and regional map outlines, no faces, flags, logos or text",
+  "category": "World",
+  "source": "DW",
+  "source_url": "https://www.dw.com/en/are-kurdish-gains-unraveling-across-the-middle-east/a-80073867?maca=en-rss-en-all-1573-rdf",
+  "source_title": "Are Kurdish gains unraveling across the Middle East?",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/are-kurdish-gains-unraveling-across-the-middle-east/a-80073867?maca=en-rss-en-all-1573-rdf",
+    "title": "Are Kurdish gains unraveling across the Middle East?"
+   }
+  ],
+  "published": "2026-12-28T10:14:00+00:00",
+  "added": "2026-12-28T10:35:40.227585+00:00",
+  "hidden": false
+ },
+ {
+  "id": "d2cbb3d3ddfb",
+  "headline": "Speaker accuses former ministers and MPs of seeking Indian occupation of Bangladesh",
+  "summary": "The parliamentary speaker says ex‑lawmakers want India to take over Bangladesh and install them, claiming they have fled abroad amid a dictatorship.",
+  "body": [
+   "According to Prothom Alo, the speaker of Bangladesh’s parliament stated that former ministers and members of parliament are requesting India to occupy Bangladesh and place them in power. The speaker added that the individuals should remain hidden, noting that they have escaped to a neighboring country because of a dictatorship, and that the public has driven them away. No further details were provided about any official request or response from India. The remarks were made during a parliamentary session and reflect heightened political tensions."
+  ],
+  "headline_bn": "স্পিকার অভিযোগ: সাবেক মন্ত্রী-এমপি ভারতকে বাংলাদেশ দখল করে ক্ষমতায় বসাতে চান",
+  "summary_bn": "প্রধানমন্ত্রীর স্পিকার বলেছেন, প্রাক্তন আইনপ্রণেতারা ভারতের মাধ্যমে বাংলাদেশ দখল করে নিজেদের ক্ষমতায় বসাতে চায়, এবং তারা দুঃশাসনের কারণে পাশের দেশে পালিয়ে গেছে।",
+  "body_bn": [
+   "প্রথম আলো অনুযায়ী, বাংলাদেশের পার্লামেন্টের স্পিকার উল্লেখ করেছেন যে, সাবেক মন্ত্রী ও সংসদ সদস্যরা ভারতের মাধ্যমে বাংলাদেশ দখল করে নিজেদের ক্ষমতায় বসাতে চাইছেন। স্পিকার আরও যোগ করেন, এই ব্যক্তিগণ লুকিয়ে থাকা উচিত এবং তারা দুঃশাসনের ফলে পাশের দেশে পালিয়ে গেছে, জনগণ তাদের তাড়িয়ে দিয়েছে। এ বিষয়ে কোনো সরকারি অনুরোধ বা ভারতের কোনো প্রতিক্রিয়া সম্পর্কে অতিরিক্ত তথ্য সরবরাহ করা হয়নি। মন্তব্যগুলো পার্লামেন্টের অধিবেশনে করা হয় এবং রাজনৈতিক উত্তেজনা বৃদ্ধি পেয়েছে। এই মন্তব্যগুলো দেশের রাজনৈতিক পরিবেশে নতুন উদ্বেগের সঞ্চার করেছে। বিশ্লেষকরা উল্লেখ করেন, এমন দাবি দেশের অভ্যন্তরীণ সংঘাতকে তীব্র করতে পারে।"
+  ],
+  "image_prompt": "illustration of a parliamentary chamber with shadows and a map showing Bangladesh and India, symbolizing political tension",
+  "category": "Politics",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/politics/0ui5o7pb38",
+  "source_title": "ভারতকে বাংলাদেশ দখল করে ক্ষমতায় বসানোর অনুরোধ করছেন সাবেক মন্ত্রী-এমপিরা: স্পিকার",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/politics/0ui5o7pb38",
+    "title": "ভারতকে বাংলাদেশ দখল করে ক্ষমতায় বসানোর অনুরোধ করছেন সাবেক মন্ত্রী-এমপিরা: স্পিকার"
+   }
+  ],
+  "published": "2026-12-28T10:10:48+00:00",
+  "added": "2026-12-28T10:35:48.862923+00:00",
+  "hidden": false
+ },
+ {
+  "id": "61a4b96793c8",
+  "headline": "Trump claims U.S. precision strike hit Havana military facility and shipyard",
+  "summary": "President Trump said the U.S. successfully destroyed a military facility and a naval shipyard in Havana, eliminating all offensive weapons, according to NPR and Al Jazeera.",
+  "body": [
+   "President Donald Trump announced that the United States carried out a precision strike against a military facility and a naval shipyard in the Port of Havana, Cuba.",
+   "He said the strike was completely successful and that all offensive weapons were destroyed, a claim reported by NPR World and Al Jazeera English."
+  ],
+  "headline_bn": "ট্রাম্প দাবি, যুক্তরাষ্ট্রের নির্ভুল আক্রমণ হাভানা সামরিক সুবিধা ও শিপইয়ার্ডে হিট করেছে",
+  "summary_bn": "প্রেসিডেন্ট ট্রাম্প বলেছেন, যুক্তরাষ্ট্র সফলভাবে হাভানার সামরিক সুবিধা ও নৌশিপইয়ার্ড ধ্বংস করেছে, সব আক্রমণাত্মক অস্ত্র নষ্ট হয়েছে, NPR ও আল জাজিরা অনুযায়ী।",
+  "body_bn": [
+   "প্রেসিডেন্ট ডোনাল্ড ট্রাম্প জানিয়েছেন যে যুক্তরাষ্ট্র হাভানা, কিউবায় অবস্থিত পোর্টে একটি সামরিক সুবিধা এবং নৌশিপইয়ার্ডের উপর নির্ভুল আক্রমণ চালিয়েছে।",
+   "ট্রাম্পের মতে, আক্রমণটি সম্পূর্ণ সফল হয়েছে এবং সব আক্রমণাত্মক অস্ত্র ধ্বংস হয়েছে, যা NPR ও আল জাজিরা রিপোর্ট করেছে।"
+  ],
+  "image_prompt": "Illustration of a harbor with a naval shipyard and military buildings, showing abstract missile trajectories, no people, flags, logos or text",
+  "category": "World",
+  "source": "NPR World, Al Jazeera English",
+  "source_url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+  "source_title": "Trump says U.S. launched 'precision strike' against Cuba",
+  "sources": [
+   {
+    "name": "NPR World",
+    "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+    "title": "Trump says U.S. launched 'precision strike' against Cuba"
+   },
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+    "title": "US launches strike against Cuba, Trump says"
+   }
+  ],
+  "published": "2026-12-28T08:20:42+00:00",
+  "added": "2026-12-28T10:34:57.125120+00:00",
+  "hidden": false,
+  "image": "data/img/61a4b96793c8.jpg"
+ },
+ {
+  "id": "0184bf29ff93",
+  "headline": "Former Bangladeshi Prime Minister Turned Back at India Border",
+  "summary": "Sheikh Hasina was denied entry, with Dhaka warning of arrest if she entered Bangladesh.",
+  "body": [
+   "Former Prime Minister Sheikh Hasina reached the India‑Bangladesh border, as reported by Al Jazeera English. The former leader travelled to the crossing point but was not allowed to proceed further into Bangladesh.",
+   "Sheikh Hasina says she was turned back at the border. According to DW, Dhaka has warned that she would face arrest should she attempt to enter the country again."
+  ],
+  "headline_bn": "প্রাক্তন বাংলাদেশি প্রধানমন্ত্রীকে ভারত সীমান্তে প্রবেশে বাধা",
+  "summary_bn": "শেখ হাসিনাকে প্রবেশের অনুমতি না দেওয়া হয়, ঢাকায় তাকে দেশে ঢোলে গ্রেফতার করা হবে বলে সতর্কতা",
+  "body_bn": [
+   "প্রাক্তন প্রধানমন্ত্রী শেখ হাসিনা আল জাজিরা ইংরেজি অনুসারে ভারত‑বাংলাদেশ সীমান্তে পৌঁছেছেন। তিনি সীমান্তে পৌঁছলেও দেশে প্রবেশের অনুমতি পাননি।",
+   "শেখ হাসিনা জানান তিনি সীমান্তে ফিরে পাঠানো হয়েছে। ডিএডব্লিউর মতে, ঢাকায় তাকে আবার দেশে ঢোলে গ্রেফতার করা হবে বলে সতর্কতা জানানো হয়েছে।"
+  ],
+  "image_prompt": "illustration of a border checkpoint with fences and a lone figure being stopped, no faces, flags, logos",
+  "category": "Politics",
+  "source": "Al Jazeera English, DW",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
+  "source_title": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
+    "title": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border"
+   },
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-all-1573-rdf",
+    "title": "Ousted PM Sheikh Hasina fails to cross into Bangladesh"
+   }
+  ],
+  "published": "2026-12-28T07:11:29+00:00",
+  "added": "2026-12-28T10:35:03.461439+00:00",
+  "hidden": false
+ },
+ {
   "id": "56bcb54e01da",
   "headline": "China's economy faces weak consumer spending as 2027 approaches",
   "summary": "Al Jazeera English reports that low domestic demand and growing export reliance leave the world’s second‑largest economy vulnerable to protectionism.",
@@ -18308,257 +18555,6 @@
   ],
   "published": "2026-12-05T13:11:07+00:00",
   "added": "2026-12-05T13:56:44.464303+00:00",
-  "hidden": false
- },
- {
-  "id": "c804ff8693c3",
-  "headline": "Bangladesh Test Team Reflects on Mixed 2026 Season After Historic Darwin Win",
-  "summary": "Prothom Alo reports that Bangladesh’s test side experienced a year of highs and lows, highlighted by a landmark victory in Darwin and a missed century in 2026.",
-  "body": [
-   "Bangladesh’s test cricket team has spent the past year navigating contrasting emotions, according to Prothom Alo.",
-   "The team’s historic win in Darwin was celebrated as a milestone, while the inability to reach a century in 2026 was noted as a setback, prompting reflection on the squad’s performance."
-  ],
-  "headline_bn": "বাংলাদেশ টেস্ট দলের ২০২৬ সালের মিশ্র সিজন, ডারউইন জয় ও সেঞ্চুরি ব্যর্থতা",
-  "summary_bn": "প্রথম আলো জানায়, বাংলাদেশ টেস্ট দল এক বছর মিশ্র অনুভূতি পার করেছে, ডারউইনে ঐতিহাসিক জয় এবং ২০২৬ সালে সেঞ্চুরি না পাওয়া প্রধান ঘটনা।",
-  "body_bn": [
-   "প্রথম আলো অনুসারে, বাংলাদেশ টেস্ট ক্রিকেট দল গত বছর মিশ্র অনুভূতির সঙ্গে কাটিয়েছে।",
-   "ডারউইনে অর্জিত ঐতিহাসিক জয়কে একটি গুরুত্বপূর্ণ সাফল্য হিসেবে দেখা হয়েছে, আর ২০২৬ সালে সেঞ্চুরি না করা একটি ব্যর্থতা হিসেবে উল্লেখ করা হয়েছে, যা দলের পারফরম্যান্স নিয়ে পুনর্বিবেচনা উত্সাহিত করেছে।"
-  ],
-  "image_prompt": "A cricket stadium with a bat, ball and wickets on a green field under a cloudy sky",
-  "category": "Sports",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/sports/cricket/gio2dhdj64",
-  "source_title": "ডারউইন-জয় থেকে লিটনের বিশ্ব রেকর্ড—২০২৬ সালের বাংলাদেশ টেস্ট দলকে কতটা মনে রেখেছেন",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/sports/cricket/gio2dhdj64",
-    "title": "ডারউইন-জয় থেকে লিটনের বিশ্ব রেকর্ড—২০২৬ সালের বাংলাদেশ টেস্ট দলকে কতটা মনে রেখেছেন"
-   }
-  ],
-  "published": "2026-12-05T04:19:36+00:00",
-  "added": "2026-12-05T04:33:55.399512+00:00",
-  "hidden": false,
-  "image": "data/img/c804ff8693c3.jpg"
- },
- {
-  "id": "458c7ef4c6c0",
-  "headline": "131 BGB Platoons Deployed Across Ten Districts Including Dhaka",
-  "summary": "The Home Ministry directed the deployment, with BGB units coordinating local administration and law‑enforcement agencies.",
-  "body": [
-   "According to a Prothom Alo report, a total of 131 platoons of the Border Guard Bangladesh (BGB) have been deployed in ten districts, including the capital Dhaka.",
-   "The deployment follows instructions from the Ministry of Home Affairs, and the BGB personnel are working in coordination with the respective district administrations and other law‑enforcement bodies."
-  ],
-  "headline_bn": "ঢাকা সহ ১০ জেলায় ১৩১ প্লাটুন বিজিবি মোতায়েন",
-  "summary_bn": "স্বরাষ্ট্র মন্ত্রণালয়ের নির্দেশে বিজিবি সদস্যরা জেলা প্রশাসন ও আইনশৃঙ্খলা বাহিনীর সঙ্গে সমন্বয় করছেন।",
-  "body_bn": [
-   "প্রথম আলোর প্রতিবেদনে জানানো হয়েছে, স্বরাষ্ট্র মন্ত্রণালয়ের নির্দেশে ঢাকা সহ দশটি জেলায় মোট ১৩১ প্লাটুন বিজিবি (বর্ডার গার্ড বাংলাদেশ) মোতায়েন করা হয়েছে।",
-   "বিজিবি সদস্যরা সংশ্লিষ্ট জেলা প্রশাসন ও অন্যান্য আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সঙ্গে সমন্বয় করে দায়িত্ব পালন করছেন।"
-  ],
-  "image_prompt": "illustration of uniformed security personnel coordinating with local officials in a district office, generic setting",
-  "category": "Politics",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/sucj83nfvg",
-  "source_title": "ঢাকাসহ ১০ জেলায় ১৩১ প্লাটুন বিজিবি মোতায়েন",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/sucj83nfvg",
-    "title": "ঢাকাসহ ১০ জেলায় ১৩১ প্লাটুন বিজিবি মোতায়েন"
-   }
-  ],
-  "published": "2026-12-05T04:08:17+00:00",
-  "added": "2026-12-05T04:34:02.040360+00:00",
-  "hidden": false
- },
- {
-  "id": "c928a52b5425",
-  "headline": "Separatists seize hostages at Canadian-run mine, Pakistan, Australians and South Africans",
-  "summary": "Separatists have taken at least two Australians and two presumed South Africans hostage at a Canadian-operated mining site in Pakistan, DW reports.",
-  "body": [
-   "Separatists have taken hostages at a mining project in Pakistan that is operated by a Canadian company, DW reported on Tuesday. The incident occurred at the remote site, prompting concerns over the safety of foreign workers.",
-   "The report states that at least two Australians are among the captives, and two additional individuals appear to be South African, highlighting the multinational nature of the workforce at the mine.",
-   "Authorities have not released details on negotiations or security measures, and the situation remains under close observation by international observers."
-  ],
-  "headline_bn": "পাকিস্তানের কানাডিয়ান-চালিত খনিতে সেপারেটিস্টরা জব্দ করেছে অস্ট্রেলিয়ান ও দক্ষিণ আফ্রিকানদের",
-  "summary_bn": "ডিডব্লিউর মতে, কানাডা পরিচালিত পাকিস্তানি খনিতে কমপক্ষে দুইজন অস্ট্রেলিয়ান এবং দুইজন সন্দেহজনক দক্ষিণ আফ্রিকানকে বন্দি করা হয়েছে।",
-  "body_bn": [
-   "ডিডব্লিউর মতে, কানাডা পরিচালিত পাকিস্তানের একটি খনিতে সেপারেটিস্টরা জব্দ করেছে, মঙ্গলবার এই ঘটনা রিপোর্ট করা হয়েছে। দূরবর্তী সাইটে এই হামলা ঘটেছে, যা বিদেশি কর্মীদের নিরাপত্তা নিয়ে উদ্বেগ বাড়িয়ে তুলেছে।",
-   "রিপোর্টে উল্লেখ করা হয়েছে যে অন্তত দুইজন অস্ট্রেলিয়ান বন্দি হয়েছে, আর দুইজন সন্দেহজনকভাবে দক্ষিণ আফ্রিকান, যা খনির বহুজাতিক কর্মীবাহিনীর ইঙ্গিত দেয়।",
-   "অধিকারেরা এখনো আলোচনার বা নিরাপত্তা ব্যবস্থার বিস্তারিত প্রকাশ করেনি, এবং পরিস্থিতি আন্তর্জাতিক পর্যবেক্ষকদের নজরে রয়েছে।"
-  ],
-  "image_prompt": "illustration of a remote mining site with armed figures and hostages, no faces, generic, neutral tones",
-  "category": "World",
-  "source": "DW",
-  "source_url": "https://www.dw.com/en/pakistan-separatists-seize-hostages-at-canadian-run-mine/a-80147501?maca=en-rss-en-all-1573-rdf",
-  "source_title": "Pakistan: Separatists seize hostages at Canadian-run mine",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/pakistan-separatists-seize-hostages-at-canadian-run-mine/a-80147501?maca=en-rss-en-all-1573-rdf",
-    "title": "Pakistan: Separatists seize hostages at Canadian-run mine"
-   }
-  ],
-  "published": "2026-12-05T04:04:00+00:00",
-  "added": "2026-12-05T04:34:13.191012+00:00",
-  "hidden": false
- },
- {
-  "id": "b58987458fe7",
-  "headline": "Largest wildlife crossing bridge completed, restoring habitat",
-  "summary": "A 210‑foot long, 174‑foot wide concrete bridge has been built, with 13 acres of natural habitat restored and 5,000 native seedlings planted on both sides.",
-  "body": [
-   "According to Prothom Alo, a concrete bridge measuring 210 feet long and 174 feet wide has been completed, making it the largest structure designed to facilitate wildlife movement in the area.",
-   "The development includes the restoration of 13 acres of natural habitat on both sides of the bridge, and the planting of 5,000 native seedlings grown from local seeds to enhance ecological connectivity.",
-   "Officials say the crossing is expected to provide a safe route for wild animals, reducing the risk of vehicle collisions and supporting biodiversity in the region."
-  ],
-  "headline_bn": "বন্য প্রাণীর চলাচলের জন্য সর্ববৃহৎ সেতু সম্পন্ন, বাসস্থান পুনরুদ্ধার",
-  "summary_bn": "২১০ ফুট লম্বা, ১৭৪ ফুট চওড়া কংক্রিটের সেতু নির্মাণ করা হয়েছে; দুই পাশে ১৩ একর প্রাকৃতিক বাসস্থান পুনরুদ্ধার ও ৫,০০০ দেশীয় চারা রোপণ করা হয়েছে।",
-  "body_bn": [
-   "প্রথম আলো অনুযায়ী, ২১০ ফুট লম্বা এবং ১৭৪ ফুট চওড়া কংক্রিটের সেতু সম্পন্ন হয়েছে, যা অঞ্চলে বন্য প্রাণীর চলাচল সহজ করার জন্য সর্ববৃহৎ কাঠামো হিসেবে বিবেচিত।",
-   "সেতুর দুপাশে ১৩ একর প্রাকৃতিক আবাসস্থল পুনরুদ্ধার করা হয়েছে এবং স্থানীয় বীজ থেকে উৎপন্ন ৫,০০০টি দেশীয় চারা রোপণ করা হয়েছে, যা পরিবেশগত সংযোগ উন্নত করবে।",
-   "দায়িত্বশীলরা আশা করছেন যে এই সেতু বন্য প্রাণীদের নিরাপদ পথ প্রদান করবে, গাড়ি-প্রাণী সংঘর্ষের ঝুঁকি কমাবে এবং অঞ্চলের জীববৈচিত্র্যকে সমর্থন করবে।"
-  ],
-  "image_prompt": "illustration of a long concrete wildlife crossing bridge surrounded by restored forest and planted seedlings, no people, flags, logos",
-  "category": "Environment",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/world/qqbx8q1dg8",
-  "source_title": "বন্য প্রাণীদের চলাচলে সবচেয়ে বড় সেতু",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/world/qqbx8q1dg8",
-    "title": "বন্য প্রাণীদের চলাচলে সবচেয়ে বড় সেতু"
-   }
-  ],
-  "published": "2026-12-05T04:00:00+00:00",
-  "added": "2026-12-05T04:34:22.975705+00:00",
-  "hidden": false
- },
- {
-  "id": "a2a0f90833e5",
-  "headline": "Three brothers turn leased land into fruit orchard, aim for 2.2 million taka sales",
-  "summary": "Three brothers leased four acres to grow oranges, grapes and other fruits, hoping to earn 22 lakh taka.",
-  "body": [
-   "Three brothers, after losing jobs, returned to their village and leased four acres of land to start a fruit orchard, according to Prothom Alo.",
-   "The orchard now produces Darjeeling‑type oranges, yellow Malta, kul, grapes and other fruits, and the brothers expect to generate sales of about 22 lakh taka."
-  ],
-  "headline_bn": "চাকরি হারিয়ে গ্রামে ফিরে তিন ভাই ফলের বাগান, ২২ লাখ টাকার বিক্রির লক্ষ্য",
-  "summary_bn": "চার একর জমি ইজারা নিয়ে তিন ভাই দার্জিলিং কমলা, হলুদ মাল্টা, কুল, আঙুরসহ বিভিন্ন ফল চাষ করে ২২ লাখ টাকা বিক্রি আশা করছে।",
-  "body_bn": [
-   "চাকরি হারিয়ে গ্রামে ফিরে তিন ভাই চার একর জমি ইজারা নিয়ে ফলের বাগান শুরু করেছে, প্রথাম আলো জানিয়েছে।",
-   "বাগানে দার্জিলিং জাতের কমলা, হলুদ মাল্টা, কুল, আঙুরসহ বিভিন্ন ফল উৎপন্ন হচ্ছে এবং ভাইবোনেরা ২২ লাখ টাকা বিক্রির আশা প্রকাশ করেছে।"
-  ],
-  "image_prompt": "Illustration of a fruit orchard with orange, mango, grape trees on a four‑acre field, under a bright sky",
-  "category": "Business",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/district/5i2v6f38gr",
-  "source_title": "চাকরি হারিয়ে গ্রামে ফিরে ৩ ভাইয়ের ফলের বাগান, এবার ২২ লাখ টাকা বিক্রির আশা",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/district/5i2v6f38gr",
-    "title": "চাকরি হারিয়ে গ্রামে ফিরে ৩ ভাইয়ের ফলের বাগান, এবার ২২ লাখ টাকা বিক্রির আশা"
-   }
-  ],
-  "published": "2026-12-05T04:00:00+00:00",
-  "added": "2026-12-05T04:34:31.310494+00:00",
-  "hidden": false
- },
- {
-  "id": "3eabcf04081f",
-  "headline": "Prime Minister Visits Bogura and Gaibandha for Official Engagements",
-  "summary": "The Prime Minister is scheduled to attend multiple events in Bogura and Gobindaganj before returning to Dhaka at night.",
-  "body": [
-   "The Prime Minister has arrived in Bogura to take part in a series of official programs, according to information provided by the Prime Minister's Additional Press Secretary.",
-   "During the tour, the Prime Minister is slated to attend four events in Bogura. In addition to these activities, the itinerary includes participation in three separate engagements in Gobindaganj, located in Gaibandha.",
-   "Upon wrapping up the scheduled events in both Bogura and Gaibandha, the Prime Minister will head back to Dhaka later in the night, the official confirmed."
-  ],
-  "headline_bn": "বগুড়া ও গাইবান্ধায় বিভিন্ন কর্মসূচিতে অংশ নিতে গেছেন প্রধানমন্ত্রী",
-  "summary_bn": "বগুড়া ও গোবিন্দগঞ্জে নির্ধারিত কয়েকটি অনুষ্ঠানে যোগদান শেষে রাতেই ঢাকায় ফিরবেন প্রধানমন্ত্রী।",
-  "body_bn": [
-   "প্রধানমন্ত্রীর অতিরিক্ত প্রেসসচিব জানিয়েছেন, প্রধানমন্ত্রী বিভিন্ন আনুষ্ঠানিক কর্মসূচিতে যোগ দিতে বগুড়ায় পৌঁছেছেন।",
-   "এই সফরে প্রধানমন্ত্রী বগুড়ায় চারটি কর্মসূচিতে অংশ নেবেন। পাশাপাশি গাইবান্ধার গোবিন্দগঞ্জে আরও তিনটি নির্ধারিত অনুষ্ঠানে তাঁর উপস্থিত থাকার কথা রয়েছে।",
-   "উভয় এলাকার এসব কর্মসূচি সমাপ্ত করে রাতেই প্রধানমন্ত্রীর রাজধানী ঢাকায় ফিরে আসার কথা রয়েছে বলে জানানো হয়েছে।"
-  ],
-  "image_prompt": "A motorcade traveling along an open paved highway surrounded by lush green trees under a bright daytime sky.",
-  "category": "Politics",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/4foeux1157",
-  "source_title": "বগুড়ায় গেছেন প্রধানমন্ত্রী",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/4foeux1157",
-    "title": "বগুড়ায় গেছেন প্রধানমন্ত্রী"
-   }
-  ],
-  "published": "2026-12-05T03:56:49+00:00",
-  "added": "2026-12-05T04:34:51.671383+00:00",
-  "hidden": false
- },
- {
-  "id": "0bb84037de3a",
-  "headline": "Nvidia CEO accused of willful blindness after transcript shows repeated 'I don't recall'",
-  "summary": "Al Jazeera English reports the transcript revealed Jensen Huang said 'I don’t recall' or 'I don’t know' over 200 times in closed‑door testimony.",
-  "body": [
-   "Al Jazeera English reported that Nvidia CEO Jensen Huang faced accusations of willful blindness after a transcript of his closed‑door testimony was released. The transcript shows he responded with “I don’t recall” and “I don’t know” at least 200 times.",
-   "The repeated use of those phrases forms the basis of the accusation, suggesting he avoided providing substantive answers during the session. The report does not include further context or reactions. The release of the transcript has drawn scrutiny to the CEO's testimony."
-  ],
-  "headline_bn": "Nvidia সিইওকে ‘ইচ্ছাকৃত অন্ধত্ব’ অভিযুক্ত, ট্রান্সক্রিপ্টে ২০০‑এর বেশি ‘আমি মনে নেই’",
-  "summary_bn": "Al Jazeera English জানায়, ট্রান্সক্রিপ্টে জেনসেন হুয়াং ২০০‑এর বেশি বার ‘আমি মনে নেই’ বা ‘আমি জানি না’ বলেছেন।",
-  "body_bn": [
-   "Al Jazeera English রিপোর্ট করেছে যে Nvidia-র সিইও জেনসেন হুয়াংকে ‘ইচ্ছাকৃত অন্ধত্ব’ অভিযুক্ত করা হয়েছে, কারণ তার বন্ধ দরজার সাক্ষাৎকারের ট্রান্সক্রিপ্ট প্রকাশিত হয়েছে। ট্রান্সক্রিপ্টে দেখা যায় তিনি ‘আমি মনে নেই’ এবং ‘আমি জানি না’ কমপক্ষে ২০০ বার বলেছেন।",
-   "এই বাক্যগুলোর পুনরাবৃত্তি অভিযোগের ভিত্তি গঠন করে, যা নির্দেশ করে তিনি সাক্ষাৎকারে স্পষ্ট উত্তর দিতে এড়িয়ে গেছেন। ট্রান্সক্রিপ্টের প্রকাশ তার সাক্ষ্যকে আরও নজরে এনেছে, তবে প্রতিবেদনে অতিরিক্ত প্রেক্ষাপট বা প্রতিক্রিয়া উল্লেখ করা হয়নি।"
-  ],
-  "image_prompt": "illustration of a corporate meeting room with a silhouette of a tech CEO at a podium, documents on a table, muted colors",
-  "category": "Technology",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss",
-  "source_title": "Nvidia CEO accused of ‘willful blindness’ after transcript released",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss",
-    "title": "Nvidia CEO accused of ‘willful blindness’ after transcript released"
-   }
-  ],
-  "published": "2026-12-05T03:48:59+00:00",
-  "added": "2026-12-05T04:35:00.902617+00:00",
-  "hidden": false
- },
- {
-  "id": "5fe44d75254b",
-  "headline": "Domestic football match-fixing network raises questions on detection mechanisms",
-  "summary": "SpoRTradar says it has monitored over six million matches since 2017, highlighting the scale of oversight.",
-  "body": [
-   "Prothom Alo reports concerns over a network that allegedly rigs domestic football matches, questioning where mechanisms to catch such manipulation are situated.",
-   "According to the outlet, SpoRTradar, which has acted as a FIFA‑linked monitoring service, says it has tracked more than six million matches since 2017, underscoring the extensive surveillance of games.",
-   "The article notes that the lack of clear detection measures is a concern, while the volume of matches observed indicates a broad monitoring capability.",
-   "The situation points to the need for clearer oversight in domestic leagues, according to the reporting outlet."
-  ],
-  "headline_bn": "ঘরোয়া ফুটবলে জালবাজির নেটওয়ার্কে সনাক্তকরণ পদ্ধতি প্রশ্নের মুখে",
-  "summary_bn": "স্পোরট্রেডার ২০১৭ সাল থেকে ছয় মিলিয়নের বেশি ম্যাচ পর্যবেক্ষণ করেছে, তদারকি পরিসর প্রকাশ করে।",
-  "body_bn": [
-   "প্রথম আলো ঘরোয়া ফুটবলে জালবাজির নেটওয়ার্কের উদ্বেগ প্রকাশ করেছে এবং জালবাজি ধরা কীভাবে হবে তা নিয়ে প্রশ্ন তুলেছে।",
-   "প্রতিবেদন অনুযায়ী, স্পোরট্রেডার, যা ফিফা‑সংযুক্ত পর্যবেক্ষণ সেবা হিসেবে কাজ করে, ২০১৭ সাল থেকে ছয় মিলিয়নের বেশি ম্যাচ পর্যবেক্ষণ করেছে, যা গেমের বিস্তৃত তদারকির ইঙ্গিত দেয়।",
-   "প্রবন্ধে উল্লেখ করা হয়েছে যে সনাক্তকরণ পদ্ধতির স্পষ্টতা না থাকায় উদ্বেগ বাড়ছে, আর পর্যবেক্ষিত ম্যাচের পরিমাণ বিস্তৃত নজরদারির ক্ষমতা নির্দেশ করে।",
-   "এই পরিস্থিতি ঘরোয়া লিগে স্পষ্ট তদারকি প্রয়োজনীয়তা তুলে ধরছে, প্রতিবেদনের মতে।"
-  ],
-  "image_prompt": "illustration of a football stadium with data screens monitoring match statistics, no faces, flags, logos",
-  "category": "Sports",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/sports/football/37u953hogh",
-  "source_title": "ঘরোয়া ফুটবলে পাতানো ম্যাচের জাল, ধরার ব্যবস্থা কোথায়",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/sports/football/37u953hogh",
-    "title": "ঘরোয়া ফুটবলে পাতানো ম্যাচের জাল, ধরার ব্যবস্থা কোথায়"
-   }
-  ],
-  "published": "2026-12-05T03:45:00+00:00",
-  "added": "2026-12-05T04:35:10.363835+00:00",
   "hidden": false
  }
 ]
