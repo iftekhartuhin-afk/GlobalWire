@@ -1,5 +1,250 @@
 [
  {
+  "id": "56bcb54e01da",
+  "headline": "China's economy faces weak consumer spending as 2027 approaches",
+  "summary": "Al Jazeera English reports that low domestic demand and growing export reliance leave the world’s second‑largest economy vulnerable to protectionism.",
+  "body": [
+   "Al Jazeera English reports that China’s economy is set to enter 2027 with consumer spending remaining low, a burden for the world’s second‑largest economy.",
+   "The report adds that China’s increasing dependence on export markets makes it exposed to rising protectionist measures abroad."
+  ],
+  "headline_bn": "চীনের অর্থনীতি ২০২৭-এ ভোক্তা ব্যয় হ্রাসের মুখে",
+  "summary_bn": "আল জাজিরা ইংরেজি জানায়, চীন বাড়তি রপ্তানি নির্ভরতা ও সুরক্ষা নীতির ঝুঁকির সম্মুখীন।",
+  "body_bn": [
+   "আল জাজিরা ইংরেজি অনুসারে, চীনের অর্থনীতি ২০২৭ সালে প্রবেশের সঙ্গে সঙ্গে ভোক্তাদের ব্যয় কমে যাওয়াকে একটি বোঝা হিসেবে দেখছে। এটি বিশ্বের দ্বিতীয় বৃহত্তম অর্থনীতির জন্য একটি চ্যালেঞ্জ।",
+   "প্রতিবেদনে উল্লেখ করা হয়েছে যে চীন ক্রমবর্ধমানভাবে রপ্তানি বাজারের ওপর নির্ভরশীল হয়ে উঠেছে, যা তাকে বৈশ্বিক সুরক্ষা নীতির বৃদ্ধির মুখে দুর্বল করে তুলছে।"
+  ],
+  "image_prompt": "Illustration of a factory with shipping containers and a declining consumer graph, symbolizing export reliance and weak domestic spending",
+  "category": "Business",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
+  "source_title": "China’s economy is entering 2027 burdened by consumers who won’t spend",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
+    "title": "China’s economy is entering 2027 burdened by consumers who won’t spend"
+   }
+  ],
+  "published": "2026-12-28T02:04:35+00:00",
+  "added": "2026-12-28T02:30:30.794559+00:00",
+  "hidden": false,
+  "image": "data/img/56bcb54e01da.jpg"
+ },
+ {
+  "id": "c86ede704bdf",
+  "headline": "Bangladesh Braces for Possible Arrest of Former PM Returning from India",
+  "summary": "Authorities say the ousted leader facing a death sentence will be detained if she comes back, Al Jazeera reports.",
+  "body": [
+   "Bangladesh is on high alert ahead of the possible return of former Prime Minister Sheikh Hasina from India, according to Al Jazeera English.",
+   "Authorities have warned that she faces a death sentence and would be arrested immediately upon arrival, heightening political tension in the country.",
+   "The announcement underscores the government's readiness to enforce the sentence, signaling a decisive stance against any attempt by the former leader to re-enter the nation.",
+   "Monitoring of the border and diplomatic channels is expected to intensify as officials prepare for any movement that could trigger the stated arrest protocol."
+  ],
+  "headline_bn": "বাংলাদেশে প্রাক্তন প্রধানমন্ত্রী ভারতের থেকে ফিরে আসলে গ্রেপ্তার হতে পারে",
+  "summary_bn": "অধিকারের মতে, মৃত্যুদণ্ডের মুখে থাকা শীহ র হাসিনার ফিরে আসলে অবিলম্বে গ্রেপ্তার করা হবে, আল জাজিরা জানায়।",
+  "body_bn": [
+   "আল জাজিরা ইংলিশের প্রতিবেদন অনুযায়ী, ভারতের থেকে প্রাক্তন প্রধানমন্ত্রী শীহ র হাসিনার সম্ভাব্য প্রত্যাবর্তনের আগে বাংলাদেশ উচ্চ সতর্কতায় রয়েছে।",
+   "কর্তৃপক্ষ জানিয়েছে যে, তিনি মৃত্যুদণ্ডের মুখোমুখি এবং দেশে প্রবেশের সঙ্গে সঙ্গে অবিলম্বে গ্রেপ্তার করা হবে, যা রাজনৈতিক উত্তেজনা বাড়িয়ে দিচ্ছে।",
+   "এই ঘোষণাটি সরকারকে শাস্তি কার্যকর করার প্রস্তুতি প্রকাশ করে, যা প্রাক্তন নেতার কোনো পুনরায় প্রবেশের প্রচেষ্টার বিরুদ্ধে দৃঢ় অবস্থান নির্দেশ করে।",
+   "সীমান্ত এবং কূটনৈতিক চ্যানেলগুলোর তদারকি বাড়বে বলে আশা করা হচ্ছে, যাতে কোনো চলাচল ঘটলে উল্লেখিত গ্রেপ্তার প্রোটোকল কার্যকর করা যায়।"
+  ],
+  "image_prompt": "illustration of a tense border checkpoint with officials and a symbolic map of Bangladesh and India, no faces or logos",
+  "category": "Politics",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
+  "source_title": "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
+    "title": "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India"
+   }
+  ],
+  "published": "2026-12-28T02:00:39+00:00",
+  "added": "2026-12-28T02:30:39.007425+00:00",
+  "hidden": false
+ },
+ {
+  "id": "7d8aea5ed7fd",
+  "headline": "Return of a Disgraced Leader Raises Questions About Political Landscape",
+  "summary": "Prothom Alo notes that the impact of the leader's comeback depends on his past actions and the stance of emerging political forces.",
+  "body": [
+   "A former political figure who lost power and fled the country is set to return, according to a report by Prothom Alo.",
+   "The outlet suggests that the consequences of his return will hinge not only on his previous conduct but also on how the country's new political forces are positioned."
+  ],
+  "headline_bn": "পতিত নেতার প্রত্যাবর্তন রাজনৈতিক পরিস্থিতি নিয়ে প্রশ্ন তুলছে",
+  "summary_bn": "প্রথম আলো জানায়, নেতার ফিরে আসার প্রভাব তার অতীত কাজ ও নতুন রাজনৈতিক শক্তির অবস্থানের ওপর নির্ভরশীল।",
+  "body_bn": [
+   "প্রথম আলোর রিপোর্টে বলা হয়েছে যে ক্ষমতা হারিয়ে দেশ ছেড়ে যাওয়া এক প্রাক্তন নেতা এখন দেশে ফিরে আসছেন।",
+   "রিপোর্টে উল্লেখ করা হয়েছে, তার প্রত্যাবর্তনের ফলাফল শুধুমাত্র তার অতীতের কর্মকাণ্ড নয়, দেশের নতুন রাজনৈতিক শক্তির অবস্থানের ওপরও নির্ভর করবে।"
+  ],
+  "image_prompt": "illustration of a solitary figure approaching a government building under a cloudy sky, symbolic of a political comeback",
+  "category": "Politics",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/world/i3kpxuj3bv",
+  "source_title": "ক্ষমতা হারিয়ে পালিয়েছিলেন, দেশে ফেরার পর কী পরিণতি হয়েছিল তাঁদের",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/world/i3kpxuj3bv",
+    "title": "ক্ষমতা হারিয়ে পালিয়েছিলেন, দেশে ফেরার পর কী পরিণতি হয়েছিল তাঁদের"
+   }
+  ],
+  "published": "2026-12-28T02:00:00+00:00",
+  "added": "2026-12-28T02:30:45.990546+00:00",
+  "hidden": false
+ },
+ {
+  "id": "f31ebc9edb23",
+  "headline": "Unresolved Questions Surround Buaziji and Arab Spring After 16 Years",
+  "summary": "Sixteen years later, the fate of Buaziji and the impact of demands and anger after his death remain unclear.",
+  "body": [
+   "Sixteen years after events linked to a figure known as Buaziji and the broader Arab Spring, the core question of what happened to Buaziji remains unanswered. The lack of clarity persists despite the passage of time, leaving observers without a definitive account of his fate.",
+   "According to Prothom Alo, the unresolved issue also includes the consequences of the claims, anger and expectations that emerged following his death, highlighting ongoing uncertainty about the outcomes of those sentiments."
+  ],
+  "headline_bn": "বুয়াজিজি ও আরব বসন্তের ১৬ বছরের অমীমাংসিত প্রশ্ন",
+  "summary_bn": "১৬ বছর পরও বুয়াজিজির ভাগ্য ও তার মৃত্যুর পর দাবী, ক্ষোভ ও প্রত্যাশার ফলাফল অজানা রয়ে গেছে।",
+  "body_bn": [
+   "বুয়াজিজি নামে পরিচিত ব্যক্তির সঙ্গে আরব বসন্তের ঘটনাগুলোর ১৬ বছর পরেও তার পরিণতি সম্পর্কে প্রশ্নের উত্তর পাওয়া যায়নি। লম্বা সময়ের পরেও তার ভাগ্য স্পষ্ট নয়।",
+   "প্রথম আলো অনুসারে, তার মৃত্যুর পর উত্থাপিত দাবি, ক্ষোভ ও প্রত্যাশার ফলাফলও এখনও অজানা, যা ঘটনাগুলোর পরিণতি সম্পর্কে অনিশ্চয়তা বজায় রাখে।"
+  ],
+  "image_prompt": "an abstract illustration of a protest timeline with symbolic figures and question marks",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/opinion/column/fkxnwffiea",
+  "source_title": "একজন বুয়াজিজি ও আরব বসন্ত, যে প্রশ্নের উত্তর জানা যায়নি",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/opinion/column/fkxnwffiea",
+    "title": "একজন বুয়াজিজি ও আরব বসন্ত, যে প্রশ্নের উত্তর জানা যায়নি"
+   }
+  ],
+  "published": "2026-12-28T02:00:00+00:00",
+  "added": "2026-12-28T02:30:53.079932+00:00",
+  "hidden": false
+ },
+ {
+  "id": "62a2a8640f1d",
+  "headline": "Three Explosions Ravage Buildings in Beirut Suburbs Amid Conflicting Reports",
+  "summary": "Three blasts destroyed structures in a Hezbollah‑stronghold area of Beirut’s suburbs, with Lebanese and Israeli security sources giving differing accounts of the cause.",
+  "body": [
+   "Three explosions hit the suburbs of Beirut, destroying several buildings in an area known as a Hezbollah stronghold.",
+   "The origin of the blasts remains unclear, as Lebanese security officials and Israeli sources have offered conflicting explanations for the incident."
+  ],
+  "headline_bn": "বেইরুটের উপশহরে তিনটি বিস্ফোরণ ভবন ধ্বংস করেছে",
+  "summary_bn": "হেজবোল্লা শক্তিশালী এলাকায় তিনটি বিস্ফোরণে ভবন ধ্বংস, লেবানিজ ও ইসরায়েলি নিরাপত্তা সূত্রের প্রতিবেদন ভিন্ন।",
+  "body_bn": [
+   "বেইরুটের উপশহরে তিনটি বিস্ফোরণ ঘটেছে, যা একটি হেজবোল্লা শক্তিশালী এলাকায় বেশ কিছু ভবন ধ্বংস করেছে।",
+   "বিস্ফোরণের কারণ এখনও অজানা, কারণ লেবানিজ নিরাপত্তা সূত্র ও ইসরায়েলি সূত্রের প্রতিবেদন ভিন্ন।"
+  ],
+  "image_prompt": "urban scene with damaged buildings, smoke and flames after explosions, night setting, no people, flags, logos or text",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
+  "source_title": "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
+    "title": "Three blasts destroy buildings in Lebanon’s Beirut suburbs"
+   }
+  ],
+  "published": "2026-12-28T01:52:16+00:00",
+  "added": "2026-12-28T02:30:59.210797+00:00",
+  "hidden": false
+ },
+ {
+  "id": "94daf26f6769",
+  "headline": "Third Christmas‑time stampede in Nigeria leaves 12 dead",
+  "summary": "Al Jazeera English reports that the latest of three holiday stampedes in Nigeria has killed 12, adding to dozens of fatalities.",
+  "body": [
+   "According to Al Jazeera English, a third stampede during the Christmas holiday period in Nigeria has resulted in 12 deaths. This incident follows two earlier crushes that together left dozens of people dead, bringing the total toll from the three events to a significant number of fatalities.",
+   "The series of stampedes underscores ongoing concerns about crowd safety during large public gatherings in the festive season, prompting calls for improved management to prevent further loss of life."
+  ],
+  "headline_bn": "নাইজেরিয়ায় তৃতীয় ক্রিসমাস স্ট্যাম্পেডে ১২ জনের মৃত্যু",
+  "summary_bn": "আল জাজিরা ইংলিশের মতে, ছুটির সময়ের তৃতীয় স্ট্যাম্পেডে ১২ জন মারা গেছেন, মোট মৃত্যুর সংখ্যা দজনের ওপর।",
+  "body_bn": [
+   "আল জাজিরা ইংলিশের তথ্য অনুযায়ী, নাইজেরিয়ায় ক্রিসমাস ছুটির সময়ে তৃতীয় স্ট্যাম্পেডে ১২ জনের মৃত্যু ঘটেছে। পূর্বের দুইটি ঘটনার সঙ্গে মিলিয়ে, এই তিনটি স্ট্যাম্পেডে দজনেরও বেশি মানুষ প্রাণ হারিয়েছেন।",
+   "এই ধারাবাহিক স্ট্যাম্পেডগুলো বড় জনসমাবেশের সময় নিরাপত্তা ব্যবস্থার ঘাটতির ইঙ্গিত দেয়, যা ভবিষ্যতে প্রাণহানি রোধে উন্নত ব্যবস্থার আহ্বান জাগিয়ে তুলেছে।"
+  ],
+  "image_prompt": "crowded street scene with people pushing and falling, festive decorations, chaotic atmosphere, no faces or logos",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
+  "source_title": "Third Christmas stampede in Nigeria kills 12",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
+    "title": "Third Christmas stampede in Nigeria kills 12"
+   }
+  ],
+  "published": "2026-12-28T01:29:16+00:00",
+  "added": "2026-12-28T02:31:06.051259+00:00",
+  "hidden": false
+ },
+ {
+  "id": "40bdcbb1ca93",
+  "headline": "19‑Year‑Old Bangladeshi Develops AI to Detect Urban Water Pollution",
+  "summary": "A teenage innovator created an artificial‑intelligence tool to identify contaminants in city water after floods.",
+  "body": [
+   "A 19‑year‑old Bangladeshi has built an artificial‑intelligence system that can spot pollution in urban drinking water, according to Prothom Alo. The tool was conceived in response to the severe water‑safety crisis that follows flooding, when available water often contains germs, industrial waste and chemicals.",
+   "The young developer’s solution aims to improve water quality monitoring, especially in areas where traditional filtration is the norm but does not guarantee safety. By flagging contaminated supplies, the AI could help authorities and residents address health risks linked to polluted drinking water."
+  ],
+  "headline_bn": "১৯‑বছর বয়সী বাংলাদেশি তরুণের এআই‑ভিত্তিক পানিদূষণ সনাক্তকরণ",
+  "summary_bn": "বন্যার পর শহরের পানিতে দূষণ শনাক্তের জন্য কিশোরের উদ্ভাবিত কৃত্রিম বুদ্ধিমত্তা টুল।",
+  "body_bn": [
+   "প্রথম আলো অনুসারে, ১৯ বছর বয়সী একজন বাংলাদেশি তরুণ শহরের পানিতে দূষণ সনাক্ত করতে পারে এমন কৃত্রিম বুদ্ধিমত্তা সিস্টেম তৈরি করেছেন। বন্যার পর পানির নিরাপত্তা সংকট তীব্র হয়, যেখানে পানিতে জীবাণু, কারখানার বর্জ্য এবং রাসায়নিক মিশে থাকে।",
+   "এই তরুণের উদ্ভাবন ঐতিহ্যবাহী ছাঁকন পদ্ধতি ব্যবহার করা এলাকাগুলোর জন্য অতিরিক্ত সুরক্ষা প্রদান করতে পারে, যা দূষণ শনাক্ত করে কর্তৃপক্ষ ও বাসিন্দাদের স্বাস্থ্যের ঝুঁকি কমাতে সহায়তা করবে।"
+  ],
+  "image_prompt": "illustration of AI analysis of water samples showing pollutants, city skyline in background, no people or logos",
+  "category": "Environment",
+  "source": "Prothom Alo",
+  "source_url": "https://www.kishoralo.com/feature/h0cvdim9yr",
+  "source_title": "১৯ বছর বয়সী বাংলাদেশি তরুণের দারুণ উদ্ভাবন: এআই দিয়ে শহরের পানিদূষণ শনাক্ত",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.kishoralo.com/feature/h0cvdim9yr",
+    "title": "১৯ বছর বয়সী বাংলাদেশি তরুণের দারুণ উদ্ভাবন: এআই দিয়ে শহরের পানিদূষণ শনাক্ত"
+   }
+  ],
+  "published": "2026-12-28T01:00:00+00:00",
+  "added": "2026-12-28T02:31:12.577115+00:00",
+  "hidden": false
+ },
+ {
+  "id": "cd5e644a1313",
+  "headline": "From ‘Cha Garam’ to ‘Chakra 2’: A Year of Diverse Releases and Events",
+  "summary": "The year featured mystery, crime, romance, family, social reality and history-based works, alongside events by Charuki, iScreen, Hoichoi, Bangla and Binge.",
+  "body": [
+   "According to Prothom Alo, the platform’s catalogue expanded across multiple genres, with new titles in mystery, crime, romance, family relationships, social realism and historically based narratives released over the year.",
+   "The same source notes that collaborative events organized by Charuki, iScreen, Hoichoi, Bangla and Binge complemented the releases, offering audiences a range of cultural programming throughout the period."
+  ],
+  "headline_bn": "‘চা গরম’ থেকে ‘চক্র ২’ পর্যন্ত বছরের প্রকাশনা ও ইভেন্টের সারসংক্ষেপ",
+  "summary_bn": "বছরে রহস্য, অপরাধ, প্রেম, পারিবারিক সম্পর্ক, সামাজিক বাস্তবতা ও ইতিহাস‑নির্ভর কাজ প্রকাশিত এবং চরকি, আইস্ক্রিন, হইচই, বঙ্গ ও বিঞ্জের ইভেন্ট অনুষ্ঠিত হয়েছে।",
+  "body_bn": [
+   "প্রথম আলো অনুযায়ী, বছরের মধ্যে রহস্য, অপরাধ, প্রেম, পারিবারিক সম্পর্ক, সামাজিক বাস্তবতা এবং ইতিহাসনির্ভর বিভিন্ন ধারার কাজ প্রকাশিত হয়েছে।",
+   "একই সূত্রে উল্লেখ করা হয়েছে যে, চরকি, আইস্ক্রিন, হইচই, বঙ্গ এবং বিঞ্জের সমন্বয়ে অনুষ্ঠিত ইভেন্টগুলো এই প্রকাশনাগুলোর সঙ্গে সাংস্কৃতিক প্রোগ্রামিং সমৃদ্ধ করেছে।"
+  ],
+  "image_prompt": "A collage of book and screen icons for mystery, crime, romance, family, social reality and history themes, alongside generic event banners, no faces or logos",
+  "category": "Culture",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/entertainment/ott/fjiav4ynvn",
+  "source_title": "‘চা গরম’, ‘হেডলাইন’ থেকে ‘চক্র ২’ কেমন গেল ওটিটির বছর",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/entertainment/ott/fjiav4ynvn",
+    "title": "‘চা গরম’, ‘হেডলাইন’ থেকে ‘চক্র ২’ কেমন গেল ওটিটির বছর"
+   }
+  ],
+  "published": "2026-12-28T01:00:00+00:00",
+  "added": "2026-12-28T02:31:19.920495+00:00",
+  "hidden": false
+ },
+ {
   "id": "4414fc85eee6",
   "headline": "Trump says he'll let AI chip export bill become law without his signature",
   "summary": "President Donald Trump announced on Sunday he will not sign the AI chip export restriction bill, allowing it to pass into law amid national security and China‑relation concerns.",
@@ -18314,253 +18559,6 @@
   ],
   "published": "2026-12-05T03:45:00+00:00",
   "added": "2026-12-05T04:35:10.363835+00:00",
-  "hidden": false
- },
- {
-  "id": "f4b8a0581049",
-  "headline": "UAE Withdraws from Sudan Peace Alliance as It Backs UN Secretary‑General Candidate",
-  "summary": "The United Arab Emirates has left the Sudan peace diplomatic group while promoting a candidate for UN secretary‑general, prompting concern from human‑rights activists.",
-  "body": [
-   "According to NPR World, the United Arab Emirates announced its withdrawal from a diplomatic coalition that was created to address the war in Sudan. The move comes as the UAE advances one of its own diplomats as a contender for the United Nations secretary‑general post.",
-   "Human‑rights groups have expressed alarm at the timing of the exit, fearing it could undermine diplomatic efforts to resolve the conflict in Sudan while the UAE seeks greater influence within the UN system."
-  ],
-  "headline_bn": "ইউএইউ সুদানের শান্তি গোষ্ঠী ত্যাগ করে, ইউএন সেক্রেটারি-জেনারেল প্রার্থীর সমর্থন জানায়",
-  "summary_bn": "ইউএইউ সুদানের যুদ্ধ সমাধানের কূটনৈতিক গোষ্ঠী ত্যাগ করেছে এবং ইউএন সেক্রেটারি-জেনারেল প্রার্থীর পক্ষে সমর্থন জানিয়ে মানবাধিকার কর্মীদের উদ্বেগ প্রকাশ করেছে।",
-  "body_bn": [
-   "NPR World অনুযায়ী, সংযুক্ত আরব আমিরাত সুদানের যুদ্ধ সমাধানের জন্য গঠিত কূটনৈতিক গোষ্ঠী থেকে বেরিয়ে এসেছে। একই সময়ে, ইউএইউ তার নিজস্ব একজন কূটনীতিককে ইউএন সেক্রেটারি-জেনারেল প্রার্থীরূপে সমর্থন করছে।",
-   "মানবাধিকার সংস্থাগুলি এই পদক্ষেপকে উদ্বেগজনক বলে উল্লেখ করেছে, কারণ এটি সুদানের সংঘাত সমাধানে কূটনৈতিক প্রচেষ্টাকে দুর্বল করতে পারে, যখন ইউএইউ ইউএন-এ তার প্রভাব বাড়াতে চায়।"
-  ],
-  "image_prompt": "Illustration of an empty diplomatic conference table with a United Nations emblem in the background, symbolizing a withdrawn delegation",
-  "category": "World",
-  "source": "NPR World",
-  "source_url": "https://www.npr.org/2026/12/04/nx-s1-6062504/uae-exits-sudan-alliance-amid-hopes-of-securing-un-secretary-general-nomination",
-  "source_title": "UAE exits Sudan alliance amid hopes of securing UN secretary-general nomination",
-  "sources": [
-   {
-    "name": "NPR World",
-    "url": "https://www.npr.org/2026/12/04/nx-s1-6062504/uae-exits-sudan-alliance-amid-hopes-of-securing-un-secretary-general-nomination",
-    "title": "UAE exits Sudan alliance amid hopes of securing UN secretary-general nomination"
-   }
-  ],
-  "published": "2026-12-04T23:12:45+00:00",
-  "added": "2026-12-04T23:24:15.962049+00:00",
-  "hidden": false
- },
- {
-  "id": "08e94a8e9086",
-  "headline": "Cuba Allows Private Trash Collection Amid Deepening U.S. Sanctions",
-  "summary": "The socialist government is permitting private firms to handle waste collection as sanctions tighten the economy.",
-  "body": [
-   "According to NPR World, the Cuban socialist government is permitting private companies to operate in sectors that were previously off‑limits, including the collection of household waste. The policy change comes as U.S. sanctions intensify, deepening the island’s economic crisis. Officials say the move aims to improve waste management services and could signal broader economic reforms. Observers note that allowing private firms to handle trash may reshape how essential services are delivered in Cuba, though the long‑term impact remains significantly uncertain."
-  ],
-  "headline_bn": "স্যানশন বাড়ার সঙ্গে কিউবায় বেসরকারি আবর্জনা সংগ্রহ অনুমোদিত",
-  "summary_bn": "সাম্যবাদী সরকার অর্থনৈতিক সংকটে বেসরকারি প্রতিষ্ঠানকে আবর্জনা পরিষেবায় প্রবেশের অনুমতি দিচ্ছে।",
-  "body_bn": [
-   "NPR World অনুযায়ী, কিউবার সমাজতান্ত্রিক সরকার এখন বেসরকারি প্রতিষ্ঠানকে এমন সেক্টরে কাজ করার অনুমতি দিচ্ছে যা আগে নিষিদ্ধ ছিল, যার মধ্যে গৃহস্থালির আবর্জনা সংগ্রহও অন্তর্ভুক্ত। এই নীতি পরিবর্তনটি যুক্তরাষ্ট্রের স্যানশন বাড়ার ফলে দ্বীপের অর্থনৈতিক সংকট আরও তীব্র হওয়ার প্রেক্ষিতে করা হয়েছে। সরকার দাবি করে যে এই পদক্ষেপটি আবর্জনা ব্যবস্থাপনা সেবা উন্নত করবে এবং বৃহত্তর অর্থনৈতিক সংস্কারের ইঙ্গিত হতে পারে। বিশ্লেষকরা উল্লেখ করেন যে বেসরকারি সংস্থার মাধ্যমে আবর্জনা সংগ্রহের অনুমোদন কিউবায় মৌলিক সেবা প্রদান পদ্ধতিতে পরিবর্তন আনতে পারে, যদিও দীর্ঘমেয়াদী প্রভাব এখনও অনিশ্চিত।"
-  ],
-  "image_prompt": "Illustration of garbage trucks and private waste bins on a city street, showing a shift to private waste collection, no people or logos",
-  "category": "World",
-  "source": "NPR World",
-  "source_url": "https://www.npr.org/2026/12/04/nx-s1-6052174/in-cuba-private-trash-pickups-signal-some-fundamental-changes",
-  "source_title": "In Cuba, private trash pickups signal some fundamental changes",
-  "sources": [
-   {
-    "name": "NPR World",
-    "url": "https://www.npr.org/2026/12/04/nx-s1-6052174/in-cuba-private-trash-pickups-signal-some-fundamental-changes",
-    "title": "In Cuba, private trash pickups signal some fundamental changes"
-   }
-  ],
-  "published": "2026-12-04T23:12:38+00:00",
-  "added": "2026-12-04T23:24:25.560382+00:00",
-  "hidden": false
- },
- {
-  "id": "7cab503122a0",
-  "headline": "At least 23 migrants die in Tunisian boat capsizing en route to Italy",
-  "summary": "A capsized boat off Tunisia killed at least 23 sub‑Saharan migrants, including four children, according to local authorities.",
-  "body": [
-   "Local authorities in Tunisia said a boat carrying migrants from sub‑Saharan African countries capsized off the Tunisian coast as the passengers attempted to reach Italy. The accident left at least 23 people dead, according to the officials.",
-   "Rescue teams were dispatched to the scene, but many of the victims could not be recovered. Four of the deceased were children. The tragedy illustrates the perilous conditions that migrants face on Mediterranean routes. The incident adds to a series of recent maritime disasters involving migrants in the region."
-  ],
-  "headline_bn": "তিউনিসিয়ায় জাহাজ ডুবে কমপক্ষে ২৩ জন অভিবাসীর মৃত্যু",
-  "summary_bn": "স্থানীয় কর্তৃপক্ষের মতে, সাব-সাহারান আফ্রিকান অভিবাসীরা, যার মধ্যে চারটি শিশু, জাহাজ ডুবে মারা গেছে।",
-  "body_bn": [
-   "তিউনিসিয়ার স্থানীয় কর্তৃপক্ষ জানিয়েছেন, সাব-সাহারান আফ্রিকান দেশ থেকে আসা অভিবাসীদের নিয়ে একটি নৌকা তিউনিসিয়ার উপকূলে ডুবে যায়, যখন তারা ইতালিতে পৌঁছানোর চেষ্টা করছিল। এই ঘটনার ফলে অন্তত ২৩ জনের মৃত্যু হয়েছে।",
-   "উদ্ধার দল ঘটনাস্থলে তৎক্ষণাৎ পৌঁছায়, তবে অনেক শিকারের দেহ উদ্ধার করা যায়নি। মৃতদের মধ্যে চারজন শিশুও অন্তর্ভুক্ত। এই দুর্যোগটি ভূমধ্যসাগরে অভিবাসীরা যে বিপদে মুখোমুখি হয় তা তুলে ধরে। সাম্প্রতিক সময়ে এই অঞ্চলে অভিবাসী নৌকা ডুবে যাওয়া ঘটনা বাড়ছে।"
-  ],
-  "image_prompt": "A capsized boat on rough sea with rescue boats nearby, generic illustration, no people faces, flags or text",
-  "category": "World",
-  "source": "DW",
-  "source_url": "https://www.dw.com/en/tunisia-at-least-23-people-dead-after-migrant-boat-capsizes/a-80147052?maca=en-rss-en-all-1573-rdf",
-  "source_title": "Tunisia: At least 23 people dead after migrant boat capsizes",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/tunisia-at-least-23-people-dead-after-migrant-boat-capsizes/a-80147052?maca=en-rss-en-all-1573-rdf",
-    "title": "Tunisia: At least 23 people dead after migrant boat capsizes"
-   }
-  ],
-  "published": "2026-12-04T23:02:00+00:00",
-  "added": "2026-12-04T23:24:34.789034+00:00",
-  "hidden": false
- },
- {
-  "id": "b745f8d642a7",
-  "headline": "Gukesh Dommaraju Inspires India’s Emerging Chess Talents",
-  "summary": "Al Jazeera English reports that Gukesh Dommaraju is motivating a new wave of Indian chess prodigies.",
-  "body": [
-   "Al Jazeera English reports that Indian chess prodigy Gukesh Dommaraju is inspiring the country’s next generation of players, described as “chess superheroes.”",
-   "His example is seen as encouraging young talent to pursue the game, fostering a sense of possibility and ambition within the chess community and potentially strengthening India’s presence in international competitions."
-  ],
-  "headline_bn": "গুকেশ ডোমারাজু ভারতের নতুন চেস সুপারহিরোদের অনুপ্রাণিত করছেন",
-  "summary_bn": "আল জাজিরা ইংলিশের মতে, গুকেশ ডোমারাজু দেশের পরবর্তী চেস প্রতিভাদের উৎসাহ দিচ্ছেন।",
-  "body_bn": [
-   "আল জাজিরা ইংলিশ জানিয়েছে যে ভারতীয় চেস প্রতিভা গুকেশ ডোমারাজু দেশের পরবর্তী প্রজন্মের খেলোয়াড়দের, যাদেরকে “চেস সুপারহিরো” বলা হয়, অনুপ্রাণিত করছেন।",
-   "তার উদাহরণ তরুণদের গেমটি অনুসরণ করতে উৎসাহিত করছে, যা আন্তর্জাতিক চেস প্রতিযোগিতায় ভারতের অবস্থানকে শক্তিশালী করার সম্ভাবনা তৈরি করতে পারে।"
-  ],
-  "image_prompt": "illustration of a chessboard with glowing pieces symbolizing rising talent, no faces, no flags, no text",
-  "category": "Sports",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss",
-  "source_title": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss",
-    "title": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’"
-   }
-  ],
-  "published": "2026-12-04T21:50:58+00:00",
-  "added": "2026-12-04T23:24:42.106543+00:00",
-  "hidden": false
- },
- {
-  "id": "f4692a3a49a7",
-  "headline": "Former Trump adviser John Bolton sentenced to six months in prison",
-  "summary": "Bolton received a six‑month federal prison term after pleading guilty to illegally keeping classified diary entries used for his memoir, a judge said he should have known better.",
-  "body": [
-   "According to Al Jazeera English, former national security adviser John Bolton pleaded guilty before being sentenced to six months in federal prison. The sentencing took place on Friday.",
-   "France 24 reported that the sentence was for illegally keeping classified diary entries that Bolton used to write his memoir, and the judge said he should have known better. DW noted that Bolton served as a national security adviser during Donald Trump’s first term."
-  ],
-  "headline_bn": "প্রাক্তন ট্রাম্প উপদেষ্টা জন বোল্টনকে ছয় মাসের কারাদণ্ড",
-  "summary_bn": "বোল্টনকে গোপন ডায়েরি সংরক্ষণ ও মেমোয়ার জন্য ব্যবহার করার অপরাধে ছয় মাসের ফেডারেল জেল শাস্তি দেওয়া হয়েছে, বিচারক বলেছিলেন তাকে ভালোভাবে জানা উচিত ছিল।",
-  "body_bn": [
-   "আল জাজিরা ইংলিশের মতে, জন বোল্টন গিল্টি স্বীকার করার পর ছয় মাসের কারাদণ্ডে দণ্ডিত হয়েছেন।",
-   "ফ্রান্স ২৪ জানায়, তিনি গোপন ডায়েরি এন্ট্রি সংরক্ষণ করে মেমোয়ার লিখতে ব্যবহার করেছেন, যা অবৈধ ছিল; বিচারক উল্লেখ করেছেন তিনি এ বিষয়ে আরও সতর্ক হওয়া উচিত ছিল। ডিএডব্লিউ উল্লেখ করেছে, বোল্টন ডোনাল্ড ট্রাম্পের প্রথম মেয়াদে জাতীয় নিরাপত্তা উপদেষ্টা ছিলেন।"
-  ],
-  "image_prompt": "courtroom scene with a gavel, legal documents and a prison cell door, no faces, flags, logos or text",
-  "category": "Politics",
-  "source": "Al Jazeera English, France 24, DW",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
-  "source_title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
-    "title": "Ex-Trump adviser John Bolton sentenced to six months in prison"
-   },
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/americas/20261204-ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-over-classified-diaries",
-    "title": "Ex-Trump adviser John Bolton sentenced to six months in prison over classified diaries"
-   },
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/ex-trump-adviser-john-bolton-receives-6-month-prison-sentence/a-80146641?maca=en-rss-en-all-1573-rdf",
-    "title": "Ex-Trump adviser John Bolton receives 6-month prison sentence"
-   }
-  ],
-  "published": "2026-12-04T21:35:44+00:00",
-  "added": "2026-12-04T23:24:07.164095+00:00",
-  "hidden": false,
-  "image": "data/img/f4692a3a49a7.jpg"
- },
- {
-  "id": "94a733dcfbc2",
-  "headline": "Uzbek President's Daughter Saida Mirziyoyeva Named Governing Party Leader",
-  "summary": "Party officials say she was unanimously chosen by delegates, though no information on other candidates was provided.",
-  "body": [
-   "According to Al Jazeera English, Saida Mirziyoyeva, the daughter of Uzbekistan’s president, was elected as the leader of the country’s governing party. Party representatives announced that delegates voted unanimously for her, but the statement did not indicate whether any other candidates were considered. The election was conducted within the party’s internal structures, and the unanimous wording was highlighted in the official release. No further details about the voting process or potential opposition were supplied. Observers noted the lack of transparency in the selection, while party officials emphasized unity."
-  ],
-  "headline_bn": "উজবেকিস্তানের প্রেসিডেন্টের মেয়ে সাইদা মিরজিয়োয়েভা পার্টির নেতা নির্বাচিত",
-  "summary_bn": "দলটি জানিয়েছে যে তিনি প্রতিনিধিদের দ্বারা একমত ভোটে নির্বাচিত, তবে অন্য প্রার্থীর তথ্য দেয়া হয়নি।",
-  "body_bn": [
-   "আল জাজিরা ইংলিশের রিপোর্ট অনুযায়ী, উজবেকিস্তানের প্রেসিডেন্টের মেয়ে সাইদা মিরজিয়োয়েভা দেশের শাসনকারী পার্টির নেতা নির্বাচিত হয়েছেন। পার্টি প্রতিনিধিরা জানিয়েছেন যে প্রতিনিধিদের একমত ভোটে তাকে নির্বাচিত করা হয়েছে, তবে এই ঘোষণায় অন্য কোনো প্রার্থীর উল্লেখ করা হয়নি। নির্বাচন পার্টির অভ্যন্তরীণ প্রক্রিয়ার মাধ্যমে অনুষ্ঠিত হয়েছে এবং একমত ভোটের কথা অফিসিয়াল বিবৃতিতে জোর দিয়ে বলা হয়েছে। অতিরিক্ত কোনো তথ্য, যেমন ভোটের পদ্ধতি বা সম্ভাব্য বিরোধী প্রার্থীর উপস্থিতি, প্রকাশ করা হয়নি। পর্যবেক্ষকরা নির্বাচন প্রক্রিয়ার স্বচ্ছতার অভাব উল্লেখ করেছেন, যখন পার্টি কর্মকর্তারা ঐক্যের ওপর জোর দিয়েছেন।"
-  ],
-  "image_prompt": "Illustration of a political party conference with delegates voting and a banner announcing a new leader, no faces or logos",
-  "category": "Politics",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader?traffic_source=rss",
-  "source_title": "Daughter of Uzbekistan’s president elected governing party leader",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader?traffic_source=rss",
-    "title": "Daughter of Uzbekistan’s president elected governing party leader"
-   }
-  ],
-  "published": "2026-12-04T21:33:05+00:00",
-  "added": "2026-12-04T23:24:51.249299+00:00",
-  "hidden": false
- },
- {
-  "id": "4f333220a338",
-  "headline": "21 More Child Remains Recovered in Ireland, Total Reaches 130",
-  "summary": "Excavations at a former mother-and-infant care site in Ireland have uncovered 21 additional child remains, bringing the total to 130.",
-  "body": [
-   "Excavation work at a former mother-and-infant care facility in Ireland has uncovered another 21 child remains, according to Prothom Alo. The discovery adds to earlier finds at the same location, further expanding the known count of child bodies recovered from the site.",
-   "With the latest addition, the total number of child remains identified at the facility now stands at 130, as reported by the outlet. The ongoing excavation continues to reveal the extent of the loss associated with the former care institution."
-  ],
-  "headline_bn": "আয়ারল্যান্ডে আরও ২১ শিশুর দেহাবশেষ উদ্ধার, মোট সংখ্যা ১৩০",
-  "summary_bn": "প্রাক্তন মা ও শিশুসদন স্থানে চালু খননকাজে আরও ২১ শিশুর দেহাবশেষ পাওয়া গিয়েছে, মোট দেহাবশেষ ১৩০।",
-  "body_bn": [
-   "আয়ারল্যান্ডের প্রাক্তন মা ও শিশুসদন স্থানে চালু খননকাজে আরও ২১ শিশুর দেহাবশেষ পাওয়া গিয়েছে, প্রোথোম আলোর মতে। এই নতুন আবিষ্কার পূর্বে একই স্থানে পাওয়া দেহাবশেষের সঙ্গে যোগ হয়ে মোট সংখ্যা বাড়িয়ে দিয়েছে।",
-   "সর্বশেষ এই আবিষ্কারের পর মোট দেহাবশেষের সংখ্যা ১৩০ হয়েছে, প্রোথোম আলো রিপোর্ট করেছে। চলমান খননকাজ এই প্রাক্তন স্থানে ঘটিত ক্ষতির পরিমাণ প্রকাশ করে চলেছে।"
-  ],
-  "image_prompt": "illustration of an archaeological dig site with uncovered human remains, earth and tools, no people, no flags, no text",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/world/europe/emxpwg0mxv",
-  "source_title": "আয়ারল্যান্ডের সাবেক মা ও শিশুসদনে আরও ২১ শিশুর দেহাবশেষ উদ্ধার",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/world/europe/emxpwg0mxv",
-    "title": "আয়ারল্যান্ডের সাবেক মা ও শিশুসদনে আরও ২১ শিশুর দেহাবশেষ উদ্ধার"
-   }
-  ],
-  "published": "2026-12-04T21:32:34+00:00",
-  "added": "2026-12-04T23:25:01.045072+00:00",
-  "hidden": false
- },
- {
-  "id": "29dde6be0ed6",
-  "headline": "Mystery Small Planes Over Havana Distribute Pro‑Liberty Leaflets, Government Condemns",
-  "summary": "Witnesses say small aircraft dropped liberty demands over Havana, prompting condemnation from Cuban authorities, according to Al Jazeera English.",
-  "body": [
-   "Small aircraft were observed flying low over Havana, releasing printed demands that called for greater liberties, witnesses reported.",
-   "Cuban leadership denounced the operation, describing it as an unacceptable intrusion, Al Jazeera English reported."
-  ],
-  "headline_bn": "হাভানায় রহস্যময় ছোট বিমানের উড্ডয়ন, স্বাধীনতা দাবী বিতরণ, সরকার নিন্দা",
-  "summary_bn": "সাক্ষীরা জানান হাভানার আকাশে ছোট বিমানগুলো স্বাধীনতা দাবি ছড়িয়ে দিল, যা কিউবীয় কর্তৃপক্ষের নিন্দার মুখে, আল জাজিরা ইংলিশের মতে।",
-  "body_bn": [
-   "হাভানার উপরে ছোট বিমানগুলো নিম্ন উচ্চতায় উড়ে গিয়ে মুদ্রিত স্বাধীনতা দাবী ছড়িয়ে দিচ্ছিল, সাক্ষীরা জানিয়েছেন।",
-   "কিউবীয় নেতৃত্ব এই কাজকে অগ্রহণযোগ্য হস্তক্ষেপ বলে নিন্দা করেছে, আল জাজিরা ইংলিশ রিপোর্ট করেছে।"
-  ],
-  "image_prompt": "illustration of small planes over a city skyline dropping leaflets, no people, flags, logos or text",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned?traffic_source=rss",
-  "source_title": "Mystery planes over Havana: What happened and why is Cuba concerned?",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned?traffic_source=rss",
-    "title": "Mystery planes over Havana: What happened and why is Cuba concerned?"
-   }
-  ],
-  "published": "2026-12-04T21:31:42+00:00",
-  "added": "2026-12-04T23:25:08.717680+00:00",
   "hidden": false
  }
 ]
