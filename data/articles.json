@@ -1,5 +1,255 @@
 [
  {
+  "id": "249392dfe4d1",
+  "headline": "Two killed and several missing after building collapse in Leverkusen, Germany",
+  "summary": "An apartment building in western Germany collapsed early Monday, leaving at least two dead and multiple people unaccounted for.",
+  "body": [
+   "Early on Monday, an apartment building in the western German city of Leverkusen collapsed, killing at least two people and leaving several others missing.",
+   "The Leverkusen fire department estimates that 16 people were inside the structure at the time, and rescue workers continue to search for survivors, according to Al Jazeera English and DW.",
+   "Al Jazeera English reported the fatalities, and DW noted that rescue teams are still combing the site for any survivors.",
+   "Local emergency units have coordinated their response to the collapse."
+  ],
+  "headline_bn": "লেভারকুসেনে ভবন ধসে দুইজন নিহত, বহুজন নিখোঁজ",
+  "summary_bn": "পশ্চিম জার্মানির লেভারকুসেনে ঘটিত ভবন ধসে কমপক্ষে দুইজন মারা গেছেন এবং বেশ কয়েকজন এখনও অনুপস্থিত।",
+  "body_bn": [
+   "সোমবার সকালে জার্মানির পশ্চিমে অবস্থিত লেভারকুসেন শহরের একটি অ্যাপার্টমেন্ট ভবন ধসে কমপক্ষে দুইজন নিহত এবং কয়েকজন নিখোঁজ হয়েছেন।",
+   "লেভারকুসেন অগ্নি বিভাগ অনুমান করে যে ধসের সময় ভবনের ভিতরে ১৬ জন ব্যক্তি ছিলেন, এবং উদ্ধার কর্মীরা এখনও বেঁচে থাকা ব্যক্তিদের সন্ধানে কাজ চালিয়ে যাচ্ছেন, আল জাজিরা ইংলিশ ও ডিডব্লিউ অনুযায়ী।",
+   "আল জাজিরা ইংলিশ মৃতের সংখ্যা জানিয়েছে, আর ডিডব্লিউ উল্লেখ করেছে যে উদ্ধার দল এখনও সাইটে কোনো বেঁচে থাকা ব্যক্তির সন্ধান করছে।",
+   "স্থানীয় জরুরি ইউনিটগুলো ধসে যাওয়া ভবনের মোকাবিলায় সমন্বিতভাবে কাজ করছে।"
+  ],
+  "image_prompt": "illustration of a collapsed residential building with emergency workers and equipment, no faces or logos",
+  "category": "World",
+  "source": "Al Jazeera English, DW",
+  "source_url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
+  "source_title": "At least two dead, several missing in western Germany building collapse",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
+    "title": "At least two dead, several missing in western Germany building collapse"
+   },
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/germany-2-dead-several-missing-after-apartment-building-collapses/a-80303577?maca=en-rss-en-all-1573-rdf",
+    "title": "Germany: 2 dead, several missing after apartment building collapses"
+   }
+  ],
+  "published": "2026-12-29T03:20:50+00:00",
+  "added": "2026-12-29T03:49:16.951371+00:00",
+  "hidden": false,
+  "image": "data/img/249392dfe4d1.jpg"
+ },
+ {
+  "id": "f06f3a084986",
+  "headline": "Political Unity Deemed Most Crucial as Party Leaders Increase Public Appearances",
+  "summary": "Party officials are stepping out of social media to address the public, stressing the need for political unity, Prothom Alo reports.",
+  "body": [
+   "According to Prothom Alo, the party's leaders and workers are no longer limiting their communication to social media platforms. They have begun appearing in public venues, delivering statements and remarks.",
+   "The emphasis on political unity is presented as the highest priority, with the increased visibility intended to reinforce that message among the populace."
+  ],
+  "headline_bn": "রাজনৈতিক ঐক্যই সর্বোচ্চ জরুরি, দল নেতা-কর্মীরা জনপরিসরে সক্রিয়",
+  "summary_bn": "প্রোথোম আলোর মতে, দল কর্মীরা সামাজিক মিডিয়া ছাড়িয়ে জনসমক্ষে বক্তব্য দিয়ে ঐক্যের গুরুত্ব তুলে ধরছেন।",
+  "body_bn": [
+   "প্রোথোম আলোর রিপোর্টে বলা হয়েছে যে দলটির নেতা ও কর্মীরা শুধুমাত্র সামাজিক যোগাযোগমাধ্যমে সীমাবদ্ধ না থেকে জনপরিসরে উপস্থিত হয়ে প্রকাশ্যে বক্তব্য ও বিবৃতি দিচ্ছেন।",
+   "রাজনৈতিক ঐক্যকে সর্বোচ্চ অগ্রাধিকার হিসেবে তুলে ধরতে এই প্রকাশ্য উপস্থিতি এবং বক্তব্যের মাধ্যমে জনগণের কাছে ঐক্যের প্রয়োজনীয়তা জোর দেওয়া হচ্ছে।"
+  ],
+  "image_prompt": "illustration of political leaders and supporters gathered in a public square, holding documents, symbolizing unity, no faces",
+  "category": "Politics",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/opinion/editorial/sy5eb3g69b",
+  "source_title": "রাজনৈতিক ঐক্যই সবচেয়ে বেশি জরুরি",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/opinion/editorial/sy5eb3g69b",
+    "title": "রাজনৈতিক ঐক্যই সবচেয়ে বেশি জরুরি"
+   }
+  ],
+  "published": "2026-12-29T03:15:00+00:00",
+  "added": "2026-12-29T03:49:23.889219+00:00",
+  "hidden": false
+ },
+ {
+  "id": "5fd902fa8920",
+  "headline": "Court Rejects Bail for Actress Sharmin Akhtar Nipa in Uttara East Murder Attempt Case",
+  "summary": "The Dhaka court denied bail for actress Sharmin Akhtar Nipa, also known as Mahia Mahir, in a murder‑attempt case filed at Uttara East police station.",
+  "body": [
+   "On a case registered at Uttara East police station in the capital, a court has refused the bail request of actress Sharmin Akhtar Nipa, who is also known by the name Mahia Mahir. The decision keeps her in custody while the murder‑attempt investigation continues. The court’s ruling was reported by Prothom Alo."
+  ],
+  "headline_bn": "উত্তরা পূর্ব থানার হত্যাচেষ্টা মামলায় শারমিন আক্তার নিপা'র জামিন আবেদন আদালত নামঞ্জুর",
+  "summary_bn": "ধারাবাহিক তদন্তে ঢাকা আদালত শারমিন আক্তার নিপা (মাহিয়া মাহির) এর জামিন আবেদন প্রত্যাখ্যান করেছে।",
+  "body_bn": [
+   "ঢাকা উত্তরা পূর্ব থানায় দাখিল করা হত্যাচেষ্টা মামলায় শারমিন আক্তার নিপা, যাকে মাহিয়া মাহির নামেও চেনা যায়, এর জামিন আবেদন আদালত প্রত্যাখ্যান করেছে। এই রায়ের ফলে তিনি তদন্ত চলাকালীন কারাবন্দি অবস্থায় রয়েছেন। মামলাটি বর্তমানে তদন্তাধীন এবং আদালত প্রয়োজনীয় প্রমাণের ভিত্তিতে পরবর্তী পদক্ষেপ নেবে। এই তথ্য প্রথাম অলের প্রতিবেদনের অনুযায়ী প্রকাশিত হয়েছে।"
+  ],
+  "image_prompt": "illustration of a courtroom with judge's bench, legal documents and empty chairs, no faces or logos",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/xxmof8enjw",
+  "source_title": "সকালেই পড়ুন আলোচিত ৫ খবর",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/xxmof8enjw",
+    "title": "সকালেই পড়ুন আলোচিত ৫ খবর"
+   }
+  ],
+  "published": "2026-12-29T03:02:11+00:00",
+  "added": "2026-12-29T03:49:31.468817+00:00",
+  "hidden": false
+ },
+ {
+  "id": "282cb293a390",
+  "headline": "Prothom Alo examines religious status of smoking and common misconceptions",
+  "summary": "Prothom Alo outlines three prevalent misunderstandings about smoking's classification, its effect on fasting, ablution, and the belief about 40 days of unaccepted prayers.",
+  "body": [
+   "Prothom Alo reported on the religious classification of smoking, noting an ongoing debate over whether it is considered haram (forbidden) or makruh (disliked).",
+   "The outlet highlighted three common misconceptions: that smoking breaks the fast or nullifies ablution, and that the notion of prayers being rejected for forty days applies to cigarette use.",
+   "The article aims to clarify these misunderstandings for readers."
+  ],
+  "headline_bn": "প্রথম আলো বিশ্লেষণ করেছে ধূমপানের ধর্মীয় অবস্থান ও সাধারণ ভুল ধারণা",
+  "summary_bn": "ধূমপান হারাম না মাকরুহ, রোজা/অজু ভাঙে কিনা ও ৪০ দিন নামাজের প্রভাব সম্পর্কে তিনটি প্রচলিত ভুল ধারণা তুলে ধরা হয়েছে।",
+  "body_bn": [
+   "প্রথম আলো রিপোর্ট করেছে যে ধূমপানের ধর্মীয় অবস্থান নিয়ে আলোচনা চলছে, যেখানে এটি হারাম নাকি মাকরুহ তা নিয়ে মতবিরোধ রয়েছে।",
+   "প্রকাশনায় তিনটি সাধারণ ভুল ধারণা উল্লেখ করা হয়েছে: ধূমপান রোজা ভাঙে বা অজু বাতিল করে, এবং সিগারেটের ক্ষেত্রে '৪০ দিন নামাজ কবুল না হওয়া' কথাটি প্রযোজ্য কিনা।",
+   "এই বিষয়গুলো স্পষ্ট করে পাঠকদের ভুল ধারণা দূর করার লক্ষ্য প্রকাশিত হয়েছে।"
+  ],
+  "image_prompt": "illustration of a cigarette beside a mosque silhouette and a prayer mat, symbolizing religious debate, no faces or text",
+  "category": "Culture",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/religion/islam/1856slggtx",
+  "source_title": "ধূমপান কি ‘হারাম’ না ‘মাকরুহ’? প্রচলিত ৩ ভুল ধারণা ও মাসআলা",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/religion/islam/1856slggtx",
+    "title": "ধূমপান কি ‘হারাম’ না ‘মাকরুহ’? প্রচলিত ৩ ভুল ধারণা ও মাসআলা"
+   }
+  ],
+  "published": "2026-12-29T03:00:00+00:00",
+  "added": "2026-12-29T03:49:38.715024+00:00",
+  "hidden": false
+ },
+ {
+  "id": "32c29a4c9bb2",
+  "headline": "Village Celebrates Victory with Colorful Scarves and Community Gatherings",
+  "summary": "Prothom Alo reports villagers sharing joy across markets, tea shops and homes after a recent triumph.",
+  "body": [
+   "According to Prothom Alo, the village atmosphere turned festive as bright scarves fluttered in the fresh air. A crowd gathered at the market’s edge, and at Motin’s tea shop celebratory signs were visible, while elderly Karim Chacha wore a peaceful smile.",
+   "Households joined the merriment, with young children playing in courtyards and families sharing the happiness throughout their homes."
+  ],
+  "headline_bn": "বিজয়ের রঙিন ওড়না ও গাঁয়ের উল্লাসে ভরা উৎসব",
+  "summary_bn": "প্রথম আলো অনুসারে, গ্রামবাসীরা বাজার, চায়ের দোকান ও ঘরে ভাগ করে নিলেন বিজয়ের আনন্দ।",
+  "body_bn": [
+   "প্রথম আলোর রিপোর্টে বলা হয়েছে, স্বচ্ছ বাতাসে রঙিন ওড়না দুলতে থাকায় গ্রামটি উৎসবমুখর হয়ে উঠেছে। বাজারের বাঁকে জনসমুদ্র জমে, মতিনের চায়ের দোকানে বিজয় চিহ্ন দেখা যায়, আর বৃদ্ধ করিম চাচার মুখে প্রশান্তির হাসি ফুটে।",
+   "বিবিধ গৃহে আনন্দের ছড়িয়ে পড়ে; গাঁয়ের বধূর গৃহকন্যা এবং নাবালক শিশুরা দুরন্ত খেলায় উঠানে গুঞ্জন তুলেছে, ঘরে ঘরে বিজয়ের সুখ ভাগাভাগি করা হচ্ছে।"
+  ],
+  "image_prompt": "Illustration of a village market with colorful scarves fluttering, tea stall and joyful crowds celebrating a victory",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.bondhushava.com/writings/38lcwo24ag",
+  "source_title": "বিজয়ের জয়ধ্বনি",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.bondhushava.com/writings/38lcwo24ag",
+    "title": "বিজয়ের জয়ধ্বনি"
+   }
+  ],
+  "published": "2026-12-29T03:00:00+00:00",
+  "added": "2026-12-29T03:49:45.830370+00:00",
+  "hidden": false
+ },
+ {
+  "id": "c48555d9e95a",
+  "headline": "UN Security Council to convene emergency meeting on US strikes against Cuba",
+  "summary": "The council will meet Tuesday morning after President Trump ordered attacks, amid global protests and calls from leaders to halt further action.",
+  "body": [
+   "The Russian Mission to the United Nations announced that the UN Security Council will hold an emergency meeting on Tuesday morning in response to air strikes on Cuba ordered by President Donald Trump. The session is intended to address the recent military action and its implications for international peace and security.",
+   "World leaders have publicly urged President Trump to refrain from any additional strikes on the island nation, and demonstrations have erupted in cities across the globe demanding an end to the hostilities."
+  ],
+  "headline_bn": "কিউবায় মার্কিন হামলার ওপর জরুরি ইউএন সিকিউরিটি কাউন্সিলের বৈঠক",
+  "summary_bn": "প্রেসিডেন্ট ট্রাম্পের আদেশে হামলার পর কিউবা নিয়ে বৈশ্বিক প্রতিবাদ ও নেতাদের আহ্বান, মঙ্গলবার সিকিউরিটি কাউন্সিলের জরুরি বৈঠক হবে।",
+  "body_bn": [
+   "রাশিয়ান মিশন ইউএনকে জানিয়েছে, প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের আদেশে কিউবায় বিমান হামলার পর মঙ্গলবার সকালে ইউএন সিকিউরিটি কাউন্সিল জরুরি বৈঠক করবে। এই সেশনটি সাম্প্রতিক সামরিক কার্যক্রম এবং আন্তর্জাতিক শান্তি ও নিরাপত্তার ওপর প্রভাব নিয়ে আলোচনা করবে।",
+   "বিশ্বের নেতারা প্রেসিডেন্ট ট্রাম্পকে অতিরিক্ত কোনো হামলা না করার জন্য আহ্বান জানিয়েছেন, আর কিউবা বিরোধী কার্যক্রমের বিরোধে বিশ্বজুড়ে শহরে প্রতিবাদে গর্জে উঠেছে।"
+  ],
+  "image_prompt": "UN Security Council chamber with flags and abstract diplomatic symbols, no faces, illustrating an emergency meeting",
+  "category": "World",
+  "source": "France 24",
+  "source_url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba",
+  "source_title": "Live: UN Security Council to hold emergency meeting on US strikes on Cuba",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba",
+    "title": "Live: UN Security Council to hold emergency meeting on US strikes on Cuba"
+   }
+  ],
+  "published": "2026-12-29T02:48:54+00:00",
+  "added": "2026-12-29T03:49:52.256955+00:00",
+  "hidden": false
+ },
+ {
+  "id": "5533d5751908",
+  "headline": "Saudi Arabia's Skill Certificate Rule Should Not Be Seen Solely as a Barrier",
+  "summary": "Prothom Alo urges viewing the mandatory skill certificates as part of market growth and worker safety.",
+  "body": [
+   "Prothom Alo reported that Saudi Arabia has imposed a mandatory skill‑certificate requirement for certain workers. The outlet stresses that the rule should not be treated merely as an obstacle.",
+   "The newspaper calls for attention to market expansion and the protection of employees, suggesting that the certification can support both economic development and labour security."
+  ],
+  "headline_bn": "সৌদি আরবে দক্ষতা সনদের বাধ্যবাধকতা কেবল প্রতিবন্ধকতা নয়",
+  "summary_bn": "প্রথম আলো বাজার সম্প্রসারণ ও কর্মীর সুরক্ষার দৃষ্টিকোণ থেকে এই নিয়মকে বাধা হিসেবে না দেখার পরামর্শ দেয়।",
+  "body_bn": [
+   "প্রথম আলো জানিয়েছে যে সৌদি আরব নির্দিষ্ট কর্মীদের জন্য দক্ষতা সনদের বাধ্যতামূলক প্রয়োজনীয়তা আরোপ করেছে। এই নিয়মকে শুধুমাত্র বাধা হিসেবে না দেখার আহ্বান জানানো হয়েছে।",
+   "সংবাদপত্রটি বাজারের বিস্তার এবং কর্মীর সুরক্ষার ওপর গুরুত্বারোপ করে, উল্লেখ করেছে যে সনদটি অর্থনৈতিক উন্নয়ন ও শ্রমিক নিরাপত্তা উভয়ই সমর্থন করতে পারে।"
+  ],
+  "image_prompt": "illustration of workers with skill certificates beside a growing market chart, generic, no faces or logos",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/opinion/editorial/okos65q2rl",
+  "source_title": "বাজার সম্প্রসারণ ও কর্মীর সুরক্ষায় নজর দিন",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/opinion/editorial/okos65q2rl",
+    "title": "বাজার সম্প্রসারণ ও কর্মীর সুরক্ষায় নজর দিন"
+   }
+  ],
+  "published": "2026-12-29T02:44:32+00:00",
+  "added": "2026-12-29T03:49:59.191572+00:00",
+  "hidden": false
+ },
+ {
+  "id": "7d49f10323e2",
+  "headline": "Dulkar Returns with Surprise as 'Akashmalo Oka Tara' Highlights Unconventional Relationship",
+  "summary": "The film, praised after theater and OTT release, explores social barriers and a husband's support in achieving a shared dream.",
+  "body": [
+   "Dulkar made a surprising comeback, drawing attention as the film \"Akashmalo Oka Tara\" entered discussions following its theatrical run and subsequent OTT availability, according to Prothom Alo.",
+   "The movie focuses on a relationship challenged by societal constraints, emphasizing the husband's role in helping his partner realize a long‑held aspiration, a narrative that has resonated with audiences."
+  ],
+  "headline_bn": "দুলকারের চমকপ্রদ প্রত্যাবর্তন, ‘আকাশমলো ওকা তারা’ তুলে ধরেছে অস্বাভাবিক সম্পর্ক",
+  "summary_bn": "থিয়েটার ও ওটিটিতে প্রশংসিত ছবিটি সামাজিক বাধা ও স্বামীর সমর্থনে স্বপ্ন পূরণের গল্প",
+  "body_bn": [
+   "প্রথম আলো রিপোর্ট করেছে, দুলকারের চমকপ্রদ প্রত্যাবর্তন দর্শকদের মনোযোগ আকর্ষণ করেছে, ‘আকাশমলো ওকা তারা’ সিনেমা থিয়েটার পর ওটিটিতে আলোচনায় এসেছে।",
+   "চলচ্চিত্রটি সামাজিক বাধা দ্বারা প্রভাবিত একটি সম্পর্কের গল্প বলছে, যেখানে স্বামী তার সঙ্গীর স্বপ্ন পূরণে সহায়তা করেন; এই বিষয়টি দর্শকদের হৃদয় স্পর্শ করেছে।"
+  ],
+  "image_prompt": "illustration of a cinema screen with audience silhouettes, film reel, and symbolic hearts and supportive hands",
+  "category": "Culture",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/entertainment/bollywood/7oxn6ia49i",
+  "source_title": "ফিরেই চমকে দিলেন দুলকার, আলোচনায় অন্য রকম সম্পর্কের গল্প",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/entertainment/bollywood/7oxn6ia49i",
+    "title": "ফিরেই চমকে দিলেন দুলকার, আলোচনায় অন্য রকম সম্পর্কের গল্প"
+   }
+  ],
+  "published": "2026-12-29T02:30:00+00:00",
+  "added": "2026-12-29T03:50:44.402288+00:00",
+  "hidden": false
+ },
+ {
   "id": "7b44433a5809",
   "headline": "US Launches Attack on Cuba, Prompting Cuban President's Retaliation Warning",
   "summary": "Cuban leader warns of response as Russia, China and others condemn the strike as breaching international law.",
@@ -18313,264 +18563,6 @@
   ],
   "published": "2026-12-06T02:00:38+00:00",
   "added": "2026-12-06T02:52:30.248122+00:00",
-  "hidden": false
- },
- {
-  "id": "02503680443c",
-  "headline": "Iran’s national unity examined amid US‑Israeli conflict, says Al Jazeera interview",
-  "summary": "Al Jazeera English aired a conversation where Marc Lamont Hill and Professor Hamid Dabashi discussed how Iran’s national identity is holding together during the US‑Israeli war.",
-  "body": [
-   "Al Jazeera English broadcast a discussion featuring Marc Lamont Hill and Professor Hamid Dabashi focusing on Iran’s national identity amid the ongoing US‑Israeli war. The dialogue explored whether the regional conflict could reshape public sentiment within Iran.",
-   "The conversation highlighted concerns about how the conflict influences Iranian unity, with Dabashi emphasizing the resilience of national cohesion despite external pressures. Both participants considered the historical context of Iran’s self‑perception in relation to external geopolitical tensions. The interview was aired on Al Jazeera English."
-  ],
-  "headline_bn": "ইরানের জাতীয় ঐক্য, ইউএস‑ইসরায়েলি সংঘর্ষের মুখে আল জাজিরা আলোচনায়",
-  "summary_bn": "আল জাজিরা ইংরেজি সম্প্রচারে মার্ক ল্যামন্ট হিল ও অধ্যাপক হামিদ দাবাশি ইরানের জাতীয় পরিচয় কীভাবে যুদ্ধের সময় একত্রিত থাকে তা আলোচনা করেছেন।",
-  "body_bn": [
-   "আল জাজিরা ইংরেজি একটি আলোচনায় মার্ক ল্যামন্ট হিল ও অধ্যাপক হামিদ দাবাশিকে আমন্ত্রণ জানিয়ে ইরানের জাতীয় পরিচয়কে ইউএস‑ইসরায়েলি যুদ্ধের প্রেক্ষাপটে বিশ্লেষণ করা হয়েছে। এই সংলাপটি ইরানের অভ্যন্তরে জনমতের পরিবর্তন ঘটতে পারে কিনা তা পরীক্ষা করেছে।",
-   "আলোচনায় সংঘাত কীভাবে ইরানি ঐক্যকে প্রভাবিত করে তা নিয়ে উদ্বেগ প্রকাশ করা হয়েছে, এবং দাবাশি বাহ্যিক চাপে সত্ত্বেও জাতীয় সংহতির দৃঢ়তা জোর দিয়ে বলেছেন। উভয় অংশগ্রহণকারী ইরানের স্ব-ধারণার ঐতিহাসিক প্রেক্ষাপটকে বাহ্যিক ভূ-রাজনৈতিক উত্তেজনার সঙ্গে তুলনা করেছেন। এই সাক্ষাৎকারটি আল জাজিরা ইংরেজিতে সম্প্রচারিত হয়েছে।"
-  ],
-  "image_prompt": "Studio setting with two silhouetted figures speaking, a backdrop showing a map of Iran and abstract symbols of conflict, no faces or logos.",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
-  "source_title": "Iran’s national identity in the face of the US-Israeli War",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
-    "title": "Iran’s national identity in the face of the US-Israeli War"
-   }
-  ],
-  "published": "2026-12-05T21:11:39+00:00",
-  "added": "2026-12-05T21:39:34.132154+00:00",
-  "hidden": false
- },
- {
-  "id": "021be6dd8d51",
-  "headline": "Manchester United fans block team bus, delaying Coventry City match",
-  "summary": "Supporters prevented the Manchester United squad from leaving the training ground, causing a delay to the scheduled game against Coventry City.",
-  "body": [
-   "According to Al Jazeera English, supporters of Manchester United prevented the team's bus from departing the club's training ground. The obstruction stopped the vehicle from leaving, causing an immediate delay.",
-   "The blockage meant the scheduled Premier League fixture against Coventry City could not start at the planned time, with officials needing to resolve the situation before the match could proceed."
-  ],
-  "headline_bn": "ম্যানচেস্টার ইউনাইটেডের ভক্তরা দলীয় বাস অবরুদ্ধ করে কোভেন্ট্রি সিটির ম্যাচে বিলম্ব",
-  "summary_bn": "সমর্থকরা প্রশিক্ষণ মাঠ থেকে বাস বের হওয়া বাধা দিয়ে কোভেন্ট্রি সিটির সঙ্গে নির্ধারিত ম্যাচে দেরি ঘটিয়েছেন।",
-  "body_bn": [
-   "আল জাজিরা ইংলিশের মতে, ম্যানচেস্টার ইউনাইটেডের সমর্থকরা দলের বাসকে ক্লাবের প্রশিক্ষণ মাঠ থেকে বের হতে বাধা দিয়েছেন। এই প্রতিবন্ধকতা বাসের প্রস্থান থামিয়ে দেয় এবং তাৎক্ষণিক বিলম্ব ঘটায়।",
-   "ফলে কোভেন্ট্রি সিটির সঙ্গে নির্ধারিত প্রিমিয়ার লিগ ম্যাচটি নির্ধারিত সময়ে শুরু হতে পারেনি; কর্মকর্তাদেরকে পরিস্থিতি সমাধান করে ম্যাচ চালু করতে হয়েছিল।"
-  ],
-  "image_prompt": "illustration of a football team bus blocked by a crowd of fans outside a training ground, with stadium in background",
-  "category": "Sports",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss",
-  "source_title": "Man United fans block team bus, delaying Coventry match",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss",
-    "title": "Man United fans block team bus, delaying Coventry match"
-   }
-  ],
-  "published": "2026-12-05T20:52:02+00:00",
-  "added": "2026-12-05T21:39:42.376439+00:00",
-  "hidden": false
- },
- {
-  "id": "a6cd96ce880b",
-  "headline": "Dhaka University Vice Chancellor Says Youth Deprived of Accurate National History",
-  "summary": "According to local reports, the Dhaka University vice chancellor stated that the younger generation was prevented from learning Bangladesh's true history.",
-  "body": [
-   "The younger generation has been prevented from learning the accurate history of Bangladesh, according to remarks made by the Vice Chancellor of Dhaka University reported by Prothom Alo.",
-   "The university leader stated that the current generation was not allowed to learn about the country's historical timeline. Specifically, the Vice Chancellor noted that the history detailing the prolonged struggles of the people to achieve liberation from both British and Pakistani rule was kept away from the nation's youth."
-  ],
-  "headline_bn": "তরুণ প্রজন্মকে সঠিক ইতিহাস জানতে দেওয়া হয়নি: ঢাবি উপাচার্য",
-  "summary_bn": "ঢাকা বিশ্ববিদ্যালয়ের উপাচার্য জানিয়েছেন যে বর্তমান প্রজন্মকে ব্রিটিশ ও পাকিস্তানি শাসন থেকে মুক্তির সংগ্রামের সঠিক ইতিহাস জানতে দেওয়া হয়নি।",
-  "body_bn": [
-   "প্রথম আলোর এক প্রতিবেদন অনুযায়ী, তরুণ প্রজন্মকে বাংলাদেশের সঠিক ইতিহাস জানতে দেওয়া হয়নি বলে মন্তব্য করেছেন ঢাকা বিশ্ববিদ্যালয়ের উপাচার্য।",
-   "উপাচার্য বলেন, ব্রিটিশ ও পাকিস্তানি শাসন থেকে মুক্ত হওয়ার লক্ষ্যে এ দেশের মানুষের দীর্ঘ সংগ্রামের যে ইতিহাস রয়েছে, বর্তমান প্রজন্মকে তা জানার সুযোগ থেকে বঞ্চিত রাখা হয়েছে।"
-  ],
-  "image_prompt": "An open vintage history book resting on a wooden library table with soft morning light streaming through high academic windows.",
-  "category": "Culture",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/13qxb6i8a2",
-  "source_title": "তরুণ প্রজন্মকে বাংলাদেশের সঠিক ইতিহাস জানতে দেওয়া হয়নি: ঢাকা বিশ্ববিদ্যালয় উপাচার্য",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/13qxb6i8a2",
-    "title": "তরুণ প্রজন্মকে বাংলাদেশের সঠিক ইতিহাস জানতে দেওয়া হয়নি: ঢাকা বিশ্ববিদ্যালয় উপাচার্য"
-   }
-  ],
-  "published": "2026-12-05T20:48:58+00:00",
-  "added": "2026-12-05T21:40:04.681470+00:00",
-  "hidden": false
- },
- {
-  "id": "00c91e780153",
-  "headline": "KNF Sets Condition for Release of Three Captives, BGB Reviews",
-  "summary": "KNF demands specific terms to free three detainees while Bangladesh Border Guard examines the group's past involvement in extremist training, attacks and robberies.",
-  "body": [
-   "According to Prothom Alo, the militant group KNF has stipulated conditions for the release of three captives, prompting scrutiny from the Bangladesh Border Guard (BGB). The group, which emerged in 2022, has repeatedly entered public discourse over its alleged role in training plain‑area extremist factions, carrying out attacks on security forces and orchestrating bank robberies. BGB officials are currently reviewing KNF’s demands in light of these past activities. The situation underscores ongoing security concerns linked to KNF’s operations and the authorities’ response to its negotiation attempts."
-  ],
-  "headline_bn": "কেএনএফের শর্তে তিনজন বন্দীর মুক্তি, বি.জি.বি. পর্যালোচনা",
-  "summary_bn": "কেএনএফ তিনজন বন্দীর মুক্তির জন্য শর্ত আরোপ করেছে, বি.জি.বি. গ্রুপের অতীত কার্যক্রম পরীক্ষা করছে।",
-  "body_bn": [
-   "প্রথম আলো অনুযায়ী, ২০২২ সালে উদ্ভূত কেএনএফ তিনজন বন্দীর মুক্তির জন্য শর্ত নির্ধারণ করেছে, যা বাংলাদেশ সীমান্ত গার্ড (বি.জি.বি.) তত্ত্বাবধানে পর্যালোচনা করা হচ্ছে। গ্রুপটি সমতল অঞ্চলের উগ্রপন্থী গোষ্ঠীর প্রশিক্ষণ, নিরাপত্তা বাহিনীর ওপর হামলা এবং ব্যাংক ডাকাতিতে যুক্ত থাকার অভিযোগে বিভিন্ন সময়ে আলোচনায় এসেছে। বি.জি.বি. কর্মকর্তারা কেএনএফের শর্তগুলোকে তার পূর্বের কার্যকলাপের প্রেক্ষাপটে মূল্যায়ন করছেন। এই পরিস্থিতি কেএনএফের কার্যক্রম ও কর্তৃপক্ষের আলোচনার প্রতি প্রতিক্রিয়ার নিরাপত্তা দিকের উদ্বেগকে তুলে ধরে।"
-  ],
-  "image_prompt": "illustration of a negotiation table with security forces and masked figures, generic symbols, no faces or logos",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/crime/s69d5xjxrf",
-  "source_title": "জিম্মি তিনজনকে মুক্তি দিতে কেএনএফের ‘শর্ত’, খতিয়ে দেখছে বিজিবি",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/crime/s69d5xjxrf",
-    "title": "জিম্মি তিনজনকে মুক্তি দিতে কেএনএফের ‘শর্ত’, খতিয়ে দেখছে বিজিবি"
-   }
-  ],
-  "published": "2026-12-05T20:44:06+00:00",
-  "added": "2026-12-05T21:40:11.987407+00:00",
-  "hidden": false
- },
- {
-  "id": "29596afb6e01",
-  "headline": "US Army Executes Nidal Hasan by Firing Squad at Fort Hood",
-  "summary": "Al Jazeera English reports the US Army carried out Nidal Hasan's execution by firing squad at Fort Hood.",
-  "body": [
-   "The US Army carried out the execution of Nidal Hasan by firing squad at Fort Hood, according to Al Jazeera English. The report confirms that the military action took place on the base.",
-   "No additional details were provided beyond the execution method and location. The report focuses solely on the fact that the US Army performed the firing‑squad execution at Fort Hood."
-  ],
-  "headline_bn": "ফোর্ট হুডে মার্কিন সেনাবাহিনী নিদাল হাসানকে গুলিবর্ষণ করে মৃত্যুদণ্ড প্রদান",
-  "summary_bn": "Al Jazeera English অনুযায়ী, মার্কিন সেনাবাহিনী নিদাল হাসানকে গুলিবর্ষণ করে ফোর্ট হুডে মৃত্যুদণ্ড দিয়েছে।",
-  "body_bn": [
-   "Al Jazeera English জানায়, মার্কিন সেনাবাহিনী ফোর্ট হুডে নিদাল হাসানকে গুলিবর্ষণ করে মৃত্যুদণ্ড প্রদান করেছে। প্রতিবেদনে উল্লেখ করা হয়েছে যে এই কার্যক্রমটি ঘাঁটিতে সম্পন্ন হয়েছে।",
-   "এছাড়া কোনো অতিরিক্ত তথ্য প্রকাশিত হয়নি; প্রতিবেদনে কেবলমাত্র গুলিবর্ষণ পদ্ধতি এবং স্থান উল্লেখ করা হয়েছে।"
-  ],
-  "image_prompt": "illustration of a military firing squad on a base, rifles aimed, generic scene, no faces, no flags, no text",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
-  "source_title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
-    "title": "US Army executes Nidal Hasan by firing squad at Fort Hood"
-   }
-  ],
-  "published": "2026-12-05T20:34:40+00:00",
-  "added": "2026-12-05T21:40:19.841044+00:00",
-  "hidden": false
- },
- {
-  "id": "f47a469864d0",
-  "headline": "Protesters march in London carrying coffins against upcoming UK immigration reforms",
-  "summary": "Demonstrators displayed coffin symbols in London to oppose immigration changes slated for January, Al Jazeera reports.",
-  "body": [
-   "Protesters marched through London carrying coffins as a visual statement against the United Kingdom's immigration reforms that are scheduled to begin in January.",
-   "Al Jazeera English reported that the demonstration was intended to highlight concerns that the upcoming policy changes could restrict entry for migrants and asylum seekers, prompting public debate ahead of the January rollout.",
-   "The use of coffin symbols underscores the protesters' view that the reforms could have significant fatal consequences for vulnerable populations, according to the coverage."
-  ],
-  "headline_bn": "লন্ডনে সমাবেশকারীরা কফিন বহন করে যুক্তরাজ্যের আসন্ন অভিবাসন সংস্কারের বিরোধে প্রতিবাদ",
-  "summary_bn": "আল জাজিরা ইংরেজি জানিয়েছে, কফিনের চিহ্ন দিয়ে লন্ডনে প্রতিবাদকারীরা জানুয়ারি কার্যকর হওয়া অভিবাসন সংস্কারের বিরোধে রওয়ানা হয়েছে।",
-  "body_bn": [
-   "প্রতিবাদকারীরা লন্ডন শহরের মাধ্যমে কফিন বহন করে হেঁটে গিয়েছেন, যা যুক্তরাজ্যের জানুয়ারি থেকে কার্যকর হওয়া অভিবাসন সংস্কারের বিরোধে একটি দৃশ্যমান বার্তা হিসেবে উপস্থাপন করা হয়েছে।",
-   "আল জাজিরা ইংরেজি রিপোর্ট করেছে যে, এই প্রতিবাদটি উদ্বেগ প্রকাশের উদ্দেশ্যে করা হয়েছে, যেখানে বলা হয়েছে যে আসন্ন নীতি পরিবর্তনগুলো অভিবাসী ও আশ্রয়প্রার্থীদের প্রবেশ সীমিত করতে পারে, যা জানুয়ারি চালু হওয়ার আগে জনমত গঠনে সহায়তা করবে।",
-   "কফিনের প্রতীক ব্যবহার করে প্রতিবাদকারীরা ইঙ্গিত দিয়েছেন যে, এই সংস্কারগুলো দুর্বল জনগোষ্ঠীর জন্য উল্লেখযোগ্য মারাত্মক পরিণতি ডেকে আনতে পারে, এই বিষয়টি প্রতিবেদনে উল্লেখ করা হয়েছে।"
-  ],
-  "image_prompt": "A stylized London street scene showing a protest with symbolic coffins, generic crowd silhouettes, no faces, flags, logos or text",
-  "category": "Politics",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss",
-  "source_title": "Protesters carry ‘coffins’ in march against UK immigration reforms",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss",
-    "title": "Protesters carry ‘coffins’ in march against UK immigration reforms"
-   }
-  ],
-  "published": "2026-12-05T20:34:22+00:00",
-  "added": "2026-12-05T21:40:29.690072+00:00",
-  "hidden": false
- },
- {
-  "id": "13bf163c884f",
-  "headline": "US Military Executes Fort Hood Shooter Nidal Hasan by Firing Squad",
-  "summary": "The first US military death sentence carried out by firing squad in decades executed former Army psychiatrist Nidal Hasan.",
-  "body": [
-   "A firing squad carried out the execution of former Army psychiatrist Nidal Hasan on Saturday in Texas, marking the first US military death sentence carried out by firing squad since 1961, according to France 24. DW notes that it is the first execution by the US military in more than 60 years.",
-   "Hasan was convicted for the 2009 Fort Hood attack that killed 13 service members and injured more than 30 others. He had repeatedly appealed his sentence before the execution, DW reports."
-  ],
-  "headline_bn": "যুক্তরাষ্ট্রের সামরিক বাহিনী ফোর্ট হুডের শুটার নিদাল হাসানকে গুলি করে মৃত্যুদণ্ড কার্যকর করেছে",
-  "summary_bn": "দশকের পর প্রথম গুলি করে মৃত্যুদণ্ডে ফোর্ট হুডের শুটার নিদাল হাসানকে ফাঁসিতে গুলি করা হয়েছে",
-  "body_bn": [
-   "শনি দিন টেক্সাসে গুলি করে ফাঁসিতে গুলি করা হয়েছে প্রাক্তন আর্মি মনোরোগ বিশেষজ্ঞ নিদাল হাসান, যা ১৯৬১ সালের পর প্রথমবার যুক্তরাষ্ট্রের সামরিক বাহিনী গুলি করে মৃত্যুদণ্ড কার্যকর করেছে, ফ্রান্স ২৪ জানায়। ডব্লিউ রিপোর্ট করে এটি ৬০ বছরেরও বেশি সময়ে প্রথম সামরিক মৃত্যুদণ্ড।",
-   "হাসানকে ২০০৯ সালের ফোর্ট হুডের হামলার জন্য দোষী সাব্যস্ত করা হয়েছিল, যেখানে ১৩ জন সেবক নিহত এবং ৩০ এর বেশি আহত হয়। ডব্লিউ অনুযায়ী তিনি মৃত্যুদণ্ডের আগে বহুবার আপিল করেন।"
-  ],
-  "image_prompt": "illustration of a military firing squad on a range, rifles aimed, generic scene, no faces or logos",
-  "category": "World",
-  "source": "DW, Al Jazeera English, France 24",
-  "source_url": "https://www.dw.com/en/us-military-executes-fort-hood-shooter-by-firing-squad/a-80151053?maca=en-rss-en-all-1573-rdf",
-  "source_title": "US military executes Fort Hood shooter by firing squad",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/us-military-executes-fort-hood-shooter-by-firing-squad/a-80151053?maca=en-rss-en-all-1573-rdf",
-    "title": "US military executes Fort Hood shooter by firing squad"
-   },
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
-    "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad"
-   },
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
-    "title": "US Army firing squad executes Nidal Hasan, 17 years after Fort Hood massacre"
-   }
-  ],
-  "published": "2026-12-05T19:26:00+00:00",
-  "added": "2026-12-05T21:39:14.133363+00:00",
-  "hidden": false,
-  "image": "data/img/13bf163c884f.jpg"
- },
- {
-  "id": "36c0008ae502",
-  "headline": "Five killed and dozens taken hostage in Balochistan mine attack",
-  "summary": "Gunmen attacked a mining camp in southwestern Pakistan, killing five and holding about 24 people captive, officials say.",
-  "body": [
-   "On Saturday, gunmen identified as regional separatists stormed a mining camp in Pakistan’s southwestern Balochistan province, killing four civilians and one security personnel, according to France 24 and NPR World.",
-   "A senior Balochistan official reported that roughly two dozen Pakistani and foreign nationals remain hostage, while about 950 people have been rescued and an operation to free the remaining captives is under way.",
-   "The situation remains fluid as security forces continue efforts to secure the site and negotiate the release of the hostages, authorities said."
-  ],
-  "headline_bn": "বালুচিস্তান খনি হামলায় পাঁচজন নিহত, শতাধিক বন্দি",
-  "summary_bn": "দক্ষিণ-পশ্চিম পাকিস্তানের একটি খনি ক্যাম্পে গুলিবর্ষণ, পাঁচজনের মৃত্যু এবং প্রায় ২৪ জনের বন্দিত্ব ঘটেছে, কর্মকর্তারা জানিয়েছেন।",
-  "body_bn": [
-   "শনিবার, আঞ্চলিক বিচ্ছিন্নতাবাদী গোষ্ঠী পাকিস্তানের দক্ষিণ-পশ্চিম বালুচিস্তান প্রদেশের একটি খনি ক্যাম্পে আক্রমণ করে, যেখানে চারজন বেসামরিক নাগরিক এবং একজন নিরাপত্তা কর্মী নিহত হয়েছে, ফ্রান্স ২৪ এবং এনপিআর ওয়ার্ল্ডের মতে।",
-   "বালুচিস্তান বিভাগের শীর্ষ কর্মকর্তা জানান, প্রায় দুই ডজন পাকিস্তানি ও বিদেশী নাগরিক এখনও বন্দি, আর প্রায় ৯৫০ জনকে উদ্ধার করা হয়েছে এবং বাকি বন্দিদের মুক্তির জন্য অপারেশন চলছে।",
-   "নিরাপত্তা বাহিনী সাইটটি সুরক্ষিত করতে এবং বন্দিদের মুক্তি নিশ্চিত করতে কাজ চালিয়ে যাচ্ছে, কর্মকর্তারা বলছেন।"
-  ],
-  "image_prompt": "A mining camp in a desert region with smoke, damaged structures and silhouetted armed figures, no faces or logos",
-  "category": "World",
-  "source": "France 24, NPR World",
-  "source_url": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage",
-  "source_title": "At least five killed in Pakistan mine attack, dozens still held hostage",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage",
-    "title": "At least five killed in Pakistan mine attack, dozens still held hostage"
-   },
-   {
-    "name": "NPR World",
-    "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
-    "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage"
-   }
-  ],
-  "published": "2026-12-05T16:24:29+00:00",
-  "added": "2026-12-05T21:39:23.249995+00:00",
   "hidden": false
  }
 ]
