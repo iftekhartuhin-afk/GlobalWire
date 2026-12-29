@@ -1,5 +1,243 @@
 [
  {
+  "id": "31b7bb6361c5",
+  "headline": "US envoy compares Cuba to Houthis while defending Trump strike order at UN",
+  "summary": "At an emergency UN Security Council meeting, US envoy Mike Waltz defended President Trump's strike order on Cuba, likening the island to the Houthis, according to Al Jazeera English.",
+  "body": [
+   "During an emergency session of the UN Security Council, US envoy Mike Waltz defended President Donald Trump's order for strikes on Cuba. He drew a comparison between the situation in Cuba and the actions of the Houthis, a rebel group in Yemen.",
+   "The remarks, reported by Al Jazeera English, underscored the US position that the strikes were necessary and that the parallels with the Houthis should be considered by council members."
+  ],
+  "headline_bn": "ইউএন সভায় মার্কিন রায়দূত কিউবাকে হৌথিদের সঙ্গে তুলনা, ট্রাম্পের আক্রমণ আদেশ সমর্থন",
+  "summary_bn": "ইউএন সিকিউরিটি কাউন্সিলের জরুরি বৈঠকে, মার্কিন রায়দূত মাইক ওয়াল্টজ ট্রাম্পের কিউবায় আক্রমণ আদেশকে হৌথি গোষ্ঠীর সঙ্গে তুলনা করে রক্ষা করেছেন, আল জাজিরা ইংরেজি জানায়।",
+  "body_bn": [
+   "ইউএন সিকিউরিটি কাউন্সিলের জরুরি সেশনে, মার্কিন রায়দূত মাইক ওয়াল্টজ প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের কিউবায় আক্রমণ আদেশকে রক্ষা করেছেন। তিনি কিউবার পরিস্থিতিকে ইয়েমেনে হৌথি গোষ্ঠীর কার্যক্রমের সঙ্গে তুলনা করেন।",
+   "আল জাজিরা ইংরেজি অনুসারে, এই মন্তব্যগুলো মার্কিনের অবস্থানকে তুলে ধরে যে আক্রমণগুলো প্রয়োজনীয় এবং হৌথিদের সঙ্গে তুলনা কাউন্সিলের সদস্যদের বিবেচনা করা উচিত।"
+  ],
+  "image_prompt": "conference hall with long table, microphones and empty chairs, representing an international diplomatic meeting",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
+  "source_title": "US envoy likens Cuba to Houthis at emergency UN meeting",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
+    "title": "US envoy likens Cuba to Houthis at emergency UN meeting"
+   }
+  ],
+  "published": "2026-12-29T18:52:52+00:00",
+  "added": "2026-12-29T19:21:23.607564+00:00",
+  "hidden": false,
+  "image": "data/img/31b7bb6361c5.jpg"
+ },
+ {
+  "id": "5cda09e84c0b",
+  "headline": "India says Bangladesh’s former PM Hasina seeks voluntary return amid protests",
+  "summary": "Al Jazeera reports India claims former Bangladeshi leader Sheikh Hasina wants to come back voluntarily as protests flare over her death‑sentence threat.",
+  "body": [
+   "According to Al Jazeera English, India has stated that Sheikh Hasina, the ousted prime minister of Bangladesh, wishes to return to the country voluntarily.",
+   "The same outlet notes that protests have erupted across Bangladesh as Hasina has pledged another attempt to return, despite facing a death sentence."
+  ],
+  "headline_bn": "ইন্ডিয়া বলছে বাংলাদেশের প্রাক্তন প্রধানমন্ত্রী হাসিনা স্বেচ্ছায় ফিরে আসতে চান",
+  "summary_bn": "আল জাজিরা জানায়, হাসিনা স্বেচ্ছায় ফিরে আসতে চান, তবে মৃত্যুদণ্ডের মুখে প্রতিবাদ ছড়িয়ে পড়েছে।",
+  "body_bn": [
+   "আল জাজিরা ইংলিশের মতে, ইন্ডিয়া জানিয়েছে যে শেখ হাসিনা, বাংলাদেশে বাদ পড়া প্রধানমন্ত্রী, স্বেচ্ছায় দেশে ফিরে আসতে চান।",
+   "একই সূত্র উল্লেখ করেছে যে হাসিনা আবার ফিরে আসার প্রতিশ্রুতি দিয়েছেন, যদিও মৃত্যুদণ্ডের মুখে, ফলে বাংলাদেশ জুড়ে প্রতিবাদ ছড়িয়ে পড়েছে।"
+  ],
+  "image_prompt": "illustration of Bangladesh and India map with protest symbols and a silhouette of a political figure, no faces, flags, logos, or text",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
+  "source_title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
+    "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily"
+   }
+  ],
+  "published": "2026-12-29T18:51:11+00:00",
+  "added": "2026-12-29T19:21:30.246852+00:00",
+  "hidden": false
+ },
+ {
+  "id": "7305832f22b8",
+  "headline": "US expands probe into Tesla electronic door handles to cover most models",
+  "summary": "US regulators have widened the investigation of Tesla’s electronic door‑handle system to nearly 3.7 million vehicles, according to Al Jazeera English.",
+  "body": [
+   "US safety officials have broadened their investigation of Tesla’s electronic door‑handle system to include almost the entire fleet of the brand’s vehicles. The expanded probe now covers roughly 3.7 million Teslas equipped with the motor‑controlled handles, according to Al Jazeera English. The agency’s move follows an earlier, narrower inquiry and signals heightened scrutiny of the technology that allows doors to open automatically when a key fob is detected. Regulators have not disclosed any specific incidents, but the widened scope underscores ongoing concerns about the reliability of the electronic mechanism."
+  ],
+  "headline_bn": "মার্কিন যুক্তরাষ্ট্র টেসলা ইলেকট্রনিক দরজার হ্যান্ডেল তদন্ত বিস্তৃত করে প্রায় সব মডেলে",
+  "summary_bn": "আল জাজিরা ইংরেজির মতে, প্রায় ৩.৭ মিলিয়ন টেসলা গাড়িতে ইলেকট্রনিক দরজার হ্যান্ডেল তদন্তের পরিধি বাড়ানো হয়েছে।",
+  "body_bn": [
+   "মার্কিন নিরাপত্তা কর্মকর্তারা টেসলার ইলেকট্রনিক দরজার হ্যান্ডেল সিস্টেমের তদন্তকে প্রায় পুরো ফ্লিটে বিস্তৃত করেছেন। আল জাজিরা ইংরেজির মতে, প্রায় ৩.৭ মিলিয়ন টেসলা গাড়ি, যেগুলোতে মোটর-নিয়ন্ত্রিত হ্যান্ডেল রয়েছে, এখন এই তদন্তের আওতায় এসেছে। পূর্বের সীমিত অনুসন্ধানের পর এই পদক্ষেপটি প্রযুক্তির নির্ভরযোগ্যতা নিয়ে বাড়তি উদ্বেগের ইঙ্গিত দেয়, যা কী ফোব সনাক্ত হলে স্বয়ংক্রিয়ভাবে দরজা খুলে। নিয়ন্ত্রকরা কোনো নির্দিষ্ট ঘটনার তথ্য প্রকাশ করেননি, তবে তদন্তের পরিধি বাড়ানো প্রযুক্তির নিরাপত্তা সম্পর্কে চলমান উদ্বেগকে তুলে ধরে।"
+  ],
+  "image_prompt": "illustration of a Tesla car showing electronic door handle mechanism, generic, no faces, logos, or text",
+  "category": "Technology",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
+  "source_title": "US expands Tesla door handle probe to almost all vehicles in the country",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
+    "title": "US expands Tesla door handle probe to almost all vehicles in the country"
+   }
+  ],
+  "published": "2026-12-29T18:48:27+00:00",
+  "added": "2026-12-29T19:21:38.106440+00:00",
+  "hidden": false
+ },
+ {
+  "id": "de7e603128d9",
+  "headline": "Bangladesh's Strong Condemnation and Protest, India's Statement Released",
+  "summary": "Bangladesh condemned the issue while India posted its official remarks on the MEA website Tuesday night.",
+  "body": [
+   "Bangladesh issued a strong condemnation and protest, Prothom Alo reported. In response, the Indian government released a statement on the Ministry of External Affairs website on Tuesday night, presenting its official comments on the issue. The two statements were made through their respective foreign ministries, reflecting the diplomatic dialogue between the neighboring states. The publication of India's remarks on its official portal underscores the government's effort to address Bangladesh's concerns publicly. Both governments indicated that the matter remains under close observation. No further details were provided at the time."
+  ],
+  "headline_bn": "বাংলাদেশের তীব্র নিন্দা ও প্রতিবাদ, ভারতের বিবৃতি প্রকাশ",
+  "summary_bn": "বাংলাদেশের নিন্দার পর ভারতের পররাষ্ট্র মন্ত্রণালয়ের ওয়েবসাইটে মঙ্গলবার রাতে সরকারী মন্তব্য প্রকাশিত হয়েছে।",
+  "body_bn": [
+   "প্রথম আলো অনুযায়ী বাংলাদেশ তীব্র নিন্দা ও প্রতিবাদ জানিয়েছে। এর প্রতিক্রিয়ায় ভারতের সরকার মঙ্গলবার রাতে পররাষ্ট্র মন্ত্রণালয়ের ওয়েবসাইটে একটি বিবৃতি প্রকাশ করে বিষয়টি নিয়ে তার অবস্থান তুলে ধরেছে। উভয় পক্ষের এই মন্তব্যগুলো তাদের নিজস্ব পররাষ্ট্র মন্ত্রণালয়ের মাধ্যমে প্রকাশিত হয়েছে, যা দুই প্রতিবেশী দেশের কূটনৈতিক সংলাপকে প্রতিফলিত করে। ওয়েবসাইটে প্রকাশিত ভারতের মন্তব্য সরকারীভাবে বাংলাদেশীর উদ্বেগ মোকাবেলায় নেওয়া পদক্ষেপকে প্রকাশ করে। উভয় সরকারই উল্লেখ করেছে যে বিষয়টি ঘনিষ্ঠভাবে পর্যবেক্ষণ করা হচ্ছে এবং এ মুহূর্তে অতিরিক্ত কোনো তথ্য দেওয়া হয়নি।"
+  ],
+  "image_prompt": "illustration of two government buildings with speech bubbles indicating official statements",
+  "category": "Politics",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/lt9ymgb054",
+  "source_title": "বাংলাদেশের তীব্র নিন্দা ও প্রতিবাদ, ভারত যা বলল",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/lt9ymgb054",
+    "title": "বাংলাদেশের তীব্র নিন্দা ও প্রতিবাদ, ভারত যা বলল"
+   }
+  ],
+  "published": "2026-12-29T18:47:46+00:00",
+  "added": "2026-12-29T19:21:45.554466+00:00",
+  "hidden": false
+ },
+ {
+  "id": "8bdaec899408",
+  "headline": "At least 69 die in RSF‑run Darfur prison as disease spreads, doctors warn",
+  "summary": "Sudan Doctors Network says at least 69 people have died in a week at an overcrowded RSF‑run prison in Darfur, with disease continuing to spread.",
+  "body": [
+   "Al Jazeera English reports that at least 69 inmates have died over the past week in a prison in Sudan's Darfur region that is operated by the Rapid Support Forces. The deaths occurred in an overcrowded facility where conditions are reported to be severe.",
+   "The Sudan Doctors Network warned that the spread of disease within the jail could lead to further fatalities, citing the cramped environment and lack of adequate medical care as key factors."
+  ],
+  "headline_bn": "দারফুরের আরএসএফ‑নিয়ন্ত্রিত কারাগারে এক সপ্তাহে কমপক্ষে ৬৯ জনের মৃত্যু, রোগের বিস্তার বাড়ছে",
+  "summary_bn": "সুদানের ডাক্তার নেটওয়ার্ক জানায় দারফুরের অতিরিক্ত জনসংখ্যা বিশিষ্ট আরএসএফ‑নিয়ন্ত্রিত কারাগারে এক সপ্তাহে কমপক্ষে ৬৯ জন মারা গেছেন, রোগের বিস্তার অব্যাহত।",
+  "body_bn": [
+   "আল জাজিরা ইংলিশের রিপোর্ট অনুসারে, সুদানের দারফুর অঞ্চলের আরএসএফ‑নিয়ন্ত্রিত কারাগারে এক সপ্তাহে কমপক্ষে ৬৯ জনের মৃত্যু হয়েছে।",
+   "সুদান ডাক্তার নেটওয়ার্ক রোগের বিস্তার এবং অতিরিক্ত জনসংখ্যার কারণে অতিরিক্ত মৃত্যুর আশঙ্কা প্রকাশ করেছে।"
+  ],
+  "image_prompt": "Overcrowded prison interior with sick inmates, medical symbols and warning signs, no faces, flags, logos or text",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss",
+  "source_title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss",
+    "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says"
+   }
+  ],
+  "published": "2026-12-29T18:43:30+00:00",
+  "added": "2026-12-29T19:21:53.025708+00:00",
+  "hidden": false
+ },
+ {
+  "id": "7b0aea079222",
+  "headline": "Retired Captain Sitarā Begum, Symbol of Bravery, Passes Away",
+  "summary": "Prothom Alo reports the former doctor‑officer, who boosted morale of injured fighters at Bangladesh Hospital during the 1971 war, has died.",
+  "body": [
+   "Retired Captain Sitarā Begum, a figure celebrated for her bravery, has died, Prothom Alo reported.",
+   "During the 1971 Liberation War, she served both as a physician and a military officer at Bangladesh Hospital, where she and her collaborators carried out extraordinary work that significantly boosted the morale of wounded freedom fighters, according to the outlet. Her efforts were described as unparalleled in supporting the fighters' resolve."
+  ],
+  "headline_bn": "প্রাক্তন ক্যাপ্টেন সিতারা বেগম, বীর প্রতীক, আর নেই",
+  "summary_bn": "প্রথম আলো জানায়, ১৯৭১ সালের মুক্তিযুদ্ধের সময়ে বাংলাদেশ হাসপাতালে চিকিৎসক‑সেনা কর্মকর্তা হিসেবে কাজ করা সিতারা বেগমের মৃত্যু হয়েছে।",
+  "body_bn": [
+   "প্রথম আলো জানায়, বীর প্রতীক ক্যাপ্টেন (অব.) সিতারা বেগমের মৃত্যু হয়েছে।",
+   "১৯৭১ সালের মুক্তিযুদ্ধের সময় তিনি চিকিৎসক ও সেনা কর্মকর্তা উভয় ভূমিকায় বাংলাদেশ হাসপাতালে কাজ করেন, যেখানে তিনি এবং তার সহযোগীরা অসাধারণ কাজ করে আহত মুক্তিযোদ্ধাদের মনোবল উঁচু রাখেন, যা তাদের সংকল্পকে দৃঢ় করে তুলেছিল।"
+  ],
+  "image_prompt": "illustration of a wartime field hospital with doctors caring for wounded soldiers",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/district/8zafix9xzd",
+  "source_title": "বীর প্রতীক ক্যাপ্টেন (অব.) সিতারা বেগম আর নেই",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/district/8zafix9xzd",
+    "title": "বীর প্রতীক ক্যাপ্টেন (অব.) সিতারা বেগম আর নেই"
+   }
+  ],
+  "published": "2026-12-29T18:17:45+00:00",
+  "added": "2026-12-29T19:22:00.243103+00:00",
+  "hidden": false
+ },
+ {
+  "id": "19055c07db87",
+  "headline": "Acclaimed U-19 World Cup winner Akbar remains out of senior national squad",
+  "summary": "Despite the 2020 Under‑19 triumph, the player has not been selected for the senior team, Prothom Alo reports.",
+  "body": [
+   "In 2020, after leading the under‑19 side to a World Cup victory, Akbar was greeted with widespread enthusiasm, according to Prothom Alo.",
+   "However, the same outlet notes that the senior national team has yet to extend an invitation, leaving the question of why the earlier excitement has not translated into a call‑up."
+  ],
+  "headline_bn": "আকবর, ২০২০ সালের অধিনিবন্ধন জয়ী হলেও জাতীয় দলের দরজা বন্ধ",
+  "summary_bn": "প্রথম আলো জানায়, অধিনিবন্ধন জয়ের পরও তিনি এখনও জাতীয় দলের নির্বাচনে অন্তর্ভুক্ত হননি।",
+  "body_bn": [
+   "২০২০ সালে অধিনিবন্ধন বিশ্বকাপ জয় করার পর আকবরকে নিয়ে ব্যাপক উচ্ছ্বাস দেখা গিয়েছিল, প্রথম আলো রিপোর্ট করেছে।",
+   "তবে একই সূত্র জানায়, জাতীয় দলের দরজা এখনও তার জন্য খোলা হয়নি, যা পূর্বের উচ্ছ্বাসের সঙ্গে সামঞ্জস্যপূর্ণ নয়।"
+  ],
+  "image_prompt": "cricket stadium with a trophy on the field and an empty bench, symbolic of a player awaiting selection",
+  "category": "Sports",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/sports/cricket/6zvn1gm422",
+  "source_title": "আকবর বিশ্বকাপ জেতানো অধিনায়ক, তবু জাতীয় দলের দরজা খুলছে না কেন",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/sports/cricket/6zvn1gm422",
+    "title": "আকবর বিশ্বকাপ জেতানো অধিনায়ক, তবু জাতীয় দলের দরজা খুলছে না কেন"
+   }
+  ],
+  "published": "2026-12-29T18:08:32+00:00",
+  "added": "2026-12-29T19:22:07.158478+00:00",
+  "hidden": false
+ },
+ {
+  "id": "69edb6f15863",
+  "headline": "Brazil, Canada and Mexico Condemn US Attack on Cuba in Joint Statement",
+  "summary": "The three nations signed a diplomatic statement denouncing the strike, highlighting tighter ties amid global uncertainty.",
+  "body": [
+   "Al Jazeera English reported that Brazil, Canada and Mexico issued a joint condemnation of a recent United States attack on Cuba. The statement was signed by the top diplomat of each country.",
+   "The coordinated response, the outlet said, signals deepening diplomatic ties among the three nations as they confront growing global uncertainty. The condemnation underscores their shared concerns about regional stability. The joint condemnation was issued as a formal diplomatic protest. The coordinated stance highlights the countries' willingness to act together on foreign policy issues."
+  ],
+  "headline_bn": "ব্রাজিল, কানাডা ও মেক্সিকো যুক্তরাষ্ট্রের কিউবায় আক্রমণকে একত্রে নিন্দা করেছে",
+  "summary_bn": "তিন দেশ শীর্ষ কূটনীতিকদের স্বাক্ষরে যৌথ বিবৃতি জারি করে আক্রমণকে নিন্দা করেছে, বৈশ্বিক অনিশ্চয়তার মধ্যে সম্পর্ক শক্তিশালী হয়েছে।",
+  "body_bn": [
+   "Al Jazeera English রিপোর্ট করেছে যে ব্রাজিল, কানাডা এবং মেক্সিকো যুক্তরাষ্ট্রের সাম্প্রতিক কিউবা আক্রমণকে একত্রে নিন্দা করেছে। প্রতিটি দেশের শীর্ষ কূটনীতিক এই বিবৃতিতে স্বাক্ষর করেছেন।",
+   "সংযুক্ত বিবৃতি, প্রতিবেদনে উল্লেখ করা হয়েছে, বৈশ্বিক অনিশ্চয়তার সময়ে তিন দেশের মধ্যে বাড়তে থাকা কূটনৈতিক সম্পর্ককে নির্দেশ করে। এই নিন্দা অঞ্চলগত স্থিতিশীলতার প্রতি তাদের যৌথ উদ্বেগকে তুলে ধরে।",
+   "এই যৌথ নিন্দা একটি আনুষ্ঠানিক কূটনৈতিক প্রতিবাদ হিসেবে প্রকাশিত হয়েছে এবং দেশগুলোর পররাষ্ট্র নীতিতে একসাথে কাজ করার ইচ্ছা প্রকাশ করে।"
+  ],
+  "image_prompt": "illustration of diplomatic documents with flags of Brazil, Canada, Mexico and a map of Cuba, no people",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
+  "source_title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
+    "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba"
+   }
+  ],
+  "published": "2026-12-29T18:01:22+00:00",
+  "added": "2026-12-29T19:22:15.419842+00:00",
+  "hidden": false
+ },
+ {
   "id": "094bde270f79",
   "headline": "DW outlines five economic risks looming in 2027 after 2026 cracks",
   "summary": "DW says 2026 revealed weaknesses in energy, trade, inflation, AI and public debt, posing key challenges for 2027.",
@@ -18311,261 +18549,5 @@
   "published": "2026-12-06T18:37:30+00:00",
   "added": "2026-12-06T19:27:17.824547+00:00",
   "hidden": false
- },
- {
-  "id": "e4dafc7d7253",
-  "headline": "Le Pen to meet Meloni on Sunday, signaling thaw in Franco‑Italian ties",
-  "summary": "The meeting aims to boost a European alliance, according to Al Jazeera English.",
-  "body": [
-   "France’s far‑right leader Marine Le Pen is scheduled to meet Italy’s Prime Minister Giorgia Meloni on Sunday, the two leaders set to discuss cooperation within the European Union.",
-   "According to Al Jazeera English, the encounter marks a notable thaw in relations between the two politicians, who have previously been at odds. Both aim to explore ways to strengthen a European alliance, reflecting a shift in their bilateral stance. Both leaders have indicated that the meeting will focus on building a stronger European partnership."
-  ],
-  "headline_bn": "লেপেন ও মেলোনি রবিবারের সাক্ষাৎ, ফ্রান্স‑ইতালি সম্পর্কের গরমায়ন",
-  "summary_bn": "আল জাজিরা ইংরেজি অনুযায়ী, দুজন নেতা ইউরোপীয় জোট শক্তিশালী করার লক্ষ্য রাখছেন।",
-  "body_bn": [
-   "ফ্রান্সের ডানপন্থী নেতা মারিন লেপেন ইটালির প্রধানমন্ত্রী জর্জিয়া মেলোনির সঙ্গে রবিবার সাক্ষাৎ করবেন, দুজনেই ইউরোপীয় ইউনিয়নের মধ্যে সহযোগিতা নিয়ে আলোচনা করবেন।",
-   "আল জাজিরা ইংরেজি জানিয়েছে, এই সাক্ষাৎ দুজন নেতার মধ্যে সম্পর্কের উল্লেখযোগ্য গরমায়ন নির্দেশ করে, যাঁরা পূর্বে মতবিরোধে ছিলেন।",
-   "দুজনেই ইউরোপীয় জোটকে শক্তিশালী করার দিকে মনোনিবেশ করার ইঙ্গিত দিয়েছেন।"
-  ],
-  "image_prompt": "Silhouetted figures meeting over a stylized map of Europe, symbolizing diplomatic dialogue",
-  "category": "Politics",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance?traffic_source=rss",
-  "source_title": "France’s Le Pen to meet Italy’s Meloni with eyes on European alliance",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance?traffic_source=rss",
-    "title": "France’s Le Pen to meet Italy’s Meloni with eyes on European alliance"
-   }
-  ],
-  "published": "2026-12-06T10:52:20+00:00",
-  "added": "2026-12-06T11:07:22.545243+00:00",
-  "hidden": false
- },
- {
-  "id": "7dc6ac434713",
-  "headline": "Chelsea secure back-to-back Premier League wins with 3-0 triumph over 10-man Liverpool",
-  "summary": "Chelsea beat Liverpool 3-0 at Stamford Bridge, marking their first consecutive league victories since mid-October, according to France 24.",
-  "body": [
-   "Chelsea defeated Liverpool 3-0 at Stamford Bridge, with the visitors reduced to ten men during the match. The result gave the home side three points in the Premier League.",
-   "The victory represents Chelsea's first successive league wins since mid-October, a milestone highlighted by France 24."
-  ],
-  "headline_bn": "চেলসি ১০-মান লিভারপুলকে ৩-০ গোলে পরাজিত করে ধারাবাহিক জয় নিশ্চিত",
-  "summary_bn": "ফ্রান্স ২৪ অনুযায়ী, চেলসি স্ট্যামফোর্ড ব্রিজে লিভারপুলকে ৩-০ পরাজিত করে মধ্য-অক্টোবরের পর প্রথম ধারাবাহিক জয় পেয়েছে।",
-  "body_bn": [
-   "চেলসি স্ট্যামফোর্ড ব্রিজে লিভারপুলকে ৩-০ গোলে পরাজিত করে, ম্যাচের সময় লিভারপুলের খেলোয়াড় সংখ্যা দশে নেমে আসে। ফলস্বরূপ হোম দল প্রিমিয়ার লিগে তিনটি পয়েন্ট অর্জন করে।",
-   "এই জয়টি চেলসির জন্য মধ্য-অক্টোবরের পর প্রথম ধারাবাহিক লিগ জয়, যা ফ্রান্স ২৪ উল্লেখ করেছে।"
-  ],
-  "image_prompt": "Illustration of a football stadium with a scoreboard showing 3-0, empty stands, no identifiable faces or logos",
-  "category": "Sports",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/tv-shows/sports/20261206-premier-league-chelsea-impress-in-victory-over-10-man-liverpool",
-  "source_title": "Premier League: Chelsea impress in victory over 10-man Liverpool",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/tv-shows/sports/20261206-premier-league-chelsea-impress-in-victory-over-10-man-liverpool",
-    "title": "Premier League: Chelsea impress in victory over 10-man Liverpool"
-   }
-  ],
-  "published": "2026-12-06T10:51:55+00:00",
-  "added": "2026-12-06T11:07:29.776592+00:00",
-  "hidden": false
- },
- {
-  "id": "6a283972cad9",
-  "headline": "Youth charged with mother’s murder after earlier stabbing of father in Rajshahi village",
-  "summary": "Prothom Alo reports the same son, who stabbed his father over money, is now accused of killing his mother in Dhurail, Mohanpur.",
-  "body": [
-   "According to Prothom Alo, five days ago a son attacked his father with a knife after the father failed to give him money. The incident took place in Dhurail village of Mohanpur upazila in Rajshahi.",
-   "On Sunday morning the same youth was charged with murder after allegedly slitting his mother’s throat. Both alleged crimes occurred in the same village, prompting local authorities to investigate the family violence."
-  ],
-  "headline_bn": "রাজশাহীর ধুরইলে পিতাকে ছুরিকাঘাতের পর মাকে গলা কেটে হত্যার অভিযোগে যুবক",
-  "summary_bn": "প্রথম আলোতে জানানো হয়েছে, একই যুবক পিতাকে ছুরিকাঘাতের পর মাকে গলা কেটে হত্যা করার অভিযোগে অভিযুক্ত।",
-  "body_bn": [
-   "প্রথম আলোর রিপোর্টে বলা হয়েছে, পাঁচ দিন আগে পিতার কাছ থেকে টাকা না পেয়ে একটি ছেলে ধুরইল গ্রামে তার পিতাকে ছুরিকাঘাত করে। ঘটনাটি রাজশাহীর মোহনপুর উপজেলার ধুরইল গ্রামে ঘটেছে।",
-   "আজ রবিবার সকালে একই যুবকের বিরুদ্ধে মাকে গলা কেটে হত্যা করার অভিযোগ উঠেছে। উভয় অপরাধই একই গ্রামে ঘটায় স্থানীয় কর্তৃপক্ষ পরিবারিক হিংসা তদন্তে নিয়োজিত।"
-  ],
-  "image_prompt": "illustration of a rural Bangladeshi village scene with a house, knife on a table, and police tape, no people faces",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/district/73n046onsh",
-  "source_title": "পাঁচ দিন আগে বাবাকে ছুরিকাঘাত, এবার মাকে গলা কেটে হত্যার অভিযোগ ছেলের বিরুদ্ধে",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/district/73n046onsh",
-    "title": "পাঁচ দিন আগে বাবাকে ছুরিকাঘাত, এবার মাকে গলা কেটে হত্যার অভিযোগ ছেলের বিরুদ্ধে"
-   }
-  ],
-  "published": "2026-12-06T10:43:40+00:00",
-  "added": "2026-12-06T11:07:36.878705+00:00",
-  "hidden": false
- },
- {
-  "id": "755b5a88613d",
-  "headline": "France to halve tourist visas for Russians next year",
-  "summary": "France announced it will cut Russian tourist visas by 50% next year as part of measures linked to the Ukraine war.",
-  "body": [
-   "France will halve the number of tourist visas it issues to Russian citizens next year, the foreign minister said on Saturday. The decision is presented as the latest measure in response to Russia's war in Ukraine.",
-   "The reduction reflects Paris' ongoing policy adjustments aimed at pressuring Russia over its actions in Ukraine."
-  ],
-  "headline_bn": "ফ্রান্স রাশিয়ান পর্যটক ভিসা পরবর্তী বছরে অর্ধেক করবে",
-  "summary_bn": "ফ্রান্স রাশিয়ান পর্যটক ভিসা ৫০% কমাবে, যা ইউক্রেন যুদ্ধের প্রতিক্রিয়ায় নেওয়া পদক্ষেপের অংশ।",
-  "body_bn": [
-   "ফ্রান্স রাশিয়ান নাগরিকদের জন্য পরবর্তী বছরে পর্যটক ভিসা অর্ধেক করবে, বিদেশ মন্ত্রী শনিবার এ কথা জানিয়েছেন। এই সিদ্ধান্ত রাশিয়ার ইউক্রেন যুদ্ধের প্রতিক্রিয়ায় নেওয়া সর্বশেষ পদক্ষেপের অংশ।",
-   "এই হ্রাস প্যারিসের নীতিগত সমন্বয়ের প্রতিফলন, যা রাশিয়ার কর্মকাণ্ডের ওপর চাপ বাড়াতে লক্ষ্য করে।"
-  ],
-  "image_prompt": "A stylized illustration of a French consular desk with half the usual Russian visa stamps, no faces, flags, or logos",
-  "category": "World",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/france-to-halve-number-of-tourist-visas-to-russians-says-officials",
-  "source_title": "France to halve number of tourist visas to Russians says officials",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/france-to-halve-number-of-tourist-visas-to-russians-says-officials",
-    "title": "France to halve number of tourist visas to Russians says officials"
-   }
-  ],
-  "published": "2026-12-06T10:37:46+00:00",
-  "added": "2026-12-06T11:07:44.108060+00:00",
-  "hidden": false
- },
- {
-  "id": "53efb223fcfa",
-  "headline": "DBL Ceramics Wins First Round of BCMEA Football Cup",
-  "summary": "In the opening stage of the BCMEA football tournament featuring 12 ceramic firms, DBL Ceramics emerged champion, with ShellTech Ceramics as runner‑up.",
-  "body": [
-   "The BCMEA football cup, organized with participation from twelve companies in the ceramic sector, wrapped up its opening stage with a final match that saw DBL Ceramics emerge as champions, Prothom Alo reported.",
-   "ShellTech Ceramics took second place, while the tournament also recognized individual excellence by awarding the best players with prizes, underscoring the competitive spirit among the participating firms and encouraging teamwork.",
-   "All twelve ceramic firms fielded teams for the competition, demonstrating the sector’s engagement in sporting activities beyond their manufacturing operations."
-  ],
-  "headline_bn": "ডিবিএল সিরামিকস জিতেছে বিসিএমইএ ফুটবল কাপে প্রথম রাউন্ড",
-  "summary_bn": "১২টি সিরামিক প্রতিষ্ঠানের অংশগ্রহণে অনুষ্ঠিত বিসিএমইএ ফুটবল কাপে ডিবিএল সিরামিকস চ্যাম্পিয়ন, শেলটেক সিরামিকস রানার্স‑আপ।",
-  "body_bn": [
-   "বিসিএমইএ ফুটবল কাপ, যেখানে সিরামিক শিল্পের বারোটি প্রতিষ্ঠান অংশগ্রহণ করেছিল, প্রথম রাউন্ডের সমাপ্তি ঘটেছে, এবং ডিবিএল সিরামিকস চ্যাম্পিয়ন হিসেবে উঠে এসেছে, প্রথম আলো প্রতিবেদনে জানানো হয়েছে।",
-   "শেলটেক সিরামিকস দ্বিতীয় স্থান অর্জন করেছে, এবং টুর্নামেন্টে সেরা খেলোয়াড়দের পুরস্কার প্রদান করা হয়েছে, যা অংশগ্রহণকারী প্রতিষ্ঠানগুলোর মধ্যে প্রতিযোগিতামূলক মনোভাবকে তুলে ধরে এবং দলগত কাজকে উৎসাহিত করে।",
-   "সিরামিক শিল্পের সব বারোটি প্রতিষ্ঠানই তাদের দল গঠন করে এই প্রতিযোগিতায় অংশ নিয়েছে, যা শিল্পের ক্রীড়া কার্যকলাপে সক্রিয় অংশগ্রহণকে প্রকাশ করে।"
-  ],
-  "image_prompt": "illustration of a football tournament with ceramic company logos on jerseys, a trophy on a field, crowds in stands",
-  "category": "Sports",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/business/corporate/t16rcri3kr",
-  "source_title": "বিসিএমইএ ফুটবল কাপে চ্যাম্পিয়ন ডিবিএল সিরামিকস",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/business/corporate/t16rcri3kr",
-    "title": "বিসিএমইএ ফুটবল কাপে চ্যাম্পিয়ন ডিবিএল সিরামিকস"
-   }
-  ],
-  "published": "2026-12-06T10:36:51+00:00",
-  "added": "2026-12-06T11:07:54.101222+00:00",
-  "hidden": false
- },
- {
-  "id": "22a615cebf85",
-  "headline": "Meloni meets Le Pen as far‑right parties gain ground in Europe",
-  "summary": "France 24 reported that Italy’s Giorgia Meloni met France’s Marine Le Pen, highlighting the growing influence of far‑right parties across Europe, with Blick’s Richard Werly commenting.",
-  "body": [
-   "France 24 reported that Italian Prime Minister Giorgia Meloni met French leader Marine Le Pen, an encounter seen as evidence of the rising influence of far‑right parties across Europe.",
-   "The program featured Richard Werly, France and Europe correspondent for Swiss media Blick, as a guest commentator."
-  ],
-  "headline_bn": "মেলোনি ও লে পেনের সাক্ষাৎ, ইউরোপে ডানপন্থী পার্টির উত্থান",
-  "summary_bn": "ফ্রান্স ২৪ জানিয়েছে, ইতালির গিয়র্দিয়া মেলোনি ও ফ্রান্সের মারিন লে পেনের সাক্ষাৎ ইউরোপে ডানপন্থী পার্টির বাড়তি প্রভাবকে তুলে ধরেছে, যেখানে সুইস মিডিয়া ব্লিকের রিচার্ড ওয়ার্লি মন্তব্য করেছেন।",
-  "body_bn": [
-   "ফ্রান্স ২৪ জানিয়েছে যে ইতালির প্রধানমন্ত্রী গিয়র্দিয়া মেলোনি ফ্রান্সের নেতা মারিন লে পেনের সঙ্গে সাক্ষাৎ করেছেন, যা ইউরোপে ডানপন্থী পার্টিগুলোর বাড়তি প্রভাবকে নির্দেশ করে।",
-   "প্রোগ্রামে সুইস মিডিয়া ব্লিকের ফ্রান্স ও ইউরোপ বিষয়ক প্রতিবেদক রিচার্ড ওয়ার্লি অতিথি হিসেবে অংশগ্রহণ করেছেন।"
-  ],
-  "image_prompt": "Illustration of a European map with arrows pointing upward, symbolizing the growth of far‑right parties across the continent, no people or logos.",
-  "category": "Politics",
-  "source": "France 24",
-  "source_url": "https://www.france24.com/en/meloni-meets-le-pen-the-rise-of-far-right-parties-in-europe",
-  "source_title": "Meloni meets Le Pen : the rise of far-right parties in Europe",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/meloni-meets-le-pen-the-rise-of-far-right-parties-in-europe",
-    "title": "Meloni meets Le Pen : the rise of far-right parties in Europe"
-   }
-  ],
-  "published": "2026-12-06T10:35:23+00:00",
-  "added": "2026-12-06T11:08:02.998079+00:00",
-  "hidden": false
- },
- {
-  "id": "a044a946303f",
-  "headline": "New Delhi Doctors Connect Severe Air Pollution to Birth Complications",
-  "summary": "চিকিৎসকরা উদীয়মান গবেষণার সমর্থনে জানিয়েছেন যে নতুন দিল্লির বিষাক্ত বাতাস প্রাক-মেয়াদী জন্ম এবং অঙ্গহানির সঙ্গে যুক্ত হতে পারে।",
-  "body": [
-   "Physicians in New Delhi are supporting an increasing body of research that indicates a potential connection between the capital's hazardous air quality and various birth complications, according to Al Jazeera English.",
-   "The medical community highlights concerns regarding newborn victims affected by the severe pollution, pointing specifically to issues such as premature births and physical deformities."
-  ],
-  "headline_bn": "নতুন দিল্লির মারাত্মক বায়ুদূষণ ও জন্মগত জটিলতার মধ্যে যোগসূত্র দেখছেন চিকিৎসকরা",
-  "summary_bn": "",
-  "body_bn": [
-   "আল জাজিরা ইংলিশের প্রতিবেদন অনুযায়ী, নতুন দিল্লির চিকিৎসকরা এমন সব গবেষণার সঙ্গে একমত হচ্ছেন যা শহরের বিপজ্জনক বায়ুর মানের সঙ্গে বিভিন্ন জন্মগত জটিলতার সম্ভাব্য যোগসূত্র তুলে ধরছে।",
-   "চিকিৎসক সমাজ নবজাতকদের ওপর তীব্র দূষণের নেতিবাচক প্রভাব নিয়ে উদ্বেগ প্রকাশ করেছেন এবং প্রাক-মেয়াদী জন্ম ও শারীরিক ত্রুটির মতো সমস্যাগুলোর কথা বিশেষভাবে উল্লেখ করেছেন।"
-  ],
-  "image_prompt": "A hazy city skyline shrouded in heavy smog with modern buildings partially obscured by air pollution.",
-  "category": "Health",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air?traffic_source=rss",
-  "source_title": "Premature births, deformities: The newborn victims of New Delhi’s toxic air",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air?traffic_source=rss",
-    "title": "Premature births, deformities: The newborn victims of New Delhi’s toxic air"
-   }
-  ],
-  "published": "2026-12-06T10:30:54+00:00",
-  "added": "2026-12-06T11:08:39.075429+00:00",
-  "hidden": false
- },
- {
-  "id": "de607ccd517a",
-  "headline": "Militants kill eight hostages, including three foreigners, at Pakistan's Reko Diq mine",
-  "summary": "All attackers and a soldier died in the rescue, prompting Barrick to suspend operations at the copper‑gold project.",
-  "body": [
-   "Militants attacked the Reko Diq copper and gold mining project in the Chagai district of Balochistan on Saturday, taking hostages at the camp. According to France 24, eight hostages were killed, including an Australian and two South Africans, while the remaining five victims were Pakistani civilians.",
-   "Security forces responded, killing all seven gunmen and a Pakistani soldier during the rescue, France 24 reported. The incident prompted Canadian miner Barrick Gold to suspend operations at the site, as noted by NPR World.",
-   "DW also confirmed that the three foreign nationals were among the eight killed and that the Pakistani soldier died in the firefight."
-  ],
-  "headline_bn": "বালুচিস্তানে রেকো দিক খনি আক্রমণে আটজন বধি, ত্রি বিদেশি সহ",
-  "summary_bn": "সামরিক বাহিনী সব হামলাকারী ও এক সৈনিককে হত্যা করে, ফলে বারিক অপারেশন স্থগিত করেছে।",
-  "body_bn": [
-   "শুক্রবার বালুচিস্তানের চাগাই জেলায় রেকো দিক তামা ও স্বর্ণ খনি ক্যাম্পে সশস্ত্র গোষ্ঠী আক্রমণ করে, হোস্টেজ গ্রহণ করে। ফ্রান্স ২৪ অনুযায়ী, আটজন বন্দি নিহত হয়েছেন, যার মধ্যে একজন অস্ট্রেলিয়ান ও দুইজন দক্ষিণ আফ্রিকান, বাকি পাঁচজন পাকিস্তানি নাগরিক।",
-   "সুরক্ষা বাহিনী হস্তক্ষেপ করে, সব সাতজন গনম্যান এবং একজন পাকিস্তানি সৈনিককে গুলিবিদ্ধ করে, ফ্রান্স ২৪ জানায়। এই ঘটনার পর কানাডিয়ান খনি সংস্থা বারিক গল্ড অপারেশন স্থগিত করার সিদ্ধান্ত নেয়, এনপিআর ওয়ার্ল্ডের তথ্য অনুযায়ী।",
-   "ডব্লিউওও নিশ্চিত করেছে যে তিনজন বিদেশি নাগরিকসহ আটজন নিহত হয়েছেন এবং গুলিবিদ্ধ পাকিস্তানি সৈনিকটি গুলিবিদ্ধের সময় নিহত হয়েছেন।"
-  ],
-  "image_prompt": "Illustration of a remote mining camp in a desert with smoke and security forces responding",
-  "category": "World",
-  "source": "France 24, NPR World, DW",
-  "source_url": "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack",
-  "source_title": "Pakistan says all attackers are dead following a mining camp attack",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack",
-    "title": "Pakistan says all attackers are dead following a mining camp attack"
-   },
-   {
-    "name": "NPR World",
-    "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
-    "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8"
-   },
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf",
-    "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack"
-   }
-  ],
-  "published": "2026-12-06T09:52:02+00:00",
-  "added": "2026-12-06T11:07:13.072267+00:00",
-  "hidden": false,
-  "image": "data/img/de607ccd517a.jpg"
  }
 ]
