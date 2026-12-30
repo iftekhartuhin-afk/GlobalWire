@@ -1,5 +1,255 @@
 [
  {
+  "id": "9230c46963e6",
+  "headline": "Leverkusen house collapse death toll rises to eight",
+  "summary": "Police say a resident may have intentionally caused the explosion, according to DW.",
+  "body": [
+   "The death toll from the collapse of a house in Leverkusen has risen to eight, according to DW. The building gave way after an explosion, and eight people have been confirmed dead. The incident occurred in the German city of Leverkusen. Police statements were released to media. The police assessment was reported by DW."
+  ],
+  "headline_bn": "লেভারকুসেনে বাড়ি ধসে আটজনের মৃত্যু",
+  "summary_bn": "ডিডব্লিউর মতে, একজন বাসিন্দা ইচ্ছাকৃতভাবে বিস্ফোরণ ঘটিয়েছেন",
+  "body_bn": [
+   "লেভারকুসেন শহরে একটি বাড়ির ধসে যাওয়ার ফলে মৃত্যুর সংখ্যা আটজন পর্যন্ত বাড়ে, ডিডব্লিউ জানায়। এই কাঠামোটি বিস্ফোরণের পর ধসে পড়ে এবং আটজনের মৃত্যু নিশ্চিত হয়েছে। ঘটনা জার্মান শহরে ঘটেছে।",
+   "পুলিশের মতে, একজন বাসিন্দা ইচ্ছাকৃতভাবে বিস্ফোরণ ঘটিয়ে কাঠামোর ধস ঘটিয়েছেন, ডিডব্লিউ রিপোর্ট করেছে। পুলিশ এই সম্ভাব্য ইচ্ছাকৃত কাজের উপর তদন্ত চালিয়ে যাচ্ছে।"
+  ],
+  "image_prompt": "illustration of a collapsed residential building with smoke and emergency lights, no people faces",
+  "category": "World",
+  "source": "DW",
+  "source_url": "https://www.dw.com/en/eighth-body-uncovered-in-leverkusen-house-collapse/a-79708217?maca=en-rss-en-all-1573-rdf",
+  "source_title": "Eighth body uncovered in Leverkusen house collapse",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/eighth-body-uncovered-in-leverkusen-house-collapse/a-79708217?maca=en-rss-en-all-1573-rdf",
+    "title": "Eighth body uncovered in Leverkusen house collapse"
+   }
+  ],
+  "published": "2026-12-30T07:18:00+00:00",
+  "added": "2026-12-30T07:28:57.850531+00:00",
+  "hidden": false
+ },
+ {
+  "id": "b59a6098314c",
+  "headline": "Middle East conflict disrupts fuel and cargo; US tariff policy faces new legal battle",
+  "summary": "Prothom Alo reports that fighting in the Middle East has hampered energy supplies and global shipping, while a US tariff dispute involving Donald Trump escalates legally.",
+  "body": [
+   "According to Prothom Alo, fighting in the Middle East in 2026 has interrupted the supply of fuel and hindered the transport of international goods.",
+   "At the same time, the United States faces a fresh legal challenge over the tariff policy of President Donald Trump, raising the dispute to a new level. Analysts note that the disruption could affect energy prices worldwide, while the legal battle may influence future trade regulations, making these developments among the five major events shaping global trade this year."
+  ],
+  "headline_bn": "মধ্যপ্রাচ্যের সংঘাত জ্বালানি ও পণ্য পরিবহন ব্যাহত, ট্রাম্পের শুল্ক নীতিতে নতুন আইনি লড়াই",
+  "summary_bn": "প্রথম আলো অনুযায়ী, মধ্যপ্রাচ্যের যুদ্ধ জ্বালানি সরবরাহ ও আন্তর্জাতিক শিপিংকে বাধাগ্রস্ত করেছে, আর যুক্তরাষ্ট্রে ট্রাম্পের শুল্ক নীতি নিয়ে আইনি বিরোধ তীব্র হয়েছে।",
+  "body_bn": [
+   "প্রথম আলো অনুযায়ী, ২০২৬ সালে মধ্যপ্রাচ্যের সংঘাতে জ্বালানি সরবরাহ ব্যাহত হয়েছে এবং আন্তর্জাতিক পণ্যের পরিবহনকে বাধাগ্রস্ত করেছে।",
+   "একই সময়ে, যুক্তরাষ্ট্রে প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের শুল্ক নীতি নিয়ে নতুন আইনি লড়াই উত্থিত হয়েছে, যা বিরোধকে নতুন স্তরে নিয়ে গেছে। বিশ্লেষকরা উল্লেখ করছেন যে এই বিঘ্ন বিশ্বব্যাপী জ্বালানি মূল্যে প্রভাব ফেলতে পারে, আর আইনি লড়াই ভবিষ্যৎ বাণিজ্য নীতিকে প্রভাবিত করতে পারে, ফলে এই ঘটনাগুলি এই বছরের বিশ্ব বাণিজ্যকে গঠনকারী পাঁচটি প্রধান ঘটনার মধ্যে অন্তর্ভুক্ত।"
+  ],
+  "image_prompt": "Illustration of disrupted shipping routes and legal documents over a map of the Middle East and United States",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/business/world-business/sxhx1tc04e",
+  "source_title": "যুদ্ধ, শুল্ক ও এআই: ২০২৬ সালে বিশ্ববাণিজ্যের বড় পাঁচটি ঘটনা",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/business/world-business/sxhx1tc04e",
+    "title": "যুদ্ধ, শুল্ক ও এআই: ২০২৬ সালে বিশ্ববাণিজ্যের বড় পাঁচটি ঘটনা"
+   }
+  ],
+  "published": "2026-12-30T07:13:27+00:00",
+  "added": "2026-12-30T07:29:05.643301+00:00",
+  "hidden": false
+ },
+ {
+  "id": "1330c5ff3180",
+  "headline": "PSG eyes Juventus winger Kenan Yildiz as January window opens",
+  "summary": "France 24 reports PSG may spend up to €100 million to sign Turkish winger Kenan Yildiz in the January transfer window.",
+  "body": [
+   "January’s transfer window opens on Friday, and Paris Saint‑Germain is preparing to reinforce its squad. Injuries to Khvicha Kvaratskhelia and Désiré Doué have prompted the club to identify several targets, among them Turkish winger Kenan Yildiz.",
+   "According to France 24, the Juventus prodigy is reportedly open to a move to the French capital, and PSG could be ready to allocate up to €100 million to secure his services."
+  ],
+  "headline_bn": "জানুয়ারি উইন্ডোতে পিএসজি জুভেন্টাসের উইংার কেনান ইয়িলদিজকে লক্ষ্য করেছে",
+  "summary_bn": "ফ্রান্স ২৪ জানিয়েছে পিএসজি কেনান ইয়িলদিজকে সই করাতে সর্বোচ্চ ১০০ মিলিয়ন ইউরো খরচ করতে পারে",
+  "body_bn": [
+   "জানুয়ারি স্থানান্তর উইন্ডো শুক্রবার খুলতে চলেছে এবং প্যারিস সেন্ট‑জার্মেইন (পিএসজি) তাদের স্কোয়াড শক্তিশালী করতে প্রস্তুত। খভিচা কভারাটস্কেলিয়া ও দেজিরে ডুয়ের আঘাতের পর ক্লাব কয়েকটি লক্ষ্য চিহ্নিত করেছে, যার মধ্যে তুর্কি উইংার কেনান ইয়িলদিজ অন্তর্ভুক্ত।",
+   "জুভেন্টাসের তরুণ প্রতিভা এই সম্ভাব্য স্থানান্তরে উন্মুক্ত বলে রিপোর্ট করা হয়েছে, এবং পিএসজি তাকে অর্জন করতে সর্বোচ্চ ১০০ মিলিয়ন ইউরো ব্যয় করতে ইচ্ছুক।"
+  ],
+  "image_prompt": "Illustration of a football transfer market board with player silhouettes, euro symbols and club logos, no faces or text",
+  "category": "Sports",
+  "source": "France 24",
+  "source_url": "https://www.france24.com/en/tv-shows/sports/20261230-psg-ready-to-make-a-move-for-juventus-turkish-prodigy-kenan-yildiz",
+  "source_title": "PSG ready to make a move for Juventus' Turkish prodigy Kenan Yildiz",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/tv-shows/sports/20261230-psg-ready-to-make-a-move-for-juventus-turkish-prodigy-kenan-yildiz",
+    "title": "PSG ready to make a move for Juventus' Turkish prodigy Kenan Yildiz"
+   }
+  ],
+  "published": "2026-12-30T06:59:55+00:00",
+  "added": "2026-12-30T07:29:12.747442+00:00",
+  "hidden": false
+ },
+ {
+  "id": "9ea8d5bed53d",
+  "headline": "Rain Halts New Zealand's Chance for Historic Test Series Win in Australia",
+  "summary": "Rain ended the series after New Zealand led 1‑0, a win in Australia they haven't achieved since 1985‑86.",
+  "body": [
+   "New Zealand took a 1-0 lead in the four‑Test series after a victory in Adelaide, but rain forced the remaining matches to be abandoned, denying the team a possible historic series win in Australia.",
+   "The Kiwis have not secured a Test series win on Australian soil since the 1985‑86 season, making the lost opportunity particularly notable."
+  ],
+  "headline_bn": "বৃষ্টির কারণে নিউজিল্যান্ডের অস্ট্রেলিয়ায় ঐতিহাসিক টেস্ট সিরিজ জয়ের সুযোগ নষ্ট",
+  "summary_bn": "বৃষ্টি সিরিজ শেষ করে, যদিও নিউজিল্যান্ড ১-০ নেতৃত্বে ছিল, ১৯৮৫-৮৬ সালের পর অস্ট্রেলিয়ায় জয় না পেয়ে",
+  "body_bn": [
+   "অস্ট্রেলিয়ায় অনুষ্ঠিত চারটি টেস্টের প্রথম ম্যাচে নিউজিল্যান্ড জয় পেয়ে সিরিজে ১-০ নেতৃত্বে ছিল। তবে বৃষ্টির কারণে পরবর্তী ম্যাচগুলো বাতিল হয়ে, সম্ভাব্য ঐতিহাসিক জয় রোধ হয়েছে।",
+   "নিউজিল্যান্ডের অস্ট্রেলিয়ায় সিরিজ জয়ের শেষ সফলতা ১৯৮৫-৮৬ মৌসুমে ছিল, তাই এই সুযোগের হারানো উল্লেখযোগ্য।"
+  ],
+  "image_prompt": "cricket field under cloudy sky with rain clouds, wet pitch, no players visible",
+  "category": "Sports",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/sports/2026/12/30/new-zealand-australia-third-test-drawn-rain-melbourne-cricket?traffic_source=rss",
+  "source_title": "New Zealand denied historic Test series win over Australia by rain",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/sports/2026/12/30/new-zealand-australia-third-test-drawn-rain-melbourne-cricket?traffic_source=rss",
+    "title": "New Zealand denied historic Test series win over Australia by rain"
+   }
+  ],
+  "published": "2026-12-30T06:56:51+00:00",
+  "added": "2026-12-30T07:29:57.585934+00:00",
+  "hidden": false
+ },
+ {
+  "id": "5d527720b5bd",
+  "headline": "Over 60,000 Gather at Melbourne Cricket Ground to See Rescuer, Not Just Test Match",
+  "summary": "More than 60,000 spectators attended the MCG, drawn by the presence of a rescuer rather than solely the cricket test.",
+  "body": [
+   "According to Prothom Alo, more than 60,000 people were present at the Melbourne Cricket Ground (MCG) on the day of the test match. The crowd, however, was not there solely to watch the cricket event; they came to see a rescuer, as reported by the outlet."
+  ],
+  "headline_bn": "মেলবোর্ন ক্রিকেট গ্রাউন্ডে ৬০,০০০‑এর বেশি দর্শক উদ্ধারকর্তা দেখার জন্য সমবেত",
+  "summary_bn": "৬০,০০০‑এর বেশি মানুষ টেস্ট ম্যাচের চেয়ে উদ্ধারকর্তার উপস্থিতি দেখতে এসেছেন।",
+  "body_bn": [
+   "প্রথম আলো অনুসারে, মেলবোর্ন ক্রিকেট গ্রাউন্ড (এমসিজি) তে টেস্টের দিন ৬০,০০০‑এর বেশি মানুষ উপস্থিত ছিলেন। তবে দর্শকরা শুধুমাত্র ক্রিকেট টেস্ট দেখার জন্য নয়, উদ্ধারকর্তা দেখার জন্য সেখানে এসেছিলেন।"
+  ],
+  "image_prompt": "crowded cricket stadium with spectators, generic illustration, no faces, flags, logos or text",
+  "category": "Sports",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/sports/cricket/p20gc8sj5z",
+  "source_title": "একটা বল, একটা শূন্য এবং নীরবতার নাম ডোনাল্ড ‘ডাক’",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/sports/cricket/p20gc8sj5z",
+    "title": "একটা বল, একটা শূন্য এবং নীরবতার নাম ডোনাল্ড ‘ডাক’"
+   }
+  ],
+  "published": "2026-12-30T06:46:05+00:00",
+  "added": "2026-12-30T07:30:04.103077+00:00",
+  "hidden": false
+ },
+ {
+  "id": "ec86e1af6309",
+  "headline": "University student sent back from airport after three immigration interrogations",
+  "summary": "A university student attempting to travel alone to China on a tourist visa was returned by immigration after three rounds of questioning, reports Prothom Alo.",
+  "body": [
+   "A university student who planned to travel alone to China on a tourist visa was stopped at the airport, according to Prothom Alo. Immigration officials questioned her three times before deciding to send her back.",
+   "The student, identified as Aankhi Binte Ainal, was escorted from the terminal and denied entry, with officials citing the repeated inquiries as the reason for the return."
+  ],
+  "headline_bn": "বিশ্ববিদ্যালয় শিক্ষার্থীকে চীনে একা যাওয়ার চেষ্টাে ইমিগ্রেশন ফেরত পাঠাল",
+  "summary_bn": "একটি পর্যটক ভিসা নিয়ে একা চীনে যাওয়ার ইচ্ছা প্রকাশকারী শিক্ষার্থীকে তিনবার জিজ্ঞাসাবাদের পর বিমানবন্দরে ফেরত পাঠানো হয়েছে, প্রথাম আলো জানায়।",
+  "body_bn": [
+   "প্রথাম আলোর রিপোর্ট অনুযায়ী, পর্যটক ভিসা নিয়ে একা চীনে যাওয়ার পরিকল্পনা করা একটি বিশ্ববিদ্যালয় শিক্ষার্থীকে বিমানবন্দরে ইমিগ্রেশন থামিয়ে তিনবার জিজ্ঞাসাবাদ করে ফেরত পাঠানো হয়।",
+   "শিক্ষার্থী, যাকে আঁখি বিনতে আয়নাল বলা হয়েছে, টার্মিনাল থেকে বের করে দেওয়া হয় এবং পুনরায় প্রবেশের অনুমতি না দেওয়া হয়, পুনরাবৃত্তি প্রশ্নের ভিত্তিতে এই সিদ্ধান্ত নেওয়া হয়েছে।"
+  ],
+  "image_prompt": "illustration of an airport immigration desk with documents and a traveler being turned away, no faces or logos",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/9g1rbpv4mr",
+  "source_title": "একা চীনে যেতে বাধা, ইমিগ্রেশন থেকে ফেরত পাঠানো হলো নারী শিক্ষার্থীকে",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/9g1rbpv4mr",
+    "title": "একা চীনে যেতে বাধা, ইমিগ্রেশন থেকে ফেরত পাঠানো হলো নারী শিক্ষার্থীকে"
+   }
+  ],
+  "published": "2026-12-30T06:43:53+00:00",
+  "added": "2026-12-30T07:30:11.169916+00:00",
+  "hidden": false
+ },
+ {
+  "id": "887d7ff1f0f0",
+  "headline": "Two Taiwanese F-16 Jets Collide on Arizona Airport Tarmac",
+  "summary": "Both pilots escaped without apparent injuries, US Air Force said.",
+  "body": [
+   "Two F-16 fighter jets collided on the tarmac of an airport in Arizona. According to Al Jazeera English, the US Air Force reported that one jet rear‑ended the other while both were on the ground. The aircraft belong to the Taiwanese Air Force and were in the United States for training exercises, as noted by DW.",
+   "Both pilots were able to leave their aircraft without any apparent injuries, a detail confirmed by both news outlets. The incident highlights the risks inherent in flight‑training operations even when conducted on the ground."
+  ],
+  "headline_bn": "অ্যারিজোনার বিমানবন্দরে দুইটি তাইওয়ানী এফ‑১৬ জেট সংঘর্ষ",
+  "summary_bn": "উভয় পাইলট কোনো স্পষ্ট আঘাত ছাড়াই নিরাপদে বেরিয়ে গেছেন, যুক্তরাষ্ট্রের বিমান বাহিনী জানিয়েছে।",
+  "body_bn": [
+   "অ্যারিজোনার একটি বিমানবন্দরের টার্মাকে দুইটি এফ‑১৬ যোদ্ধা জেট সংঘর্ষে লিপ্ত হয়েছে। আল জাজিরা ইংরেজি অনুসারে, যুক্তরাষ্ট্রের বিমান বাহিনী জানিয়েছে যে একটি জেট অন্যটির পেছন থেকে আঘাত করেছে, উভয়ই মাটিতে ছিল। ডব্লিউ ডব্লিউ উল্লেখ করেছে যে এই বিমানগুলো তাইওয়ানী বিমানবাহিনীর এবং প্রশিক্ষণ ব্যায়ামের জন্য যুক্তরাষ্ট্রে ছিল।",
+   "উভয় পাইলট কোনো স্পষ্ট আঘাত ছাড়াই নিরাপদে বেরিয়ে গেছেন, যা উভয় সংবাদ সংস্থা নিশ্চিত করেছে। এই ঘটনা প্রশিক্ষণ চলাকালীন মাটিতে ঘটলেও সামরিক উড়ান কার্যক্রমের ঝুঁকি প্রকাশ করে।"
+  ],
+  "image_prompt": "Illustration of two military fighter jets on an airport runway with a small plume of smoke, no people or logos",
+  "category": "World",
+  "source": "Al Jazeera English, DW",
+  "source_url": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss",
+  "source_title": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss",
+    "title": "Two F-16 fighter jets collide on tarmac at US airport in Arizona"
+   },
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757?maca=en-rss-en-all-1573-rdf",
+    "title": "US: F-16 fighter jets collide on tarmac of Arizona airport"
+   }
+  ],
+  "published": "2026-12-30T04:01:48+00:00",
+  "added": "2026-12-30T07:28:41.718565+00:00",
+  "hidden": false,
+  "image": "data/img/887d7ff1f0f0.jpg"
+ },
+ {
+  "id": "3f51d565a08d",
+  "headline": "Trump claims US and Cuba engaged in 'extremely good talks' after airstrikes",
+  "summary": "President Trump says Secretary of State Rubio is holding hourly talks with Cuban officials to convey US terms.",
+  "body": [
+   "President Donald Trump said on Tuesday that Washington is having “extremely good talks” with Cuba following recent US airstrikes on the island. He added that the discussions are proceeding positively.",
+   "Trump also stated that Secretary of State Marco Rubio is speaking with Cuban officials on an hourly basis to deliver the United States’ terms, a claim reported by both France 24 and Al Jazeera English.",
+   "The airstrikes, carried out by US forces, preceded the diplomatic outreach, according to the reports."
+  ],
+  "headline_bn": "ট্রাম্পের মতে যুক্তরাষ্ট্র ও কিউবার মধ্যে 'অত্যন্ত ভাল আলোচনা' চলছে",
+  "summary_bn": "প্রেসিডেন্ট ট্রাম্প জানান সেক্রেটারি রুবিও ঘন্টায় একবার কিউবীয় কর্মকর্তাদের সঙ্গে কথা বলছেন যুক্তরাষ্ট্রের শর্ত পৌঁছাতে।",
+  "body_bn": [
+   "ডোনাল্ড ট্রাম্প মঙ্গলবার বলেন, যুক্তরাষ্ট্র কিউবার সঙ্গে সাম্প্রতিক বায়ু হামলার পর 'অত্যন্ত ভাল আলোচনা' চালাচ্ছে। তিনি উল্লেখ করেন, এই আলোচনাগুলি ইতিবাচকভাবে এগোচ্ছে।",
+   "ট্রাম্প আরও জানিয়েছেন, সেক্রেটারি অফ স্টেট মার্কো রুবিও ঘন্টায় একবার কিউবীয় কর্মকর্তাদের সঙ্গে কথা বলছেন যুক্তরাষ্ট্রের শর্ত পৌঁছাতে, যা ফ্রান্স ২৪ ও আল জাজিরা ইংরেজি উভয়ই রিপোর্ট করেছে।",
+   "বায়ু হামলাগুলি, যা যুক্তরাষ্ট্রের বাহিনীর দ্বারা পরিচালিত, আলোচনার আগে সংঘটিত হয়েছে, সূত্রগুলো জানায়।"
+  ],
+  "image_prompt": "a conference room with a round table, documents, a globe and a digital map of the Caribbean, representing diplomatic talks",
+  "category": "Politics",
+  "source": "France 24, Al Jazeera English",
+  "source_url": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
+  "source_title": "Live: Trump says Washington is having 'extremely good talks' with Cuba",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
+    "title": "Live: Trump says Washington is having 'extremely good talks' with Cuba"
+   },
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
+    "title": "Trump says Rubio holding daily talks with Cuba after US strikes"
+   }
+  ],
+  "published": "2026-12-30T03:20:20+00:00",
+  "added": "2026-12-30T07:28:49.031230+00:00",
+  "hidden": false
+ },
+ {
   "id": "659e36214967",
   "headline": "Mahamid Arabs Fleeing Niger Heighten Tensions on Nigeria Border",
   "summary": "Al Jazeera English reports that Mahamid Arabs fleeing Niger are causing tension as border residents balance security worries with family and livelihood ties.",
@@ -18309,249 +18559,5 @@
   "published": "2026-12-07T07:09:40+00:00",
   "added": "2026-12-07T10:03:45.496547+00:00",
   "hidden": false
- },
- {
-  "id": "8e8f4bb7ac7e",
-  "headline": "Top ten passwords show little change in 2026, says Prothom Alo",
-  "summary": "Prothom Alo reports that the most common passwords remain largely unchanged as users keep default or simple choices.",
-  "body": [
-   "According to Prothom Alo, the list of the ten most common passwords for 2026 shows little variation compared with previous years. The annual review indicates that the same simple strings continue to dominate the rankings.",
-   "The outlet notes that many users do not change the default password assigned when creating an account, opting instead for the easiest option available. This behavior contributes to the persistence of the same passwords at the top of the list."
-  ],
-  "headline_bn": "২০২৬ সালে শীর্ষ দশ পাসওয়ার্ডে পরিবর্তন কম, প্রথাম আলো রিপোর্ট",
-  "summary_bn": "প্রথাম আলো জানিয়েছে, অধিকাংশ ব্যবহারকারী ডিফল্ট বা সহজ পাসওয়ার্ডই বেছে নেয়, ফলে শীর্ষ তালিকায় পরিবর্তন কম।",
-  "body_bn": [
-   "প্রথাম আলোর প্রতিবেদন অনুযায়ী, ২০২৬ সালের শীর্ষ দশটি সর্বাধিক ব্যবহৃত পাসওয়ার্ডের তালিকায় পূর্বের বছরের তুলনায় তেমন কোনো পরিবর্তন দেখা যায় না। বার্ষিক বিশ্লেষণে একই সহজ স্ট্রিংগুলো শীর্ষে রয়েছে।",
-   "আউটলেট উল্লেখ করেছে যে, অ্যাকাউন্ট তৈরি করার সময় অনেক ব্যবহারকারী ডিফল্ট পাসওয়ার্ড পরিবর্তন করতে চান না এবং সবচেয়ে সহজ বিকল্পই বেছে নেন। এই প্রবণতা একই পাসওয়ার্ডের ধারাবাহিক উপস্থিতি নিশ্চিত করে।"
-  ],
-  "image_prompt": "generic illustration of a computer login screen with a simple password field, no faces, flags or logos",
-  "category": "Technology",
-  "source": "Prothom Alo",
-  "source_url": "https://www.kishoralo.com/feature/t1c1ibd1it",
-  "source_title": "২০২৬ সালের সবচেয়ে কমন ১০ পাসওয়ার্ড",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.kishoralo.com/feature/t1c1ibd1it",
-    "title": "২০২৬ সালের সবচেয়ে কমন ১০ পাসওয়ার্ড"
-   }
-  ],
-  "published": "2026-12-07T01:00:00+00:00",
-  "added": "2026-12-07T01:21:46.858937+00:00",
-  "hidden": false
- },
- {
-  "id": "18516135713a",
-  "headline": "Netflix releases six‑episode adaptation of ‘Pride and Prejudice’ on Dec 3",
-  "summary": "The classic love story arrives on the platform as a six‑part series debuting Dec 3.",
-  "body": [
-   "According to Prothom Alo, Netflix has brought a two‑century‑old romance back to screens with a new adaptation. The streaming service launched a six‑episode series titled “Pride and Prejudice” on December 3. The release marks another iteration of the enduring narrative, now presented in a modern streaming format."
-  ],
-  "headline_bn": "নেটফ্লিক্সে ‘প্রাইড অ্যান্ড প্রেজুডিস’ ছয় পর্বের সিরিজ, ৩ ডিসেম্বর মুক্তি",
-  "summary_bn": "প্রাচীন প্রেমের গল্পটি নেটফ্লিক্সে নতুনভাবে উপস্থাপিত, ছয় পর্বে ৩ ডিসেম্বর প্রকাশিত।",
-  "body_bn": [
-   "প্রথম আলো অনুযায়ী, নেটফ্লিক্স দুই শতাব্দীর পুরোনো প্রেমের গল্পকে আবার পর্দায় এনেছে। ‘প্রাইড অ্যান্ড প্রেজুডিস’ শিরোনামের ছয় পর্বের সিরিজটি ৩ ডিসেম্বর মুক্তি পেয়েছে, যা ঐতিহ্যবাহী কাহিনীর আধুনিক স্ট্রিমিং রূপ।"
-  ],
-  "image_prompt": "illustration of an open classic novel beside a streaming device screen showing a series title, no faces or logos",
-  "category": "Culture",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/entertainment/ott/he4fjyfeum",
-  "source_title": "দুই শ বছরের পুরোনো প্রেমের গল্প কেন বারবার ফিরে আসে পর্দায়",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/entertainment/ott/he4fjyfeum",
-    "title": "দুই শ বছরের পুরোনো প্রেমের গল্প কেন বারবার ফিরে আসে পর্দায়"
-   }
-  ],
-  "published": "2026-12-07T01:00:00+00:00",
-  "added": "2026-12-07T01:21:54.049503+00:00",
-  "hidden": false
- },
- {
-  "id": "7ed07c2399f2",
-  "headline": "US military conducts new boat strike in Caribbean Sea, two killed",
-  "summary": "The latest US naval attack in the Caribbean Sea has killed two, raising the death toll of Donald Trump's boat‑strike campaign to over 250 since September 2025.",
-  "body": [
-   "The US military launched another boat strike in the Caribbean Sea, resulting in two fatalities, according to Al Jazeera English. The operation is part of an ongoing series of attacks targeting vessels in the region.",
-   "The campaign, linked to former President Donald Trump, has caused more than 250 deaths since it began in September 2025, according to the same source."
-  ],
-  "headline_bn": "যুক্তরাষ্ট্রের সামরিক বাহিনী ক্যারিবিয়ান সাগরে নতুন নৌকা আক্রমণ, দুইজন নিহত",
-  "summary_bn": "ক্যারিবিয়ান সাগরে সাম্প্রতিক যুক্তরাষ্ট্রের নৌকা আক্রমণে দুইজনের মৃত্যু, সেপ্টেম্বর ২০২৫ থেকে ডোনাল্ড ট্রাম্পের নৌকা-আক্রমণ ক্যাম্পেইনের মৃত্যুহার ২৫০‑এর বেশি।",
-  "body_bn": [
-   "যুক্তরাষ্ট্রের সামরিক বাহিনী ক্যারিবিয়ান সাগরে আরেকটি নৌকা আক্রমণ চালায়, যার ফলে দুইজনের মৃত্যু হয়, আল জাজিরা ইংলিশের মতে। এই অভিযানটি অঞ্চলে চলমান নৌকা আক্রমণ সিরিজের অংশ।",
-   "প্রাক্তন প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের সঙ্গে যুক্ত এই ক্যাম্পেইনটি সেপ্টেম্বর ২০২৫ থেকে শুরু হয়ে ২৫০‑এর বেশি মৃত্যুর কারণ হয়েছে, একই সূত্রে উল্লেখ করা হয়েছে।"
-  ],
-  "image_prompt": "illustration of a naval boat on the Caribbean Sea with waves, no people, flags, logos, or text",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
-  "source_title": "US military launches another boat strike in Caribbean Sea, killing two",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
-    "title": "US military launches another boat strike in Caribbean Sea, killing two"
-   }
-  ],
-  "published": "2026-12-07T00:40:11+00:00",
-  "added": "2026-12-07T01:22:01.825881+00:00",
-  "hidden": false
- },
- {
-  "id": "0a2b8c46c809",
-  "headline": "School Teacher Faces High Cost for Regular Therapy Sessions",
-  "summary": "Shirin Akhtar requires therapy every 21 days at a cost of about 120,000 taka per session, with seven sessions completed.",
-  "body": [
-   "According to Prothom Alo, school teacher Shirin Akhtar must undergo therapy once every 21 days. Each session costs roughly 120,000 taka, a significant expense for the individual.",
-   "The report notes that Akhtar has already received seven such therapy sessions, highlighting the recurring financial burden associated with her ongoing treatment."
-  ],
-  "headline_bn": "স্কুল শিক্ষকের থেরাপি সেশনের উচ্চ খরচ",
-  "summary_bn": "শিরিন আক্তারকে প্রতি ২১ দিন পরপর থেরাপি নিতে হয়, প্রতি সেশনের খরচ প্রায় ১ লাখ ২০ হাজার টাকা; এখন পর্যন্ত তিনি সাতটি সেশন সম্পন্ন করেছেন।",
-  "body_bn": [
-   "প্রথম আলো অনুযায়ী, শিরিন আক্তার নামের একজন স্কুল শিক্ষককে প্রতি ২১ দিন পরপর থেরাপি নিতে হয়। প্রতিটি সেশনের খরচ প্রায় ১ লাখ ২০ হাজার টাকা, যা ব্যক্তির জন্য বড় ব্যয়।",
-   "রিপোর্টে উল্লেখ করা হয়েছে যে আক্তার ইতিমধ্যে সাতটি থেরাপি সেশন সম্পন্ন করেছেন, যা তার চলমান চিকিৎসার আর্থিক চাপকে তুলে ধরে।"
-  ],
-  "image_prompt": "illustration of a school teacher looking at medical bills and a calendar, generic, no faces",
-  "category": "Health",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/qj3sl84vxn",
-  "source_title": "একজন স্কুলশিক্ষককে বাঁচাতে এগিয়ে আসুন",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/qj3sl84vxn",
-    "title": "একজন স্কুলশিক্ষককে বাঁচাতে এগিয়ে আসুন"
-   }
-  ],
-  "published": "2026-12-07T00:30:00+00:00",
-  "added": "2026-12-07T01:22:09.245861+00:00",
-  "hidden": false
- },
- {
-  "id": "525843284dcb",
-  "headline": "Harare launches mobile courtroom to serve Zimbabwe’s underserved areas",
-  "summary": "Al Jazeera English reports a new mobile courtroom in Harare aims to bring legal services closer to remote Zimbabwean communities.",
-  "body": [
-   "Harare has introduced a mobile courtroom, a vehicle equipped to function as a judicial venue, according to Al Jazeera English.",
-   "The initiative is intended to extend access to justice for Zimbabwe’s underserved communities, reducing the distance citizens must travel to reach a traditional court."
-  ],
-  "headline_bn": "হারারে চালু নতুন মোবাইল আদালত, জিম্বাবুয়ের অবহেলিত এলাকায় ন্যায়বিচার পৌঁছে দেবে",
-  "summary_bn": "Al Jazeera English জানায়, হারারে নতুন মোবাইল আদালত দূরবর্তী জিম্বাবুয়ে সম্প্রদায়ের কাছে আইনি সেবা নিয়ে আসবে।",
-  "body_bn": [
-   "Al Jazeera English অনুযায়ী, হারারে একটি মোবাইল আদালত চালু হয়েছে, যা একটি গাড়ি হিসেবে বিচারিক কার্যক্রম পরিচালনা করতে সক্ষম।",
-   "এই উদ্যোগের লক্ষ্য জিম্বাবুয়ের অবহেলিত সম্প্রদায়গুলোকে ন্যায়বিচার সহজলভ্য করা, যাতে নাগরিকদের প্রচলিত আদালতে যাওয়ার দূরত্ব কমে যায়।"
-  ],
-  "image_prompt": "illustration of a mobile courtroom vehicle traveling through rural Zimbabwe, with a judge's bench inside, no faces",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss",
-  "source_title": "Justice on wheels: Inside Harare’s new mobile courtroom",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss",
-    "title": "Justice on wheels: Inside Harare’s new mobile courtroom"
-   }
-  ],
-  "published": "2026-12-07T00:04:59+00:00",
-  "added": "2026-12-07T01:22:17.020562+00:00",
-  "hidden": false
- },
- {
-  "id": "6e911fe85585",
-  "headline": "US admits its own aircraft mistakenly shot down an F‑16 near Hormuz",
-  "summary": "The US military says an F‑16 was downed near Hormuz after an allied aircraft mis‑targeted it.",
-  "body": [
-   "The US military confirmed that an F‑16 fighter jet was lost near the strategic Strait of Hormuz. According to the statement, the aircraft was downed because another US aircraft incorrectly targeted it, leading to the crash.",
-   "The incident highlights the risks of operational errors in a highly contested airspace, though no further details were provided about the circumstances or any casualties."
-  ],
-  "headline_bn": "ইউএস স্বীকার করেছে হরমুজের কাছে নিজের বিমান ভুল করে একটি এফ‑১৬ ধ্বংস করেছে",
-  "summary_bn": "ইউএস সামরিকের মতে, হরমুজের নিকটে আরেকটি যুক্তরাষ্ট্রের বিমান ভুল লক্ষ্যবস্তু করে এফ‑১৬টি নিক্ষেপ করেছে।",
-  "body_bn": [
-   "ইউএস সামরিক জানিয়েছে যে হরমুজ প্রণালীতে একটি এফ‑১৬ যুদ্ধবিমান ধ্বংস হয়েছে। বিবৃতিতে বলা হয়েছে, আরেকটি যুক্তরাষ্ট্রের বিমান ভুলভাবে লক্ষ্যবস্তু নির্ধারণের ফলে এই দুর্ঘটনা ঘটেছে।",
-   "এই ঘটনার ফলে উচ্চ-ঝুঁকিপূর্ণ আকাশীয় অঞ্চলে অপারেশনাল ত্রুটির সম্ভাবনা প্রকাশ পেয়েছে, যদিও ঘটনার বিশদ বা কোনো প্রাণহানির তথ্য দেওয়া হয়নি।"
-  ],
-  "image_prompt": "Illustration of two fighter jets over sea with one trailing smoke, no identifiable markings",
-  "category": "World",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
-  "source_title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
-    "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft"
-   }
-  ],
-  "published": "2026-12-07T00:00:00+00:00",
-  "added": "2026-12-07T01:22:24.457845+00:00",
-  "hidden": false
- },
- {
-  "id": "cf9570615486",
-  "headline": "Traveller from DRC Tested for Ebola in Australia after Reporting Symptoms",
-  "summary": "New South Wales health officials say a returning traveller shows non‑specific infection symptoms resembling Ebola, prompting testing.",
-  "body": [
-   "A traveller returning from the Democratic Republic of Congo was tested for possible Ebola after exhibiting non‑specific symptoms, according to Al Jazeera English. Australian health authorities initiated the test as a precautionary measure.",
-   "New South Wales health officials said the individual's symptoms are non‑specific and similar to those of Ebola, leading to the decision to conduct testing. No further details were released."
-  ],
-  "headline_bn": "ডিআরসি থেকে ফিরে আসা ভ্রমণকারীকে অস্ট্রেলিয়ায় ইবোলা সন্দেহে পরীক্ষা করা হয়েছে",
-  "summary_bn": "নিউ সাউথ ওয়েলসের স্বাস্থ্য কর্মকর্তারা বলছেন, রোগীর উপসর্গ ইবোলার মতো, তাই পরীক্ষা করা হয়েছে।",
-  "body_bn": [
-   "ডেমোক্রেটিক রিপাবলিক অফ কংগো থেকে ফিরে আসা একজন ভ্রমণকারীকে ইবোলা সন্দেহে পরীক্ষা করা হয়েছে, আল জাজিরা ইংলিশের রিপোর্ট অনুযায়ী। অস্ট্রেলিয়ার স্বাস্থ্য কর্তৃপক্ষ সতর্কতামূলকভাবে পরীক্ষা শুরু করেছে।",
-   "নিউ সাউথ ওয়েলসের স্বাস্থ্য কর্মকর্তারা জানিয়েছেন যে রোগীর উপসর্গগুলো অ‑নির্দিষ্ট এবং ইবোলার মতো, ফলে পরীক্ষা করা হয়েছে। অতিরিক্ত কোনো তথ্য প্রকাশ করা হয়নি।"
-  ],
-  "image_prompt": "illustration of a medical lab with biohazard symbols and test tubes, representing Ebola testing",
-  "category": "Health",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss",
-  "source_title": "Traveller returning from DRC tested for possible Ebola in Australia",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss",
-    "title": "Traveller returning from DRC tested for possible Ebola in Australia"
-   }
-  ],
-  "published": "2026-12-06T23:48:53+00:00",
-  "added": "2026-12-07T01:22:31.937132+00:00",
-  "hidden": false
- },
- {
-  "id": "d8801d8d69d8",
-  "headline": "US admits incorrect targeting led to downing of F-16 near Iran",
-  "summary": "A preliminary US assessment says another American aircraft mistakenly targeted the fighter jet, and the Pentagon drops the term 'friendly fire'.",
-  "body": [
-   "The United States military has issued a preliminary assessment that an American aircraft mistakenly targeted an F‑16 fighter jet near Iran, leading to its downing. The assessment supports Iran’s claim that another US aircraft was responsible for the strike and describes the cause as \"incorrect targeting.\"",
-   "In a related statement, the Pentagon said it will no longer refer to such incidents as \"friendly fire,\" indicating a change in how accidental engagements are described. No additional information on the circumstances or casualties has been released."
-  ],
-  "headline_bn": "যুক্তরাষ্ট্র স্বীকার করেছে ইরানের নিকটে F-16 ধ্বংসে ভুল লক্ষ্যবস্তু নির্বাচন",
-  "summary_bn": "প্রাথমিক মূল্যায়নে বলা হয়েছে আরেকটি আমেরিকান বিমান ভুল করে জেটটি আক্রমণ করেছে, এবং পেন্টাগন 'ফ্রেন্ডলি ফায়ার' শব্দটি ব্যবহার বন্ধ করবে।",
-  "body_bn": [
-   "যুক্তরাষ্ট্রের সামরিক বাহিনী একটি প্রাথমিক মূল্যায়ন প্রকাশ করেছে, যেখানে বলা হয়েছে আরেকটি আমেরিকান বিমান ইরানের নিকটে একটি F‑16 যোদ্ধা জেটকে ভুলভাবে লক্ষ্যবস্তু করে ধ্বংস করেছে। এই মূল্যায়ন ইরানের দাবি সমর্থন করে যে অন্য একটি মার্কিন বিমানই আক্রমণের জন্য দায়ী এবং ঘটনাটিকে “ভুল লক্ষ্যবস্তু নির্বাচন” হিসেবে চিহ্নিত করেছে।",
-   "একই সঙ্গে পেন্টাগন জানিয়েছে যে ভবিষ্যতে এমন ঘটনার জন্য “ফ্রেন্ডলি ফায়ার” শব্দটি ব্যবহার করা হবে না, যা দুর্ঘটনাজনিত সংঘর্ষের বর্ণনায় পরিবর্তন নির্দেশ করে। ঘটনার বিশদ বা আহতের সংখ্যা সম্পর্কে অতিরিক্ত কোনো তথ্য প্রকাশ করা হয়নি।"
-  ],
-  "image_prompt": "illustration of a fighter jet crash site with smoke and debris, no people, generic landscape",
-  "category": "World",
-  "source": "Al Jazeera English, DW",
-  "source_url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
-  "source_title": "US says F-16 likely downed by ‘incorrect targeting’ near Iran",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
-    "title": "US says F-16 likely downed by ‘incorrect targeting’ near Iran"
-   },
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/us-says-american-aircraft-mistakenly-targeted-f-16-downed-near-iran/a-80154172?maca=en-rss-en-all-1573-rdf",
-    "title": "US says American aircraft mistakenly targeted F-16 downed near Iran"
-   }
-  ],
-  "published": "2026-12-06T23:36:49+00:00",
-  "added": "2026-12-07T01:21:38.426459+00:00",
-  "hidden": false,
-  "image": "data/img/d8801d8d69d8.jpg"
  }
 ]
