@@ -1,5 +1,265 @@
 [
  {
+  "id": "8b8cd508a126",
+  "headline": "Greek artisans work to revive ancient wooden boat-building tradition",
+  "summary": "A new generation in Greece is seeking to restore a millennia‑old wooden boat‑building craft that has sharply declined.",
+  "body": [
+   "According to NPR World, Greece’s wooden boat‑building tradition stretches back thousands of years but has fallen sharply in recent times. The loss of skilled craftsmen has left the historic practice on the brink of disappearance.",
+   "A younger cohort of builders is now emerging, dedicating themselves to learning and teaching the techniques of the trade. Their efforts aim to safeguard cultural heritage and re‑establish the craft as a living art form in coastal communities."
+  ],
+  "headline_bn": "গ্রীসের কারিগররা পুনরুজ্জীবিত করছেন প্রাচীন কাঠের নৌকা নির্মাণ ঐতিহ্য",
+  "summary_bn": "একটি নতুন প্রজন্ম গ্রীসে হাজার বছরের পুরনো কাঠের নৌকা তৈরির শিল্পকে পুনরুদ্ধার করার চেষ্টা করছে, যা সম্প্রতি উল্লেখযোগ্যভাবে হ্রাস পেয়েছে।",
+  "body_bn": [
+   "NPR World‑এর মতে, গ্রীসের কাঠের নৌকা নির্মাণের ঐতিহ্য হাজার হাজার বছর পুরনো, তবে সাম্প্রতিক বছরগুলোতে তা তীব্রভাবে হ্রাস পেয়েছে। দক্ষ কারিগরদের অভাব ঐতিহাসিক এই শিল্পকে বিলুপ্তির কিনারায় নিয়ে এসেছে।",
+   "একটি নতুন প্রজন্মের নির্মাতা এখন উদয় হয়েছে, যারা এই কারিগরির কৌশল শিখে এবং শেখাতে নিবেদিত। তাদের প্রচেষ্টা সাংস্কৃতিক ঐতিহ্য রক্ষা এবং উপকূলীয় সম্প্রদায়ে এই শিল্পকে জীবন্ত রূপে পুনঃপ্রতিষ্ঠা করা লক্ষ্য করে।"
+  ],
+  "image_prompt": "Illustration of artisans shaping wooden hulls on a traditional boat workshop by the sea",
+  "category": "Culture",
+  "source": "NPR World",
+  "source_url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+  "source_title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+  "sources": [
+   {
+    "name": "NPR World",
+    "url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+    "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building"
+   }
+  ],
+  "published": "2026-12-31T17:24:51+00:00",
+  "added": "2026-12-31T17:36:38.591475+00:00",
+  "hidden": false
+ },
+ {
+  "id": "e62432f68471",
+  "headline": "Armed men kidnap soldier's wife and daughter after stopping car on highway",
+  "summary": "According to Prothom Alo, a sudden noise led a driver to stop, after which an armed group seized the vehicle and held the soldier's family at knife-point.",
+  "body": [
+   "Prothom Alo reported that a sudden, alarming sound on a highway caused a driver to stop his vehicle. As the driver exited, several armed individuals surrounded the car. The attackers seized the wife and daughter of a soldier who was inside the vehicle, holding a knife to their throats. The incident was described as a kidnapping carried out at gunpoint. The report emphasized that the kidnappers used a knife at the victims' throats and that the victims were the spouse and child of a serving soldier."
+  ],
+  "headline_bn": "হাতিয়ার দল গাড়ি থামিয়ে সৈনিকের স্ত্রী ও মেয়েকে গলা ছুরিতে জিম্মি করে",
+  "summary_bn": "প্রথম আলো অনুযায়ী, হঠাৎ শব্দে গাড়ি থামার পর সশস্ত্র দল গাড়ি ঘিরে সৈনিকের পরিবারকে গলা ছুরিতে জিম্মি করে।",
+  "body_bn": [
+   "প্রথম আলো জানিয়েছে, হঠাৎ এক ভয়ানক শব্দে মহাসড়কে গাড়ি থামার ফলে চালক গাড়ি থেকে নামার সঙ্গে সশস্ত্র কয়েকজন ব্যক্তি গাড়ি ঘিরে ধরেন। গাড়িতে থাকা এক সৈনিকের স্ত্রী ও মেয়েকে গলা ছুরিতে জিম্মি করা হয়। প্রতিবেদনে উল্লেখ করা হয়েছে যে গলা ছুরিতে হুমকি দিয়ে জিম্মি নেওয়া হয়েছে এবং জিম্মি করা ব্যক্তিরা সৈনিকের পরিবার। ঘটনাটি মহাসড়কে ঘটেছে এবং কোনো অতিরিক্ত তথ্য দেওয়া হয়নি।"
+  ],
+  "image_prompt": "Illustration of a highway with a stopped car surrounded by shadowy armed figures holding knives, no faces or logos",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/district/wbr5kqf3o2",
+  "source_title": "হঠাৎ বিকট শব্দ, মহাসড়কে গাড়ি থামতেই গলায় ছুরি ধরে ডাকাত দল",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/district/wbr5kqf3o2",
+    "title": "হঠাৎ বিকট শব্দ, মহাসড়কে গাড়ি থামতেই গলায় ছুরি ধরে ডাকাত দল"
+   }
+  ],
+  "published": "2026-12-31T17:22:12+00:00",
+  "added": "2026-12-31T17:36:46.810296+00:00",
+  "hidden": false
+ },
+ {
+  "id": "6b581e71cf40",
+  "headline": "Bangladesh Bank cuts rates, 81% of entrepreneurs say they'd boost borrowing by half",
+  "summary": "A 2‑3% policy rate cut could lead most entrepreneurs to seek significantly more private‑sector loans, Prothom Alo reports.",
+  "body": [
+   "Bangladesh Bank has lowered its policy interest rate by between two and three percentage points to stimulate private‑sector credit flow, according to Prothom Alo. The reduction aims to address sluggish loan growth in the private sector.",
+   "A survey cited by the outlet shows that 81% of entrepreneurs would increase their borrowing by about 50% if rates fall within that range, viewing lower financing costs as a key driver for expanding operations.",
+   "The report adds that lowering rates alone is not enough; improving the overall business environment is also essential to attract further investment."
+  ],
+  "headline_bn": "বাংলাদেশ ব্যাংকের সুদের হারে কাট, ৮১% উদ্যোক্তা ঋণ ৫০% বাড়াতে চান",
+  "summary_bn": "২‑৩% নীতি সুদের হ্রাসে অধিকাংশ উদ্যোক্তা বেশি ঋণ নিতে ইচ্ছুক, প্রথম আলো জানায়।",
+  "body_bn": [
+   "বাংলাদেশ ব্যাংক বেসরকারি খাতের ঋণ প্রবাহ বাড়াতে নীতি সুদের হার দুই থেকে তিন শতাংশ কমিয়েছে, প্রথম আলো জানায়। এই হ্রাস ধীর ঋণ বৃদ্ধির মোকাবিলায় নেওয়া হয়েছে।",
+   "প্রতিবেদন অনুযায়ী, ৮১ শতাংশ উদ্যোক্তা সুদের হার এই সীমার মধ্যে নেমে গেলে প্রায় পঞ্চাশ শতাংশ বেশি ঋণ নিতে ইচ্ছুক, কারণ কম আর্থিক ব্যয় ব্যবসা সম্প্রসারণে সহায়ক হবে।",
+   "তবে শুধুমাত্র সুদের হার কমানো যথেষ্ট নয়; বিনিয়োগ বাড়াতে ব্যবসার পরিবেশের সামগ্রিক উন্নয়নও জরুরি বলে সংবাদটি উল্লেখ করেছে।"
+  ],
+  "image_prompt": "illustration of a bank building with decreasing interest rate arrows and stacks of loan documents, no people or logos",
+  "category": "Business",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/business/bank/kobo0qa1ed",
+  "source_title": "সুদ ২–৩ শতাংশ কমলে ৮১ শতাংশ উদ্যোক্তা ঋণ ৫০ শতাংশ বেশি নেবেন",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/business/bank/kobo0qa1ed",
+    "title": "সুদ ২–৩ শতাংশ কমলে ৮১ শতাংশ উদ্যোক্তা ঋণ ৫০ শতাংশ বেশি নেবেন"
+   }
+  ],
+  "published": "2026-12-31T17:14:08+00:00",
+  "added": "2026-12-31T17:36:53.892398+00:00",
+  "hidden": false
+ },
+ {
+  "id": "2be14665fe19",
+  "headline": "2026 Review: US Actions in Venezuela and Cuba Amid Global Conflicts",
+  "summary": "Al Jazeera English highlights 2026's major wars, elections and crises, including US raids, Iranian war, Gaza genocide and the Ukraine conflict.",
+  "body": [
+   "Al Jazeera English reports that 2026 was marked by a series of wars, elections and major news stories. Among the highlighted events were a United States raid in Venezuela and a subsequent strike on Cuba.",
+   "The outlet also noted an ongoing war involving Iran, the continued genocide in Gaza and the persistent conflict in Ukraine, underscoring a year dominated by geopolitical turmoil.",
+   "These crises together illustrate the extensive instability shaping international relations in 2026."
+  ],
+  "headline_bn": "২০২৬ পর্যালোচনা: ভেনেজুয়েলা ও কিউবায় মার্কিন অভিযান, ইরান যুদ্ধ, গাজা গণহত্যা ও ইউক্রেনের সংঘাত",
+  "summary_bn": "আল জাজিরা ইংলিশ ২০২৬ সালের প্রধান যুদ্ধ, নির্বাচন ও সংকটগুলো তুলে ধরেছে, যার মধ্যে মার্কিনের ভেনেজুয়েলা রেইড, কিউবা আক্রমণ, ইরান যুদ্ধ, গাজা গণহত্যা ও ইউক্রেনের যুদ্ধ অন্তর্ভুক্ত।",
+  "body_bn": [
+   "আল জাজিরা ইংলিশ রিপোর্ট করেছে যে ২০২৬ বছরটি যুদ্ধ, নির্বাচন এবং বড় সংবাদ ঘটনায় চিহ্নিত হয়েছে। উল্লেখযোগ্য ঘটনাগুলোর মধ্যে রয়েছে ভেনেজুয়েলায় মার্কিন রেইড এবং কিউবায় আক্রমণ।",
+   "সংস্থাটি ইরান জড়িত যুদ্ধ, গাজায় চলমান গণহত্যা এবং ইউক্রেনের অব্যাহত সংঘাতের কথাও উল্লেখ করেছে, যা একটি অস্থির বছরের চিত্র তুলে ধরে।",
+   "এই সংকটগুলোর সমাবেশ আন্তর্জাতিক সম্পর্ককে ব্যাপক অস্থিরতায় নিয়ে এসেছে।"
+  ],
+  "image_prompt": "A stylized world map highlighting Venezuela, Cuba, Iran, Gaza and Ukraine with icons representing raids, strikes and war zones",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
+  "source_title": "2026 in review: Wars, elections and the year’s biggest stories",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
+    "title": "2026 in review: Wars, elections and the year’s biggest stories"
+   }
+  ],
+  "published": "2026-12-31T17:06:28+00:00",
+  "added": "2026-12-31T17:37:01.301862+00:00",
+  "hidden": false
+ },
+ {
+  "id": "22d6956bc628",
+  "headline": "Chief Guest Claims 28 December Event Was a Plan to Occupy Bangladesh",
+  "summary": "At a gathering in Debidwar, Kumilla, Nahid Islam said the December 28 event aimed beyond a push‑in for Sheikh Hasina.",
+  "body": [
+   "A gathering took place at the central Shaheed Minar in Debidwar Upazila Parishad Chattar, Kumilla, where local officials and attendees assembled for a public event.",
+   "During the event, chief guest Nahid Islam said the December 28 occasion was not merely a push‑in for Sheikh Hasina but a plan to occupy Bangladesh, according to Prothom Alo.",
+   "The report, published by Prothom Alo, noted that the chief guest’s comments framed the December 28 gathering as a strategic move beyond a simple political endorsement."
+  ],
+  "headline_bn": "প্রধান অতিথি বললেন ২৮ ডিসেম্বর ছিল বাংলাদেশ দখলের পরিকল্পনা",
+  "summary_bn": "কুমিল্লার দেবীদ্বার উপজেলা পরিষদ চত্বরের শহীদ মিনারে নাহিদ ইসলাম উল্লেখ করেন, ২৮ ডিসেম্বরের অনুষ্ঠান শেহরী হাসিনার পুশ‑ইন ছাড়াও বাংলাদেশ দখলের উদ্দেশ্য ছিল।",
+  "body_bn": [
+   "কুমিল্লা জেলার দেবীদ্বার উপজেলা পরিষদ চত্বরের কেন্দ্রীয় শহীদ মিনারে একটি সমাবেশ অনুষ্ঠিত হয়, যেখানে স্থানীয় কর্মকর্তাবৃন্দ ও অংশগ্রহণকারীরা একত্রিত হন।",
+   "সমাবেশের প্রধান অতিথি নাহিদ ইসলাম বলেন, ২৮ ডিসেম্বরের অনুষ্ঠান শেহরী হাসিনার পুশ‑ইন নয়, বরং বাংলাদেশ দখলের পরিকল্পনা ছিল।",
+   "প্রথম আলো এই মন্তব্যগুলো রিপোর্ট করেছে, যেখানে তিনি এই সমাবেশকে কেবল রাজনৈতিক সমর্থনের বাইরে একটি কৌশলগত পদক্ষেপ হিসেবে উল্লেখ করেছেন।"
+  ],
+  "image_prompt": "Illustration of a public gathering at a monument with a speaker at a podium, no faces or logos",
+  "category": "Politics",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/district/l21o1q91s3",
+  "source_title": "২৮ ডিসেম্বর শুধু শেখ হাসিনাকে পুশ ইন নয়, এটা ছিল বাংলাদেশ দখলের পরিকল্পনা",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/district/l21o1q91s3",
+    "title": "২৮ ডিসেম্বর শুধু শেখ হাসিনাকে পুশ ইন নয়, এটা ছিল বাংলাদেশ দখলের পরিকল্পনা"
+   }
+  ],
+  "published": "2026-12-31T17:00:01+00:00",
+  "added": "2026-12-31T17:37:09.587496+00:00",
+  "hidden": false
+ },
+ {
+  "id": "350a532b2054",
+  "headline": "Iran's Foreign Minister Warns Tehran Is 'Loaded and Locked' Amid US Strike Rumors",
+  "summary": "Iran's top diplomat said the country is prepared to respond if President Trump proceeds with new attacks.",
+  "body": [
+   "According to France 24, Iran's foreign minister Abbas Araghchi told reporters on Thursday that Tehran is “loaded and locked” after reports that US President Donald Trump is weighing a fresh wave of attacks against Iran. He said the country, which launched thousands of drones and missiles at U.S. allies in the Gulf during the early weeks of the conflict, would respond to any new strikes.",
+   "DW echoed the warning, noting that Araghchi cautioned the United States against further strikes as Trump considers resuming major combat operations. The statements underline heightened tensions and the potential for escalation in the region."
+  ],
+  "headline_bn": "ইরানের পররাষ্ট্র মন্ত্রী সতর্ক করেছেন 'লোডেড ও লকড' যুক্তরাষ্ট্রের নতুন আক্রমণ পরিকল্পনা",
+  "summary_bn": "ইরানের শীর্ষ কূটনীতিক বলেছেন, প্রেসিডেন্ট ট্রাম্পের আক্রমণ পরিকল্পনা হলে দেশ প্রতিক্রিয়া দেখাবে।",
+  "body_bn": [
+   "ফ্রান্স ২৪ অনুযায়ী, ইরানের পররাষ্ট্র মন্ত্রী আব্বাস আরাঘচি বৃহস্পতিবার জানিয়েছেন যে, যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্প ইরানের বিরুদ্ধে নতুন আক্রমণ পরিকল্পনা করছেন বলে রিপোর্টের পর টেহরান 'লোডেড ও লকড' অবস্থায় রয়েছে। তিনি উল্লেখ করেছেন, যুদ্ধের প্রারম্ভিক সপ্তাহে ইরান গাল্ফের আমেরিকান মিত্রদের বিরুদ্ধে হাজার হাজার ড্রোন ও ক্ষেপণাস্ত্র চালিয়েছিল এবং কোনো নতুন আঘাতের প্রতিক্রিয়া দেবে।",
+   "ডি ডব্লিউও একই সতর্কতা পুনরায় উল্লেখ করেছে, যেখানে আরাঘচি যুক্তরাষ্ট্রকে অতিরিক্ত আক্রমণ থেকে বিরত থাকার আহ্বান জানিয়েছেন, কারণ ট্রাম্প বড় সামরিক অভিযান পুনরায় শুরু করার কথা ভাবছেন। এই মন্তব্যগুলো অঞ্চলে উত্তেজনা বাড়িয়ে তুলেছে।"
+  ],
+  "image_prompt": "Illustration of diplomatic tension with maps, missiles and drones symbolizing Iran-US conflict, no faces or logos",
+  "category": "World",
+  "source": "France 24, DW",
+  "source_url": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes",
+  "source_title": "Iran 'loaded, locked' as Trump reportedly mulls new strikes",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes",
+    "title": "Iran 'loaded, locked' as Trump reportedly mulls new strikes"
+   },
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf",
+    "title": "Iran 'loaded, locked' against any renewed US strikes: foreign minister"
+   }
+  ],
+  "published": "2026-12-31T14:47:30+00:00",
+  "added": "2026-12-31T17:36:17.884075+00:00",
+  "hidden": false,
+  "image": "data/img/350a532b2054.jpg"
+ },
+ {
+  "id": "433a58c73d34",
+  "headline": "Man suspected of racist threats kills 9-year-old Roma girl in western Hungary",
+  "summary": "A man who posted racist threats online shot dead a nine‑year‑old Roma girl in western Hungary, an act Prime Minister Peter Magyar called incomprehensible.",
+  "body": [
+   "A man suspected of posting racist threats on social media shot and killed a nine‑year‑old Roma girl in western Hungary. The incident was reported by DW and Al Jazeera English. Prime Minister Peter Magyar described the attack as incomprehensible, condemning the act publicly.",
+   "Authorities are investigating the shooting, linking the suspect to the online threats. The case highlights concerns over hate‑motivated violence in the region."
+  ],
+  "headline_bn": "পশ্চিম হাঙ্গেরিতে বর্ণবাদী হুমকি পোস্টকারী ব্যক্তি ৯‑বছরের রোমা মেয়েকে গুলি করে হত্যা",
+  "summary_bn": "অনলাইন বর্ণবাদী হুমকি পোস্টকারী এক ব্যক্তি ৯‑বছরের রোমা মেয়েকে গুলি করে মেরে ফেলেছেন; প্রধানমন্ত্রী পিটার মাগার এটিকে অযৌক্তিক বলে মন্তব্য করেছেন।",
+  "body_bn": [
+   "হাঙ্গেরির পশ্চিমে একটি রোমা সম্প্রদায়ে ৯‑বছরের মেয়ে গুলি করে নিহত হয়েছে। পুলিশ অনুসন্ধানে জানায়, সন্দেহভাজন ব্যক্তি সামাজিক মাধ্যমে বর্ণবাদী হুমকি পোস্ট করছিল।",
+   "প্রধানমন্ত্রী পিটার মাগার ঘটনাটিকে 'অবিবেচনীয়' বলে অভিযুক্তের কাজের নিন্দা করেছেন।"
+  ],
+  "image_prompt": "Somber Hungarian village street with a broken toy and a police car, no people, neutral lighting",
+  "category": "World",
+  "source": "DW, Al Jazeera English",
+  "source_url": "https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055?maca=en-rss-en-all-1573-rdf",
+  "source_title": "Hungary: Man shoots dead 9-year-old Roma girl",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055?maca=en-rss-en-all-1573-rdf",
+    "title": "Hungary: Man shoots dead 9-year-old Roma girl"
+   },
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss",
+    "title": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats"
+   }
+  ],
+  "published": "2026-12-31T13:45:00+00:00",
+  "added": "2026-12-31T17:36:24.490811+00:00",
+  "hidden": false
+ },
+ {
+  "id": "c2774e20d121",
+  "headline": "Avalanche kills at least 65 in Kashmir’s Gurez Valley",
+  "summary": "An avalanche buried a remote village in Kashmir’s Gurez Valley, killing at least 65 people, officials said.",
+  "body": [
+   "An avalanche struck a remote village in the Gurez Valley of Indian‑controlled Kashmir, killing at least 65 people, Al Jazeera English reported.",
+   "According to NPR World, an Indian minister confirmed the death toll on Thursday."
+  ],
+  "headline_bn": "কাশ্মীরের গুরেজ উপত্যকায় স্নোপ্রবাহে ৬৫েরও বেশি প্রাণহানি",
+  "summary_bn": "একটি স্নোপ্রবাহ দূরবর্তী গ্রামকে ঢেকে ফেলেছে, যার ফলে কমপক্ষে ৬৫ জন নিহত হয়েছে, কর্মকর্তারা জানিয়েছেন।",
+  "body_bn": [
+   "কাশ্মীরের ভারত‑নিয়ন্ত্রিত গুরেজ উপত্যকায় একটি স্নোপ্রবাহ একটি দূরবর্তী গ্রামকে ঢেকে ফেলেছে, যার ফলে কমপক্ষে ৬৫ জনের মৃত্যু হয়েছে, আল জাজিরা ইংলিশের মতে।",
+   "নিপিআর ওয়ার্ল্ডের রিপোর্টে উল্লেখ করা হয়েছে যে, ভারতীয় মন্ত্রী বৃহস্পতিবার এই ঘটনার সংখ্যা নিশ্চিত করেছেন।"
+  ],
+  "image_prompt": "Snow-covered mountains with an avalanche sliding down, covering a remote village in a valley",
+  "category": "World",
+  "source": "Al Jazeera English, NPR World",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
+  "source_title": "Dozens killed after avalanche buries village in Kashmir",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
+    "title": "Dozens killed after avalanche buries village in Kashmir"
+   },
+   {
+    "name": "NPR World",
+    "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+    "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir"
+   }
+  ],
+  "published": "2026-12-31T13:28:38+00:00",
+  "added": "2026-12-31T17:36:31.408051+00:00",
+  "hidden": false
+ },
+ {
   "id": "d170f5f33a21",
   "headline": "Anthony Hopkins Wins Oscars at 54 and 83 for Opposite Roles",
   "summary": "The actor earned Oscars for playing Hannibal Lecter at 54 and a memory‑impaired elder at 83, Prothom Alo reports.",
@@ -18310,249 +18570,5 @@
   "added": "2026-12-09T19:53:58.709277+00:00",
   "hidden": false,
   "image": "data/img/d0bfe66eaa86.jpg"
- },
- {
-  "id": "5bed9bdb60a8",
-  "headline": "Cyclone Kaani expected to intensify into severe storm over Indian Ocean",
-  "summary": "DW reports that Cyclone Kaani is strengthening over the Indian Ocean with winds of 110‑120 kph and may become a severe cyclonic storm.",
-  "body": [
-   "DW reported that Cyclone Kaani continues to develop over the Indian Ocean. Observations indicate the system maintains sustained winds of 110 to 120 kilometres per hour, a speed that approaches the threshold for a severe cyclonic storm.",
-   "Based on the current intensity, meteorologists expect the cyclone to intensify further and potentially be classified as a severe cyclonic storm, according to DW. The cyclone remains over open water in the Indian Ocean."
-  ],
-  "headline_bn": "কানী সাইক্লোনের তীব্রতা বাড়বে, ভারতীয় মহাসাগরে",
-  "summary_bn": "DW জানায়, কানী সাইক্লোনের গতি ১১০‑১২০ কিমি/ঘণ্টা, এবং এটি তীব্র সাইক্লোনে রূপান্তরিত হতে পারে।",
-  "body_bn": [
-   "DW জানিয়েছে যে কানী সাইক্লোন ভারতীয় মহাসাগরে অব্যাহতভাবে বিকশিত হচ্ছে। পর্যবেক্ষণে দেখা গেছে, সাইক্লোনের স্থায়ী বাতাসের গতি ১১০ থেকে ১২০ কিলোমিটার প্রতি ঘণ্টা, যা তীব্র সাইক্লোনের সীমার কাছাকাছি।",
-   "বর্তমান তীব্রতার ভিত্তিতে, মেটিওরোলজিস্টরা সাইক্লোনের আরও তীব্রতা অর্জন এবং তীব্র সাইক্লোন হিসেবে শ্রেণীবদ্ধ হওয়ার সম্ভাবনা উল্লেখ করেছেন, DW অনুযায়ী। সাইক্লোনটি এখনও ভারতীয় মহাসাগরের খোলা পানিতে অবস্থান করছে।"
-  ],
-  "image_prompt": "illustration of a powerful tropical cyclone swirling over the open Indian Ocean, with dark clouds and strong winds, no people or logos",
-  "category": "World",
-  "source": "DW",
-  "source_url": "https://www.dw.com/en/india-news-cyclone-kaani-likely-to-intensify/live-80174536?maca=en-rss-en-all-1573-rdf",
-  "source_title": "India news: Cyclone Kaani likely to intensify",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/india-news-cyclone-kaani-likely-to-intensify/live-80174536?maca=en-rss-en-all-1573-rdf",
-    "title": "India news: Cyclone Kaani likely to intensify"
-   }
-  ],
-  "published": "2026-12-09T05:52:00+00:00",
-  "added": "2026-12-09T05:57:49.302258+00:00",
-  "hidden": false
- },
- {
-  "id": "d4939d9c4727",
-  "headline": "Afghan Defense Ministry claims air strike on Pakistan's ISI base in Balochistan, 24 killed",
-  "summary": "Afghan officials say a retaliatory air raid hit a Pakistani intelligence facility, killing 24 personnel.",
-  "body": [
-   "According to Prothom Alo, the Afghan Defense Ministry said on Wednesday that it carried out an air strike on a Pakistani ISI installation in Balochistan in response to a Monday night attack.",
-   "The ministry reported that the strike resulted in the deaths of 24 Pakistani intelligence and military personnel."
-  ],
-  "headline_bn": "আফগান প্রতিরক্ষা মন্ত্রণালয় দাবি, পাকিস্তানের আইএসআই বেসে বেলুচিস্তানে বিমান হামলা, ২৪ নিহত",
-  "summary_bn": "আফগান কর্মকর্তারা বলছেন, প্রতিশোধমূলক বিমান হামলায় পাকিস্তানি গোয়েন্দা ও সামরিক কর্মী ২৪জন নিহত হয়েছে।",
-  "body_bn": [
-   "প্রথম আলো অনুযায়ী, আফগান প্রতিরক্ষা মন্ত্রণালয় বুধবার জানিয়েছে যে, সোমবার রাতের হামলার প্রতিক্রিয়ায় পাকিস্তানের বেলুচিস্তানের আইএসআই স্থাপনার ওপর বিমান হামলা চালানো হয়েছে।",
-   "মন্ত্রণালয় জানিয়েছে, এই হামলায় ২৪ জন পাকিস্তানি গোয়েন্দা ও সামরিক কর্মী নিহত হয়েছে।"
-  ],
-  "image_prompt": "illustration of military aircraft over mountainous region with smoke, no people, flags, or text",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/world/asia/cvsvszybgu",
-  "source_title": "পাকিস্তানের আইএসআইয়ের স্থাপনায় আফগানিস্তানের পাল্টা হামলার দাবি, হতাহত ২৪",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/world/asia/cvsvszybgu",
-    "title": "পাকিস্তানের আইএসআইয়ের স্থাপনায় আফগানিস্তানের পাল্টা হামলার দাবি, হতাহত ২৪"
-   }
-  ],
-  "published": "2026-12-09T05:47:29+00:00",
-  "added": "2026-12-09T05:57:56.780089+00:00",
-  "hidden": false
- },
- {
-  "id": "2ac69f98ffde",
-  "headline": "Bank accounts with deposits over a crore rise by 3,918, deposits up by 28,415 crore rupees",
-  "summary": "In July‑September, the number of high‑value accounts grew while total deposits surged, reports Prothom Alo.",
-  "body": [
-   "According to Prothom Alo, the count of bank accounts holding more than one crore rupees increased by 3,918 during the July‑September period.",
-   "In the same timeframe, the total amount deposited in these accounts rose by 28,415 crore rupees.",
-   "The simultaneous rise in account numbers and deposit volume marks a notable shift in the distribution of large deposits within the banking system."
-  ],
-  "headline_bn": "কোটি টাকার বেশি আমানত থাকা ব্যাংক হিসাবের সংখ্যা ৩,৯১৮ বৃদ্ধি, জমা ২৮,৪১৫ কোটি টাকা বৃদ্ধি",
-  "summary_bn": "প্রথম আলো অনুযায়ী, জুলাই‑সেপ্টেম্বর সময়কালে উচ্চ মূল্যের হিসাবের সংখ্যা ও জমা উভয়ই বেড়েছে।",
-  "body_bn": [
-   "প্রথম আলো জানিয়েছে, জুলাই থেকে সেপ্টেম্বর পর্যন্ত এক কোটি টাকার বেশি আমানত থাকা ব্যাংক হিসাবের সংখ্যা ৩,৯১৮টি বৃদ্ধি পেয়েছে।",
-   "একই সময়ে, এসব হিসাবের মোট জমা ২৮,৪১৫ কোটি টাকায় বৃদ্ধি পেয়েছে।",
-   "হিসাবের সংখ্যা ও জমার উভয়ই উল্লেখযোগ্য বৃদ্ধি ব্যাংকিং খাতে বড় পরিমাণের আমানতের পরিবর্তন নির্দেশ করে।"
-  ],
-  "image_prompt": "illustration of bank ledger with rising charts and stacks of currency symbols, no faces or logos",
-  "category": "Business",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/business/bank/ov93tjkphu",
-  "source_title": "কোটি টাকার ব্যাংক হিসাব বেড়েছে, ৯ লাখ কোটি টাকা জমা দেড় লাখ হিসাবে",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/business/bank/ov93tjkphu",
-    "title": "কোটি টাকার ব্যাংক হিসাব বেড়েছে, ৯ লাখ কোটি টাকা জমা দেড় লাখ হিসাবে"
-   }
-  ],
-  "published": "2026-12-09T05:43:06+00:00",
-  "added": "2026-12-09T05:58:04.626642+00:00",
-  "hidden": false
- },
- {
-  "id": "ff8eec5587fd",
-  "headline": "Fire traps elderly couple as neighbors fail to rescue them",
-  "summary": "Neighbors could not extract the elderly couple from a house engulfed in a severe fire, according to Prothom Alo.",
-  "body": [
-   "A fire broke out in a residential building, drawing the attention of nearby residents. According to Prothom Alo, neighbors rushed to the scene when they saw the flames, but the blaze quickly intensified.",
-   "The intense fire prevented rescuers from reaching the elderly couple inside the house, and they were unable to pull the pair to safety."
-  ],
-  "headline_bn": "আগুনে বয়স্ক দম্পতি আটকে, প্রতিবেশীরা রক্ষা করতে ব্যর্থ",
-  "summary_bn": "প্রতিবেশীরা আগুনের তীব্রতা দেখে বয়স্ক দম্পতিকে বের করতে পারেননি, প্রোথোম আলোর প্রতিবেদন।",
-  "body_bn": [
-   "একটি আবাসিক বাড়িতে অগ্নিকাণ্ড ঘটায় প্রতিবেশীদের দৃষ্টি আকর্ষণ করে। প্রোথোম আলোর মতে, শিখা দেখার সঙ্গে সঙ্গে তারা ঘটনাস্থলে পৌঁছায়, তবে অগ্নি দ্রুত বাড়ে।",
-   "অগ্নিকাণ্ডের তীব্রতা এমন ছিল যে বাড়ির ভিতরে থাকা বয়স্ক দম্পতিকে রক্ষা করা সম্ভব হয়নি, এবং কেউ তাদের নিরাপদে বের করতে পারেনি।"
-  ],
-  "image_prompt": "A burning house with flames and smoke, neighbors standing outside looking helpless",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/district/ue5cig4ekn",
-  "source_title": "‘নানা-নানি সব সময় একসঙ্গে থাকতেন, মৃত্যুও তাঁদের আলাদা করতে পারেনি’",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/district/ue5cig4ekn",
-    "title": "‘নানা-নানি সব সময় একসঙ্গে থাকতেন, মৃত্যুও তাঁদের আলাদা করতে পারেনি’"
-   }
-  ],
-  "published": "2026-12-09T05:38:07+00:00",
-  "added": "2026-12-09T05:58:12.978430+00:00",
-  "hidden": false
- },
- {
-  "id": "b34d644aa96a",
-  "headline": "Six Simple Acts That Earn Reward Without Money, Says Prophet",
-  "summary": "Prophet Muhammad highlighted six easy deeds that require no money or extra time, according to Prothom Alo.",
-  "body": [
-   "Prophet Muhammad outlined six straightforward actions that, according to Islamic teachings, can generate spiritual merit without the need for monetary donation or additional time commitment.",
-   "Prothom Alo reports that these practices are presented as easy to incorporate into daily life, highlighting that the majority of them do not require any financial outlay or extra effort, thereby making them accessible to all believers.",
-   "The emphasis on simplicity aims to encourage participation across socioeconomic backgrounds, ensuring that the pursuit of good deeds remains inclusive."
-  ],
-  "headline_bn": "অর্থ ব্যয় না করে সওয়াবের ছয়টি সহজ কাজ",
-  "summary_bn": "প্রফেট মুহাম্মদ ছয়টি সহজ আমল উল্লেখ করেছেন, যেগুলোতে কোনো টাকা বা অতিরিক্ত সময়ের প্রয়োজন নেই, প্রথম আলো অনুযায়ী।",
-  "body_bn": [
-   "প্রফেট মুহাম্মদ ছয়টি সরল কাজের কথা উল্লেখ করেছেন, যেগুলো আধ্যাত্মিক পুরস্কার এনে দেয় এবং কোনো আর্থিক দান বা অতিরিক্ত সময়ের প্রয়োজন হয় না।",
-   "প্রথম আলো জানিয়েছে, এই কাজগুলোকে সহজভাবে সম্পন্ন করা যায় এবং অধিকাংশই কোনো অর্থ ব্যয় বা অতিরিক্ত পরিশ্রমের প্রয়োজন হয় না, ফলে সকল বিশ্বাসীর জন্য সহজলভ্য।",
-   "এই সরলতার ওপর জোর দেওয়া হয়েছে যাতে বিভিন্ন সামাজিক-অর্থনৈতিক স্তরের মানুষও সওয়াবের পথে অংশ নিতে পারে।"
-  ],
-  "image_prompt": "A symbolic scene showing hands offering help and light, representing simple deeds that require no money or extra time",
-  "category": "Culture",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/religion/islam/yo4u0n0uun",
-  "source_title": "অর্থ দান ছাড়াই সদকার সওয়াব মেলে যে ৬ আমলে",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/religion/islam/yo4u0n0uun",
-    "title": "অর্থ দান ছাড়াই সদকার সওয়াব মেলে যে ৬ আমলে"
-   }
-  ],
-  "published": "2026-12-09T05:36:48+00:00",
-  "added": "2026-12-09T05:58:21.483874+00:00",
-  "hidden": false
- },
- {
-  "id": "02f6286ae1ad",
-  "headline": "Heerman Tiars Draw Birdwatchers to Nawaga Village as Johnson Grass Boosts Avian Visits",
-  "summary": "Local photographers report 150‑200 birds gathering in 2026 after a youth planted Johnson grass.",
-  "body": [
-   "Recent observations in a village of Nawaga district have highlighted the presence of Heerman Tiars, drawing attention from nature enthusiasts and photographers. According to Prothom Alo, local photographers recorded roughly 150 to 200 birds in the Donail area and its surroundings during 2026.",
-   "The increase in bird activity is linked to a local youth, Arif Afran, who cultivated Johnson grass on his land; the seeds attract the birds to the fields, further enhancing the area's appeal for wildlife observers."
-  ],
-  "headline_bn": "হীরামন টিয়ার উপস্থিতি নওগাঁ গ্রামে, জনসন ঘাসে পাখির সংখ্যা বৃদ্ধি",
-  "summary_bn": "স্থানীয় আলোকচিত্রীদের মতে ২০২৬ সালে ১৫০‑২০০টি পাখি দোনইল ও আশপাশে দেখা গেছে, যখন এক যুবক জনসন ঘাস রোপণ করেছেন।",
-  "body_bn": [
-   "নওগাঁ জেলার একটি গ্রামে হীরামন টিয়ার উপস্থিতি সম্প্রতি প্রকৃতিপ্রেমী ও আলোকচিত্রীদের দৃষ্টি আকর্ষণ করেছে। প্রথাম আলোর প্রতিবেদন অনুযায়ী, স্থানীয় আলোকচিত্রীরা ২০২৬ সালে দোনইল ও পার্শ্ববর্তী এলাকায় প্রায় ১৫০ থেকে ২০০টি পাখি পর্যবেক্ষণ করেছেন।",
-   "এই পাখিরা গ্রামবাসী আরিফ আফরানের নিজ জমিতে রোপিত জনসন ঘাসের বীজের দিকে আকৃষ্ট হচ্ছে, যা ক্ষেত্রকে পাখির জন্য আকর্ষণীয় করে তুলেছে এবং পর্যবেক্ষকদের আগ্রহ বাড়িয়ে দিয়েছে।"
-  ],
-  "image_prompt": "illustration of many birds gathering over a grassy field at sunrise, no people, flags, logos or text",
-  "category": "Environment",
-  "source": "Prothom Alo",
-  "source_url": "https://www.bondhushava.com/feature/ivp6ehgufj",
-  "source_title": "হীরামন টিয়ার জীবন ও প্রকৃতির কথা",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.bondhushava.com/feature/ivp6ehgufj",
-    "title": "হীরামন টিয়ার জীবন ও প্রকৃতির কথা"
-   }
-  ],
-  "published": "2026-12-09T05:10:00+00:00",
-  "added": "2026-12-09T05:58:30.312203+00:00",
-  "hidden": false
- },
- {
-  "id": "aa02189c40cf",
-  "headline": "Health Facilities Ordered to Heighten Vigilance Against Mpox",
-  "summary": "Prothom Alo reports a nationwide directive urging all health institutions to intensify prevention, detection and management of suspected mpox cases.",
-  "body": [
-   "According to Prothom Alo, the health ministry has issued a directive requiring every health‑care establishment in the country to maintain the highest level of alertness concerning mpox. The order emphasizes strict preventive measures to curb transmission and forms part of a broader effort to contain the virus.",
-   "The guidance also calls for prompt identification of patients presenting symptoms consistent with mpox and for careful management of such cases, aiming to limit the spread of the disease."
-  ],
-  "headline_bn": "স্বাস্থ্যসেবা প্রতিষ্ঠানকে এমপক্সে সর্বোচ্চ সতর্কতা বজায় রাখতে নির্দেশ",
-  "summary_bn": "প্রথম আলো অনুযায়ী, দেশের সব স্বাস্থ্যসেবা সংস্থাকে এমপক্সের প্রতিরোধ, সন্দেহজনক রোগী শনাক্তকরণ এবং ব্যবস্থাপনা বাড়াতে নির্দেশ দেওয়া হয়েছে।",
-  "body_bn": [
-   "প্রথম আলো জানিয়েছে, স্বাস্থ্য মন্ত্রণালয় দেশের সব স্বাস্থ্যসেবা প্রতিষ্ঠানকে এমপক্স সংক্রমণ রোধে সর্বোচ্চ সতর্কতা বজায় রাখতে নির্দেশ দিয়েছে। এই নির্দেশে রোগের বিস্তার রোধে কঠোর প্রতিরোধমূলক ব্যবস্থা গ্রহণের ওপর জোর দেওয়া হয়েছে এবং এটি ভাইরাস নিয়ন্ত্রণের বিস্তৃত প্রচেষ্টার অংশ।",
-   "নির্দেশে সন্দেহজনক এমপক্স রোগীর দ্রুত সনাক্তরণ এবং তাদের সতর্কতার সঙ্গে ব্যবস্থাপনা করার আহ্বান জানানো হয়েছে, যাতে রোগের বিস্তার সীমিত করা যায়।"
-  ],
-  "image_prompt": "illustration of a medical clinic with caution signs and a stylized virus symbol, emphasizing prevention and vigilance",
-  "category": "Health",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/xz991m2w87",
-  "source_title": "এমপক্স: দেশের সব স্বাস্থ্যসেবা প্রতিষ্ঠানকে সর্বোচ্চ সতর্ক থাকতে নির্দেশ",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/xz991m2w87",
-    "title": "এমপক্স: দেশের সব স্বাস্থ্যসেবা প্রতিষ্ঠানকে সর্বোচ্চ সতর্ক থাকতে নির্দেশ"
-   }
-  ],
-  "published": "2026-12-09T05:08:46+00:00",
-  "added": "2026-12-09T05:58:38.817439+00:00",
-  "hidden": false
- },
- {
-  "id": "c7e269df0377",
-  "headline": "Polls Highlight JD Vance, Marco Rubio and Ron DeSantis as Front‑Runners for GOP Nomination",
-  "summary": "Recent surveys show the three officials leading the Republican field ahead of the primary, Prothom Alo reports.",
-  "body": [
-   "Recent opinion polls have identified Vice President JD Vance, former Secretary of State Marco Rubio and Governor Ron DeSantis as the most prominent potential Republican candidates, according to Prothom Alo.",
-   "The rankings place the three figures ahead of other contenders as the party prepares for its primary selection process, indicating early momentum before the primary."
-  ],
-  "headline_bn": "জনমত জরিপে জেডি ভ্যান্স, মার্কো রুবিও ও রন ডিস্যান্টিস রিপাবলিকান প্রার্থীর শীর্ষে",
-  "summary_bn": "প্রোথোম আলোর মতে, সাম্প্রতিক জরিপে এই তিনজন প্রার্থী প্রাথমিক বাছাইয়ের আগে শীর্ষে।",
-  "body_bn": [
-   "সাম্প্রতিক জনমত জরিপগুলোতে ভাইস প্রেসিডেন্ট জেডি ভ্যান্স, প্রাক্তন পররাষ্ট্রমন্ত্রী মার্কো রুবিও এবং গভার্নর রন ডিস্যান্টিসকে সম্ভাব্য রিপাবলিকান প্রার্থীর মধ্যে শীর্ষে দেখা গেছে, প্রোথোম আলো জানিয়েছে।",
-   "এই ফলাফলগুলো প্রাথমিক বাছাইয়ের আগে পার্টির অভ্যন্তরে তাদের প্রাথমিক শক্তি ও সমর্থনকে নির্দেশ করে।"
-  ],
-  "image_prompt": "A stylized bar chart showing three political candidates' poll numbers, generic office setting, no faces or logos.",
-  "category": "Politics",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/world/usa/0qqnxcst1n",
-  "source_title": "ট্রাম্পের পর কে, রিপাবলিকানদের প্রাথমিক বাছাইয়ের আগে জরিপে কারা এগিয়ে",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/world/usa/0qqnxcst1n",
-    "title": "ট্রাম্পের পর কে, রিপাবলিকানদের প্রাথমিক বাছাইয়ের আগে জরিপে কারা এগিয়ে"
-   }
-  ],
-  "published": "2026-12-09T05:00:00+00:00",
-  "added": "2026-12-09T05:59:24.824173+00:00",
-  "hidden": false
  }
 ]
