@@ -1,5 +1,259 @@
 [
  {
+  "id": "1e9954bd94d4",
+  "headline": "Rajasthan Royals retain Vaibhav Sunyabanshi at unchanged 1.1 crore salary",
+  "summary": "The IPL franchise kept Vaibhav Sunyabanshi on the same 1.1 crore contract despite his 72 sixes last season, Prothom Alo reports.",
+  "body": [
+   "Rajasthan Royals have decided to retain Indian Premier League player Vaibhav Sunyabanshi for the upcoming season, maintaining his remuneration at 1 crore 10 lakh rupees.",
+   "The decision follows Sunyabanshi's tally of 72 sixes, yet the franchise opted not to increase his pay, according to Prothom Alo."
+  ],
+  "headline_bn": "রাজস্থান রয়্যালস বজায় রাখল বৈভব সূর্যবংশীর ১.১ কোটি বেতন",
+  "summary_bn": "প্রথম আলো অনুযায়ী, ৭২ ছক্কা সত্ত্বেও দল একই ১ কোটি ১০ লাখ পারিশ্রমিক বজায় রেখেছে।",
+  "body_bn": [
+   "রাজস্থান রয়্যালস আগামী মৌসুমের জন্য আইপিএল খেলোয়াড় বৈভব সূর্যবংশীকে একই ১ কোটি ১০ লাখ বেতনে ধরে রেখেছে।",
+   "সূর্যবংশীর ৭২ ছক্কার পারফরম্যান্সের পরেও দল বেতন বাড়াতে না গিয়ে একই পরিমাণই রাখার সিদ্ধান্ত নিয়েছে, প্রথম আলো জানিয়েছে।"
+  ],
+  "image_prompt": "cricket stadium scene with a bat silhouette and a contract showing 1.1 crore amount, no faces, flags, logos or text",
+  "category": "Sports",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/sports/cricket/8t2s8aqg9o",
+  "source_title": "৭২ ছক্কা মেরেও কেন সূর্যবংশীর বেতন মাত্র ১ কোটি ১০ লাখ",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/sports/cricket/8t2s8aqg9o",
+    "title": "৭২ ছক্কা মেরেও কেন সূর্যবংশীর বেতন মাত্র ১ কোটি ১০ লাখ"
+   }
+  ],
+  "published": "2026-12-31T01:45:00+00:00",
+  "added": "2026-12-31T02:00:48.453724+00:00",
+  "hidden": false
+ },
+ {
+  "id": "c6d7f30dd0be",
+  "headline": "France faces unprecedented AI-powered cyberattack wave, PM warns",
+  "summary": "French PM says AI enables industrial-scale hacks, latest hit National Assembly site.",
+  "body": [
+   "French Prime Minister Sébastien Lecornu warned on Wednesday that artificial intelligence is allowing hackers to launch cyberattacks on an industrial scale, calling the current surge of incidents unprecedented.",
+   "Hours after his statement, the website of the French National Assembly and a page concerning parliamentary elections were taken offline, joining a recent wave of hacks that have affected a range of French companies and public institutions.",
+   "The government’s remarks highlight growing concerns about the role of AI in amplifying cyber threats and underscore the need for heightened security measures across critical digital infrastructure."
+  ],
+  "headline_bn": "ফ্রান্সে এআই-চালিত সাইবার আক্রমণের অপ্রতিদ্বন্দ্বী ঢেউ, প্রধানমন্ত্রী লেকর্নু সতর্ক",
+  "summary_bn": "প্রধানমন্ত্রী বলেছেন এআই হ্যাকারদেরকে শিল্পমাপের সাইবার আক্রমণ চালাতে সক্ষম করছে।",
+  "body_bn": [
+   "ফরাসি প্রধানমন্ত্রী সেবাস্টিয়েন লেকর্নু বুধবার সতর্ক করেছেন যে কৃত্রিম বুদ্ধিমত্তা হ্যাকারদেরকে শিল্পমাপের সাইবার আক্রমণ চালাতে সক্ষম করছে এবং বর্তমান ঘটনার ধারাকে অপ্রতিদ্বন্দ্বী বলছেন।",
+   "তার মন্তব্যের কয়েক ঘণ্টা পর ফ্রান্সের জাতীয় সংসদের ওয়েবসাইট এবং পার্লামেন্টীয় নির্বাচনের একটি পৃষ্ঠা অফলাইন হয়ে যায়, যা সাম্প্রতিক সময়ে ফরাসি কোম্পানি ও সরকারি প্রতিষ্ঠানে লক্ষ্যবস্তু হয়ে থাকা হ্যাকের ধারার অংশ।",
+   "সরকারের এই মন্তব্য এআই কীভাবে সাইবার হুমকি বাড়াচ্ছে তা নিয়ে বাড়তি উদ্বেগ প্রকাশ করে এবং গুরুত্বপূর্ণ ডিজিটাল অবকাঠামোর নিরাপত্তা শক্তিশালী করার প্রয়োজনীয়তা তুলে ধরে।"
+  ],
+  "image_prompt": "abstract illustration of a digital network under AI-driven cyberattack, with glowing code streams and circuit patterns, no people, flags, or logos",
+  "category": "Technology",
+  "source": "DW, France 24",
+  "source_url": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-rdf",
+  "source_title": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-rdf",
+    "title": "France under 'unprecedented' wave of AI-powered cyberattacks — PM"
+   },
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
+    "title": "French PM Lecornu blames AI for 'wave' of cyberattacks as parliament site goes offline"
+   }
+  ],
+  "published": "2026-12-31T01:31:00+00:00",
+  "added": "2026-12-31T02:00:41.885204+00:00",
+  "hidden": false,
+  "image": "data/img/c6d7f30dd0be.jpg"
+ },
+ {
+  "id": "9d688c442b89",
+  "headline": "D3 Trophy T20 to air Adelaide Strikers vs Melbourne Stars on Dec 31, 2026",
+  "summary": "Two Big Bash League matches featuring Adelaide Strikers and Melbourne Stars will be shown on the D3 Trophy T20 broadcast.",
+  "body": [
+   "On 31 December 2026, the D3 Trophy T20 broadcast will include two matches from Australia’s Big Bash League, according to Prothom Alo. The schedule lists the Adelaide Strikers facing the Melbourne Stars.",
+   "Both teams are regular participants in the league, and the televised games will allow viewers to watch the T20 format competition on the D3 Trophy channel.",
+   "The back‑to‑back matches are set to be shown on the same day, offering cricket fans a double feature on television."
+  ],
+  "headline_bn": "ডি থ্রি ট্রফি টি২০-তে ৩১ ডিসেম্বর অডিলেড স্ট্রাইকার্স ও মেলবোর্ন স্টার্সের ম্যাচ",
+  "summary_bn": "প্রথম আলো জানায়, আজকের টিভি সম্প্রচারে অস্ট্রেলিয়ার বিগ ব্যাশ লিগের দুটি ম্যাচ দেখানো হবে।",
+  "body_bn": [
+   "৩১ ডিসেম্বর ২০২৬-এ ডি থ্রি ট্রফি টি২০ সম্প্রচারে অস্ট্রেলিয়ার বিগ ব্যাশ লিগের দুটি ম্যাচ থাকবে, প্রথম আলো রিপোর্ট করেছে। সূচিতে অডিলেড স্ট্রাইকার্সের মুখোমুখি মেলবোর্ন স্টার্সের নাম রয়েছে।",
+   "উভয় দলই লিগের নিয়মিত অংশগ্রহণকারী, এবং টিভিতে টি২০ ফরম্যাটের এই ম্যাচগুলো দর্শকদের দেখার সুযোগ দেবে।",
+   "একই দিনে ধারাবাহিকভাবে দুইটি ম্যাচ প্রচারিত হবে, যা ক্রিকেট ভক্তদের জন্য একটি দ্বিগুণ বিনোদন প্রদান করবে।"
+  ],
+  "image_prompt": "Illustration of a cricket stadium with floodlights, a pitch and silhouettes of players batting and bowling, no faces or logos",
+  "category": "Sports",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/sports/n3lyuhqvyx",
+  "source_title": "আজ টিভিতে যা দেখবেন (৩১ ডিসেম্বর ২০২৬)",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/sports/n3lyuhqvyx",
+    "title": "আজ টিভিতে যা দেখবেন (৩১ ডিসেম্বর ২০২৬)"
+   }
+  ],
+  "published": "2026-12-31T01:30:00+00:00",
+  "added": "2026-12-31T02:00:55.481655+00:00",
+  "hidden": false
+ },
+ {
+  "id": "b8fff77c40aa",
+  "headline": "UN urges immediate action over detention of Cuban opposition leader",
+  "summary": "The United Nations has called for urgent measures after rights groups say arrests and surveillance of dissidents rose following recent US strikes.",
+  "body": [
+   "The United Nations has issued a call for urgent action regarding the detention of a prominent Cuban opposition leader. The statement, reported by Al Jazeera English, emphasizes the need for immediate international attention and pressure on the Cuban authorities to address the case.",
+   "Rights groups, also cited by Al Jazeera English, say that following recent United States strikes, there has been a noticeable increase in the arrest of dissidents and heightened surveillance across Cuba. The organizations warn that the crackdown threatens civil liberties and underscores broader concerns about the government's response to external pressure."
+  ],
+  "headline_bn": "ইউএন দাবি করেছে কিউবার বিরোধী নেতা গ্রেফতার নিয়ে তৎক্ষণাৎ পদক্ষেপ",
+  "summary_bn": "ইউএন জরুরি পদক্ষেপের আহ্বান জানিয়েছে, কারণ যুক্তরাষ্ট্রের আক্রমণের পর মানবাধিকার গোষ্ঠী দমন ও নজরদারির বৃদ্ধি রিপোর্ট করেছে।",
+  "body_bn": [
+   "ইউএন কিউবার বিরোধী নেতা গ্রেফতার সংক্রান্ত জরুরি পদক্ষেপের আহ্বান জানিয়েছে। আল জাজিরা ইংলিশের রিপোর্ট অনুযায়ী, আন্তর্জাতিক সম্প্রদায়কে তৎক্ষণাৎ মনোযোগ ও চাপ আরোপ করে কিউবীয় কর্তৃপক্ষকে এই মামলায় ব্যবস্থা নিতে বলা হয়েছে।",
+   "আল জাজিরা ইংলিশে উল্লেখ করা মানবাধিকার গোষ্ঠীগুলি জানান, সাম্প্রতিক যুক্তরাষ্ট্রের আক্রমণের পর কিউবায় বিরোধী ব্যক্তিদের গ্রেফতার ও নজরদারির মাত্রা বৃদ্ধি পেয়েছে। গোষ্ঠীগুলি সতর্ক করে যে, এই দমনমূলক পদক্ষেপগুলো নাগরিক স্বাধীনতাকে হুমকি দেয় এবং বাহ্যিক চাপের প্রতি সরকারের প্রতিক্রিয়ার ব্যাপক উদ্বেগ উত্থাপন করে।"
+  ],
+  "image_prompt": "illustration of a United Nations assembly hall with silhouettes of justice scales and a map of Cuba, no faces or logos",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
+  "source_title": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
+    "title": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention"
+   }
+  ],
+  "published": "2026-12-31T01:25:51+00:00",
+  "added": "2026-12-31T02:01:03.437550+00:00",
+  "hidden": false
+ },
+ {
+  "id": "fc0e31e4a2c4",
+  "headline": "Houthis threaten to target 54‑storey Riyadh commercial tower on King Fahd Street",
+  "summary": "A statement early Thursday said the building has become a target for Houthi forces.",
+  "body": [
+   "The Houthi movement issued a statement early Thursday indicating that a 54‑storey commercial building on King Fahd Street in Riyadh has been designated as a target for its forces.",
+   "The announcement also called for the evacuation of the premises, warning that the structure could be subjected to further action."
+  ],
+  "headline_bn": "হুতিদের রিয়াদের ৫৪ তলাবিশিষ্ট বাণিজ্যিক ভবনকে লক্ষ্যবস্তু করার হুমকি",
+  "summary_bn": "বৃহস্পতিবার ভোরে হুতিদের একটি বিবৃতিতে ভবনটি তাদের লক্ষ্যবস্তু বলে জানানো হয়েছে।",
+  "body_bn": [
+   "হুতিদের গোষ্ঠী বৃহস্পতিবার ভোরে একটি বিবৃতি প্রকাশ করে জানায় যে রিয়াদের কিং ফাহদ সড়কে অবস্থিত ৫৪ তলাবিশিষ্ট বাণিজ্যিক ভবনটি তাদের বাহিনীর লক্ষ্যবস্তু হিসেবে চিহ্নিত হয়েছে।",
+   "বিবৃতিতে ভবনের ফাঁকা করার নির্দেশও দেওয়া হয় এবং ভবনটি অতিরিক্ত কার্যক্রমের মুখে পড়তে পারে বলে সতর্ক করা হয়।"
+  ],
+  "image_prompt": "illustration of a tall skyscraper with warning symbols and clouds",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/world/middle-east/l2hcluwpba",
+  "source_title": "রিয়াদের বাণিজ্যিক ভবন খালি করার নির্দেশ হুতিদের, লক্ষ্যবস্তু করার হুমকি",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/world/middle-east/l2hcluwpba",
+    "title": "রিয়াদের বাণিজ্যিক ভবন খালি করার নির্দেশ হুতিদের, লক্ষ্যবস্তু করার হুমকি"
+   }
+  ],
+  "published": "2026-12-31T01:14:39+00:00",
+  "added": "2026-12-31T02:01:10.410833+00:00",
+  "hidden": false
+ },
+ {
+  "id": "dfb1000fdf4f",
+  "headline": "Two Films Dominate Bollywood Box Office from Ekis to Shah Rukh Khan's King",
+  "summary": "Prothom Alo notes the year opened with Ekis and closed before Christmas with Shah Rukh Khan's King, with two movies ruling the box office in between.",
+  "body": [
+   "Prothom Alo reports that Bollywood’s 2023 release schedule opened with the film Ekis at the start of the year and wrapped up just before the Christmas holidays with Shah Rukh Khan’s King.",
+   "Between these two bookends, the box office was led by two titles that consistently outperformed other releases, securing the top spots throughout the intervening months.",
+   "The sustained success of these two movies highlights a period of concentrated audience attention on a limited set of high‑profile productions."
+  ],
+  "headline_bn": "‘ইকিস’ থেকে শাহরুখ খান ‘কিং’ পর্যন্ত দুই ছবির বলিউড বক্স অফিসে রাজত্ব",
+  "summary_bn": "প্রথম আলো জানায়, বছরের শুরু ‘ইকিস’ দিয়ে, বড়দিনের আগে শাহরুখ খান ‘কিং’ দিয়ে শেষ, আর মাঝের সময়ে দুই ছবি বক্স অফিসে শীর্ষে",
+  "body_bn": [
+   "প্রথম আলো জানায়, ২০২৩ সালের বলিউডের মুক্তির সূচনা হয়েছিল ‘ইকিস’ চলচ্চিত্র দিয়ে এবং বড়দিনের ছুটির আগে শাহরুখ খান ‘কিং’ চলচ্চিত্রের সঙ্গে সমাপ্তি পায়।",
+   "এই দুই চলচ্চিত্রের মধ্যে, বক্স অফিসে দুইটি শিরোনাম ধারাবাহিকভাবে অন্য সব প্রকাশনাকে ছাপিয়ে শীর্ষে অবস্থান করে, মধ্যবর্তী মাসগুলোতে প্রধান আকর্ষণ হিসেবে রয়ে যায়।",
+   "দুই ছবির এই দীর্ঘমেয়াদী সাফল্য দর্শকদের মনোযোগকে সীমিত সংখ্যক উচ্চপ্রোফাইল প্রোডাকশনের দিকে কেন্দ্রীভূত করেছে।"
+  ],
+  "image_prompt": "illustration of a bustling Bollywood cinema street with movie posters and crowds",
+  "category": "Culture",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/entertainment/bollywood/dgqcwqniqs",
+  "source_title": "দুই রণবীরের রাজত্ব, বন্দুকের আতঙ্কে বলিউড",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/entertainment/bollywood/dgqcwqniqs",
+    "title": "দুই রণবীরের রাজত্ব, বন্দুকের আতঙ্কে বলিউড"
+   }
+  ],
+  "published": "2026-12-31T01:00:00+00:00",
+  "added": "2026-12-31T02:01:18.585597+00:00",
+  "hidden": false
+ },
+ {
+  "id": "dffe61157d4a",
+  "headline": "Israeli Drone Targets Syrian Passenger Bus in Northern Lebanon",
+  "summary": "হিজবুল্লাহর জন্য অস্ত্র বহনকারী সন্দেহে উত্তর লেবাননে একটি যাত্রীবাহী বাসে হামলা চালিয়েছে ইসরায়েলি ড্রোন।",
+  "body": [
+   "According to Al Jazeera English, an Israeli drone carried out a strike against a Syrian passenger bus located in northern Lebanon.",
+   "Reports indicate that the vehicle was allegedly transporting weapons intended for Hezbollah."
+  ],
+  "headline_bn": "উত্তর লেবাননে সিরিয়ার যাত্রীবাহী বাসে ইসরায়েলি ড্রোনের হামলা",
+  "summary_bn": "",
+  "body_bn": [
+   "আল জাজিরা ইংলিশের তথ্য অনুযায়ী, উত্তর লেবাননে সিরিয়ার একটি যাত্রীবাহী বাসে ড্রোন হামলা চালিয়েছে ইসরায়েল।",
+   "প্রতিবেদনে বলা হয়েছে, বাসটিতে সন্দেহভাজনভাবে অস্ত্র পরিবহন করা হচ্ছিল যা হিজবুল্লাহর উদ্দেশ্যে নিয়ে যাওয়া হচ্ছিল।"
+  ],
+  "image_prompt": "A generic illustrative scene of a rural road in northern Lebanon with smoke rising in the distance, no people.",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+  "source_title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+    "title": "Israeli drone strikes Syrian passenger bus in north Lebanon"
+   }
+  ],
+  "published": "2026-12-31T00:45:45+00:00",
+  "added": "2026-12-31T02:02:07.898200+00:00",
+  "hidden": false
+ },
+ {
+  "id": "8794a4496316",
+  "headline": "California Endures Record-Breaking Winter Storm with Blizzards and Flash Floods",
+  "summary": "A powerful winter storm is battering California, causing blizzards and flash floods, according to Al Jazeera English.",
+  "body": [
+   "A powerful winter storm is sweeping across California, bringing unusually heavy snowfall and sudden flash flooding, according to Al Jazeera English.",
+   "The storm has impacted millions of residents, with blizzard conditions reported in several areas and flash floods affecting low‑lying regions. Emergency services are responding to the weather hazards.",
+   "Authorities warn that the storm’s intensity is unprecedented for the season, underscoring the need for preparedness as the weather continues to affect daily life across the state."
+  ],
+  "headline_bn": "ক্যালিফোর্নিয়ায় রেকর্ড‑ভাঙা শীতল ঝড়, তুষারঝড় ও হঠাৎ বন্যা",
+  "summary_bn": "আল জাজিরা ইংরেজি অনুযায়ী, শক্তিশালী শীতল ঝড় ক্যালিফোর্নিয়ায় তুষারঝড় ও হঠাৎ বন্যা সৃষ্টি করেছে।",
+  "body_bn": [
+   "আল জাজিরা ইংরেজি রিপোর্ট করেছে যে একটি শক্তিশালী শীতল ঝড় ক্যালিফোর্নিয়া জুড়ে বয়ে আসছে, যা অস্বাভাবিক পরিমাণে তুষারপাত এবং হঠাৎ বন্যা তৈরি করছে।",
+   "এই ঝড়ের ফলে লক্ষ লক্ষ বাসিন্দা প্রভাবিত হয়েছে; বিভিন্ন অঞ্চলে তুষারঝড়ের অবস্থা দেখা গেছে এবং নিম্নভূমিতে হঠাৎ বন্যা ঘটেছে। জরুরি সেবা দলগুলো এই প্রাকৃতিক বিপদের মোকাবিলায় কাজ করছে।",
+   "কর্তৃপক্ষের মতে, এই ঋতুর জন্য ঝড়ের তীব্রতা অপ্রতিদ্বন্দ্বী, যা প্রস্তুতির গুরুত্বকে তুলে ধরে এবং অব্যাহত খারাপ আবহাওয়া দৈনন্দিন জীবনকে প্রভাবিত করছে।"
+  ],
+  "image_prompt": "illustration of a severe winter storm over a coastal state, showing heavy snow, wind, and flooding, without people or logos",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+  "source_title": "California hit with record breaking storm, impacting millions",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+    "title": "California hit with record breaking storm, impacting millions"
+   }
+  ],
+  "published": "2026-12-31T00:30:02+00:00",
+  "added": "2026-12-31T02:02:15.302701+00:00",
+  "hidden": false
+ },
+ {
   "id": "d65aaba50897",
   "headline": "Schumer appoints pro‑Israel Fetterman to Senate Foreign Relations Committee, highlighting party split",
   "summary": "Al Jazeera English says the move underscores Democratic divisions over Israel and Gaza policy.",
@@ -18300,247 +18554,6 @@
   ],
   "published": "2026-12-08T18:21:33+00:00",
   "added": "2026-12-08T21:08:59.529953+00:00",
-  "hidden": false
- },
- {
-  "id": "510098533439",
-  "headline": "India's Foreign Secretary Says Government Unaware of Sheikh Hasina's Return Plans",
-  "summary": "Bikram Mishra told a parliamentary committee that New Delhi has no information on any plan by Bangladesh's prime minister to come back.",
-  "body": [
-   "India's foreign secretary Bikram Mishra told members of a parliamentary committee of the foreign ministry on Monday that the Indian government has no knowledge of any plan by Bangladesh Prime Minister Sheikh Hasina to return to her country. The statement was reported by a source present at the meeting."
-  ],
-  "headline_bn": "ভারতীয় পররাষ্ট্র সচিব বলেন, শেহরী হাসিনার ফিরে আসার পরিকল্পনা সম্পর্কে সরকার অজ্ঞ",
-  "summary_bn": "বিক্রম মিশ্রি পার্লামেন্টারি কমিটিতে জানান, শেহরী হাসিনার ফিরে আসার কোনো পরিকল্পনা সম্পর্কে নতুন দিল্লি জানে না।",
-  "body_bn": [
-   "ভারতীয় পররাষ্ট্র সচিব বিক্রম মিশ্রি সোমবার পররাষ্ট্র মন্ত্রণালয়ের পার্লামেন্টারি কমিটিতে জানান যে, নতুন দিল্লি শেহরী হাসিনার দেশে ফেরার কোনো পরিকল্পনা সম্পর্কে কোনো তথ্য জানে না। এই তথ্য উপস্থিত সূত্রের মাধ্যমে জানানো হয়েছে।"
-  ],
-  "image_prompt": "Illustration of a diplomatic meeting with officials around a table, documents and a globe, no faces or logos",
-  "category": "Politics",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/world/india/va989yf9zs",
-  "source_title": "শেখ হাসিনার দেশে ফেরার পরিকল্পনা নিয়ে ভারত সরকার কিছু জানে না: বিক্রম মিশ্রি",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/world/india/va989yf9zs",
-    "title": "শেখ হাসিনার দেশে ফেরার পরিকল্পনা নিয়ে ভারত সরকার কিছু জানে না: বিক্রম মিশ্রি"
-   }
-  ],
-  "published": "2026-12-08T08:45:36+00:00",
-  "added": "2026-12-08T08:58:32.584931+00:00",
-  "hidden": false,
-  "image": "data/img/510098533439.jpg"
- },
- {
-  "id": "674b598f934c",
-  "headline": "গাম্বিয়ার বারো পুনর্নির্বাচন দেখায় আফ্রিকায় গভীর পরিবর্তনের প্রয়োজন",
-  "summary": "Al Jazeera English says Barrow's re‑election shows the danger of democratic transitions that leave authoritarian power structures intact.",
-  "body": [
-   "Barrow was re‑elected as president of The Gambia, according to Al Jazeera English. The outcome highlights concerns about democratic transitions that fail to dismantle entrenched authoritarian structures.",
-   "The report argues that the Gambian case illustrates why change across Africa must go beyond individual leaders, stressing the risk of preserving authoritarian power despite electoral processes."
-  ],
-  "headline_bn": "গাম্বিয়ার বারো পুনর্নির্বাচন দেখায় আফ্রিকায় গভীর পরিবর্তনের প্রয়োজন",
-  "summary_bn": "আল জাজিরা ইংলিশের মতে, বারোর পুনর্নির্বাচন প্রমাণ করে যে স্বৈরশাসন বজায় রেখে গণতান্ত্রিক পরিবর্তন ঝুঁকি তৈরি করে।",
-  "body_bn": [
-   "আল জাজিরা ইংলিশের রিপোর্টে গাম্বিয়ার প্রেসিডেন্ট বারোকে সম্প্রতি পুনর্নির্বাচিত হয়েছে বলে জানানো হয়েছে। এই ফলাফল স্বৈরশাসনমূলক কাঠামো না ভেঙে গণতান্ত্রিক পরিবর্তনের ঝুঁকি তুলে ধরে।",
-   "প্রতিবেদনটি যুক্তি দেয় যে গাম্বিয়ার উদাহরণ দেখায় কেন আফ্রিকায় নেতা পরিবর্তনের বাইরে বিস্তৃত সংস্কার প্রয়োজন, যাতে নির্বাচনী প্রক্রিয়া স্বয়ংসম্পূর্ণ না হয়ে ক্ষমতার স্বৈরাচার বজায় না রাখে।"
-  ],
-  "image_prompt": "illustration of a ballot box, voting booth and abstract democratic symbols, no people, flags, logos or text",
-  "category": "Politics",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/opinions/2026/12/8/the-gambia-shows-why-africa-must-change-more-than-its-presidents?traffic_source=rss",
-  "source_title": "The Gambia shows why Africa must change more than its presidents",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/opinions/2026/12/8/the-gambia-shows-why-africa-must-change-more-than-its-presidents?traffic_source=rss",
-    "title": "The Gambia shows why Africa must change more than its presidents"
-   }
-  ],
-  "published": "2026-12-08T08:37:24+00:00",
-  "added": "2026-12-08T08:58:40.879776+00:00",
-  "hidden": false
- },
- {
-  "id": "090cc8279699",
-  "headline": "Brazil Plans New Tax on Big Tech to Boost Fiscal Revenue",
-  "summary": "President Lula's administration proposes a levy on major technology firms to raise funds and reduce deficits.",
-  "body": [
-   "Brazil's federal government under President Luiz Inácio Lula da Silva announced a proposal to impose a tax on large technology companies operating in the country. The measure is intended to create new fiscal resources.",
-   "According to Al Jazeera English, the tax is part of a broader effort to tackle fiscal challenges, with the aim of generating additional revenue, enabling cuts and savings in public finances.",
-   "The proposal reflects the government's strategy to strengthen the budget by tapping into the profitability of digital platforms, seeking to balance expenditures with new income streams."
-  ],
-  "headline_bn": "ব্রাজিলের বড় টেক কোম্পানিগুলোর উপর নতুন করের প্রস্তাব",
-  "summary_bn": "প্রেসিডেন্ট লুলার সরকার রাজস্ব বাড়াতে এবং ঘাটতি কমাতে বড় প্রযুক্তি সংস্থাগুলোর উপর কর আরোপের পরিকল্পনা করেছে।",
-  "body_bn": [
-   "ব্রাজিলের ফেডারেল সরকার প্রেসিডেন্ট লুইজ ইনাসিও লুলা দা সিলভা'র নেতৃত্বে বড় প্রযুক্তি কোম্পানিগুলোর উপর কর আরোপের প্রস্তাব প্রকাশ করেছে। এই ব্যবস্থা নতুন আর্থিক সম্পদ সৃষ্টির লক্ষ্য রাখে।",
-   "Al Jazeera English অনুযায়ী, এই করটি আর্থিক চ্যালেঞ্জ মোকাবেলায় বিস্তৃত প্রচেষ্টার অংশ, যার উদ্দেশ্য অতিরিক্ত রাজস্ব তৈরি করা এবং বাজেটের কাটছাঁট ও সঞ্চয় সম্ভব করা।",
-   "প্রস্তাবটি ডিজিটাল প্ল্যাটফর্মের মুনাফা থেকে আয় সংগ্রহের মাধ্যমে বাজেট শক্তিশালী করার সরকারের কৌশলকে প্রতিফলিত করে, যাতে ব্যয় ও আয়ের মধ্যে সমতা রক্ষা করা যায়।"
-  ],
-  "image_prompt": "illustration of a government building with digital icons of tech companies and tax symbols",
-  "category": "Business",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies?traffic_source=rss",
-  "source_title": "Brazil proposes tax on Big Tech companies",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies?traffic_source=rss",
-    "title": "Brazil proposes tax on Big Tech companies"
-   }
-  ],
-  "published": "2026-12-08T08:30:43+00:00",
-  "added": "2026-12-08T08:58:49.751576+00:00",
-  "hidden": false
- },
- {
-  "id": "7373cf7dd8c4",
-  "headline": "Afreen Nisho to be cast as ‘Khalnayak’, hinting at a new acting phase",
-  "summary": "Prothom Alo notes the actress, long seen in heroic roles, will now be presented under the ‘Khalnayak’ label.",
-  "body": [
-   "Prothom Alo reports that Afreen Nisho, who has been portrayed in a variety of heroic characters over many years, will be introduced with the title ‘Khalnayak’. The outlet raises the question of whether this signals the actress’s entry into a new chapter of her career, potentially involving roles that differ from her previous portrayals."
-  ],
-  "headline_bn": "আফরান নিশোকে ‘খলনায়ক’ রূপে দেখা যাবে, নতুন অভিনয়ের পথে",
-  "summary_bn": "প্রথম আলো জানিয়েছে, দীর্ঘদিন নায়ক চরিত্রে পরিচিত অভিনেত্রী এখন ‘খলনায়ক’ শিরোনামে প্রকাশিত হচ্ছেন।",
-  "body_bn": [
-   "প্রথম আলো জানিয়েছে যে, বহু বছর ধরে নানা নায়ক চরিত্রে দেখা আফরান নিশোকে এখন ‘খলনায়ক’ শিরোনামে উপস্থাপন করা হবে। এই পরিবর্তন তার ক্যারিয়ারের নতুন অধ্যায়ের সূচনা হতে পারে, যেখানে তিনি পূর্বের ভূমিকার থেকে ভিন্ন চরিত্রে অভিনয় করতে পারেন।"
-  ],
-  "image_prompt": "stage with dramatic lighting and a silhouette of a female performer, suggesting a shift to a villain role",
-  "category": "Culture",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/entertainment/tv/z4lddnqp0u",
-  "source_title": "এবার ‘খলনায়ক’, কোন পথে হাঁটছেন নিশো",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/entertainment/tv/z4lddnqp0u",
-    "title": "এবার ‘খলনায়ক’, কোন পথে হাঁটছেন নিশো"
-   }
-  ],
-  "published": "2026-12-08T08:30:41+00:00",
-  "added": "2026-12-08T08:58:57.075714+00:00",
-  "hidden": false
- },
- {
-  "id": "ee964120701f",
-  "headline": "Motorbike Crashes Account for Over One-Third of Road Fatalities in Two-Month Span",
-  "summary": "In the past two months, 874 people died in road accidents, with motorbike crashes causing 299 deaths, over 34% of the total.",
-  "body": [
-   "According to Prothom Alo, road accidents in Bangladesh resulted in 874 deaths over the last two months. Of these, 328 incidents involved motorcycles. The 328 motorcycle incidents alone contributed substantially to the overall fatality figure.",
-   "Motorcycle crashes claimed 299 lives, representing more than 34 percent of all road‑traffic fatalities during the period, making them the deadliest category of accidents. These numbers reflect the vulnerability of riders on congested streets.",
-   "The share of motorcycle-related deaths highlights ongoing challenges for traffic safety authorities, who must address the high risk associated with two‑wheeler travel."
-  ],
-  "headline_bn": "মোটরসাইকেল দুর্ঘটনা দুই মাসে মোট সড়ক মৃত্যুর এক-তৃতীয়াংশের বেশি",
-  "summary_bn": "গত দুই মাসে সড়ক দুর্ঘটনায় ৮৭৪ জনের মৃত্যু, যার মধ্যে মোটরসাইকেল দুর্ঘটনায় ২৯৯ জন মারা গেছেন, যা মোট মৃত্যুর ৩৪%‑এর বেশি।",
-  "body_bn": [
-   "প্রথম আলো অনুযায়ী, বাংলাদেশে গত দুই মাসে সড়ক দুর্ঘটনায় মোট ৮৭৪ জনের মৃত্যু হয়েছে। এর মধ্যে মোটরসাইকেল সম্পর্কিত ৩২৮টি ঘটনা ঘটেছে।",
-   "মোটরসাইকেল দুর্ঘটনায় ২৯৯ জনের প্রাণহানি হয়েছে, যা মোট মৃত্যুর ৩৪ শতাংশের বেশি, এবং সড়ক দুর্ঘটনার মধ্যে সবচেয়ে বেশি প্রাণহানি ঘটেছে।",
-   "এই পরিসংখ্যান রাস্তায় দুইচাকার যানবাহনের ঝুঁকি এবং ট্রাফিক নিরাপত্তা ব্যবস্থার উন্নতির প্রয়োজনীয়তা নির্দেশ করে।"
-  ],
-  "image_prompt": "illustration of a busy road with crashed motorcycles and emergency vehicles, no people faces, generic scene",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/irpedpx8yi",
-  "source_title": "দুই মাসে সড়ক দুর্ঘটনায় ৮৭৪ জনের মৃত্যু, মোটরসাইকেলে প্রাণহানি বেশি",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/irpedpx8yi",
-    "title": "দুই মাসে সড়ক দুর্ঘটনায় ৮৭৪ জনের মৃত্যু, মোটরসাইকেলে প্রাণহানি বেশি"
-   }
-  ],
-  "published": "2026-12-08T08:28:09+00:00",
-  "added": "2026-12-08T08:59:06.280610+00:00",
-  "hidden": false
- },
- {
-  "id": "2efdd2109a64",
-  "headline": "National Zoo Explains Meat Requirements for Lions and Tigers",
-  "summary": "Prothom Alo reports the National Zoo outlines the meat needed to sustain its lions and tigers.",
-  "body": [
-   "According to Prothom Alo, the National Zoo has provided information on the amount of meat required to feed its resident lions and tigers. The zoo’s management emphasizes that meeting these dietary needs is essential for the health and well‑being of the big cats.",
-   "The report notes that the zoo monitors meat supplies closely to ensure consistent nutrition for the predators, reflecting broader efforts to maintain proper animal care standards within the facility."
-  ],
-  "headline_bn": "জাতীয় চিড়িয়াখানা প্রকাশ করেছে সিংহ ও বাঘের মাংসের প্রয়োজনীয়তা",
-  "summary_bn": "প্রথম আলো অনুযায়ী, জাতীয় চিড়িয়াখানা তার সিংহ ও বাঘের জন্য প্রয়োজনীয় মাংসের পরিমাণ ব্যাখ্যা করেছে।",
-  "body_bn": [
-   "প্রথম আলো রিপোর্টে বলা হয়েছে যে জাতীয় চিড়িয়াখানা তার বাসিন্দা সিংহ এবং বাঘদের খাবারের জন্য প্রয়োজনীয় মাংসের পরিমাণ সম্পর্কে তথ্য শেয়ার করেছে। চিড়িয়াখানার ব্যবস্থাপনা উল্লেখ করেছে যে এই পুষ্টিকর চাহিদা পূরণ করা বড় বিড়ালদের স্বাস্থ্যের জন্য অপরিহার্য।",
-   "রিপোর্টে উল্লেখ করা হয়েছে যে চিড়িয়াখানা মাংসের সরবরাহ ঘনিষ্ঠভাবে পর্যবেক্ষণ করে, যাতে শিকারের জন্য নিয়মিত পুষ্টি নিশ্চিত করা যায়, যা প্রতিষ্ঠানের সামগ্রিক প্রাণী যত্নের মান বজায় রাখার প্রচেষ্টার অংশ।"
-  ],
-  "image_prompt": "Illustration of a zoo enclosure with lions and tigers beside a meat storage area, no people",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/capital/jaatiiyy-cirriyyaakhaanaa-sinh-baagher-jny-ktttaa-maans-laage",
-  "source_title": "জাতীয় চিড়িয়াখানা: সিংহ-বাঘের জন্য কতটা মাংস লাগে",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/capital/jaatiiyy-cirriyyaakhaanaa-sinh-baagher-jny-ktttaa-maans-laage",
-    "title": "জাতীয় চিড়িয়াখানা: সিংহ-বাঘের জন্য কতটা মাংস লাগে"
-   }
-  ],
-  "published": "2026-12-08T08:27:49+00:00",
-  "added": "2026-12-08T08:59:14.209990+00:00",
-  "hidden": false
- },
- {
-  "id": "f34ca0efd027",
-  "headline": "Stunning Images from Roman Space Telescope Released Publicly",
-  "summary": "The telescope’s first public release of space vistas moved program scientist Dominic Benford to tears, Prothom Alo reports.",
-  "body": [
-   "The Roman Space Telescope has made its first public unveiling of spectacular space images, according to Prothom Alo.",
-   "Program scientist Dominic Benford said that when he first viewed several of the pictures, he was visibly moved, noting that tears came to his eyes."
-  ],
-  "headline_bn": "রোমান স্পেস টেলিস্কোপের চমকপ্রদ ছবি প্রথমবারের মতো প্রকাশিত",
-  "summary_bn": "প্রথমবারের মতো প্রকাশিত ছবিগুলোতে প্রোগ্রাম বিজ্ঞানী ডমিনিক বেনফোর্ডের চোখে অশ্রু এসে গিয়েছে, প্রথম আলো জানিয়েছে।",
-  "body_bn": [
-   "প্রথম আলো জানিয়েছে, রোমান স্পেস টেলিস্কোপের চমকপ্রদ মহাকাশের দৃশ্য প্রথমবারের মতো জনসাধারণের কাছে প্রকাশিত হয়েছে।",
-   "টেলিস্কোপের প্রোগ্রাম বিজ্ঞানী ডমিনিক বেনফোর্ড বলেন, কিছু ছবি প্রথম দেখার সময় তিনি অশ্রুপাত অনুভব করেন।"
-  ],
-  "image_prompt": "illustration of a space telescope capturing vivid cosmic images, stars and nebulae, no people or logos",
-  "category": "Science",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/technology/science/mxj088s34k",
-  "source_title": "রোমান স্পেস টেলিস্কোপে তোলা মহাকাশের বিস্ময়কর দৃশ্য প্রথমবারের মতো প্রকাশ্যে",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/technology/science/mxj088s34k",
-    "title": "রোমান স্পেস টেলিস্কোপে তোলা মহাকাশের বিস্ময়কর দৃশ্য প্রথমবারের মতো প্রকাশ্যে"
-   }
-  ],
-  "published": "2026-12-08T08:21:25+00:00",
-  "added": "2026-12-08T08:59:21.612248+00:00",
-  "hidden": false
- },
- {
-  "id": "771203e4bd72",
-  "headline": "Match-fixing solutions require targeting core networks, not just player punishments",
-  "summary": "Prothom Alo says tackling the underlying circles behind match-fixing is essential.",
-  "body": [
-   "Prothom Alo reports that penalties imposed solely on players have not curbed match-fixing, despite existing bans. The outlet notes that the current approach yields limited results.",
-   "The newspaper argues that a lasting solution must identify and address the primary syndicate driving match-fixing, rather than focusing only on individual athletes."
-  ],
-  "headline_bn": "ম্যাচ পাতানো সমাধানে খেলোয়াড়ের শাস্তি নয়, মূল চক্র চিহ্নিত করতে হবে",
-  "summary_bn": "প্রথম আলো মতে, সমস্যার মূল চক্রকে লক্ষ্য করা সমাধানের চাবিকাঠি।",
-  "body_bn": [
-   "প্রথম আলো জানাচ্ছে যে শুধুমাত্র খেলোয়াড়দের শাস্তি দিয়ে ম্যাচ পাতানো থামানো যায়নি, যদিও নিষেধাজ্ঞা আছে। বর্তমান পদ্ধতি সীমিত ফলাফল দিচ্ছে।",
-   "সংবাদপত্রের মতে, স্থায়ী সমাধানের জন্য ম্যাচ পাতানোর পেছনে থাকা মূল চক্রকে চিহ্নিত করে তা মোকাবেলা করা জরুরি, কেবল ব্যক্তিগত খেলোয়াড়দের উপর নয়।"
-  ],
-  "image_prompt": "illustration of a sports event with shadowy figures exchanging documents, symbolising hidden match-fixing network",
-  "category": "Sports",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/sports/football/cov6iwgma4",
-  "source_title": "নিষেধাজ্ঞায়ও কাজ হচ্ছে না, সমাধান কিসে",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/sports/football/cov6iwgma4",
-    "title": "নিষেধাজ্ঞায়ও কাজ হচ্ছে না, সমাধান কিসে"
-   }
-  ],
-  "published": "2026-12-08T08:18:42+00:00",
-  "added": "2026-12-08T08:59:28.912735+00:00",
   "hidden": false
  }
 ]
