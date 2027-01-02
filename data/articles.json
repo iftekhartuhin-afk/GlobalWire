@@ -1,5 +1,250 @@
 [
  {
+  "id": "505d2204c160",
+  "headline": "Israel kills at least 20 in Gaza as some Israelis party amid sirens",
+  "summary": "Al Jazeera English reports that Israel killed at least 20 people in Gaza, while Israelis celebrated in a car park as sirens blared.",
+  "body": [
+   "Al Jazeera English reported that earlier in the day Israel's military action in Gaza resulted in the deaths of at least 20 people.",
+   "At the same time, eyewitnesses said a group of Israelis gathered in a car park and continued to party while sirens sounded nearby."
+  ],
+  "headline_bn": "ইসরায়েল গাজায় কমপক্ষে ২০ জনের মৃত্যু, সাইরেন শোনার সময় ইসরায়েলিরা পার্টি চালিয়ে যায়",
+  "summary_bn": "আল জাজিরা ইংলিশের মতে, ইসরায়েল গাজায় কমপক্ষে ২০ জনকে হত্যা করেছে, আর সাইরেন বাজলে ইসরায়েলিরা পার্কিং লটে পার্টি চালিয়ে যায়।",
+  "body_bn": [
+   "আল জাজিরা ইংলিশ জানিয়েছে যে, দিনের প্রথম ভাগে ইসরায়েল গাজায় সামরিক অভিযান চালিয়ে কমপক্ষে ২০ জনের মৃত্যু ঘটিয়েছে।",
+   "একই সময়ে, কিছু ইসরায়েলি গাড়ি পার্কে জমায়েত হয়ে সাইরেন শোনার পরও পার্টি চালিয়ে যায়।"
+  ],
+  "image_prompt": "Illustration of a cityscape with distant smoke, sirens, and a group of people partying in a parking lot",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
+  "source_title": "Jerusalem Daily: Israel kills people in Gaza and Iran",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
+    "title": "Jerusalem Daily: Israel kills people in Gaza and Iran"
+   }
+  ],
+  "published": "2027-01-02T14:29:26+00:00",
+  "added": "2027-01-02T14:42:12.471461+00:00",
+  "hidden": false,
+  "image": "data/img/505d2204c160.jpg"
+ },
+ {
+  "id": "1ca0eaa6c5b6",
+  "headline": "US-Israeli strike kills 11 at Karbala religious site",
+  "summary": "Al Jazeera English reports a US-Israeli attack on a Karbala shrine killed 11 worshippers.",
+  "body": [
+   "Al Jazeera English reports that a strike attributed to US and Israeli forces hit a religious site in Karbala, Iraq, killing 11 worshippers. The attack targeted a holy location in the city, resulting in civilian fatalities.",
+   "The incident highlights concerns over the spread of conflict into Iraq and the safety of civilian and religious sites."
+  ],
+  "headline_bn": "ইউএস-ইসরায়েলি হামলায় করবালার ধর্মীয় স্থানে ১১ জনের মৃত্যু",
+  "summary_bn": "আল জাজিরা ইংলিশের মতে, ইউএস-ইসরায়েলি আক্রমণে করবালার একটি পবিত্র স্থানে ১১ জন উপাসক নিহত হয়েছেন।",
+  "body_bn": [
+   "আল জাজিরা ইংলিশের রিপোর্টে বলা হয়েছে যে, ইউএস ও ইসরায়েলি বাহিনীর একটি আক্রমণ ইরাকের করবালায় অবস্থিত একটি ধর্মীয় স্থানে হানা দিয়েছে, যার ফলে ১১ জন উপাসক নিহত হয়েছেন।",
+   "এই ঘটনার ফলে ইরাকের পবিত্র স্থানগুলোতে নিরাপত্তা ও বেসামরিক প্রাণের সুরক্ষা নিয়ে উদ্বেগ বাড়ছে।"
+  ],
+  "image_prompt": "Damaged Middle Eastern religious building with smoke and debris, no people, flags, logos, or text",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss",
+  "source_title": "US-Israeli strikes hit Karbala religious site, killing 11 worshippers",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss",
+    "title": "US-Israeli strikes hit Karbala religious site, killing 11 worshippers"
+   }
+  ],
+  "published": "2027-01-02T14:25:09+00:00",
+  "added": "2027-01-02T14:42:19.152470+00:00",
+  "hidden": false
+ },
+ {
+  "id": "cc3949190c91",
+  "headline": "Turkey offers Iran assistance to revive diplomatic talks after US-Israeli strikes",
+  "summary": "Turkey's foreign minister says Ankara is ready to help Iran restart diplomacy amid concerns over regional attacks.",
+  "body": [
+   "Turkish foreign minister expressed concern about attacks by all sides and said Turkey is prepared to assist Iran in reviving diplomatic engagement following recent US-Israeli strikes.",
+   "He emphasized the need for dialogue to prevent further escalation, according to Al Jazeera English. He urged all parties to refrain from further hostile actions.",
+   "Such diplomatic steps are intended to lower the risk of a broader conflict. The offer reflects Ankara's broader diplomatic outreach in the region, seeking to stabilize tensions through negotiation rather than military response."
+  ],
+  "headline_bn": "তুরস্ক ইরানের কাছে যুক্তরাষ্ট্র-ইসরায়েলি আক্রমণের পর কূটনৈতিক আলোচনার পুনরায় শুরুতে সহায়তা প্রস্তাব করেছে",
+  "summary_bn": "তুরস্কের পররাষ্ট্র মন্ত্রী উদ্বেগ প্রকাশ করে ইরানকে কূটনৈতিক সংলাপ পুনরায় শুরুতে সাহায্য করতে প্রস্তুত বলে",
+  "body_bn": [
+   "তুরস্কের পররাষ্ট্র মন্ত্রী সকল পক্ষের আক্রমণ নিয়ে উদ্বেগ প্রকাশ করে বলেন, যুক্তরাষ্ট্র-ইসরায়েলি আক্রমণের পর ইরানকে কূটনৈতিক সংলাপ পুনরায় শুরুতে তুরস্ক সহায়তা করতে প্রস্তুত।",
+   "তিনি জোর দিয়ে বলেন যে, উত্তেজনা বাড়া রোধে সংলাপের প্রয়োজন, এবং সকল পক্ষকে আরও হিংসাত্মক কাজ থেকে বিরত থাকতে আহ্বান জানান। আল জাজিরা ইংলিশের মতে, এই বক্তব্যে তুরস্কের লক্ষ্য সামরিক পদক্ষেপের বদলে আলোচনার মাধ্যমে পরিস্থিতি স্থিতিশীল করা।",
+   "এই প্রস্তাব তুরস্কের আঞ্চলিক কূটনৈতিক প্রচেষ্টার অংশ, যা আলোচনার মাধ্যমে সংঘাতের ঝুঁকি কমাতে চায়।"
+  ],
+  "image_prompt": "illustration of diplomatic table with maps, documents and symbolic handshake silhouettes, no faces or logos",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss",
+  "source_title": "Turkiye tells Iran ready to help restart diplomacy after US-Israeli strikes",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss",
+    "title": "Turkiye tells Iran ready to help restart diplomacy after US-Israeli strikes"
+   }
+  ],
+  "published": "2027-01-02T14:25:03+00:00",
+  "added": "2027-01-02T14:42:27.024005+00:00",
+  "hidden": false
+ },
+ {
+  "id": "2d7c4e6b2954",
+  "headline": "Iranian airspace cleared as US and Israeli strikes resume",
+  "summary": "Flight data shows planes leaving Iran, while Dubai airports face delays after partial UAE airspace closure.",
+  "body": [
+   "Early Saturday, Iran’s airspace was reported empty after the United States and Israel resumed strikes on the country, France 24 said. Flight‑tracking service Flightradar24 showed aircraft clearing the entire national sky, affecting both commercial and private flights as the attacks continued.",
+   "The disruption spread to the United Arab Emirates, where Dubai airports announced flight delays and cancellations following a partial closure of UAE airspace, prompting airlines to adjust schedules and reroute flights to the hub. The situation underscores the immediate effect of regional conflicts on civilian air travel."
+  ],
+  "headline_bn": "ইরানের আকাশ শূন্য, যুক্তরাষ্ট্র ও ইসরায়েলি আক্রমণ পুনরায় শুরু",
+  "summary_bn": "ফ্লাইট ডেটা দেখায় বিমানগুলো ইরান ছেড়ে যাচ্ছে, আর দুবাইয়ের বিমানবন্দরগুলো আংশিক ইউএই আকাশ বন্ধের ফলে দেরি ও বাতিলের সম্মুখীন।",
+  "body_bn": [
+   "শুক্রবার সকালে, যুক্তরাষ্ট্র ও ইসরায়েল ইরানের ওপর আক্রমণ পুনরায় চালু করার পর দেশের আকাশ শূন্য হয়ে যায়, ফ্রান্স ২৪ জানায়। ফ্লাইট ট্র্যাকার Flightradar24 দেখিয়েছে যে সব বাণিজ্যিক ও ব্যক্তিগত বিমান ইরানের আকাশ থেকে বেরিয়ে গেছে, যখন আক্রমণ চলছিল।",
+   "এই বিঘ্ন ইউএইতে ছড়িয়ে পড়ে, যেখানে দুবাইয়ের বিমানবন্দরগুলো আংশিক ইউএই আকাশ বন্ধের ফলে ফ্লাইটের দেরি ও বাতিলের ঘোষণা দেয়, ফলে এয়ারলাইনগুলো সময়সূচি পরিবর্তন করে এবং রুট পরিবর্তন করে। এই পরিস্থিতি আঞ্চলিক সংঘাতের কারণে বেসামরিক বিমান চলাচলে তৎক্ষণাৎ প্রভাব পড়ার ইঙ্গিত দেয়।"
+  ],
+  "image_prompt": "illustration of empty sky over Iran with aircraft silhouettes moving away, showing flight paths and a map of the UAE with delayed flight icons",
+  "category": "World",
+  "source": "France 24",
+  "source_url": "https://www.france24.com/en/video/20270102-middle-east-airspace-over-iran-empties-out-after-us-israeli-strikes",
+  "source_title": "Middle East: Airspace over Iran empties out after US-Israeli strikes",
+  "sources": [
+   {
+    "name": "France 24",
+    "url": "https://www.france24.com/en/video/20270102-middle-east-airspace-over-iran-empties-out-after-us-israeli-strikes",
+    "title": "Middle East: Airspace over Iran empties out after US-Israeli strikes"
+   }
+  ],
+  "published": "2027-01-02T14:11:47+00:00",
+  "added": "2027-01-02T14:42:35.382683+00:00",
+  "hidden": false
+ },
+ {
+  "id": "86d597e823c7",
+  "headline": "Iran Targets US Embassies in Saudi Arabia, Qatar and Iraq",
+  "summary": "Al Jazeera English reports no casualties as Tehran strikes the missions in retaliation for US‑Israeli actions.",
+  "body": [
+   "According to Al Jazeera English, Iran launched attacks on United States diplomatic facilities in Saudi Arabia, Qatar and Iraq. The strikes were described as retaliation for recent US‑Israeli military actions.",
+   "The reports indicated that none of the embassy buildings suffered injuries or fatalities. Local authorities are assessing damage while diplomatic channels monitor the escalating tensions.",
+   "The incidents come amid heightened regional strain, with both sides exchanging accusations over the preceding weeks. International observers note the risk of further escalation affecting broader security."
+  ],
+  "headline_bn": "ইরান সউদি আরব, কাতার ও ইরাকে মার্কিন দূতাবাসে হামলা চালায়",
+  "summary_bn": "আল জাজিরা ইংরেজি জানায়, কোনো প্রাণহানি না ঘটলেও তেহরান ইউএস‑ইসরায়েলি আক্রমণের প্রতিক্রিয়ায় এই পদক্ষেপ নিয়েছে।",
+  "body_bn": [
+   "আল জাজিরা ইংরেজি অনুসারে, ইরান সউদি আরব, কাতার এবং ইরাকে যুক্তরাষ্ট্রের দূতাবাসগুলোকে লক্ষ্যবস্তু করে হামলা চালায়। এই আক্রমণগুলোকে সাম্প্রতিক ইউএস‑ইসরায়েলি সামরিক কার্যক্রমের প্রতিক্রিয়া হিসেবে বর্ণনা করা হয়েছে।",
+   "প্রতিবেদনগুলোতে উল্লেখ করা হয়েছে যে কোনো দূতাবাসে আহত বা মৃত কোনো ব্যক্তি নেই। স্থানীয় কর্তৃপক্ষ ক্ষতি মূল্যায়ন করছে এবং কূটনৈতিক চ্যানেলগুলো বাড়তে থাকা উত্তেজনা পর্যবেক্ষণ করছে।",
+   "এই ঘটনা অঞ্চলের উত্তেজনা বাড়িয়ে তুলেছে, যেখানে উভয় পক্ষ কয়েক সপ্তাহের মধ্যে একে অপরের ওপর অভিযোগ বিনিময় করেছে। আন্তর্জাতিক পর্যবেক্ষকরা আরও বাড়তি সংঘর্ষের ঝুঁকি সম্পর্কে সতর্কতা প্রকাশ করছেন।"
+  ],
+  "image_prompt": "Illustration of US embassy buildings in the Middle East with smoke and distant explosions, no people, flags, or logos",
+  "category": "World",
+  "source": "Al Jazeera English",
+  "source_url": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss",
+  "source_title": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
+  "sources": [
+   {
+    "name": "Al Jazeera English",
+    "url": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss",
+    "title": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks"
+   }
+  ],
+  "published": "2027-01-02T14:03:11+00:00",
+  "added": "2027-01-02T14:42:42.637285+00:00",
+  "hidden": false
+ },
+ {
+  "id": "579c904bd312",
+  "headline": "Iranians Fear Wider Conflict After US and Israel Strikes",
+  "summary": "Iranians report sleeplessness, fear of further destruction and hope the renewed fighting ends months of uncertainty, DW says.",
+  "body": [
+   "Iranians are bracing for a possible widening of the conflict after the United States and Israel carried out strikes, DW reports. Residents described a sleepless night, saying they were unable to rest as anxiety grew over the risk of additional destruction to their communities.",
+   "At the same time, some Iranians voiced a cautious optimism, hoping that the renewed fighting could finally bring an end to the months of uncertainty that have lingered since the region’s tensions escalated, according to DW."
+  ],
+  "headline_bn": "ইরানীয়রা যুক্তরাষ্ট্র ও ইসরায়েল আক্রমণের পর বিস্তৃত যুদ্ধের আশঙ্কা প্রকাশ করেছে",
+  "summary_bn": "DW অনুযায়ী, ইরানীয়রা নিদ্রাহীন রাত, ধ্বংসের ভয় এবং পুনরায় লড়াইয়ের মাধ্যমে অনিশ্চয়তা শেষের আশা প্রকাশ করেছে।",
+  "body_bn": [
+   "DW রিপোর্টের মতে, যুক্তরাষ্ট্র ও ইসরায়েল আক্রমণের পর ইরানীয়রা সংঘাতের বিস্তারকে মোকাবেলা করতে প্রস্তুত। বাসিন্দারা নিদ্রাহীন রাতের বর্ণনা দিয়েছেন, জানিয়ে যে তারা বিশ্রাম নিতে পারেনি এবং সম্প্রদায়ের অতিরিক্ত ধ্বংসের ঝুঁকি নিয়ে উদ্বেগ বাড়ছে।",
+   "একই সঙ্গে, কিছু ইরানীয় আশাবাদ প্রকাশ করেছেন, আশা করছেন যে পুনরায় লড়াই শেষ পর্যন্ত মাসের অনিশ্চয়তা শেষ করবে, যা অঞ্চলের উত্তেজনা বাড়ার পর থেকে অব্যাহত রয়েছে, DW অনুযায়ী।"
+  ],
+  "image_prompt": "illustration of a night sky over a city with distant explosions and anxious silhouettes, no identifiable people or symbols",
+  "category": "World",
+  "source": "DW",
+  "source_url": "https://www.dw.com/en/iranians-brace-for-wider-war-as-us-israel-strike/a-80335544?maca=en-rss-en-all-1573-rdf",
+  "source_title": "Iranians brace for wider war as US, Israel strike",
+  "sources": [
+   {
+    "name": "DW",
+    "url": "https://www.dw.com/en/iranians-brace-for-wider-war-as-us-israel-strike/a-80335544?maca=en-rss-en-all-1573-rdf",
+    "title": "Iranians brace for wider war as US, Israel strike"
+   }
+  ],
+  "published": "2027-01-02T14:03:00+00:00",
+  "added": "2027-01-02T14:42:50.406653+00:00",
+  "hidden": false
+ },
+ {
+  "id": "c96ca68290a4",
+  "headline": "Gopalganj streets empty and shops shut after Friday night clash, Section 114 issued",
+  "summary": "A Section 114 order following Friday night violence has left Gopalganj city in panic, with deserted streets and closed businesses.",
+  "body": [
+   "On Friday night a clash erupted in Gopalganj, prompting authorities to invoke Section 114 of the law. According to Prothom Alo, the order has created an atmosphere of fear across the city.",
+   "By the afternoon most streets were nearly deserted and many shops remained closed, reflecting the ongoing tension as residents avoid public areas."
+  ],
+  "headline_bn": "গোপালগঞ্জে শুক্রবারের সংঘর্ষের পর রাস্তাঘাট শূন্য, দোকান বন্ধ",
+  "summary_bn": "শুক্রবার রাতের সংঘর্ষের পর ১১৪ ধারা জারির ফলে গোপালগঞ্জে আতঙ্ক ছড়িয়ে পড়েছে, রাস্তায় মানুষ কম এবং দোকান বন্ধ।",
+  "body_bn": [
+   "শুক্রবার রাত গোপালগঞ্জে সংঘর্ষের পর কর্তৃপক্ষ ১১৪ ধারা প্রয়োগ করেছে। প্রথম আলো অনুযায়ী, এই আদেশ শহরে আতঙ্কের পরিবেশ তৈরি করেছে।",
+   "দুপুরে রাস্তাগুলো প্রায় শূন্য হয়ে গিয়েছে এবং বেশিরভাগ দোকান বন্ধ রয়েছে, যা চলমান উত্তেজনা ও ভয়কে প্রতিফলিত করে।"
+  ],
+  "image_prompt": "illustration of empty city streets with closed shops under a tense atmosphere, no people, no flags, no logos",
+  "category": "World",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/bangladesh/district/elciidyto8",
+  "source_title": "গোপালগঞ্জ শহরে দুপুরের পর রাস্তাঘাট প্রায় জনশূন্য, বন্ধ দোকানপাট",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/bangladesh/district/elciidyto8",
+    "title": "গোপালগঞ্জ শহরে দুপুরের পর রাস্তাঘাট প্রায় জনশূন্য, বন্ধ দোকানপাট"
+   }
+  ],
+  "published": "2027-01-02T13:59:31+00:00",
+  "added": "2027-01-02T14:44:09.016457+00:00",
+  "hidden": false
+ },
+ {
+  "id": "d3324315effc",
+  "headline": "Iranian political figure Saeed Jalili loses 2024 presidential bid",
+  "summary": "Saeed Jalili, a long‑standing influencer in Iran’s politics, was defeated by reformist Masoud Pejshkian in the 2024 presidential election.",
+  "body": [
+   "Saeed Jalili has long been a prominent figure in Iran’s political landscape, maintaining a strong influence over the nation’s strategic decisions and diplomatic initiatives.",
+   "According to Prothom Alo, he has contested the presidency three times. His three presidential campaigns illustrate his persistent ambition to shape Iran’s direction. In the most recent 2024 election, he was defeated by reformist candidate Masoud Pejshkian, ending his latest bid for the office."
+  ],
+  "headline_bn": "ইরানের প্রভাবশালী রাজনীতিবিদ সাইদ জলিলি ২০২৪ নির্বাচনে হেরে গেছেন",
+  "summary_bn": "সাইদ জলিলি, যিনি বহু বছর ইরানের রাজনীতিতে গুরুত্বপূর্ণ ভূমিকা রাখতেন, ২০২৪ সালের প্রেসিডেন্ট নির্বাচনে সংস্কারপন্থী মাসুদ পেজেশকিয়ানের কাছে পরাজিত হয়েছেন।",
+  "body_bn": [
+   "সাইদ জলিলি ইরানের রাজনৈতিক দৃশ্যে দীর্ঘদিন ধরে প্রভাবশালী ব্যক্তিত্ব, দেশের কৌশলগত সিদ্ধান্ত এবং কূটনৈতিক উদ্যোগে শক্তিশালী প্রভাব বজায় রেখেছেন।",
+   "প্রথম আলো অনুযায়ী, তিনি প্রেসিডেন্ট পদে তিনবার প্রতিদ্বন্দ্বিতা করেছেন। তার তিনটি নির্বাচনী প্রচার তার ইরানের দিকনির্দেশনা গঠনের দৃঢ় ইচ্ছা প্রকাশ করে। সর্বশেষ ২০২৪ সালের নির্বাচনে তিনি সংস্কারপন্থী মাসুদ পেজেশকিয়ানের কাছে পরাজিত হন, যা তার সর্বশেষ প্রচেষ্টা শেষ করে।"
+  ],
+  "image_prompt": "illustration of a ballot box with voting slips and a silhouette of a political figure, generic election scene",
+  "category": "Politics",
+  "source": "Prothom Alo",
+  "source_url": "https://www.prothomalo.com/world/middle-east/aj6o7lufwo",
+  "source_title": "যুক্তরাষ্ট্র ও ইসরায়েলের হামলায় নিহত ইরানের নেতা কে এই সাইদ জলিলি",
+  "sources": [
+   {
+    "name": "Prothom Alo",
+    "url": "https://www.prothomalo.com/world/middle-east/aj6o7lufwo",
+    "title": "যুক্তরাষ্ট্র ও ইসরায়েলের হামলায় নিহত ইরানের নেতা কে এই সাইদ জলিলি"
+   }
+  ],
+  "published": "2027-01-02T13:54:58+00:00",
+  "added": "2027-01-02T14:44:17.227808+00:00",
+  "hidden": false
+ },
+ {
   "id": "fe9b314a5881",
   "headline": "US 'Mother of All Bombs' strike in Iran, IRGC used island to threaten ships",
   "summary": "According to Sentcom, the IRGC employed the island to menace neighboring and commercial vessels after the US attack.",
@@ -18299,264 +18544,6 @@
   ],
   "published": "2026-12-13T15:57:00+00:00",
   "added": "2026-12-14T05:48:04.253811+00:00",
-  "hidden": false
- },
- {
-  "id": "0b72f629c47b",
-  "headline": "Manchester City’s financial‑rules appeal set to start Monday",
-  "summary": "The hearing, under standard directions, may run up to five days with a verdict within a month.",
-  "body": [
-   "Manchester City will begin its appeal against alleged breaches of financial regulations on Monday, Al Jazeera English reports.",
-   "The appeal is expected to be conducted under standard directions, limiting the hearing to a maximum of five days and requiring a decision within 30 days."
-  ],
-  "headline_bn": "ম্যানচেস্টার সিটির আর্থিক নিয়ম লঙ্ঘনের আপিল সোমবার শুরু",
-  "summary_bn": "স্ট্যান্ডার্ড নির্দেশনা অনুযায়ী শুনানি সর্বোচ্চ পাঁচ দিন এবং সিদ্ধান্ত এক মাসের মধ্যে হবে।",
-  "body_bn": [
-   "আল জাজিরা ইংলিশের মতে, ম্যানচেস্টার সিটি আর্থিক নিয়ম লঙ্ঘনের অভিযোগে আপিলের শুনানি সোমবার শুরু করবে।",
-   "স্ট্যান্ডার্ড নির্দেশনা অনুসারে শুনানি সর্বোচ্চ পাঁচ দিন পর্যন্ত চলবে এবং সিদ্ধান্ত ৩০ দিনের মধ্যে জানানো হবে।"
-  ],
-  "image_prompt": "illustration of a football stadium with legal documents and a clock, no faces, flags, logos or text",
-  "category": "Sports",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/sports/2026/12/13/man-citys-appeal-over-breaches-of-financial-rules-to-begin-on-monday?traffic_source=rss",
-  "source_title": "Man City’s appeal over breaches of financial rules to begin on Monday",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/sports/2026/12/13/man-citys-appeal-over-breaches-of-financial-rules-to-begin-on-monday?traffic_source=rss",
-    "title": "Man City’s appeal over breaches of financial rules to begin on Monday"
-   }
-  ],
-  "published": "2026-12-13T15:05:12+00:00",
-  "added": "2026-12-13T15:12:51.858213+00:00",
-  "hidden": false
- },
- {
-  "id": "08f252204728",
-  "headline": "Israel's Foreign Minister Says Gaza Suffering Doesn't Enhance Security, Rejects Statehood",
-  "summary": "Israel's foreign minister says Gaza's hardship does not improve security and dismisses a Palestinian state, Al Jazeera reports.",
-  "body": [
-   "Israel's foreign minister, Yair Lapid, said that the suffering endured by Gaza's population does not contribute to Israel's security, according to Al Jazeera English.",
-   "He reiterated a broader aim of coexisting peacefully with the Palestinian people while explicitly ruling out the establishment of a Palestinian state, emphasizing that security considerations do not justify the humanitarian toll.",
-   "The statement reflects Israel's current policy stance, according to the report, and underscores the ongoing tension between security narratives and humanitarian concerns in the region."
-  ],
-  "headline_bn": "ইসরায়েলি পররাষ্ট্র মন্ত্রী বলেন গাজা কষ্ট নিরাপত্তা বাড়ায় না, রাষ্ট্র গঠন প্রত্যাখ্যান",
-  "summary_bn": "আল জাজিরা জানিয়েছে, ইসরায়েলি মন্ত্রী গাজার দুর্ভোগ নিরাপত্তা বাড়ায় না এবং একটি ফিলিস্তিনি রাষ্ট্রের অনুমোদন দেন না।",
-  "body_bn": [
-   "ইসরায়েলি পররাষ্ট্র মন্ত্রী ইয়ায়ার লাপিদ বলেছেন গাজা জনগণের কষ্ট ইসরায়েলের নিরাপত্তা বাড়ায় না, আল জাজিরা ইংরেজি রিপোর্টে উল্লেখ করা হয়েছে।",
-   "তিনি ফিলিস্তিনি জনগণের সঙ্গে শান্তিপূর্ণ সহাবাসের লক্ষ্য পুনর্ব্যক্ত করেছেন, তবে একটি ফিলিস্তিনি রাষ্ট্রের প্রতিষ্ঠা প্রত্যাখ্যান করেছেন, নিরাপত্তা বিবেচনায় মানবিক কষ্টকে যুক্তি হিসেবে ব্যবহার করা যায় না বলে জোর দিয়েছেন।",
-   "প্রতিবেদনের মতে, এই বক্তব্য ইসরায়েলের বর্তমান নীতি অবস্থানকে প্রতিফলিত করে এবং নিরাপত্তা যুক্তি ও মানবিক উদ্বেগের মধ্যে চলমান উত্তেজনাকে তুলে ধরে।"
-  ],
-  "image_prompt": "illustration of diplomatic discussion with maps, olive branches and abstract symbols of peace and security",
-  "category": "Politics",
-  "source": "Al Jazeera English",
-  "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/lapid-says-gaza-suffering-contributes-nothing-to-israels-security?traffic_source=rss",
-  "source_title": "Lapid says Gaza suffering contributes nothing to Israel’s security",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/lapid-says-gaza-suffering-contributes-nothing-to-israels-security?traffic_source=rss",
-    "title": "Lapid says Gaza suffering contributes nothing to Israel’s security"
-   }
-  ],
-  "published": "2026-12-13T14:41:10+00:00",
-  "added": "2026-12-13T15:13:00.833143+00:00",
-  "hidden": false
- },
- {
-  "id": "576abdab3a54",
-  "headline": "India’s Rare Earth Industry Seeks to Counter China’s Dominance",
-  "summary": "India has abundant mineral resources but lacks processing capacity; New Delhi is pursuing foreign partnerships while developing the sector domestically.",
-  "body": [
-   "India possesses significant rare earth mineral resources, yet it does not have the processing capacity that currently places China at the forefront of the global market.",
-   "According to DW, New Delhi is actively seeking partnerships abroad to acquire processing expertise, while also pursuing the development of rare earth projects within the country.",
-   "Officials see this as a step toward reducing reliance on imported processed rare earths."
-  ],
-  "headline_bn": "ভারতে বিরলভূমি শিল্প কি চীনের আধিপত্যকে চ্যালেঞ্জ করতে পারে?",
-  "summary_bn": "ভারত সমৃদ্ধ খনিজ সম্পদ রাখে, তবে প্রক্রিয়াকরণ ক্ষমতা চীনের তুলনায় কম; সরকার বিদেশি অংশীদারিত্ব ও দেশীয় উন্নয়ন অনুসন্ধান করছে।",
-  "body_bn": [
-   "ভারতে উল্লেখযোগ্য বিরলভূমি খনিজ সম্পদ রয়েছে, তবে প্রক্রিয়াকরণ ক্ষমতা চীনের তুলনায় সীমিত, যা বর্তমানে বিশ্ববাজারে চীনের আধিপত্য বজায় রাখে।",
-   "DW অনুসারে, নিউ দিল্লি বিদেশি অংশীদারিত্বের মাধ্যমে প্রক্রিয়াকরণ দক্ষতা অর্জনের চেষ্টা করছে, পাশাপাশি দেশে বিরলভূমি প্রকল্পের উন্নয়নেও মনোনিবেশ করছে।",
-   "অধিকাংশ কর্মকর্তার মতে, এই দ্বৈত কৌশল আমদানি করা প্রক্রিয়াজাত বিরলভূমির ওপর নির্ভরতা কমিয়ে ভারতের অবস্থান শক্তিশালী করার দিকে লক্ষ্য রাখে।"
-  ],
-  "image_prompt": "illustration of rare earth minerals and processing plants with global trade symbols, no people, flags, logos or text",
-  "category": "World",
-  "source": "DW",
-  "source_url": "https://www.dw.com/en/can-india-s-rare-earth-industry-challenge-china-s-dominance/a-80191198?maca=en-rss-en-all-1573-rdf",
-  "source_title": "Can India's rare earth industry challenge China's dominance?",
-  "sources": [
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/can-india-s-rare-earth-industry-challenge-china-s-dominance/a-80191198?maca=en-rss-en-all-1573-rdf",
-    "title": "Can India's rare earth industry challenge China's dominance?"
-   }
-  ],
-  "published": "2026-12-13T14:33:00+00:00",
-  "added": "2026-12-13T15:13:10.402235+00:00",
-  "hidden": false
- },
- {
-  "id": "a4c26a628018",
-  "headline": "Gazipur Bondhushava Holds Annual General Meeting to Review 2026 Activities",
-  "summary": "Members assessed 2026 achievements, discussed challenges, and elected a new executive committee for 2027, covering social, cultural, educational and sports initiatives.",
-  "body": [
-   "At the annual general meeting of Gazipur Bondhushava, members reviewed the organizational activities of 2026, highlighting achievements, experiences and memories across various programmes. According to Prothom Alo, the discussion covered social, humanitarian, cultural, educational, sports and volunteer initiatives conducted throughout the year.",
-   "The meeting also addressed the handover of responsibilities from the outgoing executive committee, exchanged experiences, and deliberated on the successes, limitations and challenges of past events. Participants also detailed the formation of a new executive committee for 2027."
-  ],
-  "headline_bn": "গাজীপুর বন্ধুসভা অনুষ্ঠিত করল বার্ষিক সাধারণ সভা, ২০২৬ কার্যক্রমের পর্যালোচনা",
-  "summary_bn": "সদস্যরা ২০২৬ সালের সাফল্য, চ্যালেঞ্জ বিশ্লেষণ করে ২০২৭ সালের নতুন নির্বাহী কমিটি গঠন করেন",
-  "body_bn": [
-   "গাজীপুর বন্ধুসভার বার্ষিক সাধারণ সভায় ২০২৬ সালের সাংগঠনিক কার্যক্রমের মূল্যায়ন করা হয়, যেখানে সামাজিক, মানবিক, সাংস্কৃতিক, শিক্ষামূলক, ক্রীড়া ও স্বেচ্ছাসেবামূলক কার্যক্রমের অর্জন ও অভিজ্ঞতা তুলে ধরা হয়। প্রথম আলো অনুযায়ী, বছরব্যাপী পরিচালিত বিভিন্ন উদ্যোগের স্মৃতি ও ফলাফল আলোচনা করা হয়েছে।",
-   "সভায় বিদায়ী কার্যনির্বাহী কমিটির দায়িত্ব হস্তান্তর, অভিজ্ঞতা বিনিময় এবং পূর্বের কার্যক্রমের সফলতা, সীমাবদ্ধতা ও চ্যালেঞ্জ নিয়ে খোলামেলা আলোচনা হয়। এছাড়া ২০২৭ সালের নতুন কার্যনির্বাহী কমিটি গঠনের বিষয়ও বিস্তারিতভাবে আলোচনা করা হয়েছে।"
-  ],
-  "image_prompt": "A community hall meeting scene with chairs, a table, documents and discussion, no visible faces or logos",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.bondhushava.com/activities/vt996r6yh5",
-  "source_title": "অভিজ্ঞতা ও স্মৃতিচারণায় গাজীপুর বন্ধুসভার বার্ষিক সাধারণ সভা",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.bondhushava.com/activities/vt996r6yh5",
-    "title": "অভিজ্ঞতা ও স্মৃতিচারণায় গাজীপুর বন্ধুসভার বার্ষিক সাধারণ সভা"
-   }
-  ],
-  "published": "2026-12-13T14:30:00+00:00",
-  "added": "2026-12-13T15:13:18.988428+00:00",
-  "hidden": false
- },
- {
-  "id": "4f87dbdf9fa7",
-  "headline": "Self‑Regulation Deemed Essential to Restore Media Trust, Says Rajshahi Forum",
-  "summary": "A Rajshahi discussion urged stronger self‑regulation to ensure editorial independence, owner accountability, journalist safety and professional standards, aiming to rebuild public confidence in the press.",
-  "body": [
-   "Prothom Alo reported that a discussion held in Rajshahi focused on restoring public confidence in the press. Participants called for a robust self‑regulation framework that would safeguard editorial independence.",
-   "The forum emphasized the need for media owners to be held accountable, for journalists to work in safe conditions and for professional standards to be upheld, arguing that these measures are essential to rebuild trust.",
-   "Stakeholders agreed that implementing such self‑regulation could improve transparency, enhance credibility, and foster public engagement across Bangladesh’s media landscape."
-  ],
-  "headline_bn": "মিডিয়ার আস্থা পুনরুদ্ধারে স্বনিয়ন্ত্রণ জরুরি, রাজশাহীর মতবিনিময়",
-  "summary_bn": "রাজশাহীর আলোচনা সভা সম্পাদকীয় স্বাধীনতা, মালিকের জবাবদিহি, সাংবাদিক নিরাপত্তা ও পেশাগত মান নিশ্চিত করে শক্তিশালী স্বনিয়ন্ত্রণের আহ্বান জানায়।",
-  "body_bn": [
-   "প্রথম আলো জানিয়েছে, রাজশাহীতে অনুষ্ঠিত একটি মতবিনিময় সভা মিডিয়ার প্রতি জনবিশ্বাস পুনরুদ্ধারের ওপর কেন্দ্রীভূত হয়েছে। অংশগ্রহণকারীরা সম্পাদকীয় স্বাধীনতা রক্ষার জন্য শক্তিশালী স্বনিয়ন্ত্রণ কাঠামোর আহ্বান জানিয়েছেন।",
-   "ফোরামটি মিডিয়া মালিকদের জবাবদিহি, সাংবাদিকদের নিরাপদ কাজের পরিবেশ এবং পেশাগত মান বজায় রাখার প্রয়োজনীয়তা তুলে ধরেছে, যা আস্থা পুনর্গঠনে অপরিহার্য বলে বিবেচিত হয়েছে।",
-   "অংশগ্রহণকারীরা সম্মত হয়েছেন যে, এমন স্বনিয়ন্ত্রণের বাস্তবায়ন স্বচ্ছতা বাড়াবে, বিশ্বাসযোগ্যতা বৃদ্ধি করবে এবং বাংলাদেশের মিডিয়া ক্ষেত্রের জনসম্পৃক্ততা উত্সাহিত করবে।"
-  ],
-  "image_prompt": "illustration of a roundtable with journalists, editors and media owners discussing guidelines, papers and laptops on a conference table",
-  "category": "World",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/k3py2y99u4",
-  "source_title": "সংবাদমাধ্যমে আস্থা ফেরাতে স্বনিয়ন্ত্রণ জরুরি: রাজশাহীতে মতবিনিময়",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/k3py2y99u4",
-    "title": "সংবাদমাধ্যমে আস্থা ফেরাতে স্বনিয়ন্ত্রণ জরুরি: রাজশাহীতে মতবিনিময়"
-   }
-  ],
-  "published": "2026-12-13T14:25:05+00:00",
-  "added": "2026-12-13T15:13:28.418977+00:00",
-  "hidden": false
- },
- {
-  "id": "20d48a17d64c",
-  "headline": "Anthrax cases reach 712 in Gangni over six months",
-  "summary": "An American researcher team visits Gangni as anthrax infections affect 712 people in six months.",
-  "body": [
-   "A total of 712 individuals have been diagnosed with anthrax in Gangni upazila over the past six months, according to Prothom Alo. A research team from the United States has visited the area for on-site observation regarding the outbreak.",
-   "Additionally, Prothom Alo reported that 96 people visited the upazila health complex this December exhibiting symptoms of the disease."
-  ],
-  "headline_bn": "গাংনীতে ছয় মাসে অ্যানথ্রাক্সে আক্রান্ত ৭১২ জন, পর্যবেক্ষণে মার্কিন গবেষক দল",
-  "summary_bn": "মেহেরপুরের গাংনী উপজেলায় গত ছয় মাসে ৭১২ জনের শরীরে অ্যানথ্রাক্স শনাক্ত হয়েছে এবং পরিস্থিতি পর্যবেক্ষণে মার্কিন গবেষক দল এসেছে।",
-  "body_bn": [
-   "প্রথম আলোর তথ্য অনুযায়ী, মেহেরপুরের গাংনী উপজেলায় গত ছয় মাসে ৭১২ জনের শরীরে অ্যানথ্রাক্স শনাক্ত হয়েছে। পরিস্থিতি সরেজমিন পর্যবেক্ষণের জন্য মার্কিন যুক্তরাষ্ট্রের একটি গবেষক দল সেখানে গেছে।",
-   "প্রথম আলো আরও জানিয়েছে যে, চলতি ডিসেম্বর মাসেই এই রোগের উপসর্গ নিয়ে উপজেলা স্বাস্থ্য কমপ্লেক্সে চিকিৎসা নিতে এসেছেন ৯৬ জন।"
-  ],
-  "image_prompt": "Medical research team visiting a rural health complex in a developing country, generic illustrative scene, no people or text.",
-  "category": "Health",
-  "source": "Prothom Alo",
-  "source_url": "https://www.prothomalo.com/bangladesh/district/dsb2bvz9mo",
-  "source_title": "গাংনীতে ছয় মাসে অ্যানথ্রাক্সে আক্রান্ত ৭১২ জন, সরেজমিন পর্যবেক্ষণে মার্কিন গবেষক দল",
-  "sources": [
-   {
-    "name": "Prothom Alo",
-    "url": "https://www.prothomalo.com/bangladesh/district/dsb2bvz9mo",
-    "title": "গাংনীতে ছয় মাসে অ্যানথ্রাক্সে আক্রান্ত ৭১২ জন, সরেজমিন পর্যবেক্ষণে মার্কিন গবেষক দল"
-   }
-  ],
-  "published": "2026-12-13T14:21:11+00:00",
-  "added": "2026-12-13T15:14:14.502334+00:00",
-  "hidden": false
- },
- {
-  "id": "a64bf638faf7",
-  "headline": "Serbia declares three days of mourning as factory blast death toll reaches 13",
-  "summary": "Three days of national mourning start Sunday after explosions at a Belgrade-area explosives plant killed 13 and injured nearly 1,800, with rescue efforts ongoing.",
-  "body": [
-   "Three days of national mourning began on Sunday in Serbia after massive explosions at an explosives factory near Belgrade killed 13 people and injured nearly 1,800, according to France 24 and Al Jazeera English.",
-   "Rescue operations continued as two more bodies were recovered from the rubble this morning. Authorities warned of the risk of further detonations, kept a state of emergency in place, and evacuated thousands from the surrounding residential area. Some residents returned to assess damage but were told it remains unsafe to re‑enter.",
-   "The cause of the blasts remains under investigation, and officials have not ruled out sabotage, France 24 reported."
-  ],
-  "headline_bn": "সার্বিয়ায় তিন দিন জাতীয় শোক, কারখানা বিস্ফোরণে মৃত্যুর সংখ্যা ১৩-এ পৌঁছেছে",
-  "summary_bn": "বেলগ্রেডের কাছের বিস্ফোরক কারখানায় ধ্বংসাবশেষে ১৩ জন নিহত, প্রায় ১,৮০০ জন আহত; তিন দিন শোক আর উদ্ধার কাজ চলমান।",
-  "body_bn": [
-   "সার্বিয়া সরকার রবিবার থেকে তিন দিন জাতীয় শোক ঘোষণা করেছে, যা বেলগ্রেডের নিকটবর্তী একটি বিস্ফোরক কারখানায় ঘটিত বিশাল বিস্ফোরণের পর নেওয়া হয়েছে। এই ঘটনার ফলে ১৩ জন প্রাণ হারিয়েছেন এবং প্রায় ১,৮০০ জন আহত হয়েছেন।",
-   "রহস্যময় ধ্বংসাবশেষ থেকে আজ সকালে আরও দুই দেহ উদ্ধার করা হয়েছে, এবং উদ্ধারকর্মীরা এখনও কাজ চালিয়ে যাচ্ছেন। কর্তৃপক্ষ অতিরিক্ত বিস্ফোরণের ঝুঁকি সম্পর্কে সতর্ক করেছে; জরুরি অবস্থা বজায় রয়েছে এবং কারখানার চারপাশের বসতিগুলো থেকে হাজার হাজার মানুষকে স্থানান্তর করা হয়েছে। কিছু বাসিন্দা ক্ষতিগ্রস্ত এলাকা পরিদর্শন করতে ফিরে এসেছেন, তবে নিরাপত্তা ঝুঁকি নিয়ে তারা ফিরে যাওয়া নিষিদ্ধ করা হয়েছে।",
-   "বিস্ফোরণের কারণ এখনও তদন্তাধীন, এবং সন্ত্রাসী কাজের সম্ভাবনা বাদ দেওয়া হয়নি, ফ্রান্স ২৪ ও আল জাজিরা ইংরেজি রিপোর্ট করেছে।"
-  ],
-  "image_prompt": "illustration of an industrial explosion site with smoke and emergency vehicles, no people, flags, logos or text",
-  "category": "World",
-  "source": "France 24, Al Jazeera English",
-  "source_url": "https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13",
-  "source_title": "Serbia: Death toll from factory blast rises to 13",
-  "sources": [
-   {
-    "name": "France 24",
-    "url": "https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13",
-    "title": "Serbia: Death toll from factory blast rises to 13"
-   },
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
-    "title": "Serbia mourns as factory explosions death toll rises to 13"
-   }
-  ],
-  "published": "2026-12-13T13:43:09+00:00",
-  "added": "2026-12-13T15:12:37.101301+00:00",
-  "hidden": false
- },
- {
-  "id": "bf0e984289c4",
-  "headline": "India and Canada Finalize Free Trade Deal to Slash Tariffs",
-  "summary": "Prime ministers Narendra Modi and Mark Carney say the agreement will cut or eliminate tariffs on 95% of bilateral trade.",
-  "body": [
-   "India and Canada have concluded negotiations on a free trade agreement, officials said on Monday. Prime ministers Narendra Modi and Mark Carney announced the deal, describing it as a new momentum in the two countries’ relationship.",
-   "The pact aims to reduce or remove tariffs on roughly 95% of trade between the nations, according to statements from the leaders. Both sides expect the tariff cuts to boost commercial exchanges, though no specific figures were disclosed."
-  ],
-  "headline_bn": "ভারত ও কানাডা চূড়ান্ত করেছে মুক্ত বাণিজ্য চুক্তি, শুল্ক হ্রাসে",
-  "summary_bn": "প্রধানমন্ত্রীরা নরেন্দ্র মোদি ও মার্ক কার্নি জানান, চুক্তি দ্বিপাক্ষিক বাণিজ্যের ৯৫% শুল্ক কমাবে বা বাদ দেবে।",
-  "body_bn": [
-   "ভারত ও কানাডা মুক্ত বাণিজ্য চুক্তি নিয়ে আলোচনায় সমাপ্তি ঘোষণা করেছে, উভয় দেশের প্রধানমন্ত্রীরা সোমবার জানিয়েছেন। নরেন্দ্র মোদি ও মার্ক কার্নি এই চুক্তিকে দুই দেশের সম্পর্কের নতুন গতি হিসেবে বর্ণনা করেছেন।",
-   "এই চুক্তি প্রায় ৯৫% বাণিজ্যের শুল্ক হ্রাস বা সম্পূর্ণ বাদ দেওয়ার লক্ষ্য রাখে, প্রধানমন্ত্রীরা উল্লেখ করেছেন। উভয় পক্ষই শুল্ক কমে বাণিজ্যিক লেনদেন বাড়বে বলে আশা প্রকাশ করেছে, যদিও নির্দিষ্ট পরিসংখ্যান প্রকাশ করা হয়নি।"
-  ],
-  "image_prompt": "illustration of cargo ships and containers exchanging goods across a stylized map of India and Canada, showing trade flow, no people or flags",
-  "category": "World",
-  "source": "Al Jazeera English, DW",
-  "source_url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss",
-  "source_title": "India, Canada announce trade deal: How do they each gain?",
-  "sources": [
-   {
-    "name": "Al Jazeera English",
-    "url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss",
-    "title": "India, Canada announce trade deal: How do they each gain?"
-   },
-   {
-    "name": "DW",
-    "url": "https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-rdf",
-    "title": "India, Canada end trade talks to cut tariffs, Carney says"
-   }
-  ],
-  "published": "2026-12-13T11:34:20+00:00",
-  "added": "2026-12-13T15:12:44.837968+00:00",
   "hidden": false
  }
 ]
